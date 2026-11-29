@@ -1,0 +1,338 @@
+#!/usr/bin/env python3
+"""Radar naborów UŚ – pobiera otwarte i zapowiedziane tematy z Portalu Funding & Tenders KE.
+
+Tylko dane publiczne. Uruchamiany codziennie przez GitHub Actions (.github/workflows/radar.yml).
+
+Wynik:
+  data/nabory.json                – lista tematów (lekka: kalendarz i radar)
+  data/szczegoly/<ID>.json        – opis tematu, słowa kluczowe, tagi, warunki
+  data/inne.json                  – pozostałe wyniki wyszukiwarki (np. finansowanie kaskadowe)
+  data/meta.json                  – data aktualizacji i liczby
+  data/ostatnie_uruchomienie.txt  – dziennik ostatniego uruchomienia
+  docs/nabory.json, docs/meta.json – kopie dla strony z kalendarzem
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+import requests
+
+KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DANE = os.path.join(KATALOG, "data")
+SZCZEGOLY = os.path.join(DANE, "szczegoly")
+STRONA = os.path.join(KATALOG, "docs")
+
+SEARCH_URL = "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+DETAILS_URL = "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/{}.json"
+TOPIC_URL = "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/{}"
+STATUSY = {"31094501": "zapowiedziany", "31094502": "otwarty", "31094503": "zamknięty"}
+UA = "radar-naborow-us/0.1 (prototyp Dzialu Nauki Uniwersytetu Slaskiego; github.com/dawid-j-mat/radar-naborow-us)"
+ROZMIAR_STRONY = 100
+
+LOG = []
+
+
+def log(*czesci):
+    linia = " ".join(str(c) for c in czesci)
+    print(linia, flush=True)
+    LOG.append(linia)
+
+
+SESJA = requests.Session()
+SESJA.headers.update({"User-Agent": UA, "Accept": "application/json"})
+
+
+def pierwszy(wartosc):
+    if isinstance(wartosc, list):
+        return wartosc[0] if wartosc else None
+    return wartosc
+
+
+def zapisz_json(sciezka, obiekt):
+    os.makedirs(os.path.dirname(sciezka), exist_ok=True)
+    with open(sciezka, "w", encoding="utf-8") as f:
+        json.dump(obiekt, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def wczytaj_json(sciezka, domyslnie=None):
+    try:
+        with open(sciezka, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return domyslnie
+
+
+# ---------- wyszukiwarka portalu ----------
+
+def szukaj_strona(numer):
+    zapytanie = {"bool": {"must": [
+        {"terms": {"type": ["1", "2", "8"]}},
+        {"terms": {"status": ["31094501", "31094502"]}},
+    ]}}
+    pliki = {
+        "query": ("blob", json.dumps(zapytanie), "application/json"),
+        "languages": ("blob", json.dumps(["en"]), "application/json"),
+        "sort": ("blob", json.dumps({"order": "DESC", "field": "startDate"}), "application/json"),
+    }
+    parametry = {"apiKey": "SEDIA", "text": "***", "pageSize": str(ROZMIAR_STRONY), "pageNumber": str(numer)}
+    for proba in range(4):
+        try:
+            odp = SESJA.post(SEARCH_URL, params=parametry, files=pliki, timeout=90)
+            if odp.status_code == 200:
+                return odp.json()
+            log(f"wyszukiwarka: strona {numer}, HTTP {odp.status_code}: {odp.text[:300]}")
+        except (requests.RequestException, ValueError) as blad:
+            log(f"wyszukiwarka: strona {numer}, błąd: {blad}")
+        time.sleep(5 * (proba + 1))
+    raise RuntimeError(f"wyszukiwarka nie odpowiedziała (strona {numer})")
+
+
+def lista_tematow():
+    """Zwraca (tematy, inne): tematy to słownik ID -> status z wyszukiwarki."""
+    tematy, inne, razem, numer = {}, [], None, 1
+    while True:
+        odp = szukaj_strona(numer)
+        wyniki = odp.get("results") or []
+        if razem is None:
+            razem = odp.get("totalResults")
+            log(f"wyszukiwarka: totalResults = {razem}")
+            if wyniki:
+                metadane = wyniki[0].get("metadata") or {}
+                log("wyszukiwarka: klucze metadanych pierwszego wyniku: " + ", ".join(sorted(metadane)[:80]))
+        for wynik in wyniki:
+            metadane = wynik.get("metadata") or {}
+            typ = str(pierwszy(metadane.get("type")) or "")
+            ident = (pierwszy(metadane.get("identifier")) or "").strip()
+            if not ident:
+                trafienie = re.search(r"topic-details/([^/?#]+)", wynik.get("url") or "")
+                ident = trafienie.group(1) if trafienie else ""
+            ident = ident.upper()
+            kod = str(pierwszy(metadane.get("status")) or "")
+            status = STATUSY.get(kod, kod)
+            if typ == "1" and ident:
+                tematy.setdefault(ident, status)
+            else:
+                inne.append({
+                    "typ": typ,
+                    "id": ident or None,
+                    "tytul": pierwszy(metadane.get("title")) or wynik.get("title") or wynik.get("summary"),
+                    "status": status,
+                    "termin": pierwszy(metadane.get("deadlineDate")),
+                    "link": wynik.get("url"),
+                })
+        if not wyniki or (razem and numer * ROZMIAR_STRONY >= int(razem)) or numer >= 80:
+            break
+        numer += 1
+        time.sleep(0.5)
+    return tematy, inne
+
+
+# ---------- szczegóły tematu ----------
+
+def pobierz_szczegoly(ident):
+    url = DETAILS_URL.format(ident.lower())
+    for proba in range(3):
+        try:
+            odp = SESJA.get(url, timeout=60)
+            if odp.status_code == 200:
+                return odp.json().get("TopicDetails")
+            if odp.status_code == 404:
+                return None
+        except (requests.RequestException, ValueError):
+            pass
+        time.sleep(2 * (proba + 1))
+    return None
+
+
+def data_z_ms(wartosc):
+    try:
+        return dt.datetime.fromtimestamp(int(str(wartosc)) / 1000, tz=dt.timezone.utc).date().isoformat()
+    except (TypeError, ValueError, OverflowError, OSError):
+        return None
+
+
+def tekst_z_html(tresc):
+    if not tresc:
+        return ""
+    tekst = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</h\d>|</div>", "\n", tresc)
+    tekst = re.sub(r"(?i)<li[^>]*>", "• ", tekst)
+    tekst = re.sub(r"<[^>]+>", "", tekst)
+    tekst = html.unescape(tekst)
+    tekst = re.sub(r"[ \t\xa0]+", " ", tekst)
+    tekst = re.sub(r"\s*\n\s*", "\n", tekst)
+    return tekst.strip()
+
+
+def budzet_tematu(szcz, ident):
+    mapa = (szcz.get("budgetOverviewJSONItem") or {}).get("budgetTopicActionMap") or {}
+    suma, granty, kwota_min, kwota_max, model, jest = 0.0, None, None, None, None, False
+    for pozycje in mapa.values():
+        for poz in pozycje or []:
+            if (poz.get("action") or "").split(" - ")[0].strip().upper() != ident:
+                continue
+            jest = True
+            for kwota in (poz.get("budgetYearMap") or {}).values():
+                try:
+                    suma += float(kwota)
+                except (TypeError, ValueError):
+                    pass
+            granty = granty if granty is not None else poz.get("expectedGrants")
+            kwota_min = kwota_min if kwota_min is not None else poz.get("minContribution")
+            kwota_max = kwota_max if kwota_max is not None else poz.get("maxContribution")
+            model = model or poz.get("deadlineModel")
+    if not jest:
+        return {}
+    return {"budzet_eur": round(suma) or None, "granty": granty,
+            "kwota_min_eur": kwota_min, "kwota_max_eur": kwota_max, "model": model}
+
+
+def normalizuj(szcz, status_wyszukiwarki=None):
+    ident = (szcz.get("identifier") or "").strip().upper()
+    akcje = szcz.get("actions") or []
+    status = ((akcje[0].get("status") or {}).get("abbreviation") or "") if akcje else ""
+    status = {"open": "otwarty", "forthcoming": "zapowiedziany", "closed": "zamknięty"}.get(
+        status.lower(), status_wyszukiwarki or status.lower() or None)
+    terminy = sorted({d for a in akcje for d in (data_z_ms(x) for x in (a.get("deadlineDates") or [])) if d})
+    otwarcia = [d for d in (data_z_ms(a.get("plannedOpeningDate")) for a in akcje) if d]
+    dzialania = sorted({t.get("typeOfAction") for a in akcje for t in (a.get("types") or []) if t.get("typeOfAction")})
+    podzial = szcz.get("programmeDivision") or []
+    skroty = [p.get("abbreviation") or "" for p in podzial]
+    program = szcz.get("frameworkProgramme") or {}
+    tagi = szcz.get("tags") or []
+    tagi_male = {t.lower() for t in tagi}
+    opis = tekst_z_html(szcz.get("description"))
+    budzet = budzet_tematu(szcz, ident)
+
+    flagi = []
+    if "ssh" in tagi_male or "social sciences and humanities" in tagi_male or re.search(r"contribution of SSH", opis):
+        flagi.append("SSH")
+    if any(s.startswith("HORIZON.4") for s in skroty) or "WIDERA" in ident:
+        flagi.append("Widening")
+    if ident.startswith("HORIZON-MSCA"):
+        flagi.append("MSCA")
+    if ident.startswith("ERC-"):
+        flagi.append("ERC")
+    if any("-LS" in (m.get("abbreviation") or "") for m in (szcz.get("topicMGAs") or [])):
+        flagi.append("ryczałt")
+    if re.search(r"financial support to third parties", opis, re.I):
+        flagi.append("FSTP")
+
+    lekki = {
+        "id": ident,
+        "tytul": (szcz.get("title") or "").strip(),
+        "nabor": szcz.get("callIdentifier"),
+        "program": program.get("abbreviation"),
+        "program_nazwa": program.get("description"),
+        "obszar": podzial[-1].get("description") if podzial else None,
+        "dzialanie": dzialania[0] if dzialania else None,
+        "status": status,
+        "otwarcie": min(otwarcia) if otwarcia else None,
+        "terminy": terminy,
+        "model": budzet.get("model"),
+        "budzet_eur": budzet.get("budzet_eur"),
+        "granty": budzet.get("granty"),
+        "kwota_min_eur": budzet.get("kwota_min_eur"),
+        "kwota_max_eur": budzet.get("kwota_max_eur"),
+        "flagi": flagi,
+        "link": TOPIC_URL.format(ident.lower()),
+    }
+    pelny = dict(lekki)
+    pelny.update({
+        "nabor_tytul": szcz.get("callTitle"),
+        "publikacja": data_z_ms(szcz.get("publicationDateLong")),
+        "obszary": [p.get("description") for p in podzial],
+        "dzialania": dzialania,
+        "slowa_kluczowe": szcz.get("keywords") or [],
+        "tagi": tagi,
+        "opis": opis,
+        "warunki": tekst_z_html(szcz.get("conditions")),
+    })
+    return lekki, pelny
+
+
+def klucz_sortowania(rekord):
+    dzis = dt.date.today().isoformat()
+    przyszle = [t for t in rekord.get("terminy") or [] if t >= dzis]
+    return (przyszle[0] if przyszle else "9999-12-31", rekord["id"])
+
+
+# ---------- program główny ----------
+
+def zapisz_dziennik():
+    os.makedirs(DANE, exist_ok=True)
+    with open(os.path.join(DANE, "ostatnie_uruchomienie.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(LOG) + "\n")
+
+
+def main():
+    start = time.time()
+    log(f"start: {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}")
+    try:
+        tematy, inne = lista_tematow()
+    except Exception as blad:  # noqa: BLE001 – dziennik ma pokazać każdy błąd
+        log(f"BŁĄD: {blad}")
+        zapisz_dziennik()
+        return 1
+    log(f"tematy do pobrania: {len(tematy)}; inne wyniki wyszukiwarki: {len(inne)}")
+
+    lekkie, braki = [], []
+    with ThreadPoolExecutor(max_workers=6) as pula:
+        zadania = {pula.submit(pobierz_szczegoly, ident): ident for ident in tematy}
+        for zadanie in as_completed(zadania):
+            ident = zadania[zadanie]
+            szcz = zadanie.result()
+            if not szcz:
+                braki.append(ident)
+                continue
+            lekki, pelny = normalizuj(szcz, tematy[ident])
+            lekkie.append(lekki)
+            zapisz_json(os.path.join(SZCZEGOLY, f"{lekki['id']}.json"), pelny)
+    lekkie.sort(key=klucz_sortowania)
+    log(f"pobrane szczegóły: {len(lekkie)}; bez szczegółów: {len(braki)} {sorted(braki)[:10]}")
+
+    poprzednie = wczytaj_json(os.path.join(DANE, "nabory.json"), [])
+    if len(poprzednie) > 50 and len(lekkie) < 0.5 * len(poprzednie):
+        log(f"BŁĄD: tylko {len(lekkie)} tematów wobec {len(poprzednie)} poprzednio – nie nadpisuję danych")
+        zapisz_dziennik()
+        return 1
+
+    aktualne = {r["id"] for r in lekkie}
+    if os.path.isdir(SZCZEGOLY):
+        for plik in os.listdir(SZCZEGOLY):
+            if plik.endswith(".json") and plik[:-5] not in aktualne:
+                os.remove(os.path.join(SZCZEGOLY, plik))
+
+    def policz(klucz):
+        wynik = {}
+        for r in lekkie:
+            wynik[r.get(klucz) or "brak"] = wynik.get(r.get(klucz) or "brak", 0) + 1
+        return dict(sorted(wynik.items(), key=lambda kv: -kv[1]))
+
+    meta = {
+        "aktualizacja": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
+        "liczba_tematow": len(lekkie),
+        "wg_statusu": policz("status"),
+        "wg_programu": policz("program"),
+        "z_flaga_ssh": sum(1 for r in lekkie if "SSH" in r["flagi"]),
+        "inne_wyniki": len(inne),
+        "czas_s": round(time.time() - start, 1),
+    }
+    zapisz_json(os.path.join(DANE, "nabory.json"), lekkie)
+    zapisz_json(os.path.join(DANE, "inne.json"), inne)
+    zapisz_json(os.path.join(DANE, "meta.json"), meta)
+    zapisz_json(os.path.join(STRONA, "nabory.json"), lekkie)
+    zapisz_json(os.path.join(STRONA, "meta.json"), meta)
+    log("meta: " + json.dumps(meta, ensure_ascii=False))
+    zapisz_dziennik()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

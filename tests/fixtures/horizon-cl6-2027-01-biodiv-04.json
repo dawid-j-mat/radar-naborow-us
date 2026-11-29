@@ -1,0 +1,32 @@
+{
+ "TopicDetails": {
+  "type": 1,
+  "identifier": "HORIZON-CL6-2027-01-BIODIV-04",
+  "title": "Living Labs for the eradication and/or management of invasive alien species",
+  "publicationDateLong": 1765497600000,
+  "callIdentifier": "HORIZON-CL6-2027-01",
+  "callTitle": "Call 01 - single stage (2027)",
+  "frameworkProgramme": {"id": 43108390, "abbreviation": "HORIZON", "description": "Horizon Europe (HORIZON)"},
+  "programmeDivision": [
+   {"id": 43108390, "abbreviation": "HORIZON", "description": "Horizon Europe (HORIZON)"},
+   {"id": 43108541, "abbreviation": "HORIZON.2", "description": "Global Challenges and European Industrial Competitiveness"},
+   {"id": 43121563, "abbreviation": "HORIZON.2.6", "description": "Food, Bioeconomy Natural Resources, Agriculture and Environment"},
+   {"id": 43121573, "abbreviation": "HORIZON.2.6.2", "description": "Biodiversity and Natural Resources"}
+  ],
+  "topicMGAs": [{"id": 43027846, "abbreviation": "HORIZON-AG", "description": "HORIZON Action Grant Budget-Based"}],
+  "keywords": ["Biodiversity conservation", "Invasive Alien Marine Species", "Political science"],
+  "tags": ["Invasive Alien Species", "Living Labs", "SSH", "citizen science", "social sciences and humanities"],
+  "actions": [{
+   "status": {"id": 31094501, "abbreviation": "Forthcoming", "description": "Forthcoming"},
+   "types": [{"typeOfAction": "HORIZON-RIA HORIZON Research and Innovation Actions"}],
+   "plannedOpeningDate": "1808179200000",
+   "deadlineDates": ["1821571200000"]
+  }],
+  "budgetOverviewJSONItem": {"budgetTopicActionMap": {
+   "113152": [{"action": "HORIZON-CL6-2027-01-BIODIV-08 - HORIZON-RIA HORIZON Research and Innovation Actions", "deadlineModel": "single-stage", "budgetYearMap": {"2027": "12000000"}, "expectedGrants": 2, "minContribution": 6000000, "maxContribution": 6000000}],
+   "113150": [{"action": "HORIZON-CL6-2027-01-BIODIV-04 - HORIZON-RIA HORIZON Research and Innovation Actions", "plannedOpeningDate": "1808179200000", "deadlineModel": "single-stage", "deadlineDates": ["1821571200000"], "budgetYearMap": {"2027": "24000000"}, "expectedGrants": 3, "minContribution": 8000000, "maxContribution": 8000000}]
+  }},
+  "description": "<p class=\"topicdescriptionkind\">Expected Outcome:</p><p>Project results are expected to contribute to all of the following expected outcomes:</p><ul><li>native ecosystems are better protected;</li></ul><p>This topic requires the effective contribution of SSH disciplines to enhance the societal impact of the research activities.</p><p>Financial support to third parties (FSTP) to facilitate active involvement of small actors can be provided through calls.</p>",
+  "conditions": "<div><h4>General conditions</h4><p>described in Annex A &amp; Annex E</p></div>"
+ }
+}

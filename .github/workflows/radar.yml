@@ -1,0 +1,50 @@
+name: Radar naborów
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # codziennie ok. 5:17 czasu polskiego (zimą)
+  workflow_dispatch:        # uruchomienie ręczne: Actions → Radar naborów → Run workflow
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/radar.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-naborow
+  cancel-in-progress: false
+
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Przygotuj Pythona
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet requests==2.32.3
+
+      - name: Testy bez sieci
+        run: .venv/bin/python tests/test_pobierz_nabory.py
+
+      - name: Pobierz nabory z Portalu F&T
+        run: .venv/bin/python scripts/pobierz_nabory.py
+
+      - name: Zapisz zmiany w repozytorium
+        if: always()
+        run: |
+          git config user.name "radar-naborow[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Bez zmian w danych."
+          else
+            git commit -m "Aktualizacja naborów $(date -u +%Y-%m-%d)"
+            git push
+          fi
