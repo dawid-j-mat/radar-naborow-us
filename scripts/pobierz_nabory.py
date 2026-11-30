@@ -174,6 +174,7 @@ def tekst_z_html(tresc):
 def budzet_tematu(szcz, ident):
     mapa = (szcz.get("budgetOverviewJSONItem") or {}).get("budgetTopicActionMap") or {}
     suma, granty, kwota_min, kwota_max, model, jest = 0.0, None, None, None, None, False
+    widziane = set()
     for pozycje in (mapa.values() if isinstance(mapa, dict) else []):
         for poz in (pozycje if isinstance(pozycje, list) else []):
             if not isinstance(poz, dict):
@@ -181,7 +182,14 @@ def budzet_tematu(szcz, ident):
             if (poz.get("action") or "").split(" - ")[0].strip().upper() != ident:
                 continue
             jest = True
-            for kwota in (poz.get("budgetYearMap") or {}).values():
+            # Ten sam budżet bywa powtórzony dla kilku rodzajów działań jednego tematu
+            # (np. MSCA DN, DN-JD, DN-ID) – liczymy go raz. Różne terminy (cut-offy) sumujemy.
+            terminy_poz = tuple(poz.get("deadlineDates") or [])
+            for rok, kwota in (poz.get("budgetYearMap") or {}).items():
+                klucz = (terminy_poz, rok, str(kwota))
+                if klucz in widziane:
+                    continue
+                widziane.add(klucz)
                 try:
                     suma += float(kwota)
                 except (TypeError, ValueError):

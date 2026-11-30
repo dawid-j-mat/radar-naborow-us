@@ -33,6 +33,18 @@ def test_normalizacja():
     assert "Annex A & Annex E" in pelny["warunki"]
 
 
+def test_budzet_bez_podwojnego_liczenia():
+    szcz = {"identifier": "HORIZON-MSCA-2027-DN-01-01", "budgetOverviewJSONItem": {"budgetTopicActionMap": {"1": [
+        {"action": "HORIZON-MSCA-2027-DN-01-01 - HORIZON-TMA-MSCA-DN", "deadlineDates": ["1826928000000"], "budgetYearMap": {"2027": "645993089.06"}},
+        {"action": "HORIZON-MSCA-2027-DN-01-01 - HORIZON-TMA-MSCA-DN-JD", "deadlineDates": ["1826928000000"], "budgetYearMap": {"2027": "645993089.06"}},
+        {"action": "HORIZON-MSCA-2027-DN-01-01 - HORIZON-TMA-MSCA-DN-ID", "deadlineDates": ["1826928000000"], "budgetYearMap": {"2027": "645993089.06"}}]}}}
+    assert pn.budzet_tematu(szcz, "HORIZON-MSCA-2027-DN-01-01")["budzet_eur"] == 645993089
+    dwa_terminy = {"identifier": "ERC-2027-POC", "budgetOverviewJSONItem": {"budgetTopicActionMap": {"1": [
+        {"action": "ERC-2027-POC - ERC-POC", "deadlineDates": ["1804636800000"], "budgetYearMap": {"2027": "30000000"}},
+        {"action": "ERC-2027-POC - ERC-POC", "deadlineDates": ["1820707200000"], "budgetYearMap": {"2027": "30000000"}}]}}}
+    assert pn.budzet_tematu(dwa_terminy, "ERC-2027-POC")["budzet_eur"] == 60000000
+
+
 def test_przebieg_bez_sieci():
     tmp = tempfile.mkdtemp()
     try:
@@ -67,5 +79,6 @@ def test_przebieg_bez_sieci():
 
 if __name__ == "__main__":
     test_normalizacja()
+    test_budzet_bez_podwojnego_liczenia()
     test_przebieg_bez_sieci()
     print("testy OK")
