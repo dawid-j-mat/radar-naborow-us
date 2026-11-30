@@ -8738,29 +8738,6 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-05"
  },
  {
-  "id": "HORIZON-CL6-2027-02-FARM2FORK-06",
-  "tytul": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries for prosperous local communities",
-  "nabor": "HORIZON-CL6-2027-02",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Seas, Oceans and Inland Waters",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-04-20",
-  "terminy": [
-   "2027-09-23"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 10000000,
-  "granty": 2,
-  "kwota_min_eur": 5000000,
-  "kwota_max_eur": 5000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-06"
- },
- {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-07",
   "tytul": "Towards commercialization of food systems microbiome solutions",
   "nabor": "HORIZON-CL6-2027-02",
@@ -8780,27 +8757,6 @@
   "kwota_max_eur": 8000000,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-07"
- },
- {
-  "id": "HORIZON-CL6-2027-02-FARM2FORK-08",
-  "tytul": "AI-powered foodome characterization",
-  "nabor": "HORIZON-CL6-2027-02",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food Systems",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-04-20",
-  "terminy": [
-   "2027-09-23"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 7800000,
-  "granty": 1,
-  "kwota_min_eur": 7800000,
-  "kwota_max_eur": 7800000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08"
  },
  {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-09",
@@ -9602,7 +9558,7 @@
    "2027-11-23"
   ],
   "model": "single-stage",
-  "budzet_eur": 1937979267,
+  "budzet_eur": 645993089,
   "granty": 0,
   "kwota_min_eur": 0,
   "kwota_max_eur": 0,

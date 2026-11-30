@@ -89,19 +89,19 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-HLTH-2024-DISEASE-09-01",
-  "tytul": "European Partnership: One Health Anti-Microbial Resistance",
-  "status": "otwarty",
-  "termin": "2027-02-01T13:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455"
- },
- {
-  "typ": "8",
   "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
   "tytul": "Enhancing working conditions and strengthening the work force through digital and data technologies – the potential of robotics and augmented reality in agriculture",
   "status": "otwarty",
   "termin": "2027-01-25T17:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
+ },
+ {
+  "typ": "8",
+  "id": "HORIZON-HLTH-2024-DISEASE-09-01",
+  "tytul": "European Partnership: One Health Anti-Microbial Resistance",
+  "status": "otwarty",
+  "termin": "2027-02-01T13:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455"
  },
  {
   "typ": "8",
@@ -201,6 +201,14 @@
  },
  {
   "typ": "8",
+  "id": "HORIZON-EIC-2023-TALENTS-01-01",
+  "tytul": "Next Generation Innovation Talents",
+  "status": "otwarty",
+  "termin": "2027-07-31T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
+ },
+ {
+  "typ": "8",
   "id": "HORIZON-EIT-2025-KIC-IBA-F",
   "tytul": "EITFOOD Business Plan 2026",
   "status": "otwarty",
@@ -222,14 +230,6 @@
   "status": "otwarty",
   "termin": "2026-12-16T12:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719"
- },
- {
-  "typ": "8",
-  "id": "HORIZON-EIC-2023-TALENTS-01-01",
-  "tytul": "Next Generation Innovation Talents",
-  "status": "otwarty",
-  "termin": "2027-07-31T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
  },
  {
   "typ": "8",
