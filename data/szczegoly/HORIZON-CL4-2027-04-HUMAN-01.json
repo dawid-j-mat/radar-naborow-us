@@ -1,0 +1,59 @@
+{
+ "id": "HORIZON-CL4-2027-04-HUMAN-01",
+ "tytul": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
+ "nabor": "HORIZON-CL4-2027-04",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Key Digital Technologies",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-11-17",
+ "terminy": [
+  "2027-03-18"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 39000000,
+ "granty": 8,
+ "kwota_min_eur": 4800000,
+ "kwota_max_eur": 5600000,
+ "flagi": [
+  "SSH"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-01",
+ "nabor_tytul": "DIGITAL",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Digital, Industry and Space",
+  "Key Digital Technologies"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Computer graphics, computer vision, multi media, computer games",
+  "Human computer interaction and interface, visualization and natural language processing",
+  "Wearable technologies"
+ ],
+ "tagi": [
+  "Display and sensing technologies",
+  "Force-feedback",
+  "Haptics",
+  "Human perception",
+  "Immersion",
+  "Innovative optics and photonics technologies",
+  "Integration",
+  "Microdisplay",
+  "Multimodal interaction",
+  "Smell",
+  "Speech",
+  "Touch",
+  "Vision",
+  "Visualisation",
+  "brain computer interface",
+  "wearables"
+ ],
+ "opis": "Expected Outcome:\nProjects are expected to contribute to the following outcomes:\n• Innovative and advanced XR hardware, advanced headsets, screens, wearables and haptic components, sensors and actuators, advanced chips for a deeper and closer-to-reality immersion, stimulating all human senses.\nScope:\nIn the recent years, hardware for Virtual Worlds made major breakthroughs, democratising headsets, sensors, actuators or haptic equipment. To keep this momentum and advancing further, new generation of XR equipment, wearable solutions and haptic components, as well as non-invasive brain computer interfaces for handsfree interaction, hardware or technologies will put the users at the very centre of virtual experiences, for even greater and realistic immersion, aiming at blurring the lines between the real and digital environments. To ensure this next generation of engaging and lifelike immersion, all senses must be stimulated (sight, hearing, feel, touch, smell), for a fully immersive close-to-reality experience. Users will be submerged with realistic sensations making the experience as immersive as possible.\nProposals should investigate novel scientific approaches or push the limit of existing ones to improve the synchronization and integration of the different modalities.\nProposals are expected to integrate various components in fully tested devices, demonstrating the usefulness and efficiency of their system in illustrative scenarios in the industrial and societal contexts.\nProposals should focus on performant, reliable, miniaturised, interoperable advanced and innovative technologies, with inclusivity, energy consumption and energy efficiency at the centre of concerns.\nThis topic requires the effective contribution of SSH disciplines and the involvement of SSH experts, institutions as well as the inclusion of relevant SSH expertise, in order to produce meaningful and significant effects enhancing the societal impact of the related research activities.\nThe Consortium should pay attention to developing solutions that are reliable, robust and interoperable. Proposals should leverage existing open standards and technologies in the domain of Virtual Worlds, while contributing to ongoing standardisation work.\nWe consider that proposals with an overall duration of typically 36 months would allow these outcomes to be addressed appropriately. Nonetheless, this does not preclude submission and selection of proposals requesting other durations.\nThis topic implements the co-programmed European Partnership on Virtual Worlds.\nTechnology Readiness Level - Technology readiness level expected from completed projects\nActivities are expected to start at TRL 3 and achieve TRL 5 by the end of the project – see General Annex B.",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\ndescribed in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nSubject to restrictions for the protection of European communication networks.\nDescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nThe granting authority may, up to 4 years after the end of the action, object to a transfer of ownership or to the exclusive licensing of results, as set out in the specific provision of Annex 5.\nDescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nHE MGA\nCall-specific instructions\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 7. Digital, Industry and Space\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

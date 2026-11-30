@@ -1,0 +1,38 @@
+{
+ "id": "HORIZON-CL5-2027-07-D3-28",
+ "tytul": "Community of practice - Data-Driven Decision-Making in Energy",
+ "nabor": "HORIZON-CL5-2027-07",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Energy Systems and Grids",
+ "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
+ "status": "zapowiedziany",
+ "otwarcie": "2027-08-04",
+ "terminy": [
+  "2027-12-01"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 6000000,
+ "granty": 1,
+ "kwota_min_eur": 6000000,
+ "kwota_max_eur": 6000000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-28",
+ "nabor_tytul": "ENERGY",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Climate, Energy and Mobility",
+  "Energy Systems and Grids"
+ ],
+ "dzialania": [
+  "HORIZON-CSA HORIZON Coordination and Support Actions"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Outcome:\nProject results are expected to contribute to all the following expected outcomes:\n• Enhanced EU cooperation to generate knowledge sharing on data and analytics used for the planning and operation of European grids, and market integration;\n• Better EU coordination with regard to planning and simulation tools to support the development of electricity grids and integration of RES are made available to the research, academia, grid operators, and key actors in the energy value chains;\n• Coordinated processes to generate new and innovative open-source solutions, software modules etc. that are added to the existing and/or new repositories that support the development of grids and integration of high shares of RES;\n• Improved EU-wide cooperation and coordination of actions on developing and utilising innovative data-driven solutions for energy, including AI-powered tools.\n• Support to researchers and research organizations to maintain their research results FAIR (findable, accessible, interoperable, reusable) beyond research project ending and accommodating for technology evolution.\n• Promotion of opensource practices and collaboration across the energy sector value chain to foster the industrialization of shared methods and standards in and by the energy industry.\nScope:\nProjects are expected to:\n• Facilitate the coordination and cooperation of key actors in the energy value chains (e.g. grid operators, research and academia, providers of technologies and solutions, energy suppliers, providers of energy services traded on energy markets, representatives of consumers) to build a community of practice focused on developing and maintaining key tools and technologies for using data and analytics in planning, operating and maintaining the European electricity grids, while actively managing high shares of RES in the system;\n• Involve, cooperate with, and/or build synergies with major European and international initiatives and groupings that are active in this field;\n• Create a European ecosystem of innovation hubs that bring together key stakeholders in the energy sector to collaborate on digitalization projects, providing a space for experimentation and agile innovation;\n• Showcase targeted cooperation between grid operators and research & academia for implementing specific projects and/or programmes;\n• Build blueprints, methodologies, and repositories of open-source solutions for enhanced simulations, observation, forecasting, infrastructure asset management, and decision-making in energy with a view to reduce the overall costs of system operation;\n• Promote the use of modern solutions, such as digital twins and AI-enabled systems.\nSelected projects are expected to contribute to the BRIDGE initiative[1] and actively participate in its activities.\n[1] https://bridge-smart-grid-storage-systems-digital-projects.ec.europa.eu/",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\n﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nIf projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used).\nSubject to restrictions for the protection of European communication networks.\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE CSA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE CSA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 8. Climate, Energy and Mobility\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

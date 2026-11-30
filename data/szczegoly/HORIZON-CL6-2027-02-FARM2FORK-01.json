@@ -1,0 +1,80 @@
+{
+ "id": "HORIZON-CL6-2027-02-FARM2FORK-01",
+ "tytul": "Increasing the resilience of agriculture in water and nutrient-scarce environments through digital innovations",
+ "nabor": "HORIZON-CL6-2027-02",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Agriculture, Forestry and Rural Areas",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "zapowiedziany",
+ "otwarcie": "2027-04-20",
+ "terminy": [
+  "2027-09-23"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 12000000,
+ "granty": 2,
+ "kwota_min_eur": 6000000,
+ "kwota_max_eur": 6000000,
+ "flagi": [
+  "SSH",
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-01",
+ "nabor_tytul": "Call 02 - single stage (2027)",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+  "Agriculture, Forestry and Rural Areas"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Area 3 from Work Programme",
+  "Artificial intelligence, intelligent systems, multi agent systems",
+  "Big data",
+  "Biophysics",
+  "Cell biology, Microbiology",
+  "Computer and information sciences",
+  "Environmental biology",
+  "Farm economics",
+  "Fertilisation",
+  "Fertiliser application equipment",
+  "Geo-information and spatial data analysis",
+  "Internet of Things",
+  "Irrigation equipment",
+  "Irrigation management",
+  "Mobile Sensor devices",
+  "Network technologies / Internetworking",
+  "Plant sciences, botany",
+  "Precision agriculture",
+  "Precision agriculture machinery",
+  "Soil ecology",
+  "Soil management",
+  "Soil physics",
+  "Water management"
+ ],
+ "tagi": [
+  "AI training data",
+  "Agriculture of Data",
+  "Common European Agricultural Data Space",
+  "artificial intelligence",
+  "climate adaptation",
+  "climate change impact",
+  "decision support system",
+  "digital innovation",
+  "farm management information system",
+  "multi-actor approach",
+  "nutrient management",
+  "plant ecology",
+  "resilient agriculture",
+  "social sciences and humanities",
+  "technology adoption",
+  "water management"
+ ],
+ "opis": "Expected Outcome:\nProject results are expected to contribute to all of the following expected outcomes:\n• farmers have increased access to digital tools and advice to improve their resilience to water and nutrient scarcity;\n• farmers are better prepared for the Green Transition and EU’s new plan for sustainable prosperity and competitiveness;\n• biodiversity benefits from decreasing water, air and soil pollution while European dependency on mineral fertilisers is reduced.\nScope:\nA key challenge for the agricultural sector is to provide food in a context of increasing global population, climate change and price volatility while reducing pollution and preserving natural resources and biodiversity for future generations. Farmers should be able to adopt innovative solutions to increase the resilience to water and to nutrient scarcity. Digital and data technologies offer solutions to monitor parameters (e.g. soil conditions, water and air quality, nutrients content and availability) in a cost-efficient manner while supporting decision-making on input management, adapt to climate change, contribute to cleaner air and biodiversity.\nProposals should:\n• improve knowledge on the complex interactions between plant, soil, water, air and nutrients (Nitrogen, Phosphorus) in view of climate change in the EU and its impacts on crop production, farming systems (including crop protection use) and the environment, in a representative number of different pedoclimatic regions;\n• develop and test monitoring devices and systems that can take into account the findings on the interactions described in the previous point, considering their easy integration into other farm management information systems (FMIS) or decision support systems (DSS), and the affordability and accessibility to farmers (such as low connectivity in certain rural areas, digital knowledge, health impairments/disability, etc.);\n• develop and test AI-enabled decision support systems to better monitor and assess the effects of agricultural practices and land management measures in terms of water and nutrient use taking into account different pedoclimatic zones, local conditions and farm characteristics, their impact on pollution (water, soil) and benefits for biodiversity;\n• create sets of high-quality AI training data to support the development of DSS with the objective to improve water and nutrient resilience of different farming systems, and make them publicly available, considering legal clarity, sustainable access, transparent documentation and metadata, harmonised and standardised protocols;\n• identify potential barriers and enablers for translation of these R&I developments into practical and commercial digital tools and for the adoption by end-users (especially related to trust and transparency, and the needs of persons with disabilities such as accessibility of the information), as well as characterise remaining knowledge, training and/or advice gaps, and needs for policy feedback.\nThe projects under this topic are relevant to the EU policies related to the EU Vision for Agriculture and Food, the EU Action Plan for the Development of Organic Production[1], Europe fit for the Digital Age, the Climate Adaptation Strategy, the Zero Pollution Action Plan, the Clean Air directives, the EU biodiversity strategy for 2030 and the European Water Resilience Strategy.\nProposals must implement the multi-actor approach, with a consortium based on a balanced mix of actors with complementary knowledge, including farmers, researchers, advisors, technology providers and business partners.\nThis topic requires the effective contribution of SSH disciplines and the involvement of SSH experts, institutions as well as the inclusion of relevant SSH expertise, in order to produce meaningful and significant effects enhancing the societal impact of the related research activities.\nProposals should address various farming systems/approaches, one of which should be organic farming.\nWhere appropriate, proposals should use and complement capacities and infrastructures created under the Digital Europe Program (incl. European Data Spaces, EDIHs) as well as the EURO HPC and EU AI Factory infrastructures. Proposals should also comply with existing EU framework and strategies, and build upon the concepts and solutions developed in other EU initiatives aimed to facilitate data sharing, such as the Common European Agricultural Data Space (CEADS).\nProposals are encouraged to engage in international cooperation and to build on the results of relevant projects funded under Horizon 2020 and Horizon Europe and ensure collaboration with relevant ongoing and forthcoming projects under the PRIMA and Agriculture of Data partnerships, the JRC and the European Soil Observatory (EUSO).\nTechnology Readiness Level - Technology readiness level expected from completed projects\nActivities are expected to achieve TRL 4-5 by the end of the project – see General Annex B.\n[1] https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52021DC0141R%2801%29",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\n﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nThe following additional eligibility criteria apply: the proposals must apply the multi-actor approach. See definition of the multi-actor approach in this work programme part.\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 9. Food, Bioeconomy, Natural Resources, Agriculture and Environment\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

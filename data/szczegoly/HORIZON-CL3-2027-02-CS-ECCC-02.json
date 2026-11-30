@@ -1,0 +1,58 @@
+{
+ "id": "HORIZON-CL3-2027-02-CS-ECCC-02",
+ "tytul": "Secure Computing Continuum (IoT, Edge, Cloud, Data spaces)",
+ "nabor": "HORIZON-CL3-2027-02-CS-ECCC",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Cybersecurity",
+ "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+ "status": "zapowiedziany",
+ "otwarcie": "2027-03-02",
+ "terminy": [
+  "2027-09-15"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 24000000,
+ "granty": 5,
+ "kwota_min_eur": 3000000,
+ "kwota_max_eur": 4000000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-02-cs-eccc-02",
+ "nabor_tytul": "Indirectly Managed Action by the ECCC (2027)",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Civil Security for Society",
+  "Cybersecurity"
+ ],
+ "dzialania": [
+  "HORIZON-IA HORIZON Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Cloud Computing models",
+  "Computing Technologies",
+  "Computing for servers, data centres",
+  "Cybersecurity Domains",
+  "Data Security and Privacy",
+  "Software and Hardware Security Engineering"
+ ],
+ "tagi": [
+  "AI-driven anomaly detection",
+  "Fully Homomorphic Encryption",
+  "PQC acceleration solutions",
+  "cross-domain authentication mechanisms",
+  "end-to-end protection",
+  "federated analysis",
+  "interoperability",
+  "post-quantum cryptography",
+  "privacy-preserving protocols",
+  "secure multi-party computation",
+  "security solutions for edge to cloud",
+  "zero-trust architectures"
+ ],
+ "opis": "Expected Outcome:\nProposals are expected to contribute to one or more of the following:\n• Enhanced resilience against distributed cyber threats and adversarial attacks targeting interconnected systems, while preserving data privacy in highly dynamic and heterogeneous environments;\n• Security solutions tailored to distributed computing systems including for example IoT and edge computing environments, integrating privacy-preserving mechanisms;\n• Improved interoperability of security measures and cross-layer security, including the compatibility of privacy-enhancing technologies across different layers of the computing continuum and data spaces, and across providers in the multi-provider edge cloud continuum.\nScope:\nThis topic aims to advance security across the entire computing continuum, spanning IoT devices, edge computing, cloud infrastructures, AI computing environments, and data spaces. Proposals should address critical challenges such as ensuring data integrity in highly distributed and dynamic environments, implementing robust zero-trust architectures to secure interconnected and heterogeneous systems, and enabling comprehensive protection for sensitive data and processes. Privacy should be considered a core element of these approaches, ensuring that data confidentiality is preserved throughout its lifecycle, in compliance with relevant data protection frameworks, such as GDPR. Solutions are expected to deliver tangible and measurable security improvements across all layers of the continuum, prioritizing scalability, interoperability, trustworthiness, security and resilience against emerging threats.\nProposals are expected to address one or more of the following:\n• Develop advanced security solutions for edge to cloud. For example, investigating lightweight cryptographic techniques, including in combination with or based on post-quantum cryptography, incorporated in zero-trust architectures, and decentralized security models to ensure end-to-end protection from edge to cloud, while maintaining privacy during data transmission and processing.\n• Enhance interoperability of security measures across different computing layers. Exploring security protocols, identity and access management solutions, and cross-domain authentication mechanisms to seamlessly integrate security controls across diverse computing ecosystems, including privacy-preserving protocols that enable the secure and compliant data exchange.\n• Develop portable, deployable PQC acceleration solutions through SW/HW secure co-design to secure user data and computing tasks across heterogeneous platforms and applications in all layers of the continuum.\n• Improve resilience against distributed cyber threats. Exploring anomaly detection, including AI-driven anomaly detection, intrusion prevention techniques, and automated response mechanisms to counter emerging threats targeting interconnected infrastructures and data spaces, while upholding privacy through techniques such as federated analysis, secure multi-party computation, Fully Homomorphic Encryption or other.",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\ndescribed in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nIn order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, participation in this topic is limited to legal entities established in Member States and Associated Countries. In order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, shall not participate in the action.\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nSome activities resulting from this topic may involve using classified background and/or producing of security sensitive results (EUCI and SEN). Please refer to the related provisions in section B Security — EU classified and sensitive information of the General Annexes.\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nOwnership Control Declaration\nInformation on Security issues (Security section)\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 6. Civil Security for Society\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

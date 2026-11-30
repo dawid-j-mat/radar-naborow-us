@@ -1,0 +1,33 @@
+{
+ "id": "DIGITAL-JU-CHIPS-2026-AI-GFP",
+ "tytul": "AI compute evaluation and deployment platform for EU infrastructure",
+ "nabor": "DIGITAL-JU-CHIPS-2026-AI-GFP",
+ "program": "DIGITAL",
+ "program_nazwa": "Digital Europe Programme (DIGITAL)",
+ "obszar": "DIGITAL",
+ "dzialanie": "DIGITAL-JU-GP DIGITAL JU Grants for Procurement",
+ "status": "otwarty",
+ "otwarcie": "2026-07-07",
+ "terminy": [
+  "2026-12-01"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 70000000,
+ "granty": 1,
+ "kwota_min_eur": 50000000,
+ "kwota_max_eur": 70000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai-gfp",
+ "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI-GFP",
+ "publikacja": "2026-07-07",
+ "obszary": [
+  "DIGITAL"
+ ],
+ "dzialania": [
+  "DIGITAL-JU-GP DIGITAL JU Grants for Procurement"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Outcome:\nThe expected outcomes of this topic are :\n• A common EU evaluation platform for AI chips and racks, with transparent KPIs, workloads and benchmark reports used for Chips JU selection and procurement decisions.\n• First pilot deployments of European AI compute systems validated for EU sovereign partitions of AI infrastructure.\n• Structured collaboration between buyers and suppliers, supporting deployment, integration and optimisation of European AI compute solutions.\n• Stronger EU demand for European AI chips and racks, helping to create a market for deployment-ready solutions.\n• Increased EU technological sovereignty across the AI compute stack for European datacentres.",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\nProposal page limits and layout: detailed in Part B of the Application Form, which you can access from the Call documents section on the Chips JU website's Call page\nThe following information are all described in the Appendix 8 of the Chips JU Workprogramme\n2. Eligible countries\n3. Other eligibility conditions\n4. Financial and operational capacity and exclusion\n5a. Evaluation and award: Submission and evaluation processes\n5b. Evaluation and award: Award criteria, scoring and thresholds\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\n6. Legal and financial set-up of the grants\nPlease refer to the call documents section on the Chips JU website's Call page to view and download all required documents and templates.\nSpecific Call Documents\nOwnership Control Declaration form template\nNational Budgets Table template (xls)\nGuide for applicants - DIGITAL-JU-CHIPS-2026-AI-GfP\nTemplate of Application Form - DIGITAL-JU-CHIPS-2026-AI-GfP\nTemplate of Evaluation Form - DIGITAL-JU-CHIPS-2026-AI-GfP\nGeneral Call Documents\nChips JU Multiannual Work Programme\nDecision on the evaluation and selection procedures related to calls launched by the Chips JU\nRules for legal entity validation, LEAR appointment, financial capacity and ownership control assessment\nAnnotated Model Grant Agreement for EU Funding Programmes 2021-2027\nAppendix 8 of Work Programme - Chips for Europe Initiative\nCall document and annexes:\nModel Grant Agreements (MGA)\nDEP MGA\nAdditional documents:\nEU Financial Regulation 2024/2509\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

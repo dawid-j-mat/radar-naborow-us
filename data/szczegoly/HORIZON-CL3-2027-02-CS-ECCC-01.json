@@ -1,0 +1,56 @@
+{
+ "id": "HORIZON-CL3-2027-02-CS-ECCC-01",
+ "tytul": "Artificial Intelligence for Cybersecurity applications",
+ "nabor": "HORIZON-CL3-2027-02-CS-ECCC",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Cybersecurity",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "zapowiedziany",
+ "otwarcie": "2027-03-02",
+ "terminy": [
+  "2027-09-15"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 24800000,
+ "granty": 5,
+ "kwota_min_eur": 4000000,
+ "kwota_max_eur": 5000000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-02-cs-eccc-01",
+ "nabor_tytul": "Indirectly Managed Action by the ECCC (2027)",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Civil Security for Society",
+  "Cybersecurity"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Artificial Intelligence & Decision support",
+  "Artificial intelligence",
+  "Artificial intelligence, intelligent systems, multi agent systems",
+  "Cybersecurity Domains",
+  "Security Management and Governance",
+  "Threats and vulnerabilities modelling"
+ ],
+ "tagi": [
+  "AI Act",
+  "AI-based  cybersecurity applications",
+  "AI-driven  cyber threat intelligence",
+  "AI-enhanced SOC frameworks",
+  "Security Operation Centres/Cyber Hubs",
+  "adaptive AI systems",
+  "adaptive cyber defence",
+  "automated threat detection",
+  "generative AI",
+  "trustworthy AI"
+ ],
+ "opis": "Expected Outcome:\nProposals are expected to contribute to one or more of the following:\n• AI-driven solutions for real-time cyber threat detection;\n• Advanced adaptive AI systems that evolve with dynamic cybersecurity challenges;\n• Contribute to drastically reduce reaction time for the recovery of systems.\nScope:\nArtificial Intelligence is increasingly utilised in cybersecurity for threat detection, incident response, and adaptive defence mechanisms. However, AI-driven systems themselves are susceptible to adversarial manipulation and bias. This topic aims to advance AI-based cybersecurity applications while ensuring that AI-driven solutions remain resilient, transparent, and compliant with regulatory frameworks such as the AI Act. In this context, the topic explores the role of all types of AI, including generative AI, in cybersecurity applications, including automated threat detection, adaptive cyber defence, and AI-driven cyber threat intelligence. Proposals should develop solutions for trustworthy AI in cybersecurity contexts including addressing adversarial AI risks, in compliance with the provisions of the AI Act. The topic is expected to:\n• Develop AI-driven solutions and tools for real-time cyber threat detection. Investigating novel machine learning techniques to detect anomalies, malicious activity, and AI-powered cyber threats in real time, improving situational awareness and response times.\n• Develop adaptive AI systems capable of evolving with dynamic cybersecurity challenges. Exploring AI techniques that continuously learn from new cyber threats, adapting to emerging attack patterns, while maintaining robustness and explainability.\n• Support the future enhancements of Security Operation Centres/Cyber Hubs. Developing AI-enhanced SOC frameworks that integrate predictive analytics, automation, and threat intelligence to strengthen proactive defence measures.",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\ndescribed in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nIn order to achieve the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy, and security, participation in this topic is limited to legal entities established in Member States and Associated Countries. In order to guarantee the protection of the strategic interests of the Union and its Member States, entities established in an eligible country listed above, but which are directly or indirectly controlled by a non-eligible country or by a non-eligible country entity, shall not participate in the action.\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nSome activities resulting from this topic may involve using classified background and/or producing of security sensitive results (EUCI and SEN). Please refer to the related provisions in section B Security — EU classified and sensitive information of the General Annexes.\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nOwnership Control Declaration\nInformation on Security issues (Security section)\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 6. Civil Security for Society\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

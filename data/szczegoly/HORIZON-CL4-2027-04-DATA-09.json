@@ -1,0 +1,44 @@
+{
+ "id": "HORIZON-CL4-2027-04-DATA-09",
+ "tytul": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)",
+ "nabor": "HORIZON-CL4-2027-04",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Advanced Computing and Big Data",
+ "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-11-17",
+ "terminy": [
+  "2027-03-18"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 39000000,
+ "granty": 4,
+ "kwota_min_eur": 9000000,
+ "kwota_max_eur": 10000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-09",
+ "nabor_tytul": "DIGITAL",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Digital, Industry and Space",
+  "Artificial Intelligence and Robotics",
+  "Advanced Computing and Big Data"
+ ],
+ "dzialania": [
+  "HORIZON-IA HORIZON Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Computer sciences, information science and bioinformatics"
+ ],
+ "tagi": [
+  "Cloud computing",
+  "Edge computing",
+  "data centre technologies",
+  "energy efficiency"
+ ],
+ "opis": "Expected Outcome:\nPilots for new technologies including demonstration sites which contribute to energy-efficient and sustainable AI data processing in data centres, reinforcing EU strategic autonomy and climate goals. Project results are expected to contribute to one or more of the following outcomes:\n• Demonstrated innovations that substantially improve heat removal from high-power AI chips (e.g. direct on-chip cooling, advanced thermal interface materials, multi-scale thermal management), enabling higher performance without thermal throttling. This should lead to lower cooling energy needs and higher reliability for dense AI workloads.\n• Prototypes of novel backup power systems (such as graphene-enhanced batteries) that operate with minimal cooling requirements, improving data centre resilience and enabling better use of renewable power.\n• New methods and frameworks that optimise the entire data centre for energy-efficient AI processing. This includes intelligent workload scheduling and AI model optimisation techniques to reduce energy use (e.g. carbon-aware job scheduling and power capping to cut energy demand and peak temperatures), as well as designs for integrating on-site/off-site renewables and waste-heat reuse.\nOutcomes should demonstrate potential for improved power usage effectiveness and utilisation of waste heat in external applications, aligned with European targets for carbon-neutral heating/cooling.\nScope:\nActions should address one or more of the following development areas:\n• Direct on-chip cooling and thermal management, including novel and innovative cooling techniques applied at chip and module level (direct liquid cooling, heat spreaders, thermal interface materials, and advanced packaging) and multi-scale thermal management techniques.\n• Energy-efficient power backup and storage systems: Innovations in early-stage energy storage concepts (graphene-enhanced batteries, supercapacitors, and other emerging battery chemistries) and approaches for net-zero backup.\n• Sustainable data centre architectures and AI workload optimization: addressing AI-driven workload scheduling, adaptive power management, dynamic resource allocation and integration of data centre heat capture and reuse.\n• Materials research for energy efficiency: Projects to make use of existing research in new materials and components supporting energy efficiency and thermal management, and to employ these for data centres benefit.\n• Optimisation of data centre operation and functioning: explore AI solutions to optimize the Data centre functioning, computing architecture, and virtualization, minimizing its carbon and environmental footprint.\n• Integration of data centres into energy systems and the wider region: including solutions that integrate Data centres into energy system planning and operation.\nIn addition, actions should establish open pilot demonstration sites to test and integrate research results, and to demonstrate, benchmark, and disseminate findings among relevant industrial stakeholders, including the European data centre and colocation industry, cloud providers, and edge computing operators. These pilot sites should furthermore serve as European reference points for showcasing breakthroughs and cutting-edge technologies for energy-efficient and sustainable data centres developed under this topic, acting as models for technology uptake across the European data centre industry.\nProjects funded under this topic are encouraged to build synergies and leverage their results with funded projects from Cluster 5 HORIZON-CL5-2027-05-D4-06: Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres.\nTechnology Readiness Level - Technology readiness level expected from completed projects\nActivities are expected to start at TRL 6-7 and achieve TRL 8 by the end of the project – see General Annex B.",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\n﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nIn line with the “restriction on control in innovation actions in critical technology areas” delineated in General Annex B of the General Annexes, entities established in an eligible country but which are directly or indirectly controlled by China or by a legal entity established in China are not eligible to participate in the action.\nDescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nDescribed in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nThe granting authority may, up to 4 years after the end of the action, object to a transfer of ownership or to the exclusive licensing of results, as set out in the specific provision of Annex 5.\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nHE MGA\nCall-specific instructions\nOwnership Control Declaration Annex\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 7. Digital, Industry and Space\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement\nGuidance on participation in EU calls with ownership and control restrictions"
+}

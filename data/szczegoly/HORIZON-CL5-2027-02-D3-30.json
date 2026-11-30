@@ -1,0 +1,38 @@
+{
+ "id": "HORIZON-CL5-2027-02-D3-30",
+ "tytul": "Advancements in Direct Air Capture",
+ "nabor": "HORIZON-CL5-2027-02",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Energy Supply",
+ "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+ "status": "zapowiedziany",
+ "otwarcie": "2026-12-03",
+ "terminy": [
+  "2027-03-31"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 16000000,
+ "granty": 2,
+ "kwota_min_eur": 8000000,
+ "kwota_max_eur": 8000000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30",
+ "nabor_tytul": "BATTERIES and ENERGY",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Climate, Energy and Mobility",
+  "Energy Supply"
+ ],
+ "dzialania": [
+  "HORIZON-IA HORIZON Innovation Actions"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Outcome:\nProject results are expected to contribute to the following outcome:\n• Accelerating the commercial availability of Direct Air Capture technologies.\nScope:\nProjects are expected to aim at scaling up existing technical solutions to at least the level of pilot demonstration in relevant environments (TRL 7 or higher).\nProjects are expected to demonstrate:\n• Improving the cost efficiency of the capture and regeneration process, including Balance of Plant;\n• Improving material performance and process designs (e.g. capture/desorption capacity and kinetics, durability, long-term stability in air);\n• Potential for manufacturing and scale-up (recycling and reuse of materials);\n• Flexible operation under intermittent or surplus renewable energy supply.\nDepending on the technology, other important issues to address are:\n• Reducing energy use for sorbent/solvent regeneration;\n• Alternative materials for - and approaches to - CO2 separation;\n• Development and demonstration of materials in particular for DAC systems operating in cold temperatures or under humid conditions, or in areas with severe air pollution;\n• Accuracy of simulated predictions compared to validation experiments;\n• New designs for efficient, high-flux air contactors, optimised for maximum air contact.\nProjects must develop a comprehensive life cycle assessment to evaluate the environmental implications of the entire DAC system, from material extraction and use, energy use and greenhouse gas emissions through to end-of-life.\nThe use of the European Research Infrastructure for CO2 Capture, Utilisation, Transport and Storage ECCSEL is encouraged but not mandatory.\nInternational cooperation with participating countries of the Mission Innovation Carbon Dioxide Removal Mission[1] is encouraged.\nTechnology Readiness Level - Technology readiness level expected from completed projects\nActivities are expected to achieve TRL 7 by the end of the project – see General Annex B. Activities may start at any TRL.\n[1] Carbon Dioxide Removal – Mission Innovation (mission-innovation.net)",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\n﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\nIn line with the “restriction on control in innovation actions in critical technology areas” delineated in General Annex B of the General Annexes, entities established in an eligible country but which are directly or indirectly controlled by China or by a legal entity established in China are not eligible to participate in the action.\nIf projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used).\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 8. Climate, Energy and Mobility\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

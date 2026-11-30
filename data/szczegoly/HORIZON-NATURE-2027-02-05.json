@@ -1,0 +1,66 @@
+{
+ "id": "HORIZON-NATURE-2027-02-05",
+ "tytul": "Cost-effective biodiversity monitoring for EU policies",
+ "nabor": "HORIZON-NATURE-2027-02",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Horizon Europe (HORIZON)",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-10-13",
+ "terminy": [
+  "2027-01-14"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 16000000,
+ "granty": 3,
+ "kwota_min_eur": 5000000,
+ "kwota_max_eur": 6000000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-02-05",
+ "nabor_tytul": "Transformative change towards a nature-positive economy and society",
+ "publikacja": "2026-09-30",
+ "obszary": [
+  "Global Challenges and European Industrial Competitiveness",
+  "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+  "Biodiversity and Natural Resources",
+  "Horizon Europe (HORIZON)"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Biodiversity indicators",
+  "Biodiversity inventory: systematics phylogeny taxonomy",
+  "Biodiversity monitoring",
+  "Bioremediation, diagnostic biotechnologies (DNA chips and biosensing devices) in environmental management",
+  "DNA analysis",
+  "Environmental monitoring systems",
+  "Fresh water biodiversity",
+  "Long-term monitoring",
+  "Long-term soil monitoring",
+  "Soil biodiversity"
+ ],
+ "tagi": [
+  "Biodiversity",
+  "Biodiversity monitoring",
+  "Cost-effective technology",
+  "DNA",
+  "Environmental DNA",
+  "Metabarcoding",
+  "Monitoring",
+  "NRR",
+  "Nature Restoration Regulation",
+  "Pollinator",
+  "SML",
+  "Soil Monitoring Law",
+  "Soil biodiversity",
+  "WFD",
+  "Water Framework Directive",
+  "eDNA"
+ ],
+ "opis": "Expected Outcome:\nProposals are expected to contribute to all the following expected outcomes:\n• more precise and more efficient biodiversity monitoring schemes, building on advanced technologies and more abundant data, are available;\n• policymakers and relevant competent authorities have more efficient and user-friendly tools at their disposal to implement and evaluate results of the EU environmental legislation, leading to simplification of policy implementation and better protection and restoration of ecosystems.\nScope:\nThe implementation of the EU environmental legislation, in particular the Nature Restoration Regulation (NRR), the Soil Monitoring Law (SML) and the EU Water Framework Directive (WFD), requires precise monitoring of biodiversity to ensure that objectives are met. For instance, under the NRR, Member States are required to monitor annually the abundance and diversity of pollinator species using a specific monitoring method. Under the WFD implementation, the determination of ecological status of freshwater ecosystems is based on biodiversity monitoring. Under the SML, Member States have to monitor mandatorily the diversity of fungi and bacteria in soil through DNA metabarcoding, and optionally of archaea, protists and other relevant soil organisms. Data from these monitoring schemes, if produced according to the FAIR principle, can contribute to other monitoring frameworks, for instance to monitor the progress of the environmental objectives of the Common Agricultural Policy (CAP).\nPast and on-going projects[1], and initiatives such as the European partnership Biodiversa+ or the EU mission “A Soil Deal for Europe”, have explored and/or demonstrated the potential of new technologies, tools and methods for in-situ biodiversity monitoring with potential for better accuracy of data, increased efficiency and wider scales for data collection. However, this potential is not fully integrated in current binding biodiversity monitoring schemes, which could benefit notably from the availability of increased data leading to more precise assessment of the status of ecosystems. These innovative solutions still need to be tested, operationalised and piloted in the context of the concrete implementation of the EU legislation.\nProposals should address Area A: Nature Restoration Regulation, namely the EU Pollinators Monitoring Scheme[2], Area B: Soil Biodiversity for the Soil Monitoring Law or Area C: Water Framework Directive. The area (A, B or C) should be clearly indicated on the application. Proposals under all the 3 areas should:\n• develop scalable approaches for biodiversity monitoring with a view to improve the cost effectiveness of legally binding monitoring schemes. Integrate synergically different technologies and methods and engage end-users to tailor the approaches to their needs;\n• develop demonstration cases to test, operationalise and pilot different biodiversity monitoring approaches to fulfil practical implementation of monitoring needs under the EU legislation such as NRR, SML or the WFD; where possible, develop and test automated and real-time monitoring frameworks supported by the use of AI;\n• assess and compare the different approaches regarding their potential scalability, existing gaps, limitations, or potential drawbacks;\n• build and further advance on already identified methods, tools and/or technologies, as well as on their integration, for species identification and quantification, such as DNA approaches, to address the gaps for their cost-effective and practical application in monitoring frameworks under EU legislation;\n• advance the use of genomic techniques in monitoring the abundance of species populations relevant for each Area (A, B or C), with a view to integrate them into indicator-based monitoring frameworks under the EU legislation.\nAdditionally, proposals under each area (A, B or C) should complete or substantially advance DNA libraries as indicated, including the development of additional markers if established standard DNA barcoding markers do not suffice for species level identification:\n• under Area A, complete the DNA libraries for key pollinator groups (bees, hoverflies, butterflies and moths), and substantially advance for other relevant groups of pollinating insects (such as flies other than hoverflies, wasps, beetles, ants, etc);\n• under Area B, complete the DNA libraries for the main groups of fungi and bacteria and substantially advance in the DNA libraries for archaea, protists and other relevant soil organisms;\n• under Area C, complete the DNA libraries for biological quality elements under the WFD (e.g., fish, macroinvertebrates, phytobenthos including in particular diatoms, phytoplankton, macrophytes, macroalgae, and angiosperms).\nProposals should build on the results of previous and ongoing projects and initiatives relevant to biodiversity monitoring, such as the European Biodiversity Observation and Coordination Centre (EBOCC), envisaging enough resources to collaborate with them to provide an effective integration of different methods and technologies.\nConcrete efforts should be made to ensure that the data produced in the context of the funded project is FAIR (Findable, Accessible, Interoperable and Re-usable), exploring workflows that can provide “FAIR-by-design” data, i.e., data that is FAIR from its generation. Possibilities offered by the European Open Science Cloud (EOSC) and by relevant European research infrastructures such as eLTER[3] should be considered where relevant.\nIn order to increase synergies and the impact of the projects, all proposals selected for funding should form a cluster and are expected to participate in common networking and joint activities, including with projects from other calls where deemed appropriate. These activities should be included in a dedicated work package, having sufficient budget allocated to it. These activities may include:\n• a common dissemination and communication strategy;\n• common Data Management Strategy and Common Policy Strategy (including joint policy briefs);\n• thematic workshops/trainings/working groups on issues of common interest (e.g. data management and exchange);\n• close cooperation with the EC Knowledge Centre for Biodiversity (KCBD)[4] and its Science Service, including participating in answering science to policy requests.\n[1] E.g. EuropaBON, MAMBO, BGE, etc.\n[2] EU Pollinator Monitoring Scheme, i.e. the pollinator monitoring method stipulated by the Commission Delegated Regulation (EU) 2025/2188.\n[3] https://elter-ri.eu/.\n[4] https://knowledge4policy.ec.europa.eu/biodiversity-knowledge-centre_en",
+ "warunki": "\">General conditions\n1. Admissibility conditions: Proposal page limit and layout\n﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligibility Conditions\nIf projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used).\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nTo ensure a balanced portfolio covering as many of the three areas A, B, C as possible, grants will be awarded to applications not only in order of ranking but also to proposals that are the highest ranked per area subject to budget availability, provided that the applications attain all thresholds.\ndescribed in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\ndescribed in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates\nPlease use the application form that you will find in the Submission System. You can find examples of standard application forms in the Reference Documents page.\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nCall-specific instructions\nDetailed budget table (HE LS)\nGuidance: \"Lump sums - what do I need to know?\"\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 14. Horizontal Activities\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Framework Programme and Rules for Participation Regulation 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

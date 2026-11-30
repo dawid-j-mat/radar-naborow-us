@@ -1,0 +1,45 @@
+{
+ "id": "HORIZON-CL5-2024-D3-02-04",
+ "tytul": "Critical technologies for the future ocean energy farms",
+ "nabor": "HORIZON-CL5-2024-D3-02",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Energy Supply",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "zamknięty",
+ "otwarcie": "2024-09-17",
+ "terminy": [
+  "2025-02-04"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 8000000,
+ "granty": 2,
+ "kwota_min_eur": 4000000,
+ "kwota_max_eur": 4000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d3-02-04",
+ "nabor_tytul": "Sustainable, secure and competitive energy supply",
+ "publikacja": "2022-12-07",
+ "obszary": [
+  "Global Challenges and European Industrial Competitiveness",
+  "Climate, Energy and Mobility",
+  "Energy Supply"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Ocean energy",
+  "Renewable energy sources - general"
+ ],
+ "tagi": [
+  "Ocean energy",
+  "offshore",
+  "renewable electricity",
+  "tidal energy",
+  "wave energy",
+  "zero emission technologies"
+ ],
+ "opis": "Expected Outcome:\nProject results are expected to contribute to all of the following expected outcomes:\n• Increased performance of ocean energy technologies with the focus on sustainability, operation and maintenance of ocean energy devices.\n• Improved knowledge on how to operate ocean energy devices, their availability, maintainability, reliability, survivability, and sustainability.\n• Reduction of LCOE.\nScope:\nProjects are expected to address at least one of the following areas:\n• Components and systems used in ocean energy devices need to be resistant to corrosion and the heavy loads they are subject to. Develop new sustainable materials with improved fatigue, damping, stiffness, sustainability and bio-fouling management or other cost-reducing characteristics. Materials such as reinforced concrete, polymers, composites, and concrete-steel/composite-steel hybrids systems have demonstrated some advantages such as reduced costs. Demonstrating the potential benefits of these new sustainable materials in ocean energy converters, moorings and foundations whilst ensuring structural integrity, durability and circularity is required.\n• Advance the design of sustainable tailored mooring and connection of electrical or other power transmission systems for floating or subsea wave and tidal devices. Advance combined mooring and electrical connectors or hydraulic power transmission to reduce component cost and number of connection operations, included in systems for sharing an anchor between devices in arrays. Develop novel systems for safe and quick connection/disconnection that do not require large vessels and/or diving teams.\n• Instrumentation for condition monitoring and predictive maintenance of ocean energy devices. Apply recent advances in condition and structural health monitoring from other sectors to ocean energy – particularly those currently developed for offshore wind. Apply latest sensor technology to existing ocean energy deployments. Document and share experience on sensors performance and reliability, and methods for adapting them to the harsh ocean energy environment. Improve transmission or storage of data collected from sensors, such as underwater data transmission.\n• Artificial Intelligence (AI) in ocean energy technology development. Develop or apply advanced simulation of ocean energy systems. Use of big data with analysis of data streams, application of big data methods and machine learning, including artificial intelligence, or digital twin models for the design, installation, operation and decommissioning of ocean energy devices.\nImprovements in the discrete technology areas should be developed holistically – e.g. work on monitoring instrumentation should be consistent with work on moorings & connections. The innovative technologies should not significantly harm the environment (DNSH principle), have low impact on ecosystem biodiversity and consider potential mitigation measures. Projects should use the precautionary principle to elaborate proposals for acceptable harm and what low impact on biodiversity mean.\nIt is expected that key performance indicators are used based on international recognised metrics.\nProjects should demonstrate how improvements in the different technology topics can be applied to multiple different ocean energy devices – for example to a wide range of floating devices, or a wide range of sub-sea devices.\nnull\nActivities are expected to achieve TRL 5 by the end of the project – see General Annex B.",
+ "warunki": "\">General conditions\nGeneral conditions\n1. Admissibility conditions: described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System\n2. Eligible countries: described in Annex B of the Work Programme General Annexes\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\nIf projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used).\n3. Other eligibility conditions: described in Annex B of the Work Programme General Annexes\n4. Financial and operational capacity and exclusion: described in Annex C of the Work Programme General Annexes\n•\nAward criteria, scoring and thresholds are described in Annex D of the Work Programme General Annexes\n•\nSubmission and evaluation processes are described in Annex F of the Work Programme General Annexes and the Online Manual\n•\nIndicative timeline for evaluation and grant agreement: described in Annex F of the Work Programme General Annexes\n6. Legal and financial set-up of the grants: described in Annex G of the Work Programme General Annexes\nSpecific conditions\n7. Specific conditions: described in the [specific topic of the Work Programme]\nDocuments\nCall documents:\nStandard application form — call-specific application form is available in the Submission System\nStandard application form (HE RIA, IA)\nStandard evaluation form — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nMGA\nHE General MGA v1.0\nAdditional documents:\nHE Main Work Programme 2023–2024 – 1. General Introduction\nHE Main Work Programme 2023–2024 – 8. Climate, Energy and Mobility\nHE Main Work Programme 2023–2024 – 13. General Annexes\nHE Programme Guide\nHE Framework Programme and Rules for Participation Regulation 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

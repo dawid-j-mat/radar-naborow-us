@@ -1,0 +1,45 @@
+{
+ "id": "HORIZON-CL5-2024-D3-02-05",
+ "tytul": "PV-integrated electric mobility applications",
+ "nabor": "HORIZON-CL5-2024-D3-02",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Energy Supply",
+ "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+ "status": "zamknięty",
+ "otwarcie": "2024-09-17",
+ "terminy": [
+  "2025-02-04"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 14000000,
+ "granty": 2,
+ "kwota_min_eur": 7000000,
+ "kwota_max_eur": 7000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d3-02-05",
+ "nabor_tytul": "Sustainable, secure and competitive energy supply",
+ "publikacja": "2022-12-07",
+ "obszary": [
+  "Global Challenges and European Industrial Competitiveness",
+  "Climate, Energy and Mobility",
+  "Energy Supply"
+ ],
+ "dzialania": [
+  "HORIZON-IA HORIZON Innovation Actions"
+ ],
+ "slowa_kluczowe": [
+  "Photovoltaics",
+  "Renewable energy sources - general"
+ ],
+ "tagi": [
+  "Photovoltaics (PV)",
+  "citizen engagement",
+  "climate-conscious choices",
+  "electric cars",
+  "integrated PV",
+  "renewable electricity"
+ ],
+ "opis": "Expected Outcome:\nPhotovoltaic power generation is pivotal to a clean energy system and the achievement of the net zero-emissions target. To this end, it is important to enhance affordability, sustainability and exploit the modularity and synergies of application of PV technologies.\nConsequently, project results are expected to contribute to all of the following expected outcomes:\n• Open new market opportunities for Vehicle-Integrated Photovoltaics (VIPV) in road transport.\n• Reduce usage of the electricity grid and increase the range of electric vehicles.\n• Cost and energy efficient climate-neutral road transport.\nScope:\nPV technology can contribute to improved features of electric mobility systems not just in terms of CO2 (and air-pollution) emissions reduction but also regarding product aesthetics and user experiences. Proposals are expected to:\n1. Demonstrate Vehicle Integrated PV concepts (VIPV),\n• Including different cell, interconnection and encapsulation technologies (with high efficiency under lower and varying lighting conditions) having a flexible design (size, shape/curvature, lightweight, aesthetics) and antifouling property, with PV providing a significant part of the vehicle’s energy consumption under various climatic conditions.\n• Considering cost optimisation and environmental friendliness of VIPV integration that meets automotive specifications and safety/repair/maintenance standards (crash, emergency, resistance, reliability, long-lasting lifetime and high number of lifecycles) for various types and vehicle uses (including the provision of grid services);\n• With a vehicle usage model that maximises the ratio of using solar power and performance for VIPV, considering various light intensity variations, climatic conditions and uses while minimising energy losses.\n• Involving multidisciplinary consortia including at least one vehicle manufacturer.\n2. Demonstrate PV Charging Stations (EVs, electric buses, etc.) able to provide a significant part of the charging demand despite the PV intermittence, guarantee the balance of the public grid, and reduce the public grid energy cost, with optimal charging/discharging start time for EVs, through its arrival time, departure time, initial and final state of charge (SOC), to achieve peak shaving, valley filling and other types of grid services, while reducing the costs of energy from the public grid.\nA plan for the exploitation and dissemination of results should include a strong business case and sound exploitation strategy, as outlined in the introduction to this Destination. The exploitation plan should include preliminary plans for scalability, commercialisation, and deployment (feasibility study, business plan) indicating the possible funding sources to be potentially used (in particular the Innovation Fund).\nApplicants can seek possibilities of involving the EC JRC. The JRC may provide characterisation, validation and certification of the performance of photovoltaic solar devices. It may also perform pre-normative research to develop appropriate characterisation methods for such devices as a precursor to the adoption of international standards as well as addressing stability, lifetime and environmental issues. This task shall be performed within the European Solar Test Installation (ESTI) an accredited ISO17025 calibration laboratory for all photovoltaic technologies.\nnull\nActivities are expected to achieve TRL 6-7 by the end of the project – see General Annex B.",
+ "warunki": "\">General conditions\nGeneral conditions\n1. Admissibility conditions: described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System\n2. Eligible countries: described in Annex B of the Work Programme General Annexes\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\nThe Joint Research Centre (JRC) may participate as member of the consortium selected for funding.\nIf projects use satellite-based earth observation, positioning, navigation and/or related timing data and services, beneficiaries must make use of Copernicus and/or Galileo/EGNOS (other data and services may additionally be used).\n3. Other eligibility conditions: described in Annex B of the Work Programme General Annexes\n4. Financial and operational capacity and exclusion: described in Annex C of the Work Programme General Annexes\n•\nAward criteria, scoring and thresholds are described in Annex D of the Work Programme General Annexes\n•\nSubmission and evaluation processes are described in Annex F of the Work Programme General Annexes and the Online Manual\n•\nIndicative timeline for evaluation and grant agreement: described in Annex F of the Work Programme General Annexes\n6. Legal and financial set-up of the grants: described in Annex G of the Work Programme General Annexes\nSpecific conditions\n7. Specific conditions: described in the [specific topic of the Work Programme]\nDocuments\nCall documents:\nStandard application form — call-specific application form is available in the Submission System\nStandard application form (HE RIA, IA)\nStandard evaluation form — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nMGA\nHE General MGA v1.0\nAdditional documents:\nHE Main Work Programme 2023–2024 – 1. General Introduction\nHE Main Work Programme 2023–2024 – 8. Climate, Energy and Mobility\nHE Main Work Programme 2023–2024 – 13. General Annexes\nHE Programme Guide\nHE Framework Programme and Rules for Participation Regulation 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

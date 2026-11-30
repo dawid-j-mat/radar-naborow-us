@@ -1,0 +1,37 @@
+{
+ "id": "HORIZON-CL4-2027-01-MAT-PROD-03",
+ "tytul": "Factory processes and automation for de- and re-manufacturing (RIA) (Made in Europe partnership)",
+ "nabor": "HORIZON-CL4-2027-01",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Digital, Industry and Space",
+ "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-10-13",
+ "terminy": [
+  "2027-02-02"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 36000000,
+ "granty": 6,
+ "kwota_min_eur": 5000000,
+ "kwota_max_eur": 6500000,
+ "flagi": [
+  "ryczałt"
+ ],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-03",
+ "nabor_tytul": "INDUSTRY",
+ "publikacja": "2025-12-12",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Digital, Industry and Space"
+ ],
+ "dzialania": [
+  "HORIZON-RIA HORIZON  Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Outcome:\n• A viable industrial ecosystem for circularity in manufacturing industries emerges, enhancing both circularity and resilience;\n• De-manufacturing technologies and practices become available, making decisive contributions to a European remanufacturing industry and market;\n• Functions of products are retained, reused, upgraded or adapted through de-manufacturing and re-manufacturing; and\n• Skills, standards and safety measures relevant to remanufacturing are developed.\nScope:\nProposals should focus on developing de-manufacturing and re-manufacturing technologies at the factory level, addressing at least three of the following:\n• Technologies to efficiently analyse part condition and support predictive maintenance, including for re-manufactured parts or components of lower value, e.g. by combining multimodal sensor data, AI and human inputs;\n• AI and robotic-assisted technologies, e.g. innovative end-effectors, to de-manufacture products and components, including handling, sorting and extended logistics;\n• Model-based systems, to allow de-manufacturing and re-manufacturing operators to use CAD data and digital twins related to the original parts (and contribute to the development of a digital ecosystem);\n• Solutions allowing local (on-site) repair or re-manufacturing of high-added value components (applied to e.g. wind turbines, aircraft and vessels); and\n• Solutions to plan the sequence of operations based on the characteristics of the incoming products to be re-manufactured.\nProposals should include a business case and exploitation strategy, as outlined in the introduction to this Destination. Depending on the approaches to be pursued, these should consider the best solutions to enhance adoption, for example coupling manufacturing with de-/re- manufacturing plants, product and component value, risk mitigation for variable de-/re-manufacturing flows.\nThis topic implements the co-programmed European Partnership Made in Europe.\nTechnology Readiness Level - Technology readiness level expected from completed projects\nActivities are expected to start at TRL 4-5 and achieve TRL 6 by the end of the project – see General Annex B.",
+ "warunki": "\">General conditions\n1. Admissibility Conditions: Proposal page limit and layout\nIn order to include a business case and exploitation strategy, as outlined in the introduction to this Destination, the page limit is exceptionally extended by 3 pages.\nAdmissibility conditions are ﻿described in Annex A and Annex E of the Horizon Europe Work Programme General Annexes.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible Countries\ndescribed in Annex B of the Work Programme General Annexes.\nA number of non-EU/non-Associated Countries that are not automatically eligible for funding have made specific provisions for making funding available for their participants in Horizon Europe projects. See the information in the Horizon Europe Programme Guide.\n3. Other Eligible Conditions\ndescribed in Annex B of the Work Programme General Annexes.\n4. Financial and operational capacity and exclusion\ndescribed in Annex C of the Work Programme General Annexes.\n5a. Evaluation and award: Award criteria, scoring and thresholds\nare described in Annex D of the Work Programme General Annexes.\n5b. Evaluation and award: Submission and evaluation processes\nare described in Annex F of the Work Programme General Annexes and the Online Manual.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in Annex F of the Work Programme General Annexes.\n6. Legal and financial set-up of the grants\nThe granting authority may, up to 4 years after the end of the action, object to a transfer of ownership or to the exclusive licensing of results, as set out in the specific provision of Annex 5.\nEligible costs will take the form of a lump sum as defined in the Decision of 7 July 2021 authorising the use of lump sum contributions under the Horizon Europe Programme – the Framework Programme for Research and Innovation (2021-2027) – and in actions under the Research and Training Programme of the European Atomic Energy Community (2021-2025) [[This decision is available on the Funding and Tenders Portal, in the reference documents section for Horizon Europe, under ‘Simplified costs decisions’ or through this link: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/ls-decision_he_en.pdf]].\ndescribed in Annex G of the Work Programme General Annexes.\nSpecific conditions\ndescribed in the [specific topic of the Work Programme]\nApplication and evaluation forms and model grant agreement (MGA):\nApplication form templates — the application form specific to this call is available in the Submission System\nStandard application form (HE RIA, IA)\nEvaluation form templates — will be used with the necessary adaptations\nStandard evaluation form (HE RIA, IA)\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nLump Sum MGA\nOperating Grants MGA\nFramework Partnership Agreement FPA\nCall-specific instructions\nDetailed budget table (HE LS)\nInformation on financial support to third parties (HE)\nInformation on clinical studies (HE)\nGuidance: \"Lump sums - what do I need to know?\"\nAdditional documents:\nHE Main Work Programme 2026-2027 – 1. General Introduction\nHE Main Work Programme 2026-2027 – 7. Digital, Industry and Space\nHE Main Work Programme 2026-2027 – 14. Horizontal Activities\nHE Main Work Programme 2026-2027 – 15. General Annexes\nHE Programme Guide\nHE Framework Programme 2021/695\nHE Specific Programme Decision 2021/764\nEU Financial Regulation 2024/2509\nDecision authorising the use of lump sum contributions under the Horizon Europe Programme\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

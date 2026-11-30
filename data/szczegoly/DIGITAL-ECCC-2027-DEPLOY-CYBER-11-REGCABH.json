@@ -1,0 +1,65 @@
+{
+ "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH",
+ "tytul": "Regional Cable Hubs",
+ "nabor": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+ "program": "DIGITAL",
+ "program_nazwa": "Digital Europe Programme (DIGITAL)",
+ "obszar": "DIGITAL",
+ "dzialanie": "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-09-01",
+ "terminy": [
+  "2027-01-14"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 5000000,
+ "granty": 2,
+ "kwota_min_eur": 2500000,
+ "kwota_max_eur": 2500000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-regcabh",
+ "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
+ "publikacja": "2026-09-01",
+ "obszary": [
+  "DIGITAL"
+ ],
+ "dzialania": [
+  "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants"
+ ],
+ "slowa_kluczowe": [
+  "Communication engineering and systems telecommunications",
+  "Communication network",
+  "Cybersecurity",
+  "Cybersecurity Domains",
+  "Defence",
+  "Geo-information and spatial data analysis",
+  "Managerial, procedural and technical aspects of network security",
+  "Maritime",
+  "Network technologies / Internetworking",
+  "Networks (communication networks, sensor networks, networks of robots, etc.)",
+  "Real time data analytics",
+  "Satellite systems and applications",
+  "Security",
+  "Sensing",
+  "Sensors & Vision Processing Systems",
+  "Systems engineering, sensorics, actorics, automation",
+  "Telecommunications",
+  "Trust and connectivity services",
+  "Wireless communications, communication, high frequency, mobile technology"
+ ],
+ "tagi": [
+  "Cable Surveillance",
+  "Critical Infrastructure Protection",
+  "Maritime Security",
+  "Regional Security Cooperation",
+  "Satellite Monitoring",
+  "Secure Information Sharing",
+  "Sensor Data Analytics",
+  "Situational Awareness",
+  "Submarine Cable Security",
+  "Telecommunications Security",
+  "Threat Detection"
+ ],
+ "opis": "Expected Outcome:\nThe Regional cable hubs will contribute to enhancing and consolidating collective situational awareness and capabilities in detection, supporting the development of an operational capacities to ensure the security and resilience of undersea cables.\nThe hubs should act as a central point allowing for broader pooling of data and information relevant for the security environment of the cables, enabling the dissemination of threat information and incident detection on a regional scale and among a diverse set of national actors as designated by each Member States (e.g. National Hubs, CSIRTs.)\nThe Hubs should allow a rapid exchange of information, even if classified among participating authorities in a given hub. To that end, the participating authorities shall set procedural arrangements on cooperation and information sharing.\nFurthermore, regional cable hubs could also benefit from additional solutions for the surveillance and protection of submarine cables, and the detection of malicious activities. For instance, situational awareness performed through the collection and analysis of in-situ, sea-based sensor data as well as relevant satellite imagery or undersea drones capacities.\nThe Hubs could make use of existing systems which were not developed necessarily for Cable Security, such as the Integrated Maritime Systems, the Common Information Sharing Environment (CISE), the EU Copernicus Space Programme, and the Maritime Surveillance System. (MARSUR).\nThe Hubs should also integrate direct cooperation with private entities, especially cable operators to increase access – in a highly secured framework - to information on ongoing and future threats and voluntary incident reporting.\nThe Hubs should progressively also integrate the defence dimension, as any defence capacities is likely to increase the situational awareness as well as the capacity to respond fast in case of incident against these strategic critical infrastructures. To that end, Member States can integrate in the operations of the Hubs their defence capacities (e.g. navy or surveillance system) and operational command while building on international partnerships.\nTo support the above activities of a Regional Cable Hub, a grant will be available to cover, among others, the preparatory activities for setting up the Regional Cable Hub, its interaction and cooperation between its members and with other stakeholders, as well as the running/operating costs involved, enabling the effective operation of the Regional Cable Hub. The grant could also be used to cover the acquisition of the infrastructures, tools and services needed to build-up the Regional Cable Hub but also to equip it with the necessary capacities to enhance the security and resilience of undersea cables, such as detection capacities.\nThese actions aim at creating or strengthening Regional Cable Hubs, which occupy a central role in ensuring the Security and resilience of strategic and critical infrastructures, providers of essential services such as global connectivity and power supply. As previously noted, Regional Cable Hubs will have a crucial operative role in ensuring the security of undersea cables in the Union and will handle sensitive information.\nActions may address:\n• the establishment of new Regional Cable Hubs\n• the expansion to new Member States of existing Regional Cable Hubs projects funded under previous calls of this Topic\n• the capability upgrade (extension of scope (e.g. defence aspect), application of new technologies enabling more predictive, automated, interoperable and operationally actionable situational awareness)\nPursuant to Article 12 of Regulation (EU) 2021/694, participation to the calls funded under this topic will be therefore subject to the restrictions of Article 12(5), as specified in Appendix 3 of this Work Programme.\nObjective:\nAs part of the EU Action Plan on Cable Security, it was announced that the Commission, together with voluntary Member States, will work on Cable Integrated Surveillance Mechanisms per sea basin (‘Regional Cable Hubs’) to enhance the detection capacity against threats to undersea cables as they are critical infrastructure.\nTaking into account the fact that these cables are covered by the scope of NIS2 Directive that follows an all-hazards approach, it is crucial to protect their physical environment from events such as malicious acts, including cuts as integral part of the cable cybersecurity measures.\nObjectives\nThe objective is to support the progressive establishment of Regional Cable hubs, one per sea basins of the EU, whose role will be to concretely enhance threats detection and operational security around these strategic infrastructures.\nThis action is therefore aimed at supporting the set-up of processes, tools and services for detection and analysis of emerging threats, to establish a near real time situational awareness to protect the undersea cables. It includes the capacity to aggregate data and security information from all available sources (including established systems such as the Integrated Maritime System, or CISE, or National Cyber Hubs) and analyse them in an automated way. The action will support also the establishment of a reporting incident function and a procedure for information sharing between relevant national authorities.\nRegional Cable Hubs should be established as cooperative cross-border structures. Each Hub should involve a consortium of authorities from at least two Member States concerned by the relevant sea basin, including competent public authorities such as ministries, agencies or other public entities responsible for cable security, maritime security, resilience, or the protection of critical infrastructure. The involvement of a larger number of Member States is preferable. Other relevant public or private partners may also participate in the consortium to support the Hub’s technical and operational implementation.\nAdditionally, structured partnership with private sector to enhance the voluntary information sharing for cable security as well as the potential and progressive integration of the relevant defence dimension capacities – in a dual use approach – could be considered in the action.\nShould the participating Member States so decide, the regional cable hubs could coordinate the deployment and activation of modular repair equipment across a sea basin. Finally, the scope could also cover the acquisition of additional capacities, equipment, tools, instruments or services useful for the enhancing the resilience and security of undersea cables.",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document\nApplication form templates\nStandard application form (DEP) — the application form specific to this call is available in the Submission System\nOwnership control declaration\nModel Grant Agreements (MGA)\nDEP MGA\nAdditional documents:\nDigital Europe Cybersecurity Work Programme 2025-2027\nDEP Regulation 2021/964\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

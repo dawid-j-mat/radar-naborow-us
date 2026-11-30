@@ -1,0 +1,33 @@
+{
+ "id": "EU4H-2027-SANTE-01-PJ-09",
+ "tytul": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
+ "nabor": "EU4H-2027-SANTE-01-PJ",
+ "program": "EU4H",
+ "program_nazwa": "EU4Health Programme (EU4H)",
+ "obszar": "Strengthening health systems by improving their resilience and resource efficiency",
+ "dzialanie": "EU4H-PJG EU4H Project Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-11-26",
+ "terminy": [
+  "2027-02-24"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 1000000,
+ "granty": 0,
+ "kwota_min_eur": 0,
+ "kwota_max_eur": 0,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-09",
+ "nabor_tytul": "EU4H SANTE Open Calls WP2026 first wave",
+ "publikacja": "2026-11-26",
+ "obszary": [
+  "Strengthening health systems by improving their resilience and resource efficiency"
+ ],
+ "dzialania": [
+  "EU4H-PJG EU4H Project Grants"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Impact:\nThis action is expected to:\n• deliver a prototype European framework for local performance assessment of AI in healthcare, validated through pilot use cases;\n• demonstrate trustworthy deployment by showing how local variations (data, workflows, populations) can be systematically captured;\n• provide draft tools and playbooks for healthcare providers to evaluate and select AI solutions adapted to their context;\n• test a feedback loop for innovation, allowing AI developers to refine models based on hospital data and real-world interactions;\n• produce first evidence of cross-border collaboration, through 1–2 testbeds sharing insights and methodologies;\n• publish a roadmap for scale-up, outlining how the prototype can evolve into a full EU-wide framework (compliant with EHDS Regulation, AIA etc.);\n• create visibility and momentum for Europe’s leadership in trustworthy AI in healthcare.\nObjective:\nThis action aims to:\n• prototype a European framework for local AI performance assessment;\n• demonstrate feasibility and value by piloting the approach in selected clinical settings, e.g. cancer;\n• build trust and safety evidence by capturing local variations in patient populations, workflows and data quality;\n• prepare for scale-up by producing standards, methodologies and demonstrators that can be integrated into future EU actions;\n• accelerate innovation and competitiveness by providing developers with EU-wide feedback loops and trusted performance benchmarks.\nScope:\nThe scope of this action is to design and test a prototype framework for local AI performance assessment, complementing EU-level regulatory validation. With a limited but high-impact scope, the action will:\n• focus on 1–2 Clinical AI Testbeds (‘CATs’) in hospitals, testing AI systems in real-world settings (e.g. radiology and neurology);\n• establish a core AI Expert Group to develop draft validation standards and playbooks;\n• build a light Digital Performance Prototype (‘DPP’) that connects testbeds and developers, offering dashboards and initial benchmarking tools;\n• produce evidence from pilot studies that can guide a larger-scale European roll-out.\nThe activities include:\n• AI Expert Group:• assemble a focused group of 10–15 experts (technical, clinical, legal);\n• develop draft local validation standards, playbooks and KPIs for performance testing.\n• Develop Prototype Validation Methodologies:• design evidence-based protocols for testing AI tools in real-world hospital workflows;\n• document performance-impacting elements (data variation, workflow, explainability).\n• Pilot 1–2 Clinical AI Testbeds (CATs):• partner with 1–2 hospitals in diverse Member States;\n• test selected AI tools in real-world scenarios, capturing local determinants of performance;\n• provide structured feedback to developers.\n• Digital Performance Prototype (DPP):• build a minimal viable platform connecting testbeds and developers;\n• provide basic dashboards and benchmarking functions;\n• prepare technical specifications for a full-scale platform in the future.\n• Pilot Demonstration and Evaluation:• run pilot studies on 2–3 AI tools; building on the knowledge from Activity 4);\n• demonstrate the added value of local testing (e.g. improved accuracy, trust impacts, reduced clinical risk);\n• publish a scalability and policy roadmap; in this context also show how data, tools and services from EHDS and other EU frameworks/infrastructures could be integrated to aid local performance testing and post-deployment monitoring.",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document\nApplication form templates\nStandard application form (EU4H) — the application form specific to this call is available in the Submission System\nDetailed budget table (EU4H) — the application form specific to this call is available in the Submission System\nModel Grant Agreements (MGA)\nEU4H MGA\nAdditional documents:\nEU4H Work Programme\nEU4H Regulation 2021/522\nEU Financial Regulation 2024/2509\nGNI per capita - to be used to determine Exceptional Utility\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

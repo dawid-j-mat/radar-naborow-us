@@ -1,0 +1,66 @@
+{
+ "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
+ "tytul": "Coordinated preparedness testing and other preparedness actions",
+ "nabor": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+ "program": "DIGITAL",
+ "program_nazwa": "Digital Europe Programme (DIGITAL)",
+ "obszar": "DIGITAL",
+ "dzialanie": "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-09-01",
+ "terminy": [
+  "2027-01-14"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 15000000,
+ "granty": 10,
+ "kwota_min_eur": 1500000,
+ "kwota_max_eur": 1500000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-coordprep",
+ "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
+ "publikacja": "2026-09-01",
+ "obszary": [
+  "DIGITAL"
+ ],
+ "dzialania": [
+  "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants"
+ ],
+ "slowa_kluczowe": [
+  "Analytics tools",
+  "Communication network",
+  "Communities of practices",
+  "Cybersecurity",
+  "Cybersecurity Domains",
+  "Data Security and Privacy",
+  "Data protection",
+  "Education and Training",
+  "Electricity grid systems",
+  "Energy",
+  "Health care",
+  "Prototyping",
+  "Real time data analytics",
+  "Security",
+  "Simulation engineering and modelling",
+  "Technology assessment",
+  "Technology evaluation",
+  "Training",
+  "Transport & Mobility"
+ ],
+ "tagi": [
+  "Critical Infrastructure Protection",
+  "Cyber Exercises",
+  "Cyber Ranges",
+  "Cyber Training",
+  "Incident Readiness",
+  "Penetration Testing",
+  "Preparedness Testing",
+  "Risk Assessment",
+  "Security Evaluation",
+  "Supply Chain Security",
+  "Threat Assessment",
+  "Vulnerability Management"
+ ],
+ "opis": "Expected Outcome:\nThe types of deliverables are presented in two parts.\nThe first part covers:\n• Enhanced cooperation, preparedness and cybersecurity resilience in the EU; preparedness support services.\n• Threat assessment and risk assessment services.\nThe second part covers:\n• Risk monitoring services\n• Better compliance, coordinated vulnerability disclosure and monitoring\n• Improved skills, via exercises and training courses, organisation of events, workshops. Stakeholder consultations and white papers.\nObjective:\nThis action covers two actions from the Cyber Solidarity Act, dedicated to the Cybersecurity Emergency Mechanism, namely (1) coordinated preparedness testing of entities operating in sectors of high criticality across the Union and (2) other preparedness actions for entities operating in sectors of high criticality and other critical sectors.\nObjectives\nThese actions aim to complement and not duplicate efforts by Member States and those at Union level to increase the level of protection and resilience to cyber threats, in particular for critical industrial installations and infrastructures, by assisting Member States in their efforts to improve their preparedness for cyber threats and incidents by providing them with knowledge and expertise.\nProposals should contribute to achieving at least one of the following objectives:\n• (part 1) Coordinated preparedness testing of entities operating in sectors of high criticality across the Union (including penetration testing and threat assessment) considering ICT as well as Operational Technology/Industrial Control Systems.\n• (part 2) Other preparedness actions for entities operating in sectors of high criticality and other critical sectors (i.e. vulnerability monitoring, exercises and training courses).\nFor details on the actions related to (part 1) and (part 2) covered under the current call for proposals, please consult the Call document accordingly.\nScope:\n[Part 1 Coordinated preparedness testing]\nThe provision of preparedness support services shall include the activities listed below, for entities in the sector or sub-sector as identified by the Commission in accordance with the Cyber Solidarity Act, from the Sectors of High Criticality listed in Annex I to Directive (EU) 2022/2555 and specified in the call for proposal document for each of the calls under this topic:\nSupport for testing for potential vulnerabilities:\n• Development of penetration testing scenarios. The proposed scenarios may cover Networks, Applications, Virtualisation solutions, Cloud solutions, Industrial Control systems, and IoT.\n• Support for conducting testing of essential entities operating critical infrastructure for potential vulnerabilities.\n• Support for the deployment of digital tools and infrastructures supporting the execution of testing scenarios and for conducting exercises such as the development of standardised cyber-ranges or other testing facilities, able to mimic features of critical sectors (e.g. energy sector, transport sector, etc.) or others affected by NIS 2 to facilitate the execution of cyber-exercises, in particular within cross-border scenarios where relevant.\n• Evaluation and/or testing of cybersecurity capabilities of MS entities and MS sectors (including capabilities to prevent, detect and respond to incidents and stress test of the entire sectors), evaluation and compliance activities aimed at increasing maturity, e.g. on the basis of established maturity models and/or relevant evaluation and compliance schemes.\n• Evaluation and/or testing of cybersecurity capabilities of entities in scope (including for the evaluation and management of risks concerning the supply chain).\n• Consulting services, providing recommendations on how to improve infrastructure security and capabilities.\nSupport for threat assessment and risk assessment, such as:\n• Threat Assessment process implementation and life cycle\n• Customised risk scenarios analysis.\nThe support will target the competent authorities in the Member States, which play a central role in the implementation of the NIS2 Directive, such as Computer Security Incident Response Teams (CSIRTs) and National Cybersecurity Authorities.\n[Part 2 other preparedness actions]\nFor the second part, in addition to the services already listed for Part 1 (support for testing for potential vulnerabilities and support for threat assessment and risk management), the provision of preparedness support services included below addresses entities operating in highly critical and other critical sectors as referred to in Annex I and II of the NIS 2 Directive.\nSupport for threat assessment and risk assessment:\n• Supply chain risk management within the risk assessment services.\nRisk monitoring service:\n• Specific continuous risk monitoring such as attack surface monitoring, risk monitoring of assets and vulnerabilities.\nSupport coordinated vulnerability disclosure and management:\n• Promote the adoption of national CVD Policies [1] and the EU Vulnerability Database.\n• Coordinate the disclosure of vulnerabilities and timely dissemination of security patches. Standardisation of the way information is shared between different stakeholders in the vulnerability handling process.\n• CVD applications that manage multiple sources of vulnerability information using open standards or technologies. (e.g. researchers, vendors, CSIRTs).\n• Raise awareness on the adoption of vulnerability management best practices.\nDedicated exercises and training courses:\n• Develop [2] comprehensive training programmes and workshops, including international ones, for cybersecurity professionals that will cover the latest trends in cyber threats, attack methodologies, and best practices for pre-threat management and prevention. Maturity checks, evaluation of cybersecurity capabilities.\n• Encourage the development of cybersecurity continuous learning activities [3] to keep up with all cybersecurity requirements driven by EU cybersecurity-related regulations and directives, including the NIS 2 Directive, CSA, CSoA, DORA, EECC, GDPR, CRA.\nThe support will target the competent authorities in the Member States, which play a central role in the implementation of the NIS2 Directive, Computer Security Incident Response Teams (CSIRTs) including sectorial CSIRTs, Security Operation Centres (SOC)/Cyber Hubs, highly critical and other critical sectors, industry stakeholders (including Information Sharing and Analysis Centres- ISACs) and any other actors within the scope of the NIS 2 Directive, DORA, CSA, etc.\nSupport may be provided, among others, for the on boarding to the CEF Cybersecurity Core Service Platforms of public and private organisations which are working on the implementation of the NIS 2 Directive and are potential users of the CEF Cybersecurity Core Service Platforms.\nThe action may also support industry, with a particular focus on start-ups and SMEs, to seize the industrial and market uptake opportunities created by the Cyber Resilience Act and may support the implementation of the NIS 2 Directive.\n[1] Coordinated Vulnerability Disclosure Policies in the EU, ENISA, 2022, available at: https://www.enisa.europa.eu/publications/coordinated-vulnerability-disclosure-policies-in-the-eu\n[2] Based on the European Cybersecurity Skills Framework (ECSF)\n[3] Based on ECSF: https://www.enisa.europa.eu/topics/education/european-cybersecurity-skills-framework",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document\nApplication form templates\nStandard application form (DEP) — the application form specific to this call is available in the Submission System\nOwnership control declaration\nModel Grant Agreements (MGA)\nDEP MGA\nAdditional documents:\nDigital Europe Cybersecurity Work Programme 2025-2027\nDEP Regulation 2021/964\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

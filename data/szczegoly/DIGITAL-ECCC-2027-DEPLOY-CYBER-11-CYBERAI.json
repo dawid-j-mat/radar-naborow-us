@@ -1,0 +1,62 @@
+{
+ "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
+ "tytul": "Cybersecure tools, technologies and services relying on AI",
+ "nabor": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+ "program": "DIGITAL",
+ "program_nazwa": "Digital Europe Programme (DIGITAL)",
+ "obszar": "DIGITAL",
+ "dzialanie": "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-09-01",
+ "terminy": [
+  "2027-01-14"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 15000000,
+ "granty": 4,
+ "kwota_min_eur": 3000000,
+ "kwota_max_eur": 5000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-cyberai",
+ "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
+ "publikacja": "2026-09-01",
+ "obszary": [
+  "DIGITAL"
+ ],
+ "dzialania": [
+  "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants"
+ ],
+ "slowa_kluczowe": [
+  "Algorithmic auditability and accountability (e.g. explainable AI).",
+  "Analytics tools",
+  "Artificial Intelligence & Decision support",
+  "Artificial intelligence",
+  "Cybersecurity",
+  "Cybersecurity Domains",
+  "Data Security and Privacy",
+  "Data protection",
+  "Machine learning, statistical data processing and applications using signal processing (e.g. speech, image, video)",
+  "Managerial, procedural and technical aspects of network security",
+  "Privacy by design",
+  "Security analytics and visualization",
+  "Trust in decision making algorithms",
+  "Trustworthy ICT"
+ ],
+ "tagi": [
+  "AI Security",
+  "Artificial Intelligence (AI)",
+  "Cloud Security",
+  "Cyber Threat Intelligence (CTI)",
+  "Cyber-physical Systems",
+  "Data Security & Privacy",
+  "Digital Twins",
+  "HPC",
+  "IoT Security",
+  "Machine Learning",
+  "Security Analytics",
+  "Threat Detection",
+  "Trustworthy AI"
+ ],
+ "opis": "Expected Outcome:\n• Deployment of Artificial Intelligence and various AI-powered technologies as enablers for Cyber Hubs, CSIRTs, NCSCs, NIS SPOCs and others.\n• Novel cybersecurity tools based on AI that have been developed, tested and validated in relevant conditions and made available to Cyber Hubs, CSIRTs, NCSCs, NIS SPOCs and others.\n• Enhanced information sharing and collaboration amongst National and Cross-Border Cyber Hubs, CSIRTs, NCSCs, NIS SPOCs and others relevant stakeholders, supported by CTI produced by AI-powered tools.\n• Tools for automation of cybersecurity processes such as the creation, analysis and processing of CTI, to enhance operations of the Cyber Hubs.\n• Original European CTI feeds or services.\n• Ensure that the most advanced and innovative secure AI solutions are developed and implemented for NIS sectors.\n• Secure AI solutions and tools, complying with EU legislation. Promote the mitigation of risks associated with the misuse of AI by malicious actors, with a focus on AI ethics and secure deployment.\n• Contribution to the standardisation and certification of cybersecure, trustworthy AI technologies.\nObjective:\nThis topic addresses AI-based technologies (including GenAI) for national authorities and competent authorities, including National and Cross-Border Cyber Hubs, CSIRTs, public bodies and private entities from the NIS 2 directive, NCCs [1], etc. They play a key role in providing central operational capacity to European cybersecurity ecosystems. They may also provide primary input data for AI/ML-based cybersecurity tools and solutions, which can strengthen such authorities’ capacity to analyse, detect and prevent cyber threats and incidents, and to support the production of high-quality intelligence on cyber threats. In particular, the adoption of generative AI [2] could be a challenge and an opportunity for cybersecurity [3] processes and applications.\nThese enabling technologies should allow for more effective creation and analysis of Cyber Threat Intelligence (CTI), automation of large-scale processes, as well as faster and scalable processing of CTI and identification of patterns that allow for rapid detection and decision making.\nThe security of AI itself, especially for the systems in the learning phase, also needs to be addressed, including the misuse of AI by malicious actors. This includes carrying out risk assessments and mitigation of cybersecurity risks inherent to AI technologies, implementing supply chain security, etc., and complying with the AI Act, intellectual property legislation and the GDPR.\nIn addition to being secure, the AI technologies being developed should perform well, and be robust and trustworthy. In particular, having trustworthy AI solutions will help in the deployment phase, where social acceptance is essential.\n[1] If applicable and in line with individual national strategies.\n[2] Cybersecurity in the age of generative AI, September 2023, available at: https://www.mckinsey.com/featured insights/themes/cybersecurity-in-the-age-of-generative-ai.\n[3] The Need For AI-Powered Cybersecurity to Tackle AI-Driven Cyberattacks, April 2024, available at: https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2024/the-need-for-ai-powered cybersecurity-to-tackle-ai-driven-cyberattacks.\nScope:\nActions in this topic should develop and deploy systems and tools for cybersecurity[1], based on AI technologies[2], addressing aspects such as threat detection, vulnerability detection, threat mitigation, incident recovery through self-healing, data analysis and data sharing. These activities must also comply with intellectual property rights (IPR) and the GDPR, depending on the type of information handled. The AI solutions proposed should also be cybersecure.\nActivities should include at least one of the following:\n• Continuous detection of patterns and identification of anomalies that can potentially indicate emerging threats, recognising new attack vectors and enabling advanced detection in an evolving threat landscape, including in ICT or in Operational Technology infrastructures using open technologies.\n• Creation of CTI based on novel threat detection capabilities\n• Enhancing speed of incident response through real-time monitoring of networks to identify security incidents and generating alerts or triggering automated responses.\n• Mitigating malware threats by analysing code behaviour, network traffic, and file characteristics, reducing the window of opportunity for attackers to exploit malware.\n• Identification of vulnerabilities and support for management considering multiple sources of information.\n• Cybersecure tools and solutions that provide risk-reduction in the crossover between AI, IoT and smart grids or other manufacturing chains.\n• Support for recovery from incidents through self-healing capacities.\n• Reducing the chances of attacks and pre-emptively identifying weaknesses through automated vulnerability scanning and penetration testing.\n• Protecting business sensitive data through the analysis of access patterns and detection of abnormal behaviour.\n• Enabling organisations to leverage and share CTI and other actionable information for analysis and insights without compromising data security and privacy, through anonymisation.\n• Tools and solutions that provide product security or cybersecurity by design/default in line with CRA requirements.\n• Tool and service providers are welcome to apply for this topic, also when in a consortium with Cyber Hubs. Links with stakeholders in the area of High-Performance Computing should be made where appropriate, as well as activities to foster networking with such stakeholders. In well justified cases, access requests to the EuroHPC high performance computing infrastructure could be granted.\n• The systems, tools and services developed under this topic will be made available for licensing to National and/or Cross-Border Cyber Hubs platforms, CSIRTs, competent authorities, and other relevant authorities under favourable market conditions.\n• These actions aim at providing AI-powered cybersecurity capabilities for National and/or Cross-Border Cyber Hubs and for national authorities encompassing Cyber Hubs, CSIRTs, which occupy a central role in ensuring the cybersecurity of national authorities, providers of critical infrastructures and essential services. These entities are tasked with monitoring, understanding and proactively managing cybersecurity threats. In light of their crucial operative role in ensuring cybersecurity in the Union, the nature of the technologies involved as well as the sensitivity of the information handled, Cyber Hubs must be protected against possible dependencies and vulnerabilities in cybersecurity to pre-empt foreign influence and control.\n• Tools to protect and secure AI solutions in line with the EU legislative framework and considering integration of requirements for robustness, performance, trust and balanced AI autonomy.\n• Contribute to the cybersecurity certification of AI-driven cybersecurity solutions and systems. The primary objective of cybersecurity certification for AI systems within the EU is twofold: to mitigate cybersecurity risks inherent in AI technologies and to demonstrate compliance with the EU’s comprehensive legislative framework, including the AI Act. By establishing a standardised, transparent, and rigorous certification process, the EU seeks to foster trust in AI technologies among users, developers, and regulators alike.\n[1] Multilayer Framework for Good Cybersecurity Practices for AI, ENISA, June 2023, available at: https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai.\n[2] Cybersecurity of AI and Standardisation, ENISA, March 2023, available at: https://www.enisa.europa.eu/publications/cybersecurity-of-ai-and-standardisation.",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document\nApplication form templates\nStandard application form (DEP) — the application form specific to this call is available in the Submission System\nOwnership control declaration\nModel Grant Agreements (MGA)\nDEP MGA\nAdditional documents:\nDigital Europe Cybersecurity Work Programme 2025-2027\nDEP Regulation 2021/964\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

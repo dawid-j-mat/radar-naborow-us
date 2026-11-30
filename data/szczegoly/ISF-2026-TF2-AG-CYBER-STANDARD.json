@@ -1,0 +1,43 @@
+{
+ "id": "ISF-2026-TF2-AG-CYBER-STANDARD",
+ "tytul": "Standardisation",
+ "nabor": "ISF-2026-TF2-AG-CYBER",
+ "program": "ISF",
+ "program_nazwa": "Internal Security Fund (ISF)",
+ "obszar": "Forensics",
+ "dzialanie": "ISF-PJG ISF Project Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-09-15",
+ "terminy": [
+  "2026-12-15"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 6200000,
+ "granty": 0,
+ "kwota_min_eur": 0,
+ "kwota_max_eur": 0,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-standard",
+ "nabor_tytul": "Digital Investigations and Standardisation",
+ "publikacja": "2026-09-15",
+ "obszary": [
+  "Cybercrime – Facilitating investigations",
+  "Information exchange",
+  "Forensics"
+ ],
+ "dzialania": [
+  "ISF-PJG ISF Project Grants"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [
+  "Digital investigations",
+  "Digital tools",
+  "Encryption",
+  "Investigative tools",
+  "Standardisation",
+  "Tag Cybercrime",
+  "digital forensics"
+ ],
+ "opis": "Expected Impact:\nProjects selected under this call for proposals should aim to achieve one or more of the following outcomes in the field of standardisation supporting digital investigations:\n• structure and enhance security practitioners contribution in standardisation processes,\n• increase awareness and build synergies amongst relevant stakeholders\n• nurture a sustainable EU approach for standardisation in the field of digital investigations.\nObjective:\n(1) developing capacity and expertise of law enforcement and judicial authorities;\n(2) contributing to the implementation of EU law;\n(3) fostering cross-border cooperation between law enforcement/judicial authorities and private entities.\nScope:\nProposals should focus on:\n• Providing an analysis of the areas where standardisation for security is needed\n• Relevant standardisation activities to enhance the operational capacity of law enforcement and/or judicial authorities to address the challenges posed in identified areas, notably 6G and Internet based communication, digital forensics, vehicles forensics and Artificial Intelligence.\n• Raising awareness and supporting participation of security practitioners in relevant standardisation processes\n• Pooling resources in Member States to ensure effective participation in relevant standardisation processes\n• Designing and developing (in cooperation with the European Cybercrime Training and Education Group, when relevant), delivering and providing access to training to enhance the effectiveness of security practitioners participating in relevant standardisation processes.\n• Providing expertise to support the participation of security practitioners in relevant standardisation processes through studies and advice.\n• Reflecting on sustainable mechanisms to support an EU approach on standardisation for digital investigation.\nAreas where EU legislative initiatives would benefit from further standardisation activities.",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document\nApplication form templates\nStandard application form (AMIF, ISF and BMVI) — the application form specific to this call is available in the Submission System\nModel Grant Agreements (MGA)\nAMIF, ISF and BMVI MGA\nAdditional documents:\nISF Work Programme\nISF Regulation 2021/1149\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "ISF-2026-TF2-AG-CYBER-DIGITAL",
+ "tytul": "Digital Investigations",
+ "nabor": "ISF-2026-TF2-AG-CYBER",
+ "program": "ISF",
+ "program_nazwa": "Internal Security Fund (ISF)",
+ "obszar": "Forensics",
+ "dzialanie": "ISF-PJG ISF Project Grants",
+ "status": "otwarty",
+ "otwarcie": "2026-09-15",
+ "terminy": [
+  "2026-12-15"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 6200000,
+ "granty": 0,
+ "kwota_min_eur": 0,
+ "kwota_max_eur": 0,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-digital",
+ "nabor_tytul": "Digital Investigations and Standardisation",
+ "publikacja": "2026-09-15",
+ "obszary": [
+  "Cybercrime – Prevention",
+  "Cybercrime – Facilitating investigations",
+  "Forensics"
+ ],
+ "dzialania": [
+  "ISF-PJG ISF Project Grants"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [
+  "Cybercrime",
+  "Cybersecurity",
+  "Digital evidence",
+  "Digital investigations",
+  "Digital tools",
+  "Investigative tools",
+  "digital forensics"
+ ],
+ "opis": "Expected Impact:\nProjects selected under this call for proposals should aim to achieve one or more of the following outcomes in the field of countering cybercrime and supporting digital investigations:\n- increasing operational capacity and capabilities of law enforcement and/or judicial authorities,\n- increasing the availability of technical tools for law enforcement,\n- increasing awareness on best practices and available solutions as well as building synergies amongst relevant stakeholders will be an asset\nObjective:\n(1) developing capacity and expertise of law enforcement and judicial authorities;\n(2) contributing to the implementation of EU law and strategic documents;\n(3) fostering cross-border cooperation between law enforcement/judicial authorities and private entities.\nScope:\nProposals should focus on:\n• Enhancing the operational capacity of law enforcement and/or judicial authorities to investigate cyber-attacks and cyber enabled crime, for instance through specific training, investigative techniques and tools (including for) with a focus on top threat priorities (excluding online child sexual abuse, which is covered by specific calls for proposals) as presented in Europol Internet Organised Crime Threat Assessment 2025. Areas that have been identified by EU Member States as needing particular attention include: digital forensics (mobile forensics, computer forensics, network forensics, IoT forensics including automotive forensics, cloud forensics), visual data analysis, malware analysis and reverse engineering capabilities, cryptocurrencies tracing, identifying and disrupting criminal infrastructures, analysis and seizure, efficient storage, processing, analysis and transfer of big data and large datasets, understanding and exploiting “threat intelligence” and metadata, OSINT, crime involving the use of AI by offenders.\n• Enhancing the operational capabilities of law enforcement and/or judicial authorities to address the challenges posed by the use of encryption by criminals and its impact on criminal investigations, for instance through training and/or by supporting the establishment, extension and development of points of expertise and their networking at EU level or supporting the development of a toolbox of alternative investigation techniques to obtain needed information encrypted by criminals (with the exclusion of measures that could weaken encryption in general or could have an impact on a larger or indiscriminate number of people)\n• Enhancing the capabilities of law enforcement and/or judicial authorities through the use and/or adaptation of Large Language Models and AI-based solutions to improve analysis, translation, transcription of data as well as detection of AI materials generated for criminal pruposes.\n• Enhancing the operational capacity of law enforcement and/or judicial authorities to cooperate across borders, for instance supporting the gathering and provision of digital evidence, supporting the secondment of officials, improving the efficiency of 24/7 (permanent) law enforcement contact points for cybercrime, establishment of dedicated platforms\n• Enhancing the cooperation between private entities and/or authorities in the area of cybersecurity and law enforcement and/or judicial authorities, taking remedial action, including by setting of appropriate information exchange systems (or interfaces to make better use of existing systems)\n• Increasing and enhancing reporting of cybercrime to law enforcement authorities",
+ "warunki": "\">Conditions\n1. Admissibility conditions: Proposal page limit and layout\ndescribed in section 5 of the call document.\nProposal page limits and layout: described in Part B of the Application Form available in the Submission System.\n2. Eligible countries\ndescribed in section 6 of the call document.\n3. Other eligibility conditions\ndescribed in section 6 of the call document.\n4. Financial and operational capacity and exclusion\ndescribed in section 7 of the call document.\n5a. Evaluation and award: Submission and evaluation processes\ndescribed section 8 of the call document and the Online Manual.\n5b. Evaluation and award: Award criteria, scoring and thresholds\ndescribed in section 9 of the call document.\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\ndescribed in section 4 of the call document.\n6. Legal and financial set-up of the grants\ndescribed in section 10 of the call document.\nCall document and annexes:\nCall document.\nApplication form templates\nStandard application form (AMIF, ISF and BMVI) — the application form specific to this call is available in the Submission System\nModel Grant Agreements (MGA)\nAMIF, ISF and BMVI MGA\nAdditional documents:\nISF Work Programme\nISF Regulation 2021/1149\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}
