@@ -115,10 +115,12 @@
   var MIES_M = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
   var MIES_K = ["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru"];
   var PROGRAMY = {
-    "HORIZON": "Horyzont Europa", "DIGITAL": "Cyfrowa Europa", "LIFE": "LIFE", "ERASMUS+": "Erasmus+",
+    "HORIZON": "Horyzont Europa", "DIGITAL": "Cyfrowa Europa", "LIFE": "LIFE", "ERASMUS": "Erasmus+",
     "CREA": "Kreatywna Europa", "CERV": "Obywatele, Równość, Prawa i Wartości", "EU4H": "EU4Health",
-    "EDF": "Europejski Fundusz Obronny", "SMP": "Jednolity Rynek", "CEF": "Łącząc Europę", "EURATOM": "Euratom",
-    "RFCS": "Fundusz Badawczy Węgla i Stali", "JUST": "Sprawiedliwość", "EMFAF": "EFMRA"
+    "EDF": "Europejski Fundusz Obronny", "ESC": "Europejski Korpus Solidarności", "JUST": "Sprawiedliwość",
+    "EURATOM": "Euratom", "SMP": "Jednolity Rynek", "CEF": "Łącząc Europę", "EMFAF": "EFMRA",
+    "ISF": "Fundusz Bezpieczeństwa Wewnętrznego", "HUMA": "Pomoc humanitarna", "JTM": "Mechanizm sprawiedliwej transformacji",
+    "NDICI": "NDICI – Globalny wymiar Europy", "RFCS": "Fundusz Badawczy Węgla i Stali", "EUBA": "Agencje i organy UE"
   };
   var dane = [], meta = null;
   var el = function (id) { return document.getElementById(id); };
@@ -149,7 +151,12 @@
     var d = n % 10, s = n % 100;
     return d >= 2 && d <= 4 && !(s >= 12 && s <= 14) ? kilka : wiele;
   }
-  function nazwaProgramu(r) { return PROGRAMY[r.program] || r.program || "inny"; }
+  function nazwaProgramu(r) {
+    var k = (r.program || "").replace(/\d{4}$/, "").replace(/\+$/, "");
+    if (PROGRAMY[k]) return PROGRAMY[k];
+    if (r.program_nazwa) return r.program_nazwa.replace(/\s*\([^)]*\)\s*$/, "");
+    return r.program || "inny";
+  }
   function rodzaj(r) {
     if (!r.dzialanie) return null;
     var t = r.dzialanie.split(" ")[0];
@@ -186,7 +193,7 @@
       var t = najblizszyTermin(r, dzis);
       if (!t) return false;
       if (granica && t > granica) return false;
-      if (program && r.program !== program) return false;
+      if (program && nazwaProgramu(r) !== program) return false;
       if (status && r.status !== status) return false;
       if (ssh && r.flagi.indexOf("SSH") < 0) return false;
       if (widening && r.flagi.indexOf("Widening") < 0) return false;
@@ -238,7 +245,7 @@
       if (zostalo <= 30) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
       if (r.status === "otwarty") z.appendChild(znacznik("otwarty", "mocny"));
       else if (r.status === "zapowiedziany") z.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
-      var rd = rodzaj(r); if (rd) z.appendChild(znacznik(rd));
+      var rd = rodzaj(r); if (rd && rd !== "LS") z.appendChild(znacznik(rd));
       if (r.model === "two-stage" || (r.terminy || []).length > 1) z.appendChild(znacznik("2 etapy, kolejny termin: " + dataPL((r.terminy || []).slice(-1)[0])));
       var b = [];
       if (r.budzet_eur) b.push("budżet tematu " + kwota(r.budzet_eur));
@@ -267,11 +274,10 @@
     ]).then(function (w) {
       dane = w[0] || []; meta = w[1];
       var liczby = {};
-      dane.forEach(function (r) { var k = r.program || ""; liczby[k] = (liczby[k] || 0) + 1; });
+      dane.forEach(function (r) { var k = nazwaProgramu(r); liczby[k] = (liczby[k] || 0) + 1; });
       Object.keys(liczby).sort(function (a, b) { return liczby[b] - liczby[a]; }).forEach(function (k) {
-        if (!k) return;
         var o = document.createElement("option"); o.value = k;
-        o.textContent = (PROGRAMY[k] || k) + " (" + liczby[k] + ")";
+        o.textContent = k + " (" + liczby[k] + ")";
         el("f-program").appendChild(o);
       });
       if (meta && meta.aktualizacja) {

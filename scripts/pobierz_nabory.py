@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -141,7 +142,8 @@ def pobierz_szczegoly(ident):
         try:
             odp = SESJA.get(url, timeout=60)
             if odp.status_code == 200:
-                return odp.json().get("TopicDetails")
+                dane = odp.json()
+                return dane.get("TopicDetails") if isinstance(dane, dict) else None
             if odp.status_code == 404:
                 return None
         except (requests.RequestException, ValueError):
@@ -172,8 +174,10 @@ def tekst_z_html(tresc):
 def budzet_tematu(szcz, ident):
     mapa = (szcz.get("budgetOverviewJSONItem") or {}).get("budgetTopicActionMap") or {}
     suma, granty, kwota_min, kwota_max, model, jest = 0.0, None, None, None, None, False
-    for pozycje in mapa.values():
-        for poz in pozycje or []:
+    for pozycje in (mapa.values() if isinstance(mapa, dict) else []):
+        for poz in (pozycje if isinstance(pozycje, list) else []):
+            if not isinstance(poz, dict):
+                continue
             if (poz.get("action") or "").split(" - ")[0].strip().upper() != ident:
                 continue
             jest = True
@@ -194,14 +198,21 @@ def budzet_tematu(szcz, ident):
 
 def normalizuj(szcz, status_wyszukiwarki=None):
     ident = (szcz.get("identifier") or "").strip().upper()
-    akcje = szcz.get("actions") or []
-    status = ((akcje[0].get("status") or {}).get("abbreviation") or "") if akcje else ""
-    status = {"open": "otwarty", "forthcoming": "zapowiedziany", "closed": "zamknięty"}.get(
-        status.lower(), status_wyszukiwarki or status.lower() or None)
+    akcje = [a for a in (szcz.get("actions") or []) if isinstance(a, dict)]
+    statusy = {((a.get("status") or {}).get("abbreviation") or "").lower() for a in akcje}
+    if "open" in statusy:
+        status = "otwarty"
+    elif "forthcoming" in statusy:
+        status = "zapowiedziany"
+    elif "closed" in statusy:
+        status = "zamknięty"
+    else:
+        status = status_wyszukiwarki
     terminy = sorted({d for a in akcje for d in (data_z_ms(x) for x in (a.get("deadlineDates") or [])) if d})
     otwarcia = [d for d in (data_z_ms(a.get("plannedOpeningDate")) for a in akcje) if d]
-    dzialania = sorted({t.get("typeOfAction") for a in akcje for t in (a.get("types") or []) if t.get("typeOfAction")})
-    podzial = szcz.get("programmeDivision") or []
+    dzialania = sorted({t.get("typeOfAction") for a in akcje for t in (a.get("types") or [])
+                        if isinstance(t, dict) and t.get("typeOfAction")})
+    podzial = [p for p in (szcz.get("programmeDivision") or []) if isinstance(p, dict)]
     skroty = [p.get("abbreviation") or "" for p in podzial]
     program = szcz.get("frameworkProgramme") or {}
     tagi = szcz.get("tags") or []
@@ -218,7 +229,7 @@ def normalizuj(szcz, status_wyszukiwarki=None):
         flagi.append("MSCA")
     if ident.startswith("ERC-"):
         flagi.append("ERC")
-    if any("-LS" in (m.get("abbreviation") or "") for m in (szcz.get("topicMGAs") or [])):
+    if any(isinstance(m, dict) and "-LS" in (m.get("abbreviation") or "") for m in (szcz.get("topicMGAs") or [])):
         flagi.append("ryczałt")
     if re.search(r"financial support to third parties", opis, re.I):
         flagi.append("FSTP")
@@ -256,6 +267,18 @@ def normalizuj(szcz, status_wyszukiwarki=None):
     return lekki, pelny
 
 
+def aktualny(rekord):
+    """Temat otwarty lub zapowiedziany, z terminem w przyszłości (albo jeszcze bez terminu)."""
+    if rekord.get("status") == "zamknięty":
+        return False
+    terminy = rekord.get("terminy") or []
+    return not terminy or max(terminy) >= dt.date.today().isoformat()
+
+
+def nazwa_pliku(ident):
+    return re.sub(r"[^A-Za-z0-9._-]", "_", ident) + ".json"
+
+
 def klucz_sortowania(rekord):
     dzis = dt.date.today().isoformat()
     przyszle = [t for t in rekord.get("terminy") or [] if t >= dzis]
@@ -281,20 +304,30 @@ def main():
         return 1
     log(f"tematy do pobrania: {len(tematy)}; inne wyniki wyszukiwarki: {len(inne)}")
 
-    lekkie, braki = [], []
+    lekkie, braki, nieaktualne, bledy = [], [], [], []
     with ThreadPoolExecutor(max_workers=6) as pula:
         zadania = {pula.submit(pobierz_szczegoly, ident): ident for ident in tematy}
         for zadanie in as_completed(zadania):
             ident = zadania[zadanie]
-            szcz = zadanie.result()
-            if not szcz:
-                braki.append(ident)
+            try:
+                szcz = zadanie.result()
+                if not szcz:
+                    braki.append(ident)
+                    continue
+                lekki, pelny = normalizuj(szcz, tematy[ident])
+            except Exception as blad:  # noqa: BLE001 – jeden zły temat nie może zatrzymać całości
+                bledy.append(f"{ident}: {type(blad).__name__}: {blad}")
                 continue
-            lekki, pelny = normalizuj(szcz, tematy[ident])
+            if not aktualny(lekki):
+                nieaktualne.append(ident)
+                continue
             lekkie.append(lekki)
-            zapisz_json(os.path.join(SZCZEGOLY, f"{lekki['id']}.json"), pelny)
+            zapisz_json(os.path.join(SZCZEGOLY, nazwa_pliku(lekki["id"])), pelny)
     lekkie.sort(key=klucz_sortowania)
-    log(f"pobrane szczegóły: {len(lekkie)}; bez szczegółów: {len(braki)} {sorted(braki)[:10]}")
+    log(f"aktualne tematy: {len(lekkie)}; nieaktualne (zamknięte lub po terminie): {len(nieaktualne)}; "
+        f"bez szczegółów: {len(braki)} {sorted(braki)[:10]}; błędy: {len(bledy)}")
+    for wpis in bledy[:20]:
+        log("  błąd: " + wpis)
 
     poprzednie = wczytaj_json(os.path.join(DANE, "nabory.json"), [])
     if len(poprzednie) > 50 and len(lekkie) < 0.5 * len(poprzednie):
@@ -302,10 +335,10 @@ def main():
         zapisz_dziennik()
         return 1
 
-    aktualne = {r["id"] for r in lekkie}
+    aktualne = {nazwa_pliku(r["id"]) for r in lekkie}
     if os.path.isdir(SZCZEGOLY):
         for plik in os.listdir(SZCZEGOLY):
-            if plik.endswith(".json") and plik[:-5] not in aktualne:
+            if plik.endswith(".json") and plik not in aktualne:
                 os.remove(os.path.join(SZCZEGOLY, plik))
 
     def policz(klucz):
@@ -322,6 +355,8 @@ def main():
         "wg_programu": policz("program"),
         "z_flaga_ssh": sum(1 for r in lekkie if "SSH" in r["flagi"]),
         "inne_wyniki": len(inne),
+        "nieaktualne": len(nieaktualne),
+        "bledy": len(bledy),
         "czas_s": round(time.time() - start, 1),
     }
     zapisz_json(os.path.join(DANE, "nabory.json"), lekkie)
@@ -335,4 +370,10 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        KOD = main()
+    except Exception:  # noqa: BLE001 – dziennik ma pokazać każdy błąd
+        log("BŁĄD KRYTYCZNY:\n" + traceback.format_exc())
+        zapisz_dziennik()
+        KOD = 1
+    sys.exit(KOD)
