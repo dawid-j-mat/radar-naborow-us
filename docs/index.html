@@ -146,6 +146,15 @@
     if (v >= 1e6) return (v / 1e6).toLocaleString("pl-PL", { maximumFractionDigits: 1 }) + " mln EUR";
     return Math.round(v / 1e3).toLocaleString("pl-PL") + " tys. EUR";
   }
+  function zakres(min, max) {
+    if (!min || min === max) return "do " + kwota(max);
+    if (min >= 1e6 || max < 1e6) {
+      var jedn = max >= 1e6 ? 1e6 : 1e3, opis = max >= 1e6 ? " mln EUR" : " tys. EUR";
+      var f = function (v) { return (v / jedn).toLocaleString("pl-PL", { maximumFractionDigits: 1 }); };
+      return f(min) + "–" + f(max) + opis;
+    }
+    return kwota(min) + "–" + kwota(max);
+  }
   function odmiana(n, jeden, kilka, wiele) {
     if (n === 1) return jeden;
     var d = n % 10, s = n % 100;
@@ -250,7 +259,7 @@
       var b = [];
       if (r.budzet_eur) b.push("budżet tematu " + kwota(r.budzet_eur));
       if (r.granty) b.push("ok. " + r.granty + " " + odmiana(r.granty, "grant", "granty", "grantów"));
-      if (r.kwota_max_eur) b.push((r.kwota_min_eur && r.kwota_min_eur !== r.kwota_max_eur ? kwota(r.kwota_min_eur) + "–" : "do ") + kwota(r.kwota_max_eur) + " na projekt");
+      if (r.kwota_max_eur) b.push(zakres(r.kwota_min_eur, r.kwota_max_eur) + " na projekt");
       if (b.length) z.appendChild(znacznik(b.join(" · ")));
       (r.flagi || []).forEach(function (f) { z.appendChild(znacznik(f, "flaga")); });
       var l = document.createElement("a"); l.className = "ics"; l.textContent = "dodaj do kalendarza";
