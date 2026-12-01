@@ -2,6 +2,7 @@
  "id": "HORIZON-CL5-2027-03-D5-04",
  "tytul": "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)",
  "nabor": "HORIZON-CL5-2027-03",
+ "nabor_tytul": "MOBILITY",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 13500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-04",
- "nabor_tytul": "MOBILITY",
  "publikacja": "2025-12-12",
  "obszary": [
   "Global Challenges and European Industrial Competitiveness",

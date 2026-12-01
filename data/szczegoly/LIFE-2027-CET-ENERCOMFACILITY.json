@@ -2,6 +2,7 @@
  "id": "LIFE-2027-CET-ENERCOMFACILITY",
  "tytul": "European Energy Communities Facility",
  "nabor": "LIFE-2027-CET-ENERCOMFACILITY",
+ "nabor_tytul": "European Energy Communities Facility",
  "program": "LIFE2027",
  "program_nazwa": "Programme for the Environment and Climate Action (LIFE)",
  "obszar": "Involving and empowering citizens",
@@ -20,7 +21,6 @@
   "FSTP"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2027-cet-enercomfacility",
- "nabor_tytul": "European Energy Communities Facility",
  "publikacja": "2026-12-01",
  "obszary": [
   "Involving and empowering citizens"

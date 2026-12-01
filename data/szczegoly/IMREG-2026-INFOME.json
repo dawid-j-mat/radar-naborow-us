@@ -2,6 +2,7 @@
  "id": "IMREG-2026-INFOME",
  "tytul": "Information measures for the EU Cohesion policy for 2026",
  "nabor": "IMREG-2026-INFOME",
+ "nabor_tytul": "Information measures for the EU Cohesion policy for 2026",
  "program": "IMREG",
  "program_nazwa": "Information Measures for the EU Cohesion policy (IMREG)",
  "obszar": "IMREG-1-1",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imreg-2026-infome",
- "nabor_tytul": "Information measures for the EU Cohesion policy for 2026",
  "publikacja": "2026-10-14",
  "obszary": [
   "IMREG-1-1"

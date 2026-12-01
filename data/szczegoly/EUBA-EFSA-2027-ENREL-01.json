@@ -2,6 +2,7 @@
  "id": "EUBA-EFSA-2027-ENREL-01",
  "tytul": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme",
  "nabor": "EUBA-EFSA-2027-ENREL-01",
+ "nabor_tytul": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme",
  "program": "EUBA",
  "program_nazwa": "EU Bodies and Agencies",
  "obszar": "EFSA",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/euba-efsa-2027-enrel-01",
- "nabor_tytul": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme",
  "publikacja": "2026-11-04",
  "obszary": [
   "EFSA"

@@ -2,6 +2,7 @@
  "id": "ISF-2026-TF2-AG-CYBER-STANDARD",
  "tytul": "Standardisation",
  "nabor": "ISF-2026-TF2-AG-CYBER",
+ "nabor_tytul": "Digital Investigations and Standardisation",
  "program": "ISF",
  "program_nazwa": "Internal Security Fund (ISF)",
  "obszar": "Forensics",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-standard",
- "nabor_tytul": "Digital Investigations and Standardisation",
  "publikacja": "2026-09-15",
  "obszary": [
   "Cybercrime – Facilitating investigations",

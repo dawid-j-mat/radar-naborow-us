@@ -2,6 +2,7 @@
  "id": "HORIZON-CL5-2027-07-D3-26",
  "tytul": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
  "nabor": "HORIZON-CL5-2027-07",
+ "nabor_tytul": "ENERGY",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Energy Systems and Grids",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 9500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-26",
- "nabor_tytul": "ENERGY",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

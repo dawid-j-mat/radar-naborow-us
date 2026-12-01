@@ -2,6 +2,7 @@
  "id": "HORIZON-EIC-2027-DEFENCE-01",
  "tytul": "EIC STEP Defence",
  "nabor": "HORIZON-EIC-2027-DEFENCE-01",
+ "nabor_tytul": "EIC STEP Scale Up Defence",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Innovative Europe",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 30000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01",
- "nabor_tytul": "EIC STEP Scale Up Defence",
  "publikacja": "2026-11-10",
  "obszary": [
   "The Accelerator",

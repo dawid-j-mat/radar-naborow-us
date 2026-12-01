@@ -2,6 +2,7 @@
  "id": "HORIZON-HLTH-2026-03-DISEASE-13",
  "tytul": "European Partnership for Pandemic Preparedness (Phase 2)",
  "nabor": "HORIZON-HLTH-2026-03",
+ "nabor_tytul": "Partnerships in Health (2026/2)",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 63000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2026-03-disease-13",
- "nabor_tytul": "Partnerships in Health (2026/2)",
  "publikacja": "2025-12-12",
  "obszary": [
   "Tools, Technologies and Digital Solutions for Health and Care, including personalised medicine",

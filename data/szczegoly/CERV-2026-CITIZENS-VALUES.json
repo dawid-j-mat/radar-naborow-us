@@ -2,6 +2,7 @@
  "id": "CERV-2026-CITIZENS-VALUES",
  "tytul": "CERV-2026-CITIZENS-VALUES",
  "nabor": "CERV-2026-CITIZENS-VALUES",
+ "nabor_tytul": "Call for proposals for civil society organisations active in protecting and promoting Union values: call to intermediaries (financial support to third parties)",
  "program": "CERV",
  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
  "obszar": "Union Values",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-values",
- "nabor_tytul": "Call for proposals for civil society organisations active in protecting and promoting Union values: call to intermediaries (financial support to third parties)",
  "publikacja": "2026-10-27",
  "obszary": [
   "Union Values"

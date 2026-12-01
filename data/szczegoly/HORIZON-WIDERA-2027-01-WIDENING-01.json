@@ -2,6 +2,7 @@
  "id": "HORIZON-WIDERA-2027-01-WIDENING-01",
  "tytul": "EIC Pre-accelerator - Widening",
  "nabor": "HORIZON-WIDERA-2027-01",
+ "nabor_tytul": "EIC Pre-accelerator - Widening",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -21,7 +22,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-01-widening-01",
- "nabor_tytul": "EIC Pre-accelerator - Widening",
  "publikacja": "2025-12-12",
  "obszary": [
   "Widening participation and spreading excellence",

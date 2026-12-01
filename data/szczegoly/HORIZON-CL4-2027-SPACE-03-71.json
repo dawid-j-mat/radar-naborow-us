@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-SPACE-03-71",
  "tytul": "Quantum Space Gravimetry topic",
  "nabor": "HORIZON-CL4-2027-03",
+ "nabor_tytul": "SPACE",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Space, including Earth Observation",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 15000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-71",
- "nabor_tytul": "SPACE",
  "publikacja": "2026-02-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

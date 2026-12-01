@@ -2,6 +2,7 @@
  "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
  "tytul": "Coordinated preparedness testing and other preparedness actions",
  "nabor": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+ "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
  "program": "DIGITAL",
  "program_nazwa": "Digital Europe Programme (DIGITAL)",
  "obszar": "DIGITAL",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 1500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-coordprep",
- "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
  "publikacja": "2026-09-01",
  "obszary": [
   "DIGITAL"

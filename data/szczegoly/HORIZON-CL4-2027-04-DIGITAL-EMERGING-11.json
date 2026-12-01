@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
  "tytul": "EU Frontier AI Initiative:  Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)",
  "nabor": "HORIZON-CL4-2027-04",
+ "nabor_tytul": "DIGITAL",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Artificial Intelligence and Robotics",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 44000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-11",
- "nabor_tytul": "DIGITAL",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

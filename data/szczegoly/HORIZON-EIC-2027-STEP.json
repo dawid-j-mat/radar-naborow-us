@@ -2,6 +2,7 @@
  "id": "HORIZON-EIC-2027-STEP",
  "tytul": "EIC STEP Scale Up",
  "nabor": "HORIZON-EIC-2027-STEP",
+ "nabor_tytul": "EIC STEP Scale Up",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 30000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step",
- "nabor_tytul": "EIC STEP Scale Up",
  "publikacja": "2026-11-10",
  "obszary": [
   "The Accelerator",

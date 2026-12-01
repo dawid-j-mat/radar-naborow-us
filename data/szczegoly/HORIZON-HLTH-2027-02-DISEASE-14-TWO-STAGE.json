@@ -2,6 +2,7 @@
  "id": "HORIZON-HLTH-2027-02-DISEASE-14-TWO-STAGE",
  "tytul": "Clinical trials for advancing innovative interventions for neurodegenerative diseases",
  "nabor": "HORIZON-HLTH-2027-02-two-stage",
+ "nabor_tytul": "Cluster 1 - Health (Two stage - 2027)",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Non-Communicable and Rare Diseases",
@@ -19,7 +20,6 @@
  "kwota_max_eur": 10000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-14-two-stage",
- "nabor_tytul": "Cluster 1 - Health (Two stage - 2027)",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

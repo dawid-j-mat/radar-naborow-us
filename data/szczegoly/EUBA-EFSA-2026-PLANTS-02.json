@@ -2,6 +2,7 @@
  "id": "EUBA-EFSA-2026-PLANTS-02",
  "tytul": "Database on alternatives to pesticides (emergency authorisations)",
  "nabor": "EUBA-EFSA-2026-PLANTS-02",
+ "nabor_tytul": "Database on alternatives to pesticides (emergency authorisations)",
  "program": "EUBA",
  "program_nazwa": "EU Bodies and Agencies",
  "obszar": "EFSA",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/euba-efsa-2026-plants-02",
- "nabor_tytul": "Database on alternatives to pesticides (emergency authorisations)",
  "publikacja": "2026-10-06",
  "obszary": [
   "EFSA"

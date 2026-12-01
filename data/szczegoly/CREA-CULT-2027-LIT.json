@@ -2,6 +2,7 @@
  "id": "CREA-CULT-2027-LIT",
  "tytul": "Circulation of European literary works",
  "nabor": "CREA-CULT-2027-LIT",
+ "nabor_tytul": "Circulation of European literary works",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "Circulation of European literary works - LIT 1",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2027-lit",
- "nabor_tytul": "Circulation of European literary works",
  "publikacja": "2026-10-07",
  "obszary": [
   "Circulation of European literary works - LIT 1"

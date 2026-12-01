@@ -2,6 +2,7 @@
  "id": "HORIZON-BRIDGING-2027-03-06",
  "tytul": "Access to research infrastructure services to enable R&I addressing industry needs in priority areas",
  "nabor": "HORIZON-BRIDGING-2027-03",
+ "nabor_tytul": "Bridging actions 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 5000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-03-06",
- "nabor_tytul": "Bridging actions 2027",
  "publikacja": "2026-09-30",
  "obszary": [
   "Horizon Europe (HORIZON)"

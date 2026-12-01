@@ -2,6 +2,7 @@
  "id": "HORIZON-MISS-2026-07-CROSS-04",
  "tytul": "Demonstrating place-based experimentation and innovation spaces as enabling environments for scaling EU Missions",
  "nabor": "HORIZON-MISS-2026-07",
+ "nabor_tytul": "Cross-cutting activities",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 1500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2026-07-cross-04",
- "nabor_tytul": "Cross-cutting activities",
  "publikacja": "2026-09-30",
  "obszary": [
   "Climate Science and Solutions",

@@ -2,6 +2,7 @@
  "id": "HORIZON-INFRA-2027-TECH-01-01",
  "tytul": "Testing and optimising models of co-creation of advanced research infrastructure technologies",
  "nabor": "HORIZON-INFRA-2027-01",
+ "nabor_tytul": "Research Infrastructures 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Research infrastructures",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 15000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-infra-2027-tech-01-01",
- "nabor_tytul": "Research Infrastructures 2027",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

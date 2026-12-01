@@ -2,6 +2,7 @@
  "id": "CREA-MEDIA-2027-FILMSALES",
  "tytul": "European Film sales agent",
  "nabor": "CREA-MEDIA-2027-FILMSALES",
+ "nabor_tytul": "European Film Sales",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "European Film Sales",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmsales",
- "nabor_tytul": "European Film Sales",
  "publikacja": "2026-09-30",
  "obszary": [
   "European Film Sales"

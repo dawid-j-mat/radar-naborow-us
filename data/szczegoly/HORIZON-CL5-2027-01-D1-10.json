@@ -2,6 +2,7 @@
  "id": "HORIZON-CL5-2027-01-D1-10",
  "tytul": "Understanding and avoiding maladaptation to climate change",
  "nabor": "HORIZON-CL5-2027-01",
+ "nabor_tytul": "CLIMATE",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Climate Science and Solutions",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 6000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-10",
- "nabor_tytul": "CLIMATE",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

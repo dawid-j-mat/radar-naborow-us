@@ -2,6 +2,7 @@
  "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
  "tytul": "Cybersecure tools, technologies and services relying on AI",
  "nabor": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11",
+ "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
  "program": "DIGITAL",
  "program_nazwa": "Digital Europe Programme (DIGITAL)",
  "obszar": "DIGITAL",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 5000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-cyberai",
- "nabor_tytul": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
  "publikacja": "2026-09-01",
  "obszary": [
   "DIGITAL"

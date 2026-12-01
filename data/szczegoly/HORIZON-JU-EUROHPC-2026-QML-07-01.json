@@ -2,6 +2,7 @@
  "id": "HORIZON-JU-EUROHPC-2026-QML-07-01",
  "tytul": "Quantum Machine Learning",
  "nabor": "HORIZON-JU-EUROHPC-2026-QML-07",
+ "nabor_tytul": "Quantum Machine Learning",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Digital, Industry and Space",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 3000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01",
- "nabor_tytul": "Quantum Machine Learning",
  "publikacja": "2026-06-02",
  "obszary": [
   "Horizon Europe (HORIZON)",

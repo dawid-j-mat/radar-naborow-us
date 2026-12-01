@@ -2,6 +2,7 @@
  "id": "CREA-CROSS-2027-INNOVLAB",
  "tytul": "Creative Innovation Lab",
  "nabor": "CREA-CROSS-2027-INNOVLAB",
+ "nabor_tytul": "Creative Innovation Lab",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "Innovation Lab",
@@ -20,7 +21,6 @@
   "FSTP"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2027-innovlab",
- "nabor_tytul": "Creative Innovation Lab",
  "publikacja": "2026-10-20",
  "obszary": [
   "Innovation Lab"

@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
  "tytul": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
  "nabor": "HORIZON-CL4-2027-04",
+ "nabor_tytul": "DIGITAL",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Artificial Intelligence and Robotics",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 18000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05",
- "nabor_tytul": "DIGITAL",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

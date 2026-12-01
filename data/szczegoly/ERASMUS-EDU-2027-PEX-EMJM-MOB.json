@@ -2,6 +2,7 @@
  "id": "ERASMUS-EDU-2027-PEX-EMJM-MOB",
  "tytul": "Erasmus Mundus Joint Masters",
  "nabor": "ERASMUS-EDU-2027-PEX-EMJM-MOB",
+ "nabor_tytul": "Erasmus Mundus Joint Masters",
  "program": "ERASMUS2027",
  "program_nazwa": "Erasmus+ (ERASMUS+)",
  "obszar": "Erasmus Mundus Joint Masters",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-emjm-mob",
- "nabor_tytul": "Erasmus Mundus Joint Masters",
  "publikacja": "2026-11-18",
  "obszary": [
   "Erasmus Mundus Joint Masters"

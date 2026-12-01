@@ -2,6 +2,7 @@
  "id": "HORIZON-INFRA-2027-SERV-01-03",
  "tytul": "Connecting research infrastructures and a wider user community across the European Research Area through access to advanced research infrastructure services",
  "nabor": "HORIZON-INFRA-2027-01",
+ "nabor_tytul": "Research Infrastructures 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Research infrastructures",
@@ -20,7 +21,6 @@
   "FSTP"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-infra-2027-serv-01-03",
- "nabor_tytul": "Research Infrastructures 2027",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

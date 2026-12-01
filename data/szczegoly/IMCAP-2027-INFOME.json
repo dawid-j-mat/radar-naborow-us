@@ -2,6 +2,7 @@
  "id": "IMCAP-2027-INFOME",
  "tytul": "Support for information measures relating to the common agricultural policy (IMCAP)",
  "nabor": "IMCAP-2027-INFOME",
+ "nabor_tytul": "Support for Information Measures relating to the Common Agricultural Policy (IMCAP)",
  "program": "IMCAP2027",
  "program_nazwa": "Information Measures for the Common Agricultural Policy (IMCAP)",
  "obszar": "Information Measures for the Common Agricultural Policy (IMCAP)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imcap-2027-infome",
- "nabor_tytul": "Support for Information Measures relating to the Common Agricultural Policy (IMCAP)",
  "publikacja": "2026-10-14",
  "obszary": [
   "Information Measures for the Common Agricultural Policy (IMCAP)"

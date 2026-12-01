@@ -2,6 +2,7 @@
  "id": "HORIZON-EURATOM-2027-01-01",
  "tytul": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
  "nabor": "HORIZON-EURATOM-2027-01",
+ "nabor_tytul": "Innovation actions under the co-programmed European partnership on fusion energy (1st call)",
  "program": "EURATOM2027",
  "program_nazwa": "Euratom Research and Training Programme (EURATOM)",
  "obszar": "Foster the development of fusion energy and contribute to the implementation of the European fusion roadmap",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 10000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-euratom-2027-01-01",
- "nabor_tytul": "Innovation actions under the co-programmed European partnership on fusion energy (1st call)",
  "publikacja": "2026-03-20",
  "obszary": [
   "Foster the development of fusion energy and contribute to the implementation of the European fusion roadmap"

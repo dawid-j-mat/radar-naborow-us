@@ -2,6 +2,7 @@
  "id": "HORIZON-HLTH-2027-02-TOOL-01-TWO-STAGE",
  "tytul": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases",
  "nabor": "HORIZON-HLTH-2027-02-two-stage",
+ "nabor_tytul": "Cluster 1 - Health (Two stage - 2027)",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Tools, Technologies and Digital Solutions for Health and Care, including personalised medicine",
@@ -19,7 +20,6 @@
  "kwota_max_eur": 8000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
- "nabor_tytul": "Cluster 1 - Health (Two stage - 2027)",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

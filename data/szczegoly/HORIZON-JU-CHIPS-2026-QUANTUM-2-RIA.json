@@ -2,6 +2,7 @@
  "id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
  "tytul": "Quantum Chips: Enabling Technologies",
  "nabor": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+ "nabor_tytul": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 10000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria",
- "nabor_tytul": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
  "publikacja": "2026-12-01",
  "obszary": [
   "Digital, Industry and Space",

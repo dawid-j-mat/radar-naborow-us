@@ -2,6 +2,7 @@
  "id": "CREA-MEDIA-2027-TVONLINE-2",
  "tytul": "TV and online content Documentary projects",
  "nabor": "CREA-MEDIA-2027-TVONLINE",
+ "nabor_tytul": "TV and online content",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "TV and online content",
@@ -21,7 +22,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-tvonline-2",
- "nabor_tytul": "TV and online content",
  "publikacja": "2026-09-30",
  "obszary": [
   "TV and online content"

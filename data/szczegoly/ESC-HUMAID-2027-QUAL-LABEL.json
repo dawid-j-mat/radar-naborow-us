@@ -2,6 +2,7 @@
  "id": "ESC-HUMAID-2027-QUAL-LABEL",
  "tytul": "Quality Label Humanitarian Aid Strand",
  "nabor": "ESC-HUMAID-2027-QUAL-LABEL",
+ "nabor_tytul": "Quality Label Humanitarian Aid Strand",
  "program": "ESC2027",
  "program_nazwa": "European Solidarity Corps (ESC)",
  "obszar": "Quality Label for humanitarian aid organisations - FP",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-humaid-2027-qual-label",
- "nabor_tytul": "Quality Label Humanitarian Aid Strand",
  "publikacja": "2026-11-26",
  "obszary": [
   "Quality Label for humanitarian aid organisations - FP"

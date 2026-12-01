@@ -2,6 +2,7 @@
  "id": "HORIZON-CID-2027-01-01",
  "tytul": "R&I in Support of the Clean Industrial Deal: Decarbonisation of energy intensive industries (IA) (Processes4Planet and Clean Steel partnerships)",
  "nabor": "HORIZON-CID-2027-01",
+ "nabor_tytul": "R&I in Support of the Clean Industrial Deal",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Digital, Industry and Space",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 25000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cid-2027-01-01",
- "nabor_tytul": "R&I in Support of the Clean Industrial Deal",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

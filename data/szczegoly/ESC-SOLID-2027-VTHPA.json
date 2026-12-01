@@ -2,6 +2,7 @@
  "id": "ESC-SOLID-2027-VTHPA",
  "tytul": "ESC-SOLID-2027-VTHPA",
  "nabor": "ESC-SOLID-2027-VTHPA",
+ "nabor_tytul": "Volunteering Teams in High Priority Areas (VTHPA) - 2027",
  "program": "ESC2027",
  "program_nazwa": "European Solidarity Corps (ESC)",
  "obszar": "Volunteering Teams in High Priority Areas",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-solid-2027-vthpa",
- "nabor_tytul": "Volunteering Teams in High Priority Areas (VTHPA) - 2027",
  "publikacja": "2026-11-26",
  "obszary": [
   "Volunteering Teams in High Priority Areas"

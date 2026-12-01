@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:8c099d243d5158da64f2@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:NCN: OPUS 32 (także OPUS LAP/Weave) – termin
@@ -24,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3230c2c206d4bd5daf@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:NCN: SONATA 22 – termin
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e706a0e23e93ce9bd49@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:NCBR: POLNORIS – projekty B+R z partnerem z Norwegii\, Islandii l
@@ -51,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd4decceaec5852b332@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:NAWA: Polskie Powroty NAWA 2026 – termin
@@ -65,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:408cf7e2a96d41bf1885@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -79,20 +79,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe6a93ea3d9ced52c51@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Horyzont Europa: ERC Consolidator Grant – termin
-DESCRIPTION:Nabór ERC-2027-COG\n• ERC Consolidator Grant (ERC-2027-COG)\
- nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
- al/screen/opportunities/topic-details/erc-2027-cog
+DESCRIPTION:Nabór ERC-2027-COG: Call for Proposals for ERC Consolidator Gr
+ ant\n• ERC Consolidator Grant (ERC-2027-COG)\nSzczegóły: https://ec.eu
+ ropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/top
+ ic-details/erc-2027-cog
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-cog
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ae2623478cd6b09a2c@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:NCBR: Ścieżka SMART – projekty w konsorcjach (FENG\, nabór 004
@@ -107,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20e0db628179dfb13a12@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -122,55 +123,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:212f63fac0cb77dc7414@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Horyzont Europa: Excellence Hubs – termin
-DESCRIPTION:Nabór HORIZON-WIDERA-2027-04\n• Excellence Hubs (HORIZON-WID
- ERA-2027-04-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-t
- enders/opportunities/portal/screen/opportunities/topic-details/horizon-wid
- era-2027-04-widening-01
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-04: Excellence Hubs\n• Excellence 
+ Hubs (HORIZON-WIDERA-2027-04-WIDENING-01)\nSzczegóły: https://ec.europa.
+ eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-de
+ tails/horizon-widera-2027-04-widening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-04-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:35489e1ec106d06cdc36@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Horyzont Europa: Proof of Concept Grant – termin (etap 1)
-DESCRIPTION:Nabór ERC-2027-POC\n• Proof of Concept Grant (ERC-2027-POC)\
- nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
- al/screen/opportunities/topic-details/erc-2027-poc
+DESCRIPTION:Nabór ERC-2027-POC: Call for proposals for ERC Proof of Concep
+ t\n• Proof of Concept Grant (ERC-2027-POC)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/erc-2027-poc
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-poc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3222f7e861f97b343c3@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Horyzont Europa: nabór HORIZON-WIDERA-2027-05 – termin (5 temat
- ów)
-DESCRIPTION:Nabór HORIZON-WIDERA-2027-05\n• Pillar I: Facilitating devel
- opment of institutional open access policies through the retention of inte
- llectual property rights (HORIZON-WIDERA-2027-05-ERA-01)\n• Pillar II: T
- alent ecosystems for attractive early research careers (HORIZON-WIDERA-202
- 7-05-ERA-02)\n• Pillar III: Science comes to town 2029 (HORIZON-WIDERA-2
- 027-05-ERA-03)\n• Pillar III: Promoting public engagement in R&I and sci
- entific literacy (HORIZON-WIDERA-2027-05-ERA-04)\n• Pillar IV: Upgrading
-  the EU’s independent knowledge on China's Science\, Technology and Inno
- vation system (HORIZON-WIDERA-2027-05-ERA-05)\nSzczegóły: https://dawid-
- j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-05
+SUMMARY:Horyzont Europa: Enhancing the European R&I system – termin (5 te
+ matów)
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-05: Enhancing the European R&I syste
+ m\n• Pillar I: Facilitating development of institutional open access pol
+ icies through the retention of intellectual property rights (HORIZON-WIDER
+ A-2027-05-ERA-01)\n• Pillar II: Talent ecosystems for attractive early r
+ esearch careers (HORIZON-WIDERA-2027-05-ERA-02)\n• Pillar III: Science c
+ omes to town 2029 (HORIZON-WIDERA-2027-05-ERA-03)\n• Pillar III: Promoti
+ ng public engagement in R&I and scientific literacy (HORIZON-WIDERA-2027-0
+ 5-ERA-04)\n• Pillar IV: Upgrading the EU’s independent knowledge on Ch
+ ina's Science\, Technology and Innovation system (HORIZON-WIDERA-2027-05-E
+ RA-05)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HOR
+ IZON-WIDERA-2027-05
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
  5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dce9addd3404f02cd629@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:NCN: SONATINA 11 – termin
@@ -183,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d750b283eb9bbeafc50@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:NCN: LANGSPIL – badania interdyscyplinarne z partnerem z Norwegii
@@ -198,83 +201,83 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6e242e786ce8b979a7d@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Horyzont Europa: MSCA COFUND 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-01\n• MSCA COFUND 2027 (HORIZ
- ON-MSCA-2027-COFUND-01-01)\nSzczegóły: https://ec.europa.eu/info/funding
- -tenders/opportunities/portal/screen/opportunities/topic-details/horizon-m
- sca-2027-cofund-01-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-01: MSCA COFUND 2027\n• MSCA 
+ COFUND 2027 (HORIZON-MSCA-2027-COFUND-01-01)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/horizon-msca-2027-cofund-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-cofund-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a57b61f2c95283c578@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Horyzont Europa: MSCA Choose Europe for Science 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-02\n• MSCA Choose Europe for 
- Science 2027 (HORIZON-MSCA-2027-COFUND-02-01)\nSzczegóły: https://ec.eur
- opa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topi
- c-details/horizon-msca-2027-cofund-02-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-02: MSCA Choose Europe for Scie
+ nce 2027\n• MSCA Choose Europe for Science 2027 (HORIZON-MSCA-2027-COFUN
+ D-02-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportuni
+ ties/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-02
+ -01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-cofund-02-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9de0dcdc5e884a9667a0@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Horyzont Europa: MSCA Staff Exchanges 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-SE-01\n• MSCA Staff Exchanges 2027 (
- HORIZON-MSCA-2027-SE-01-01)\nSzczegóły: https://ec.europa.eu/info/fundin
- g-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-
- msca-2027-se-01-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-SE-01: MSCA Staff Exchanges 2027\n• 
+ MSCA Staff Exchanges 2027 (HORIZON-MSCA-2027-SE-01-01)\nSzczegóły: https
+ ://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportuni
+ ties/topic-details/horizon-msca-2027-se-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-se-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e375fe58ea6840fdae9@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Horyzont Europa: MSCA and Citizens 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-CITIZENS-01\n• MSCA and Citizens 202
- 7 (HORIZON-MSCA-2027-CITIZENS-01-01)\nSzczegóły: https://ec.europa.eu/in
- fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
- /horizon-msca-2027-citizens-01-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-CITIZENS-01: MSCA and Citizens 2027\n
+ • MSCA and Citizens 2027 (HORIZON-MSCA-2027-CITIZENS-01-01)\nSzczegóły
+ : https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/op
+ portunities/topic-details/horizon-msca-2027-citizens-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-citizens-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d162c16b67a3639972bb@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-SUMMARY:Horyzont Europa: nabór HORIZON-BRIDGING-2027-03 – termin (3 tema
- ty)
-DESCRIPTION:Nabór HORIZON-BRIDGING-2027-03\n• Supporting the long-term r
- esilience and European sovereignty of critical research data and knowledge
-  repositories and scientific services for the life sciences (HORIZON-BRIDG
- ING-2027-03-04)\n• Access to research infrastructure services to enable 
- R&I addressing industry needs in priority areas (HORIZON-BRIDGING-2027-03-
- 06)\n• Europe’s world class research and technology infrastructures as
-  strategic assets for talent to Choose Europe (HORIZON-BRIDGING-2027-03-07
- )\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-
- BRIDGING-2027-03
+SUMMARY:Horyzont Europa: Bridging actions 2027 – termin (3 tematy)
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-03: Bridging actions 2027\n• Sup
+ porting the long-term resilience and European sovereignty of critical rese
+ arch data and knowledge repositories and scientific services for the life 
+ sciences (HORIZON-BRIDGING-2027-03-04)\n• Access to research infrastruct
+ ure services to enable R&I addressing industry needs in priority areas (HO
+ RIZON-BRIDGING-2027-03-06)\n• Europe’s world class research and techno
+ logy infrastructures as strategic assets for talent to Choose Europe (HORI
+ ZON-BRIDGING-2027-03-07)\nSzczegóły: https://dawid-j-mat.github.io/radar
+ -naborow-us/?q=HORIZON-BRIDGING-2027-03
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027
  -03
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c20b3e95f15b47b76430@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: OPUS 33 – termin orientacyjny
@@ -287,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2494957c402b6196ba5e@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: PRELUDIUM 26 – termin orientacyjny
@@ -300,7 +303,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d90dfc4ebaf24e1e3846@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -314,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34f506f8f48a1af625e2@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -329,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf83e9a287570ac6fec@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -343,7 +346,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f821ca48108009764499@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -358,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:999d2ad7e87722343bb5@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:NCN: MINIATURA 11 – termin orientacyjny
@@ -371,50 +374,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc0bb3a3e124faaf861@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Horyzont Europa: ERA Fellowships – termin
-DESCRIPTION:Nabór HORIZON-WIDERA-2027-03\n• ERA Fellowships (HORIZON-WID
- ERA-2027-03-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-t
- enders/opportunities/portal/screen/opportunities/topic-details/horizon-wid
- era-2027-03-widening-01
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-03: ERA Fellowships\n• ERA Fellows
+ hips (HORIZON-WIDERA-2027-03-WIDENING-01)\nSzczegóły: https://ec.europa.
+ eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-de
+ tails/horizon-widera-2027-03-widening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-03-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:426e8d0fe4df359034d7@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Horyzont Europa: MSCA Postdoctoral Fellowships 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-PF-01\n• MSCA Postdoctoral Fellowshi
- ps 2027 (HORIZON-MSCA-2027-PF-01-01)\nSzczegóły: https://ec.europa.eu/in
- fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
- /horizon-msca-2027-pf-01-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-PF-01: MSCA Postdoctoral Fellowships 2
+ 027\n• MSCA Postdoctoral Fellowships 2027 (HORIZON-MSCA-2027-PF-01-01)\n
+ Szczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/porta
+ l/screen/opportunities/topic-details/horizon-msca-2027-pf-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-pf-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4ea73e8041f45168f@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
-SUMMARY:Horyzont Europa: nabór HORIZON-WIDERA-2027-02 – termin (2 tematy
- )
-DESCRIPTION:Nabór HORIZON-WIDERA-2027-02\n• ERA Chairs (HORIZON-WIDERA-2
- 027-02-WIDENING-01)\n• ERA Research Managers (HORIZON-WIDERA-2027-02-WID
- ENING-02)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=
- HORIZON-WIDERA-2027-02
+SUMMARY:Horyzont Europa: ERA Chairs and Research Managers – termin (2 tem
+ aty)
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-02: ERA Chairs and Research Managers
+ \n• ERA Chairs (HORIZON-WIDERA-2027-02-WIDENING-01)\n• ERA Research Ma
+ nagers (HORIZON-WIDERA-2027-02-WIDENING-02)\nSzczegóły: https://dawid-j-
+ mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-02
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
  2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5d524e1d8d15d7ac7c4@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: MAESTRO 19 – termin orientacyjny
@@ -427,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f9fa675514fac31fef0@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: SONATA BIS 17 – termin orientacyjny
@@ -441,41 +444,42 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56e40c9ee9b444e1538b@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Proof of Concept Grant – termin
-DESCRIPTION:Nabór ERC-2027-POC\n• Proof of Concept Grant (ERC-2027-POC)\
- nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
- al/screen/opportunities/topic-details/erc-2027-poc
+DESCRIPTION:Nabór ERC-2027-POC: Call for proposals for ERC Proof of Concep
+ t\n• Proof of Concept Grant (ERC-2027-POC)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/erc-2027-poc
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-poc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71f8d5596ee96e253913@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Horyzont Europa: EIC Pre-accelerator - Widening – termin
-DESCRIPTION:Nabór HORIZON-WIDERA-2027-01\n• EIC Pre-accelerator - Wideni
- ng (HORIZON-WIDERA-2027-01-WIDENING-01)\nSzczegóły: https://ec.europa.eu
- /info/funding-tenders/opportunities/portal/screen/opportunities/topic-deta
- ils/horizon-widera-2027-01-widening-01
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-01: EIC Pre-accelerator - Widening\n
+ • EIC Pre-accelerator - Widening (HORIZON-WIDERA-2027-01-WIDENING-01)\nS
+ zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
+ /screen/opportunities/topic-details/horizon-widera-2027-01-widening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-01-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10d0e1c26d793ae69226@radar-naborow-us
-DTSTAMP:20261201T130115Z
+DTSTAMP:20261201T130333Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Horyzont Europa: MSCA Doctoral Networks 2027 – termin
-DESCRIPTION:Nabór HORIZON-MSCA-2027-DN-01\n• MSCA Doctoral Networks 2027
-  (HORIZON-MSCA-2027-DN-01-01)\nSzczegóły: https://ec.europa.eu/info/fund
- ing-tenders/opportunities/portal/screen/opportunities/topic-details/horizo
- n-msca-2027-dn-01-01
+DESCRIPTION:Nabór HORIZON-MSCA-2027-DN-01: MSCA Doctoral Networks 2027\n
+ • MSCA Doctoral Networks 2027 (HORIZON-MSCA-2027-DN-01-01)\nSzczegóły:
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
+ ortunities/topic-details/horizon-msca-2027-dn-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-dn-01-01
 TRANSP:TRANSPARENT

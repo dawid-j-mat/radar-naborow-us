@@ -2,6 +2,7 @@
  "id": "CREA-MEDIA-2027-CODEV",
  "tytul": "European co-development",
  "nabor": "CREA-MEDIA-2027-CODEV",
+ "nabor_tytul": "European co-development",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "European co-development",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-codev",
- "nabor_tytul": "European co-development",
  "publikacja": "2026-09-30",
  "obszary": [
   "European co-development"

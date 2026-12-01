@@ -2,6 +2,7 @@
  "id": "HORIZON-WIDERA-2027-04-WIDENING-01",
  "tytul": "Excellence Hubs",
  "nabor": "HORIZON-WIDERA-2027-04",
+ "nabor_tytul": "Excellence Hubs",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -20,7 +21,6 @@
   "Widening"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-04-widening-01",
- "nabor_tytul": "Excellence Hubs",
  "publikacja": "2025-12-12",
  "obszary": [
   "Widening Participation and Strengthening the European Research Area",

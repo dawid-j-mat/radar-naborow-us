@@ -2,6 +2,7 @@
  "id": "EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES",
  "tytul": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
  "nabor": "EMFAF-2027-PIA-ScientificAdviceFisheries",
+ "nabor_tytul": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
  "program": "EMFAF",
  "program_nazwa": "European Maritime, Fisheries and Aquaculture Fund (EMFAF)",
  "obszar": "EMFAF-1-1",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/emfaf-2027-pia-scientificadvicefisheries",
- "nabor_tytul": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
  "publikacja": "2026-11-12",
  "obszary": [
   "EMFAF-1-1"

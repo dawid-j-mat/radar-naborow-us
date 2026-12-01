@@ -2,6 +2,7 @@
  "id": "HORIZON-RAISE-2027-01-04",
  "tytul": "Developing a model for a Data Lab for Science linking with EOSC and RAISE (RAISE pilot) (CSA)",
  "nabor": "HORIZON-RAISE-2027-01",
+ "nabor_tytul": "AI in Science",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Artificial Intelligence and Robotics",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-04",
- "nabor_tytul": "AI in Science",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

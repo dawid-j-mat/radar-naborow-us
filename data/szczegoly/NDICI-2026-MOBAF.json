@@ -2,6 +2,7 @@
  "id": "NDICI-2026-MOBAF",
  "tytul": "Intra-Africa Academic Mobility Scheme",
  "nabor": "NDICI-2026-MOBAF",
+ "nabor_tytul": "NDICI-2026-MOBAF",
  "program": "NDICI",
  "program_nazwa": "Neighbourhood, Development and International Cooperation Instrument – Global Europe (NDICI)",
  "obszar": "Intra-Africa Academic Mobility Scheme",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ndici-2026-mobaf",
- "nabor_tytul": "NDICI-2026-MOBAF",
  "publikacja": "2026-10-21",
  "obszary": [
   "Intra-Africa Academic Mobility Scheme"

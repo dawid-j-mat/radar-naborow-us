@@ -2,6 +2,7 @@
  "id": "ERASMUS-SPORT-2027-LSSNCESE",
  "tytul": "Large scale not-for-profit European sport event",
  "nabor": "ERASMUS-SPORT-2027-LSSNCESE",
+ "nabor_tytul": "Large scale not-for-profit European sport event",
  "program": "ERASMUS2027",
  "program_nazwa": "Erasmus+ (ERASMUS+)",
  "obszar": "Large-scale not-for-profit European sport events",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-lssncese",
- "nabor_tytul": "Large scale not-for-profit European sport event",
  "publikacja": "2026-11-18",
  "obszary": [
   "Large-scale not-for-profit European sport events"

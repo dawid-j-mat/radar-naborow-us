@@ -2,6 +2,7 @@
  "id": "DIGITAL-JU-CHIPS-2026-AI1-SG",
  "tytul": "AI chip demonstrators for EU compute infrastructure",
  "nabor": "DIGITAL-JU-CHIPS-2026-AI1-SG",
+ "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI1-SG",
  "program": "DIGITAL",
  "program_nazwa": "Digital Europe Programme (DIGITAL)",
  "obszar": "DIGITAL",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 1000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai1-sg",
- "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI1-SG",
  "publikacja": "2026-07-07",
  "obszary": [
   "DIGITAL"

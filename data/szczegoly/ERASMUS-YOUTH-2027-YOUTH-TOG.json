@@ -2,6 +2,7 @@
  "id": "ERASMUS-YOUTH-2027-YOUTH-TOG",
  "tytul": "European Youth Together 2027",
  "nabor": "ERASMUS-YOUTH-2027-YOUTH-TOG",
+ "nabor_tytul": "European Youth Together 2027",
  "program": "ERASMUS2027",
  "program_nazwa": "Erasmus+ (ERASMUS+)",
  "obszar": "European Youth Together",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-youth-tog",
- "nabor_tytul": "European Youth Together 2027",
  "publikacja": "2026-11-25",
  "obszary": [
   "European Youth Together"

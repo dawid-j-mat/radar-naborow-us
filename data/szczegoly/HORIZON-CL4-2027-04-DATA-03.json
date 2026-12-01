@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-04-DATA-03",
  "tytul": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
  "nabor": "HORIZON-CL4-2027-04",
+ "nabor_tytul": "DIGITAL",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Advanced Computing and Big Data",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 17500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03",
- "nabor_tytul": "DIGITAL",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

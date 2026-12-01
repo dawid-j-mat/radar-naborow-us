@@ -2,6 +2,7 @@
  "id": "CREA-MEDIA-2027-FILMOVE",
  "tytul": "Films on the Move",
  "nabor": "CREA-MEDIA-2027-FILMOVE",
+ "nabor_tytul": "Films on the Move",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "Films on the Move",
@@ -19,7 +20,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmove",
- "nabor_tytul": "Films on the Move",
  "publikacja": "2026-09-30",
  "obszary": [
   "Films on the Move"

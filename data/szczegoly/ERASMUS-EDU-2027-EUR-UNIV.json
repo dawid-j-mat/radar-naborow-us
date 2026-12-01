@@ -2,6 +2,7 @@
  "id": "ERASMUS-EDU-2027-EUR-UNIV",
  "tytul": "European Universities",
  "nabor": "ERASMUS-EDU-2027-EUR-UNIV",
+ "nabor_tytul": "European Universities",
  "program": "ERASMUS2027",
  "program_nazwa": "Erasmus+ (ERASMUS+)",
  "obszar": "European Universities",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-eur-univ",
- "nabor_tytul": "European Universities",
  "publikacja": "2026-10-29",
  "obszary": [
   "European Universities"

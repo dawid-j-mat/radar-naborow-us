@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-SPACE-07-84",
  "tytul": "Space critical equipment for EU non-dependence",
  "nabor": "HORIZON-CL4-2027-07",
+ "nabor_tytul": "SPACE",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Digital, Industry and Space",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 4000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-07-84",
- "nabor_tytul": "SPACE",
  "publikacja": "2026-09-30",
  "obszary": [
   "Horizon Europe (HORIZON)",

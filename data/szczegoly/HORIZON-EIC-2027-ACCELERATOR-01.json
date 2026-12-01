@@ -2,6 +2,7 @@
  "id": "HORIZON-EIC-2027-ACCELERATOR-01",
  "tytul": "Short proposal",
  "nabor": "HORIZON-EIC-2027-ACCELERATOR-01",
+ "nabor_tytul": "Short proposal",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "The Accelerator",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-accelerator-01",
- "nabor_tytul": "Short proposal",
  "publikacja": "2026-11-10",
  "obszary": [
   "The European Innovation Council (EIC)",

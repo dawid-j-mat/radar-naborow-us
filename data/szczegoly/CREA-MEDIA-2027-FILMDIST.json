@@ -2,6 +2,7 @@
  "id": "CREA-MEDIA-2027-FILMDIST",
  "tytul": "European Film Distribution",
  "nabor": "CREA-MEDIA-2027-FILMDIST",
+ "nabor_tytul": "European Film Distribution",
  "program": "CREA2027",
  "program_nazwa": "Creative Europe Programme (CREA)",
  "obszar": "European Film Distribution",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmdist",
- "nabor_tytul": "European Film Distribution",
  "publikacja": "2026-09-30",
  "obszary": [
   "European Film Distribution"

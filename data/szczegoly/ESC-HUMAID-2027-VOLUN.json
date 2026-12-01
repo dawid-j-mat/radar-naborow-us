@@ -2,6 +2,7 @@
  "id": "ESC-HUMAID-2027-VOLUN",
  "tytul": "Volunteering in support of humanitarian aid operations",
  "nabor": "ESC-HUMAID-2027-VOLUN",
+ "nabor_tytul": "Volunteering in support of humanitarian aid operations",
  "program": "ESC2027",
  "program_nazwa": "European Solidarity Corps (ESC)",
  "obszar": "Humanitarian Aid Volunteering",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-humaid-2027-volun",
- "nabor_tytul": "Volunteering in support of humanitarian aid operations",
  "publikacja": "2026-11-26",
  "obszary": [
   "Humanitarian Aid Volunteering"

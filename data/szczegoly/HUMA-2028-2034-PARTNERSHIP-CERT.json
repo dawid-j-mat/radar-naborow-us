@@ -2,6 +2,7 @@
  "id": "HUMA-2028-2034-PARTNERSHIP-CERT",
  "tytul": "EU Humanitarian Partnership Certificate 2028-2034",
  "nabor": "HUMA-2028-2034-PARTNERSHIP-CERT",
+ "nabor_tytul": "EU Humanitarian Partnership Certificate 2028-2034",
  "program": "HUMA2034",
  "program_nazwa": "Humanitarian Aid (HUMA)",
  "obszar": "HUMA-1-1",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 0,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/huma-2028-2034-partnership-cert",
- "nabor_tytul": "EU Humanitarian Partnership Certificate 2028-2034",
  "publikacja": "2026-10-15",
  "obszary": [
   "HUMA-1-1"

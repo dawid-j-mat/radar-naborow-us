@@ -2,6 +2,7 @@
  "id": "HORIZON-CL3-2027-02-CS-ECCC-02",
  "tytul": "Secure Computing Continuum (IoT, Edge, Cloud, Data spaces)",
  "nabor": "HORIZON-CL3-2027-02-CS-ECCC",
+ "nabor_tytul": "Indirectly Managed Action by the ECCC (2027)",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Cybersecurity",
@@ -20,7 +21,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-02-cs-eccc-02",
- "nabor_tytul": "Indirectly Managed Action by the ECCC (2027)",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

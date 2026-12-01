@@ -2,6 +2,7 @@
  "id": "HORIZON-CL4-2027-01-MAT-PROD-61",
  "tytul": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Research and Innovation Action)",
  "nabor": "HORIZON-CL4-2027-06",
+ "nabor_tytul": "INDUSTRY-FTRI",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Digital, Industry and Space",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 2500000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-61",
- "nabor_tytul": "INDUSTRY-FTRI",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",

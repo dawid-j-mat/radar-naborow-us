@@ -2,6 +2,7 @@
  "id": "ERC-2027-POC",
  "tytul": "Proof of Concept Grant",
  "nabor": "ERC-2027-POC",
+ "nabor_tytul": "Call for proposals for ERC Proof of Concept",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -22,7 +23,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2027-poc",
- "nabor_tytul": "Call for proposals for ERC Proof of Concept",
  "publikacja": "2026-11-12",
  "obszary": [
   "European Research Council (ERC)",

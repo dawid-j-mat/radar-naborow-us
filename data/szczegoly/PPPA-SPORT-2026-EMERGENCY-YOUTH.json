@@ -2,6 +2,7 @@
  "id": "PPPA-SPORT-2026-EMERGENCY-YOUTH",
  "tytul": "Sport Supports - emergency sport actions for youth",
  "nabor": "PPPA-SPORT-2026-EMERGENCY-YOUTH",
+ "nabor_tytul": "Sport Supports - emergency sport actions for youth",
  "program": "PPPA2027",
  "program_nazwa": "Pilot Projects and Preparation Actions (PPPA)",
  "obszar": "Sport Supports - emergency sport actions for youth",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 400000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/pppa-sport-2026-emergency-youth",
- "nabor_tytul": "Sport Supports - emergency sport actions for youth",
  "publikacja": "2026-11-03",
  "obszary": [
   "Sport Supports - emergency sport actions for youth"

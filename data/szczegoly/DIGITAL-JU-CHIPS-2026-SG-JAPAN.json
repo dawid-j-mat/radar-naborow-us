@@ -2,6 +2,7 @@
  "id": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
  "tytul": "International collaboration EU and Japan on semiconductors",
  "nabor": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
+ "nabor_tytul": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
  "program": "DIGITAL",
  "program_nazwa": "Digital Europe Programme (DIGITAL)",
  "obszar": "DIGITAL",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 5000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-sg-japan",
- "nabor_tytul": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
  "publikacja": "2026-07-07",
  "obszary": [
   "DIGITAL"

@@ -2,6 +2,7 @@
  "id": "HORIZON-MSCA-2027-COFUND-01-01",
  "tytul": "MSCA COFUND 2027",
  "nabor": "HORIZON-MSCA-2027-COFUND-01",
+ "nabor_tytul": "MSCA COFUND 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -20,7 +21,6 @@
   "MSCA"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-01-01",
- "nabor_tytul": "MSCA COFUND 2027",
  "publikacja": "2025-12-12",
  "obszary": [
   "Improving and Facilitating Synergies",

@@ -2,6 +2,7 @@
  "id": "HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE",
  "tytul": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
  "nabor": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+ "nabor_tytul": "EIC PATHFINDER 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Horizon Europe (HORIZON)",
@@ -21,7 +22,6 @@
   "ryczałt"
  ],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage",
- "nabor_tytul": "EIC PATHFINDER 2027",
  "publikacja": "2026-11-10",
  "obszary": [
   "Innovative Europe",

@@ -2,6 +2,7 @@
  "id": "DIGITAL-JU-CHIPS-2026-AI-GFP",
  "tytul": "AI compute evaluation and deployment platform for EU infrastructure",
  "nabor": "DIGITAL-JU-CHIPS-2026-AI-GFP",
+ "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI-GFP",
  "program": "DIGITAL",
  "program_nazwa": "Digital Europe Programme (DIGITAL)",
  "obszar": "DIGITAL",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 70000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai-gfp",
- "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI-GFP",
  "publikacja": "2026-07-07",
  "obszary": [
   "DIGITAL"

@@ -1,6 +1,9 @@
-start: 2026-12-01T12:41:02+00:00
+start: 2026-12-01T13:01:47+00:00
 wyszukiwarka: totalResults = 1245
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
-tematy do pobrania: 1036; inne wyniki wyszukiwarki: 203
-aktualne tematy: 450; nieaktualne (zamknięte lub po terminie): 585; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-01T12:42:11+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 450, "wg_statusu": {"zapowiedziany": 266, "otwarty": 184}, "wg_programu": {"HORIZON": 322, "ERASMUS2027": 50, "CREA2027": 16, "DIGITAL": 12, "EU4H": 12, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 27, "inne_wyniki": 203, "nieaktualne": 585, "bledy": 0, "czas_s": 68.9}
+tematy do pobrania: 1040; inne wyniki wyszukiwarki: 203
+aktualne tematy: 450; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
+meta: {"aktualizacja": "2026-12-01T13:03:33+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 450, "wg_statusu": {"zapowiedziany": 266, "otwarty": 184}, "wg_programu": {"HORIZON": 322, "ERASMUS2027": 50, "CREA2027": 16, "DIGITAL": 12, "EU4H": 12, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 27, "inne_wyniki": 203, "nieaktualne": 589, "bledy": 0, "czas_s": 105.6}
+krajowe: 14 aktualnych; po terminie: 0; odrzucone: 0
+UE: 450 tematów z automatu
+kalendarz: 464 pozycji na stronie; wydarzenia: 176 (najważniejsze: 33)

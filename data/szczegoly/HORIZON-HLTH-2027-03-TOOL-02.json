@@ -2,6 +2,7 @@
  "id": "HORIZON-HLTH-2027-03-TOOL-02",
  "tytul": "Advancing bio-printing of living cells for regenerative medicine",
  "nabor": "HORIZON-HLTH-2027-03",
+ "nabor_tytul": "Cluster 1 - Health (Single stage - 2027/2)",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
  "obszar": "Tools, Technologies and Digital Solutions for Health and Care, including personalised medicine",
@@ -18,7 +19,6 @@
  "kwota_max_eur": 10000000,
  "flagi": [],
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-02",
- "nabor_tytul": "Cluster 1 - Health (Single stage - 2027/2)",
  "publikacja": "2025-12-12",
  "obszary": [
   "Horizon Europe (HORIZON)",
