@@ -1,0 +1,156 @@
+{
+ "id": "NAWA",
+ "adres": "https://nawa.gov.pl/nawa/aktualnosci",
+ "adres_koncowy": "https://nawa.gov.pl/nawa/aktualnosci",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "Status prawny",
+   "url": "https://nawa.gov.pl/bip/status-prawny"
+  },
+  {
+   "tekst": "Przedmiot działalności",
+   "url": "https://nawa.gov.pl/bip/przedmiot-dzialalnosci"
+  },
+  {
+   "tekst": "Nabory trwające",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace"
+  },
+  {
+   "tekst": "Nabory zakończone",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone"
+  },
+  {
+   "tekst": "Ogłoszenia wyników naborów",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow"
+  },
+  {
+   "tekst": "Certyfikacja języka polskiego",
+   "url": "https://nawa.gov.pl/bip/certyfikacja-jezyka-polskiego"
+  },
+  {
+   "tekst": "Plany, sprawozdania, inne dokumenty",
+   "url": "https://nawa.gov.pl/bip/plany-sprawozdania-inne-dokumenty"
+  },
+  {
+   "tekst": "Plan postępowań o udzielenie zamówień",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/plan-postepowan-o-udzielenie-zamowien"
+  },
+  {
+   "tekst": "Podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/podlegajace-ustawie-prawo-zamowien-publicznych"
+  },
+  {
+   "tekst": "Nie podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/nie-podlegajace-ustawie-prawo-zamowien-publicznych"
+  },
+  {
+   "tekst": "Zakończone podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp"
+  },
+  {
+   "tekst": "Zakończone niepodlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp"
+  },
+  {
+   "tekst": "Dostęp do informacji publicznej",
+   "url": "https://nawa.gov.pl/bip/dostep-do-informacji-publicznej"
+  },
+  {
+   "tekst": "Skargi i wnioski",
+   "url": "https://nawa.gov.pl/bip/informacja-o-skargach-i-wnioskach"
+  },
+  {
+   "tekst": "Instrukcja korzystania z BIP NAWA",
+   "url": "https://nawa.gov.pl/bip/instrukcja-korzystania-z-bip-nawa"
+  },
+  {
+   "tekst": "Regulamin korzystania z systemu NAWA",
+   "url": "https://nawa.gov.pl/bip/regulamin-korzystania-z-systemu-nawa"
+  },
+  {
+   "tekst": "Redakcja BIP",
+   "url": "https://nawa.gov.pl/bip/redakcja-bip"
+  },
+  {
+   "tekst": "Przetwarzanie danych",
+   "url": "https://nawa.gov.pl/bip/przetwarzanie-danych"
+  },
+  {
+   "tekst": "Informacja o przetwarzaniu danych osobowych zawartych w korespondencji elektronicznej",
+   "url": "https://nawa.gov.pl/bip/przetwarzanie-danych/informacja-o-przetwarzaniu-danych-osobowych-zawartych-w-korespondencji-elektronicznej"
+  },
+  {
+   "tekst": "Majątek NAWA",
+   "url": "https://nawa.gov.pl/bip/majatek-nawa"
+  },
+  {
+   "tekst": "Dofinansowania / Obowiązek informacyjny",
+   "url": "https://nawa.gov.pl/bip/dofinansowania-obowiazek-informacyjny"
+  },
+  {
+   "tekst": "Plan równości płci",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci"
+  },
+  {
+   "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026"
+  },
+  {
+   "tekst": "HR Excellence in Research – zapraszamy na spotkanie",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie"
+  },
+  {
+   "tekst": "Ruszył nabór wniosków do programu Partnerstwa Strategiczne NAWA",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa"
+  },
+  {
+   "tekst": "Wyniki naboru do Programu Ulam NAWA 2026",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026"
+  },
+  {
+   "tekst": "Struktura NAWA",
+   "url": "https://nawa.gov.pl/nawa/struktura-nawa/dyrekcja"
+  },
+  {
+   "tekst": "Eksperci NAWA",
+   "url": "https://nawa.gov.pl/nawa/eksperci-nawa/nabor-ekspertow"
+  },
+  {
+   "tekst": "Projekty FERS",
+   "url": "https://nawa.gov.pl/nawa/projekty-fers"
+  }
+ ],
+ "archiwum": [
+  "https://nawa.gov.pl/bip/certyfikacja-jezyka-polskiego",
+  "https://nawa.gov.pl/bip/dofinansowania-obowiazek-informacyjny",
+  "https://nawa.gov.pl/bip/dostep-do-informacji-publicznej",
+  "https://nawa.gov.pl/bip/informacja-o-skargach-i-wnioskach",
+  "https://nawa.gov.pl/bip/instrukcja-korzystania-z-bip-nawa",
+  "https://nawa.gov.pl/bip/majatek-nawa",
+  "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
+  "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone",
+  "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci",
+  "https://nawa.gov.pl/bip/plany-sprawozdania-inne-dokumenty",
+  "https://nawa.gov.pl/bip/przedmiot-dzialalnosci",
+  "https://nawa.gov.pl/bip/przetwarzanie-danych",
+  "https://nawa.gov.pl/bip/przetwarzanie-danych/informacja-o-przetwarzaniu-danych-osobowych-zawartych-w-korespondencji-elektronicznej",
+  "https://nawa.gov.pl/bip/redakcja-bip",
+  "https://nawa.gov.pl/bip/regulamin-korzystania-z-systemu-nawa",
+  "https://nawa.gov.pl/bip/status-prawny",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/nie-podlegajace-ustawie-prawo-zamowien-publicznych",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/plan-postepowan-o-udzielenie-zamowien",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/podlegajace-ustawie-prawo-zamowien-publicznych",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp",
+  "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
+  "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie",
+  "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa",
+  "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026",
+  "https://nawa.gov.pl/nawa/eksperci-nawa/nabor-ekspertow",
+  "https://nawa.gov.pl/nawa/projekty-fers",
+  "https://nawa.gov.pl/nawa/struktura-nawa/dyrekcja"
+ ]
+}

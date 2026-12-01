@@ -1,0 +1,36 @@
+{
+ "id": "NCN-EN",
+ "adres": "https://ncn.gov.pl/en/aktualnosci",
+ "adres_koncowy": "https://ncn.gov.pl/strona-nieznaleziona",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "OPUS 32 LAP/Weave",
+   "url": "https://ncn.gov.pl/ogloszenia/konkursy/opus32"
+  },
+  {
+   "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
+   "url": "https://ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025"
+  },
+  {
+   "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
+   "url": "https://ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025"
+  },
+  {
+   "tekst": "RCH Call 2027",
+   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027"
+  },
+  {
+   "tekst": "Weave-UNISONO",
+   "url": "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono"
+  }
+ ],
+ "archiwum": [
+  "https://ncn.gov.pl/ogloszenia/konkursy/opus32",
+  "https://ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025",
+  "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
+  "https://ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025",
+  "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono"
+ ]
+}

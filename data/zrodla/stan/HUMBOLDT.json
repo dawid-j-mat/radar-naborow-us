@@ -1,0 +1,26 @@
+{
+ "id": "HUMBOLDT",
+ "adres": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes",
+ "adres_koncowy": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "Programme search",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programme-search"
+  },
+  {
+   "tekst": "The Humboldt Research Fellowship for researchers of all nationalities and research areas: We support you – postdoctoral and experienced researchers – with your research in Germany.",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship"
+  },
+  {
+   "tekst": "privacy policy",
+   "url": "https://www.humboldt-foundation.de/en/privacy-policy"
+  }
+ ],
+ "archiwum": [
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programme-search",
+  "https://www.humboldt-foundation.de/en/privacy-policy"
+ ]
+}

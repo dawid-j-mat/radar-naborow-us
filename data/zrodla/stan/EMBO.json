@@ -1,0 +1,331 @@
+{
+ "id": "EMBO",
+ "adres": "https://www.embo.org/funding/",
+ "adres_koncowy": "https://www.embo.org/funding/",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "The EMBO communities",
+   "url": "https://www.embo.org/the-embo-communities"
+  },
+  {
+   "tekst": "EMBO Members",
+   "url": "https://www.embo.org/the-embo-communities/embo-members"
+  },
+  {
+   "tekst": "Find a member",
+   "url": "https://people.embo.org"
+  },
+  {
+   "tekst": "Members’ Meeting",
+   "url": "https://www.embo.org/the-embo-communities/embo-members/members-meeting"
+  },
+  {
+   "tekst": "EMBO Young Investigator Network",
+   "url": "https://www.embo.org/the-embo-communities/embo-young-investigator-network"
+  },
+  {
+   "tekst": "Find a Young Investigator, Installation Grantee or Global Investigator",
+   "url": "https://www.embo.org/the-embo-communities/embo-young-investigator-network/find-a-young-investigator-installation-grantee-or-global-investigator"
+  },
+  {
+   "tekst": "EMBO Fellows",
+   "url": "https://www.embo.org/the-embo-communities/embo-fellows"
+  },
+  {
+   "tekst": "EMBO Gold Medalists",
+   "url": "https://www.embo.org/the-embo-communities/embo-gold-medalists"
+  },
+  {
+   "tekst": "Nominate for the Gold Medal",
+   "url": "https://www.embo.org/the-embo-communities/embo-gold-medalists/nominate-for-the-gold-medal"
+  },
+  {
+   "tekst": "FEBS|EMBO Women in Science Awardees",
+   "url": "https://www.embo.org/the-embo-communities/febsembo-women-in-science-awardees"
+  },
+  {
+   "tekst": "Nominate for the Women in Science Award",
+   "url": "https://www.embo.org/the-embo-communities/febsembo-women-in-science-awardees/nominate-for-the-women-in-science-award"
+  },
+  {
+   "tekst": "EMBO Lab Sustainability Award",
+   "url": "https://www.embo.org/the-embo-communities/embo-lab-sustainability-award"
+  },
+  {
+   "tekst": "EMBO communities by EMBC Member States and EMBO / EMBC global partners",
+   "url": "https://www.embo.org/the-embo-communities/embo-communities-by-country"
+  },
+  {
+   "tekst": "EMBO community area",
+   "url": "https://www.embo.org/the-embo-communities/embo-community-area"
+  },
+  {
+   "tekst": "Work with an EMBO community member",
+   "url": "https://www.embo.org/the-embo-communities/work-with-an-embo-community-member"
+  },
+  {
+   "tekst": "Fellowships, grants and career support",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support"
+  },
+  {
+   "tekst": "Postdoctoral Fellowships",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships"
+  },
+  {
+   "tekst": "Scientific Exchange Grants",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants"
+  },
+  {
+   "tekst": "Young Investigator Programme",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/young-investigator-programme"
+  },
+  {
+   "tekst": "Installation Grants",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/installation-grants"
+  },
+  {
+   "tekst": "Global Investigator Network",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/global-investigator-network"
+  },
+  {
+   "tekst": "Maria Leptin | EMBO Science Journalism Fellowships",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/maria-leptin-embo-science-journalism-fellowships"
+  },
+  {
+   "tekst": "Funding for conferences and training",
+   "url": "https://www.embo.org/funding/funding-for-conferences-and-training"
+  },
+  {
+   "tekst": "Practical Courses",
+   "url": "https://www.embo.org/funding/funding-for-conferences-and-training/practical-courses"
+  },
+  {
+   "tekst": "Global Lecture Courses",
+   "url": "https://www.embo.org/funding/funding-for-conferences-and-training/global-lecture-courses"
+  },
+  {
+   "tekst": "EMBO | FEBS Lecture Courses",
+   "url": "https://www.embo.org/funding/funding-for-conferences-and-training/embo-febs-lecture-courses"
+  },
+  {
+   "tekst": "Lecture, travel and childcare grants",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants"
+  },
+  {
+   "tekst": "EMBO Member Keynote Lectures",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-member-keynote-lectures"
+  },
+  {
+   "tekst": "EMBO Young Investigator Lectures",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-young-investigator-lectures"
+  },
+  {
+   "tekst": "EMBO Global Investigator Lectures",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/global-investigator-lectures"
+  },
+  {
+   "tekst": "EMBO Global Lecture Series",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-global-lecture-series"
+  },
+  {
+   "tekst": "Policy Lectures",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/policy-lectures"
+  },
+  {
+   "tekst": "Women in Science Lectures",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/women-in-science-lectures"
+  },
+  {
+   "tekst": "Travel grants and registration fee waivers",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/travel-grants"
+  },
+  {
+   "tekst": "Childcare grants",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/childcare-grants"
+  },
+  {
+   "tekst": "Accessibility grants",
+   "url": "https://www.embo.org/funding/lecture-travel-and-childcare-grants/accessibility-grants"
+  },
+  {
+   "tekst": "Conferences & training",
+   "url": "https://www.embo.org/conferences-training"
+  },
+  {
+   "tekst": "Courses & Conferences Knowledge exchange and training in new techniques",
+   "url": "https://www.embo.org/conferences-training/courses-conferences"
+  },
+  {
+   "tekst": "Sustainable conferencing Measures to reduce the environmental impact of in-person meetings",
+   "url": "https://www.embo.org/conferences-training/sustainable-conferencing"
+  },
+  {
+   "tekst": "Joint events Events organized together with partners",
+   "url": "https://www.embo.org/conferences-training/joint-events"
+  },
+  {
+   "tekst": "EMBO Lab Leadership Courses Leadership, communication, scientific writing, research integrity and other professional and soft skills",
+   "url": "https://lab-management.embo.org"
+  },
+  {
+   "tekst": "Policy & innovation",
+   "url": "https://www.embo.org/policy"
+  },
+  {
+   "tekst": "Open Science Promoting open dissemination of knowledge",
+   "url": "https://www.embo.org/policy/open-science"
+  },
+  {
+   "tekst": "Research integrity Fostering responsible conduct of research",
+   "url": "https://www.embo.org/policy/research-integrity"
+  },
+  {
+   "tekst": "Research assessment Advancing approaches for assessing research",
+   "url": "https://www.embo.org/policy/research-assessment"
+  },
+  {
+   "tekst": "Equality, diversity, inclusion Understanding and addressing geographical and gender imbalances in the life sciences",
+   "url": "https://www.embo.org/policy/equality-diversity-inclusion"
+  },
+  {
+   "tekst": "Sustainability Promoting sustainable excellence in life sciences",
+   "url": "https://www.embo.org/policy/sustainability"
+  },
+  {
+   "tekst": "Scientific advice EMBO voices in European policy",
+   "url": "https://www.embo.org/policy/scientific-advice"
+  },
+  {
+   "tekst": "Reports and publications Browse and download all our reports, publications and consultation responses",
+   "url": "https://www.embo.org/policy/reports-and-publications"
+  },
+  {
+   "tekst": "Mission Excellence in life sciences",
+   "url": "https://www.embo.org/about-embo/mission"
+  },
+  {
+   "tekst": "Programmes and activities Promoting excellence in the life sciences",
+   "url": "https://www.embo.org/about-embo/programmes-and-activities"
+  },
+  {
+   "tekst": "Global Activities Promoting interactions within the scientific community worldwide",
+   "url": "https://www.embo.org/about-embo/global-activities"
+  },
+  {
+   "tekst": "Subsidiaries Not-for-profit EMBO entities",
+   "url": "https://www.embo.org/about-embo/subsidiaries"
+  },
+  {
+   "tekst": "EMBC Funding for EMBO",
+   "url": "https://www.embo.org/about-embo/embc"
+  },
+  {
+   "tekst": "Membership More than 2,200 leading life scientists in Europe and beyond",
+   "url": "https://www.embo.org/about-embo/membership"
+  },
+  {
+   "tekst": "Leadership and governance Directing and guiding the work EMBO does",
+   "url": "https://www.embo.org/about-embo/leadership-and-governance"
+  },
+  {
+   "tekst": "Committees Guiding programmes and publications",
+   "url": "https://www.embo.org/about-embo/committees"
+  },
+  {
+   "tekst": "EMBO Policies Core policies that EMBO applies to its programmes and scientific publications",
+   "url": "https://www.embo.org/about-embo/embo-policies"
+  },
+  {
+   "tekst": "History and Archive From our beginnings to today",
+   "url": "https://www.embo.org/about-embo/history-and-archive"
+  },
+  {
+   "tekst": "Resources The EMBO Annual report and other resources",
+   "url": "https://www.embo.org/about-embo/resources"
+  },
+  {
+   "tekst": "Work with us Current job offers",
+   "url": "https://www.embo.org/about-embo/work-with-us"
+  },
+  {
+   "tekst": "Contact us Contacting a member of staff",
+   "url": "https://www.embo.org/about-embo/contact-us"
+  },
+  {
+   "tekst": "Travel to EMBO office Travel directions to the EMBO Offices in Heidelberg",
+   "url": "https://www.embo.org/about-embo/travel-to-embo-office"
+  },
+  {
+   "tekst": "Read more about these purposes",
+   "url": "https://cookiedatabase.org/tcf/purposes"
+  }
+ ],
+ "archiwum": [
+  "https://cookiedatabase.org/tcf/purposes",
+  "https://lab-management.embo.org",
+  "https://people.embo.org",
+  "https://www.embo.org/about-embo/committees",
+  "https://www.embo.org/about-embo/contact-us",
+  "https://www.embo.org/about-embo/embc",
+  "https://www.embo.org/about-embo/embo-policies",
+  "https://www.embo.org/about-embo/global-activities",
+  "https://www.embo.org/about-embo/history-and-archive",
+  "https://www.embo.org/about-embo/leadership-and-governance",
+  "https://www.embo.org/about-embo/membership",
+  "https://www.embo.org/about-embo/mission",
+  "https://www.embo.org/about-embo/programmes-and-activities",
+  "https://www.embo.org/about-embo/resources",
+  "https://www.embo.org/about-embo/subsidiaries",
+  "https://www.embo.org/about-embo/travel-to-embo-office",
+  "https://www.embo.org/about-embo/work-with-us",
+  "https://www.embo.org/conferences-training",
+  "https://www.embo.org/conferences-training/courses-conferences",
+  "https://www.embo.org/conferences-training/joint-events",
+  "https://www.embo.org/conferences-training/sustainable-conferencing",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/global-investigator-network",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/installation-grants",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/maria-leptin-embo-science-journalism-fellowships",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/scientific-exchange-grants",
+  "https://www.embo.org/funding/fellowships-grants-and-career-support/young-investigator-programme",
+  "https://www.embo.org/funding/funding-for-conferences-and-training",
+  "https://www.embo.org/funding/funding-for-conferences-and-training/embo-febs-lecture-courses",
+  "https://www.embo.org/funding/funding-for-conferences-and-training/global-lecture-courses",
+  "https://www.embo.org/funding/funding-for-conferences-and-training/practical-courses",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/accessibility-grants",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/childcare-grants",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-global-lecture-series",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-member-keynote-lectures",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/embo-young-investigator-lectures",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/global-investigator-lectures",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/policy-lectures",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/travel-grants",
+  "https://www.embo.org/funding/lecture-travel-and-childcare-grants/women-in-science-lectures",
+  "https://www.embo.org/policy",
+  "https://www.embo.org/policy/equality-diversity-inclusion",
+  "https://www.embo.org/policy/open-science",
+  "https://www.embo.org/policy/reports-and-publications",
+  "https://www.embo.org/policy/research-assessment",
+  "https://www.embo.org/policy/research-integrity",
+  "https://www.embo.org/policy/scientific-advice",
+  "https://www.embo.org/policy/sustainability",
+  "https://www.embo.org/the-embo-communities",
+  "https://www.embo.org/the-embo-communities/embo-communities-by-country",
+  "https://www.embo.org/the-embo-communities/embo-community-area",
+  "https://www.embo.org/the-embo-communities/embo-fellows",
+  "https://www.embo.org/the-embo-communities/embo-gold-medalists",
+  "https://www.embo.org/the-embo-communities/embo-gold-medalists/nominate-for-the-gold-medal",
+  "https://www.embo.org/the-embo-communities/embo-lab-sustainability-award",
+  "https://www.embo.org/the-embo-communities/embo-members",
+  "https://www.embo.org/the-embo-communities/embo-members/members-meeting",
+  "https://www.embo.org/the-embo-communities/embo-young-investigator-network",
+  "https://www.embo.org/the-embo-communities/embo-young-investigator-network/find-a-young-investigator-installation-grantee-or-global-investigator",
+  "https://www.embo.org/the-embo-communities/febsembo-women-in-science-awardees",
+  "https://www.embo.org/the-embo-communities/febsembo-women-in-science-awardees/nominate-for-the-women-in-science-award",
+  "https://www.embo.org/the-embo-communities/work-with-an-embo-community-member"
+ ]
+}

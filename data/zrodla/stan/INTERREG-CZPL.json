@@ -1,0 +1,91 @@
+{
+ "id": "INTERREG-CZPL",
+ "adres": "https://www.cz-pl.eu/",
+ "adres_koncowy": "https://www.cz-pl.eu/",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "období 2014 - 2020",
+   "url": "http://cz.cz-pl.eu"
+  },
+  {
+   "tekst": "termíny konzultací",
+   "url": "https://docs.google.com/spreadsheets/d/1tBMmgSeGVjkHQjrffJECjkyUr_mwjy723GykVMEb1Dw/edit"
+  },
+  {
+   "tekst": "mapa.cz-pl.eu",
+   "url": "https://mapa.cz-pl.eu"
+  },
+  {
+   "tekst": "2.1_Lepší přeshraniční využití potenciálu udržitelného cestovního ruchu pro hospodářský rozvoj česko-polského pohraničí_VZDĚLÁVÁNÍ_záměr do 16. 09. 2026",
+   "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani"
+  },
+  {
+   "tekst": "zobrazit všechny výzvy",
+   "url": "https://www.cz-pl.eu/vyzvy"
+  },
+  {
+   "tekst": "01. 12. 2026 On-line školení: Nové uživatelské prostředí v systému ISKP 21+",
+   "url": "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21"
+  },
+  {
+   "tekst": "25. 11. 2026 Konference - Spolupráce, která spojuje – Fond malých projektů v Euroregionu Beskydy na česko-polském pohraničí",
+   "url": "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici"
+  },
+  {
+   "tekst": "21. 10. 2026 13. zasedání Monitorovacího výboru Programu Interreg Česko-Polsko 2021 - 2027",
+   "url": "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027"
+  },
+  {
+   "tekst": "22. 08. 2026 Výroční akce Interreg Česko - Polsko",
+   "url": "https://www.cz-pl.eu/udalosti/54/vyrocni-akce"
+  },
+  {
+   "tekst": "10. 06. 2026 1. zasedání pracovní skupiny pro přípravu Programu pro období 2028-2034",
+   "url": "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny"
+  },
+  {
+   "tekst": "další novinky",
+   "url": "https://www.cz-pl.eu/blog"
+  },
+  {
+   "tekst": "On-line školení: Nové uživatelské prostředí v systému ISKP 21+",
+   "url": "https://www.cz-pl.eu/blog/127/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21"
+  },
+  {
+   "tekst": "Video z Výroční akce programu 2026",
+   "url": "https://www.cz-pl.eu/blog/126/video-z-vyrocni-akce-programu-2026"
+  },
+  {
+   "tekst": "Manuál loga Interreg",
+   "url": "https://www.cz-pl.eu/blog/125/manual-loga-interreg"
+  },
+  {
+   "tekst": "13. zasedání MV",
+   "url": "https://www.cz-pl.eu/blog/124/13-zasedani-mv"
+  },
+  {
+   "tekst": "Výroční akce Interreg Česko - Polsko 2021-2027",
+   "url": "https://www.cz-pl.eu/blog/123/vyrocni-akce-interreg-cesko-polsko-2021-2027"
+  }
+ ],
+ "archiwum": [
+  "http://cz.cz-pl.eu",
+  "https://docs.google.com/spreadsheets/d/1tBMmgSeGVjkHQjrffJECjkyUr_mwjy723GykVMEb1Dw/edit",
+  "https://mapa.cz-pl.eu",
+  "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani",
+  "https://www.cz-pl.eu/blog",
+  "https://www.cz-pl.eu/blog/123/vyrocni-akce-interreg-cesko-polsko-2021-2027",
+  "https://www.cz-pl.eu/blog/124/13-zasedani-mv",
+  "https://www.cz-pl.eu/blog/125/manual-loga-interreg",
+  "https://www.cz-pl.eu/blog/126/video-z-vyrocni-akce-programu-2026",
+  "https://www.cz-pl.eu/blog/127/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "https://www.cz-pl.eu/udalosti/54/vyrocni-akce",
+  "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny",
+  "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027",
+  "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici",
+  "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "https://www.cz-pl.eu/vyzvy"
+ ]
+}

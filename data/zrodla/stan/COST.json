@@ -1,0 +1,61 @@
+{
+ "id": "COST",
+ "adres": "https://www.cost.eu/funding/open-call/",
+ "adres_koncowy": "https://www.cost.eu/open-call-2022-analysis/",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "What are COST Actions?",
+   "url": "https://www.cost.eu/cost-actions/what-are-cost-actions"
+  },
+  {
+   "tekst": "Browse COST Actions",
+   "url": "https://www.cost.eu/cost-actions-event/browse-actions"
+  },
+  {
+   "tekst": "Work with us",
+   "url": "https://www.cost.eu/about/working-with-us"
+  },
+  {
+   "tekst": "COST Member Countries",
+   "url": "https://www.cost.eu/about/members"
+  },
+  {
+   "tekst": "COST Documents",
+   "url": "https://www.cost.eu/funding/documents-guidelines"
+  },
+  {
+   "tekst": "Publications",
+   "url": "https://www.cost.eu/publications"
+  },
+  {
+   "tekst": "COST Newsletter November 2026",
+   "url": "https://www.cost.eu/cost-newsletter-november-2026"
+  },
+  {
+   "tekst": "CircaFan's scientific conference & workshop on the state-of-the-art and future directions in circula...",
+   "url": "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts"
+  },
+  {
+   "tekst": "How EPI-CATCH is teaching plants new tricks",
+   "url": "https://www.cost.eu/how-epi-catch-is-teaching-plants-new-tricks"
+  },
+  {
+   "tekst": "Women in Engineering Workshop (online) by FABER",
+   "url": "https://www.cost.eu/cost-events/women-in-engineering-workshop-online-faber-2026"
+  }
+ ],
+ "archiwum": [
+  "https://www.cost.eu/about/members",
+  "https://www.cost.eu/about/working-with-us",
+  "https://www.cost.eu/cost-actions-event/browse-actions",
+  "https://www.cost.eu/cost-actions/what-are-cost-actions",
+  "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts",
+  "https://www.cost.eu/cost-events/women-in-engineering-workshop-online-faber-2026",
+  "https://www.cost.eu/cost-newsletter-november-2026",
+  "https://www.cost.eu/funding/documents-guidelines",
+  "https://www.cost.eu/how-epi-catch-is-teaching-plants-new-tricks",
+  "https://www.cost.eu/publications"
+ ]
+}

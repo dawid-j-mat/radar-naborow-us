@@ -1,0 +1,301 @@
+{
+ "id": "FNP",
+ "adres": "https://www.fnp.org.pl/aktualnosci/",
+ "adres_koncowy": "https://www.fnp.org.pl/aktualnosci/",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "linki": [
+  {
+   "tekst": "Polscy naukowcy stworzą cyfrowego bliźniaka Bałtyku",
+   "url": "https://www.fnp.org.pl/aktualnosci/polscy-naukowcy-stworza-cyfrowego-blizniaka-baltyku"
+  },
+  {
+   "tekst": "Polsko-Francuska Nagroda Naukowa przyznana po raz czwarty",
+   "url": "https://www.fnp.org.pl/aktualnosci/polsko-francuska-nagroda-naukowa-przyznana-po-raz-czwarty"
+  },
+  {
+   "tekst": "Stypendia START 2026 wręczone!",
+   "url": "https://www.fnp.org.pl/aktualnosci/stypendia-start-2026-wreczone"
+  },
+  {
+   "tekst": "Polsko-Niemiecka Nagroda Naukowa COPERNICUS 2026 przyznana za badania w dziedzinie analizy matematycznej",
+   "url": "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej"
+  },
+  {
+   "tekst": "Działanie PoC: Nabór 1/2026 w działaniu Proof of Concept FENG rozstrzygnięty",
+   "url": "https://www.fnp.org.pl/aktualnosci/dzialanie-poc-nabor-1-2026-w-dzialaniu-proof-of-concept-feng-rozstrzygniety"
+  },
+  {
+   "tekst": "„Science Made in Poland”. Co wyróżnia krajowe badania? [RAPORT]",
+   "url": "https://www.fnp.org.pl/aktualnosci/nauka-made-in-poland-co-wyroznia-krajowe-badania"
+  },
+  {
+   "tekst": "Prof. dr hab. inż. Przemysław Biecek i prof. dr hab. Agnieszka Szuster-Ciesielska laureatami Wyróżnienia im. prof. Macieja W. Grabskiego",
+   "url": "https://www.fnp.org.pl/aktualnosci/prof-dr-hab-inz-przemyslaw-biecek-i-prof-dr-hab-agnieszka-szuster-ciesielska-laureatami-wyroznienia-im-prof-macieja-w-grabskiego"
+  },
+  {
+   "tekst": "Finansujmy badania, finansujmy przyszłość. Europejscy naukowcy walczą o budżet programu Horyzont Europa",
+   "url": "https://www.fnp.org.pl/aktualnosci/finansujmy-badania-finansujmy-przyszlosc-europejscy-naukowcy-walcza-o-budzet-programu-horyzont-europa"
+  },
+  {
+   "tekst": "Nabór ekspertek i ekspertów FENG (46. runda)",
+   "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-46-runda"
+  },
+  {
+   "tekst": "Ruszyły zgłoszenia do nowego programu BlueOcean",
+   "url": "https://www.fnp.org.pl/aktualnosci/program-blueocean-program-jakiego-nie-bylo"
+  },
+  {
+   "tekst": "Z jak Zespół",
+   "url": "https://www.fnp.org.pl/aktualnosci/z-jak-zespol"
+  },
+  {
+   "tekst": "W jak Własność intelektualna",
+   "url": "https://www.fnp.org.pl/aktualnosci/w-jak-wlasnosc-intelektualna"
+  },
+  {
+   "tekst": "Aktualizacja dokumentacji do naboru 1/2026 w działaniu Proof of Concept FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci/aktualizacja-dokumentacji-do-naboru-1-2026-w-dzialaniu-proof-of-concept-feng-2"
+  },
+  {
+   "tekst": "Dyplomacja naukowa w czasach przełomu. Polsko-niemiecki szczyt w Berlinie",
+   "url": "https://www.fnp.org.pl/aktualnosci/dyplomacja-naukowa-w-czasach-przelomu-polsko-niemiecki-szczyt-w-berlinie"
+  },
+  {
+   "tekst": "Od startupowego festiwalu po akademicki ekosystem innowacji. Grantobiorcy programu PRIME z wizytą studyjną w Monachium",
+   "url": "https://www.fnp.org.pl/aktualnosci/od-startupowego-festiwalu-po-akademicki-ekosystem-innowacji-grantobiorcy-programu-prime-z-wizyta-studyjna-w-monachium"
+  },
+  {
+   "tekst": "T jak Transfer wiedzy i technologii",
+   "url": "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii"
+  },
+  {
+   "tekst": "Działanie PoC FENG – wyniki II etapu oceny projektów w naborze 1/2026",
+   "url": "https://www.fnp.org.pl/dzialanie-poc-feng---wyniki-ii-etapu-oceny-projektow-w-naborze-1-2026"
+  },
+  {
+   "tekst": "S jak Spin-off",
+   "url": "https://www.fnp.org.pl/aktualnosci/s-jak-spin-off"
+  },
+  {
+   "tekst": "FIRST TEAM FENG– spotkanie informacyjne na temat naboru 2/2026 „Ścieżka dla projektów dotyczących technologii podwójnego zastosowania („Dual-Use”)",
+   "url": "https://www.fnp.org.pl/aktualnosci/first-team-feng-spotkanie-informacyjne-na-temat-naboru-2-2026-sciezka-dla-projektow-dotyczacych-technologii-podwojnego-zastosowania-dual-use"
+  },
+  {
+   "tekst": "Nabór ekspertek i ekspertów FENG (45. runda)",
+   "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-45-runda"
+  },
+  {
+   "tekst": "P jak Patent",
+   "url": "https://www.fnp.org.pl/aktualnosci/p-jak-patent"
+  },
+  {
+   "tekst": "O jak Ocena gotowości technologicznej (TRL)",
+   "url": "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl"
+  },
+  {
+   "tekst": "Lindau oczami stypendystów programu START. Relacja dr. Radosława Rzeplińskiego ze spotkania z noblistami",
+   "url": "https://www.fnp.org.pl/aktualnosci/lindau-oczami-stypendystow-programu-start-relacja-dr-radoslawa-rzeplinskiego-ze-spotkania-z-noblistami"
+  },
+  {
+   "tekst": "Aktualności programowe",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44"
+  },
+  {
+   "tekst": "Sukcesy laureatów",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=59"
+  },
+  {
+   "tekst": "First Team FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6"
+  },
+  {
+   "tekst": "FNP dla Ukrainy",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=60"
+  },
+  {
+   "tekst": "Eksperci FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=76"
+  },
+  {
+   "tekst": "TEAM Net FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=8"
+  },
+  {
+   "tekst": "Publikacje wspierane środkami UE",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=38"
+  },
+  {
+   "tekst": "Program START",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=73"
+  },
+  {
+   "tekst": "nauka objaśnia świat",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=84"
+  },
+  {
+   "tekst": "Wywiady z laureatami",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=57"
+  },
+  {
+   "tekst": "Proof of Concept",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=101"
+  },
+  {
+   "tekst": "Nauka pomaga",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=80"
+  },
+  {
+   "tekst": "FE dla nauki w PL",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=68"
+  },
+  {
+   "tekst": "Eksperci FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=103"
+  },
+  {
+   "tekst": "TEAM TECH Core Facility POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=15"
+  },
+  {
+   "tekst": "NAGRODA COPERNICUS",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=21"
+  },
+  {
+   "tekst": "Plater-Zyberk",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=97"
+  },
+  {
+   "tekst": "Programy badawcze",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=31"
+  },
+  {
+   "tekst": "Relacje z wydarzeń",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=45"
+  },
+  {
+   "tekst": "Wyróżnienie Grabskiego",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=64"
+  },
+  {
+   "tekst": "Wydarzenia START",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=3"
+  },
+  {
+   "tekst": "First Team POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=12"
+  },
+  {
+   "tekst": "POLSKO-FRANCUSKA NAGRODA",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=26"
+  },
+  {
+   "tekst": "Laureaci Nagrody FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=55"
+  },
+  {
+   "tekst": "Wspieram naukę",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=35"
+  },
+  {
+   "tekst": "Zapisy testamentowe",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=81"
+  },
+  {
+   "tekst": "Fundusze Europejskie",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=78"
+  },
+  {
+   "tekst": "Nauka i biznes",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=46"
+  },
+  {
+   "tekst": "Skarbiec Nauki Polskiej - audycja Programu 2 Polskiego Radia",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=63"
+  },
+  {
+   "tekst": "Raporty roczne",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=39"
+  },
+  {
+   "tekst": "Publikacje FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=36"
+  },
+  {
+   "tekst": "biuro prasowe",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=67"
+  },
+  {
+   "tekst": "TEAM TECH POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=14"
+  },
+  {
+   "tekst": "POWROTY POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=18"
+  },
+  {
+   "tekst": "Klauzulą informacyjną",
+   "url": "https://www.fnp.org.pl/component/fnp_pages/page/klauzula-informacyjna"
+  }
+ ],
+ "archiwum": [
+  "https://www.fnp.org.pl/aktualnosci/aktualizacja-dokumentacji-do-naboru-1-2026-w-dzialaniu-proof-of-concept-feng-2",
+  "https://www.fnp.org.pl/aktualnosci/dyplomacja-naukowa-w-czasach-przelomu-polsko-niemiecki-szczyt-w-berlinie",
+  "https://www.fnp.org.pl/aktualnosci/dzialanie-poc-nabor-1-2026-w-dzialaniu-proof-of-concept-feng-rozstrzygniety",
+  "https://www.fnp.org.pl/aktualnosci/finansujmy-badania-finansujmy-przyszlosc-europejscy-naukowcy-walcza-o-budzet-programu-horyzont-europa",
+  "https://www.fnp.org.pl/aktualnosci/first-team-feng-spotkanie-informacyjne-na-temat-naboru-2-2026-sciezka-dla-projektow-dotyczacych-technologii-podwojnego-zastosowania-dual-use",
+  "https://www.fnp.org.pl/aktualnosci/lindau-oczami-stypendystow-programu-start-relacja-dr-radoslawa-rzeplinskiego-ze-spotkania-z-noblistami",
+  "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-45-runda",
+  "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-46-runda",
+  "https://www.fnp.org.pl/aktualnosci/nauka-made-in-poland-co-wyroznia-krajowe-badania",
+  "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl",
+  "https://www.fnp.org.pl/aktualnosci/od-startupowego-festiwalu-po-akademicki-ekosystem-innowacji-grantobiorcy-programu-prime-z-wizyta-studyjna-w-monachium",
+  "https://www.fnp.org.pl/aktualnosci/p-jak-patent",
+  "https://www.fnp.org.pl/aktualnosci/polscy-naukowcy-stworza-cyfrowego-blizniaka-baltyku",
+  "https://www.fnp.org.pl/aktualnosci/polsko-francuska-nagroda-naukowa-przyznana-po-raz-czwarty",
+  "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej",
+  "https://www.fnp.org.pl/aktualnosci/prof-dr-hab-inz-przemyslaw-biecek-i-prof-dr-hab-agnieszka-szuster-ciesielska-laureatami-wyroznienia-im-prof-macieja-w-grabskiego",
+  "https://www.fnp.org.pl/aktualnosci/program-blueocean-program-jakiego-nie-bylo",
+  "https://www.fnp.org.pl/aktualnosci/s-jak-spin-off",
+  "https://www.fnp.org.pl/aktualnosci/stypendia-start-2026-wreczone",
+  "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii",
+  "https://www.fnp.org.pl/aktualnosci/w-jak-wlasnosc-intelektualna",
+  "https://www.fnp.org.pl/aktualnosci/z-jak-zespol",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=101",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=103",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=12",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=14",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=15",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=18",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=21",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=26",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=3",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=31",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=35",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=36",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=38",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=39",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=45",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=46",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=55",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=57",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=59",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=60",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=63",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=64",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=67",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=68",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=73",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=76",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=78",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=8",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=80",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=81",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=84",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=97",
+  "https://www.fnp.org.pl/component/fnp_pages/page/klauzula-informacyjna",
+  "https://www.fnp.org.pl/dzialanie-poc-feng---wyniki-ii-etapu-oceny-projektow-w-naborze-1-2026"
+ ]
+}
