@@ -3,150 +3,325 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar naborów – prototyp Działu Nauki UŚ</title>
+<title>Radar naborów grantowych – Uniwersytet Śląski w Katowicach</title>
+<meta name="description" content="Otwarte i zapowiedziane konkursy krajowe i unijne – radar naborów grantowych Działu Nauki Uniwersytetu Śląskiego w Katowicach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --granat: #002e5a;
-    --granat-1: #38507b;
-    --granat-3: #b5bbd1;
-    --granat-4: #dfe2ec;
-    --pole: #e7e7e8;
-    --linia: #c6c6c6;
-    --link: #003c73;
-    --pomaranczowy: #ef7d00;
+    --granat: #002e5a; --granat-1: #38507b; --granat-3: #b5bbd1; --granat-4: #dfe2ec;
+    --pole: #e7e7e8; --linia: #c6c6c6; --link: #003c73; --pomaranczowy: #ef7d00; --zielony: #94c11f;
     --bialy: #ffffff;
   }
   * { box-sizing: border-box; border-radius: 0; }
+  [hidden] { display: none !important; }
   html, body { margin: 0; background: var(--bialy); color: var(--granat); }
   body { font-family: "PT Sans", "Trebuchet MS", Verdana, sans-serif; font-size: 16px; line-height: 1.45; }
   a { color: var(--link); }
-  .naglowek { background: var(--granat); color: var(--bialy); padding: 28px 0 24px; }
-  .wnetrze { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-  .naglowek .jednostka { font-size: 14px; letter-spacing: .02em; color: var(--granat-3); margin: 0 0 6px; }
-  .naglowek h1 { font-size: 34px; line-height: 1.1; margin: 0 0 6px; font-weight: 700; }
-  .naglowek .opis { margin: 0; color: var(--granat-3); font-size: 17px; }
-  .subskrypcja { margin: 24px 0 0; padding: 14px 16px; border: 1px solid var(--granat-3); display: flex; flex-wrap: wrap;
-                 gap: 10px 16px; align-items: center; font-size: 15px; }
-  .subskrypcja .zacheta { flex: 1 1 320px; margin: 0; }
-  .subskrypcja button { font: inherit; font-size: 14px; font-weight: 700; color: var(--bialy); background: var(--granat);
-                        border: 1px solid var(--granat); padding: 6px 12px; cursor: pointer; }
-  .subskrypcja button.drugi { background: var(--bialy); color: var(--granat); }
-  .subskrypcja button:hover, .subskrypcja button:focus-visible { outline: 2px solid var(--pomaranczowy); outline-offset: 1px; }
-  .subskrypcja details { flex-basis: 100%; font-size: 14px; color: var(--granat-1); }
-  .subskrypcja summary { cursor: pointer; color: var(--link); }
-  .subskrypcja ol { margin: 6px 0 0; padding-left: 20px; }
-  .komunikat { flex-basis: 100%; margin: 0; font-size: 14px; font-weight: 700; min-height: 0; }
-  .filtry { background: var(--pole); margin: 16px 0 12px; padding: 16px; display: grid;
-            grid-template-columns: 1.7fr 0.9fr 1.4fr 1fr 1.25fr; gap: 12px 16px; align-items: end; }
-  .filtry label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  button { font: inherit; }
+  :focus-visible { outline: 2px solid var(--pomaranczowy); outline-offset: 2px; }
+  .wnetrze { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* nagłówek */
+  .naglowek { background: var(--granat); color: var(--bialy); }
+  .naglowek .gora { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px 0 0; }
+  .naglowek .logo { display: block; height: 52px; width: auto; }
+  .naglowek .dzial { text-align: right; font-size: 15px; color: var(--granat-3); line-height: 1.3; }
+  .naglowek .dzial strong { display: block; color: var(--bialy); font-size: 16px; }
+  .wersja { display: inline-block; white-space: nowrap; margin-top: 6px; border: 1px solid var(--granat-3); color: var(--granat-3);
+            font-size: 12px; letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; }
+  .naglowek .tytulowy { padding: 40px 0 0; }
+  .naglowek .akcent { display: block; width: 56px; height: 5px; background: var(--pomaranczowy); margin-bottom: 18px; }
+  .naglowek h1 { font-size: 44px; line-height: 1.05; margin: 0; font-weight: 700; letter-spacing: -.01em; }
+  .naglowek .podtytul { margin: 10px 0 0; font-size: 19px; color: var(--granat-3); }
+  .liczby { list-style: none; margin: 28px 0 0; padding: 16px 0 22px; border-top: 1px solid var(--granat-1);
+            display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 15px; color: var(--granat-3); }
+  .liczby strong { color: var(--bialy); font-size: 22px; margin-right: 6px; }
+  .liczby .aktualizacja { margin-left: auto; align-self: center; font-size: 14px; }
+
+  /* o radarze */
+  .o-radarze { margin: 20px 0 0; border: 1px solid var(--granat-3); }
+  .o-radarze summary { cursor: pointer; list-style: none; padding: 12px 16px; font-weight: 700; display: flex; gap: 10px; align-items: center; }
+  .o-radarze summary::-webkit-details-marker { display: none; }
+  .o-radarze summary .i { flex: none; width: 22px; height: 22px; background: var(--granat); color: var(--bialy);
+                          font-size: 14px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+  .o-radarze summary .dopisek { font-weight: 400; color: var(--granat-1); }
+  .o-radarze summary::after { content: "pokaż"; margin-left: auto; font-weight: 400; font-size: 14px; color: var(--link); text-decoration: underline; }
+  .o-radarze[open] summary::after { content: "zwiń"; }
+  .o-radarze .kolumny { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; padding: 4px 16px 8px; }
+  .o-radarze h2 { font-size: 16px; margin: 12px 0 6px; }
+  .o-radarze ul { margin: 0; padding-left: 18px; font-size: 15px; }
+  .o-radarze li { margin-bottom: 6px; }
+  .o-radarze .przycisk { margin: 4px 0 8px; }
+  .o-radarze .legenda { padding: 4px 16px 16px; border-top: 1px solid var(--pole); }
+  .o-radarze .legenda dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; font-size: 14px; }
+  .o-radarze .legenda dt { margin: 0; }
+  .o-radarze .legenda dd { margin: 0; color: var(--granat-1); }
+  .zastrzezenie { font-size: 14px; color: var(--granat-1); margin: 10px 0 0; }
+
+  /* przyciski */
+  .przycisk { display: inline-block; border: 1px solid var(--granat); background: var(--granat); color: var(--bialy);
+              padding: 7px 14px; font-size: 15px; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .przycisk.jasny { background: var(--bialy); color: var(--granat); }
+  .przycisk.akcent { background: var(--pomaranczowy); border-color: var(--pomaranczowy); color: var(--granat); }
+  .przycisk.tekstowy { background: none; border-color: transparent; color: var(--link); text-decoration: underline; font-weight: 400; padding-left: 4px; padding-right: 4px; }
+  .komunikat { font-size: 14px; font-weight: 700; margin: 4px 0 0; min-height: 1px; }
+
+  /* widoki */
+  .widoki { display: flex; gap: 0; margin: 24px 0 0; border-bottom: 2px solid var(--granat); flex-wrap: wrap; }
+  .widok { border: 1px solid var(--granat-3); border-bottom: none; background: var(--bialy); color: var(--granat);
+           padding: 9px 18px; font-size: 16px; font-weight: 700; cursor: pointer; margin-right: 4px; }
+  .widok[aria-pressed="true"] { background: var(--granat); color: var(--bialy); border-color: var(--granat); }
+  .widok .ile { display: inline-block; min-width: 22px; margin-left: 6px; padding: 0 6px; background: var(--granat-4); color: var(--granat); font-size: 13px; text-align: center; }
+  .widok[aria-pressed="true"] .ile { background: var(--pomaranczowy); }
+  .widok .opis-widoku { font-weight: 400; font-size: 13px; }
+
+  /* filtry */
+  .filtry { background: var(--pole); padding: 16px; display: grid; grid-template-columns: 1.9fr 1.7fr 1.05fr 1.25fr auto; gap: 12px 16px; align-items: end; }
+  .filtry label, .filtry legend { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; padding: 0; }
   .filtry input[type=search], .filtry select { width: 100%; font: inherit; font-size: 15px; color: var(--granat);
-            background: var(--bialy); border: 1px solid var(--granat-1); padding: 7px 8px; }
-  .filtry .pole-wyboru { grid-column: 1 / -1; display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
-  .filtry .pole-wyboru label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; font-size: 15px; margin: 0; }
-  .podsumowanie { font-size: 15px; color: var(--granat-1); margin: 4px 0 8px; }
-  h2.miesiac { font-size: 22px; margin: 28px 0 0; padding-bottom: 6px; border-bottom: 2px solid var(--granat); }
-  .temat { display: grid; grid-template-columns: 84px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--linia); }
+            background: var(--bialy); border: 1px solid var(--granat-1); padding: 7px 8px; height: 38px; }
+  .filtry .akcje { display: flex; gap: 4px; align-items: center; }
+  .wiecej-filtrow { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 12px 16px; padding-top: 12px; border-top: 1px solid var(--linia); }
+  .wiecej-filtrow[hidden] { display: none; }
+  .wiecej-filtrow fieldset { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; }
+  .wiecej-filtrow fieldset label { display: inline-flex; gap: 6px; align-items: center; font-weight: 400; font-size: 15px; margin: 0 22px 4px 0; }
+  .podsumowanie { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline;
+                  font-size: 15px; color: var(--granat-1); margin: 12px 0 4px; }
+  .baner { background: var(--granat-4); padding: 10px 14px; margin: 12px 0 0; font-size: 15px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+
+  /* lista */
+  h2.miesiac { font-size: 22px; margin: 28px 0 0; padding-bottom: 6px; border-bottom: 2px solid var(--granat); display: flex; align-items: baseline; gap: 10px; }
+  h2.miesiac .ile { font-size: 14px; font-weight: 400; color: var(--granat-1); }
+  .temat { display: grid; grid-template-columns: 84px 1fr 44px; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--linia); }
+  .temat.wybrany { background: linear-gradient(90deg, var(--granat-4), var(--granat-4)) left / 4px 100% no-repeat; padding-left: 10px; margin-left: -10px; }
   .termin .dzien { font-size: 30px; font-weight: 700; line-height: 1; }
+  .termin .dzien.ok { font-size: 21px; padding-top: 6px; }
   .termin .mc { font-size: 14px; color: var(--granat-1); }
-  .temat.krajowy .termin .dzien { color: var(--granat-1); }
   .tytul { font-size: 18px; font-weight: 700; margin: 0 0 2px; line-height: 1.3; }
   .tytul a { color: var(--granat); text-decoration: none; }
   .tytul a:hover, .tytul a:focus { text-decoration: underline; }
   .meta { font-size: 14px; color: var(--granat-1); margin: 0 0 6px; }
-  .opis-naboru { font-size: 15px; margin: 0 0 8px; max-width: 760px; }
+  .opis-naboru { font-size: 15px; margin: 0 0 8px; max-width: 780px; }
   .znaczniki { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; align-items: center; }
-  .znacznik { border: 1px solid var(--granat-1); padding: 1px 7px; color: var(--granat); }
+  .znacznik { border: 1px solid var(--granat-1); padding: 1px 7px; color: var(--granat); position: relative; }
   .znacznik.mocny { background: var(--granat); color: var(--bialy); border-color: var(--granat); }
-  .znacznik.flaga { background: var(--granat-4); border-color: var(--granat-4); }
-  .znacznik.krajowy { background: var(--granat-4); border-color: var(--granat-4); font-weight: 700; }
+  .znacznik.jasny { background: var(--granat-4); border-color: var(--granat-4); }
+  .znacznik.instytucja { background: var(--granat-4); border-color: var(--granat-4); font-weight: 700; }
   .znacznik.orientacyjny { border-style: dashed; }
   .znacznik.pilne { background: var(--pomaranczowy); border-color: var(--pomaranczowy); color: var(--granat); font-weight: 700; }
-  .ics { font-size: 13px; margin-left: 4px; }
+  .znacznik.nowy { background: var(--zielony); border-color: var(--zielony); color: var(--granat); font-weight: 700; }
+  .objasniany { cursor: help; text-decoration: underline dotted var(--granat-1); text-underline-offset: 3px; }
+  .objasniany:hover::after, .objasniany:focus::after {
+    content: attr(data-objasnienie); position: absolute; left: -1px; top: calc(100% + 6px); z-index: 30; box-sizing: border-box;
+    width: max-content; max-width: 330px; background: var(--granat); color: var(--bialy); padding: 8px 10px;
+    font-size: 13px; line-height: 1.4; font-weight: 400; white-space: normal; text-decoration: none; }
+  .objasniany.w-lewo:hover::after, .objasniany.w-lewo:focus::after { left: auto; right: -1px; }
+  .ics { font-size: 13px; margin-left: 4px; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; cursor: pointer; }
+  .gwiazdka { width: 40px; height: 40px; border: 1px solid var(--granat-3); background: var(--bialy); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0; }
+  .gwiazdka svg { width: 22px; height: 22px; fill: none; stroke: var(--granat); stroke-width: 1.6; }
+  .gwiazdka[aria-pressed="true"] { background: var(--granat); border-color: var(--granat); }
+  .gwiazdka[aria-pressed="true"] svg { fill: var(--pomaranczowy); stroke: var(--pomaranczowy); }
   .pusto { padding: 32px 0; color: var(--granat-1); }
-  .stopka { margin: 40px 0 32px; padding-top: 12px; border-top: 1px solid var(--linia); font-size: 13px; color: var(--granat-1); }
-  @media (max-width: 860px) {
+
+  /* pasek wybranych */
+  .pasek-wybranych { position: fixed; left: 0; right: 0; bottom: 0; background: var(--granat); color: var(--bialy); z-index: 40; }
+  .pasek-wybranych[hidden] { display: none; }
+  .pasek-wybranych .wnetrze { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  .pasek-wybranych .ile-wybranych { font-weight: 700; margin-right: auto; }
+  .pasek-wybranych .przycisk.jasny { border-color: var(--bialy); }
+  .pasek-wybranych .przycisk.tekstowy { color: var(--granat-3); }
+  .pasek-wybranych .komunikat { flex-basis: 100%; margin: 0; color: var(--granat-3); }
+  body.ma-wybrane .stopka { padding-bottom: 80px; }
+
+  .stopka { margin: 40px 0 0; padding: 14px 0 32px; border-top: 1px solid var(--linia); font-size: 13px; color: var(--granat-1); }
+  @media (max-width: 900px) {
     .filtry { grid-template-columns: 1fr 1fr; }
     .filtry .szukaj { grid-column: 1 / -1; }
-    .temat { grid-template-columns: 64px 1fr; gap: 12px; }
-    .naglowek h1 { font-size: 28px; }
+    .wiecej-filtrow { grid-template-columns: 1fr; }
+    .o-radarze .kolumny { grid-template-columns: 1fr; }
+    .naglowek h1 { font-size: 34px; }
+    .liczby .aktualizacja { margin-left: 0; }
+  }
+  @media (max-width: 600px) {
+    .wnetrze { padding: 0 16px; }
+    .filtry { grid-template-columns: 1fr; }
+    .filtry .akcje { justify-content: flex-start; }
+    .objasniany:hover::after, .objasniany:focus::after { max-width: 260px; }
+    .naglowek .logo { height: 36px; }
+    .naglowek .dzial { font-size: 13px; }
+    .naglowek .dzial strong { font-size: 14px; }
+    .naglowek .tytulowy { padding-top: 28px; }
+    .naglowek h1 { font-size: 30px; }
+    .naglowek .podtytul { font-size: 17px; }
+    .temat { grid-template-columns: 58px 1fr 40px; gap: 10px; }
+    .termin .dzien { font-size: 26px; }
+    .widok { padding: 8px 10px; font-size: 15px; }
+    .widok .opis-widoku { display: none; }
+    .o-radarze summary .dopisek { display: none; }
+    .o-radarze .legenda dl { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
 <header class="naglowek">
   <div class="wnetrze">
-    <p class="jednostka">Uniwersytet Śląski w Katowicach · Dział Nauki · prototyp</p>
-    <h1>Radar naborów</h1>
-    <p class="opis">Otwarte i zapowiedziane konkursy unijne (Portal Funding &amp; Tenders) i krajowe (NCN, NCBR, NAWA)</p>
+    <div class="gora">
+      <a href="https://us.edu.pl/" aria-label="Uniwersytet Śląski w Katowicach – strona główna">
+        <img class="logo" src="logo-us-poziome-biale.png" alt="Uniwersytet Śląski w Katowicach" width="309" height="52">
+      </a>
+      <div class="dzial"><strong>Dział Nauki</strong><span class="wersja">wersja testowa</span></div>
+    </div>
+    <div class="tytulowy">
+      <span class="akcent" aria-hidden="true"></span>
+      <h1>Radar naborów grantowych</h1>
+      <p class="podtytul">Otwarte i zapowiedziane konkursy krajowe i unijne</p>
+    </div>
+    <ul class="liczby" aria-label="Najważniejsze liczby">
+      <li><strong id="l-otwarte">–</strong>otwartych naborów</li>
+      <li><strong id="l-30">–</strong>terminów w ciągu 30 dni</li>
+      <li><strong id="l-krajowe">–</strong>naborów krajowych</li>
+      <li class="aktualizacja" id="l-aktualizacja"></li>
+    </ul>
   </div>
 </header>
+
 <main class="wnetrze">
-  <section class="subskrypcja" aria-labelledby="sub-tytul">
-    <p class="zacheta"><strong id="sub-tytul">Terminy w Outlooku.</strong> Dodaj kalendarz naborów do swojego kalendarza – terminy będą się aktualizować same.</p>
-    <button type="button" data-plik="kalendarz-najwazniejsze.ics" id="sub-najwazniejsze">Kopiuj adres: najważniejsze</button>
-    <button type="button" class="drugi" data-plik="kalendarz.ics" id="sub-wszystkie">Kopiuj adres: wszystkie</button>
-    <p class="komunikat" id="sub-komunikat" role="status" aria-live="polite"></p>
-    <details>
-      <summary>Jak dodać kalendarz i co w nim jest?</summary>
-      <ol>
-        <li>Skopiuj adres jednym z przycisków powyżej.</li>
-        <li>W Outlooku wybierz „Dodaj kalendarz”, a potem subskrypcję z internetu, i wklej adres.</li>
-        <li>Kalendarz pojawi się obok Twojego i będzie się odświeżał sam; można go w każdej chwili ukryć lub usunąć.</li>
-      </ol>
-      <p id="sub-opis">„Najważniejsze” to nabory krajowe oraz ERC, MSCA i Widening. „Wszystkie” to każdy nabór unijny – tematy jednego naboru z tym samym terminem jako jedno wydarzenie – i wszystkie krajowe.</p>
-    </details>
-  </section>
+  <details class="o-radarze" id="o-radarze">
+    <summary><span class="i" aria-hidden="true">i</span>O radarze<span class="dopisek">– skąd są dane, jak często się odświeżają i jak dodać terminy do kalendarza</span></summary>
+    <div class="kolumny">
+      <div>
+        <h2>Skąd są dane</h2>
+        <ul>
+          <li><strong>Konkursy unijne</strong> – z Portalu Funding &amp; Tenders Komisji Europejskiej. Pobieramy je automatycznie dwa razy dziennie, ok. 5:15 i 16:45.</li>
+          <li><strong>Konkursy krajowe</strong> – z oficjalnych stron NCN, NCBR i NAWA. Każdy wpis sprawdzamy u źródła, a terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
+          <li id="o-aktualizacja">Ostatnia aktualizacja: –</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Jak korzystać</h2>
+        <ul>
+          <li>Zawęź listę hasłem, dziedziną lub terminem; pozostałe opcje są pod „Więcej filtrów”. Hasła szukamy też w słowach kluczowych konkursu.</li>
+          <li>Zaznacz gwiazdką ciekawe konkursy – potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
+          <li>Tytuł prowadzi do ogłoszenia u źródła. Najedź na oznaczenie, np. „projekt badawczy” albo „ryczałt”, żeby zobaczyć objaśnienie.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Terminy w Twoim kalendarzu</h2>
+        <ul>
+          <li>Najważniejsze konkursy – krajowe oraz ERC, MSCA i Widening – możesz dodać jako kalendarz, który sam się aktualizuje.</li>
+        </ul>
+        <button type="button" class="przycisk" id="kopiuj-subskrypcje">Kopiuj adres kalendarza</button>
+        <p class="komunikat" id="komunikat-sub" role="status" aria-live="polite"></p>
+        <ul>
+          <li><strong>Outlook:</strong> Dodaj kalendarz → subskrypcja z internetu → wklej adres.</li>
+          <li><strong>Google:</strong> Inne kalendarze (+) → Z adresu URL.</li>
+          <li><strong>Apple:</strong> Plik → Nowa subskrypcja kalendarza.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legenda">
+      <h2>Oznaczenia</h2>
+      <dl id="legenda"></dl>
+      <p class="zastrzezenie">Radar pomaga się zorientować, ale nie zastępuje dokumentacji konkursu – przed przygotowaniem wniosku sprawdź ogłoszenie u źródła.</p>
+    </div>
+  </details>
+
+  <nav class="widoki" aria-label="Widok listy">
+    <button type="button" class="widok" data-widok="wszystkie" aria-pressed="true">Wszystkie konkursy</button>
+    <button type="button" class="widok" data-widok="najwazniejsze" aria-pressed="false" title="Nabory krajowe oraz ERC, MSCA i Widening">Najważniejsze <span class="opis-widoku">(krajowe, ERC, MSCA, Widening)</span></button>
+    <button type="button" class="widok" data-widok="wybrane" aria-pressed="false">Wybrane<span class="ile" id="ile-wybranych">0</span></button>
+  </nav>
 
   <form class="filtry" id="filtry" onsubmit="return false">
     <div class="szukaj">
-      <label for="f-tekst">Szukaj w tytule, kodzie lub opisie</label>
-      <input type="search" id="f-tekst" placeholder="np. SONATA, climate, cultural heritage">
+      <label for="f-tekst">Szukaj</label>
+      <input type="search" id="f-tekst" placeholder="np. SONATA, demokracja, climate, cultural heritage">
     </div>
     <div>
-      <label for="f-zrodlo">Nabory</label>
+      <label for="f-dziedzina">Dziedzina</label>
+      <select id="f-dziedzina">
+        <option value="">wszystkie dziedziny</option>
+        <option value="H">humanistyczne i teologiczne</option>
+        <option value="S">społeczne</option>
+        <option value="P">ścisłe i przyrodnicze</option>
+        <option value="I">inżynieryjno-techniczne</option>
+        <option value="M">medyczne i o zdrowiu</option>
+      </select>
+    </div>
+    <div>
+      <label for="f-zrodlo">Konkursy</label>
       <select id="f-zrodlo">
-        <option value="">wszystkie</option>
+        <option value="">krajowe i unijne</option>
         <option value="krajowe">krajowe</option>
         <option value="ue">unijne</option>
       </select>
     </div>
     <div>
-      <label for="f-program">Program lub instytucja</label>
-      <select id="f-program"><option value="">wszystkie</option></select>
-    </div>
-    <div>
-      <label for="f-status">Status</label>
-      <select id="f-status">
-        <option value="">wszystkie</option>
-        <option value="otwarty">tylko otwarte</option>
-        <option value="zapowiedziany">tylko zapowiedziane</option>
-      </select>
-    </div>
-    <div>
       <label for="f-okres">Termin składania</label>
       <select id="f-okres">
+        <option value="1">w ciągu miesiąca</option>
         <option value="3">w ciągu 3 miesięcy</option>
         <option value="6">w ciągu 6 miesięcy</option>
         <option value="12" selected>w ciągu 12 miesięcy</option>
         <option value="">bez ograniczeń</option>
       </select>
     </div>
-    <div class="pole-wyboru">
-      <label><input type="checkbox" id="f-najwazniejsze"> tylko najważniejsze (krajowe, ERC, MSCA, Widening)</label>
-      <label><input type="checkbox" id="f-ssh"> tylko z udziałem nauk społecznych i humanistycznych (SSH)</label>
-      <label><input type="checkbox" id="f-widening"> tylko Widening</label>
+    <div class="akcje">
+      <button type="button" class="przycisk jasny" id="wiecej" aria-expanded="false" aria-controls="wiecej-filtrow">Więcej filtrów</button>
+    </div>
+    <div class="wiecej-filtrow" id="wiecej-filtrow" hidden>
+      <div>
+        <label for="f-status">Status</label>
+        <select id="f-status">
+          <option value="">otwarte i zapowiedziane</option>
+          <option value="otwarty">tylko otwarte</option>
+          <option value="zapowiedziany">tylko zapowiedziane</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-program">Instytucja lub program</label>
+        <select id="f-program"><option value="">wszystkie</option></select>
+      </div>
+      <div>
+        <label for="f-rodzaj">Rodzaj projektu</label>
+        <select id="f-rodzaj"><option value="">wszystkie</option></select>
+      </div>
+      <fieldset>
+        <legend>Pokaż tylko konkursy:</legend>
+        <label><input type="checkbox" id="f-nowe"> nowe na radarze (ostatnie 7 dni)</label>
+        <label><input type="checkbox" id="f-ssh"> z udziałem nauk społecznych i humanistycznych (SSH)</label>
+        <label><input type="checkbox" id="f-widening"> Widening</label>
+        <label><input type="checkbox" id="f-kaskadowe"> z grantami kaskadowymi</label>
+      </fieldset>
     </div>
   </form>
-  <p class="podsumowanie" id="podsumowanie" aria-live="polite">Wczytuję dane…</p>
+  <div class="baner" id="baner-linku" hidden></div>
+  <div class="podsumowanie">
+    <span id="podsumowanie" aria-live="polite">Wczytuję dane…</span>
+    <span>
+      <button type="button" class="przycisk tekstowy" id="wyczysc" hidden>wyczyść filtry</button>
+      <button type="button" class="przycisk tekstowy" id="kopiuj-widok">kopiuj link do tego widoku</button>
+    </span>
+  </div>
+  <p class="komunikat" id="komunikat-widok" role="status" aria-live="polite"></p>
   <div id="lista"></div>
   <footer class="stopka">
-    <p id="zrodlo">Źródła: Portal Funding &amp; Tenders Komisji Europejskiej (dane publiczne, aktualizacja automatyczna) oraz strony NCN, NCBR i NAWA (nabory krajowe).</p>
-    <p>Prototyp Działu Nauki UŚ. Przed przygotowaniem wniosku sprawdź ogłoszenie i dokumenty konkursowe u źródła. Terminy oznaczone jako orientacyjne wynikają z rytmu naborów z lat poprzednich. Kod i dane: <a href="https://github.com/dawid-j-mat/radar-naborow-us">github.com/dawid-j-mat/radar-naborow-us</a>.</p>
+    <p>Radar naborów grantowych – Dział Nauki Uniwersytetu Śląskiego w Katowicach, wersja testowa. Przed przygotowaniem wniosku sprawdź dokumentację konkursu u źródła. Kod i dane publiczne: <a href="https://github.com/dawid-j-mat/radar-naborow-us">GitHub</a>.</p>
   </footer>
 </main>
+
+<div class="pasek-wybranych" id="pasek-wybranych" hidden>
+  <div class="wnetrze">
+    <span class="ile-wybranych" id="opis-wybranych"></span>
+    <button type="button" class="przycisk akcent" id="eksport-wybranych">Dodaj wybrane do kalendarza</button>
+    <button type="button" class="przycisk jasny" id="link-wybranych">Kopiuj link do wyboru</button>
+    <button type="button" class="przycisk tekstowy" id="wyczysc-wybrane">wyczyść wybór</button>
+    <p class="komunikat" id="komunikat-wybrane" role="status" aria-live="polite"></p>
+  </div>
+</div>
+
 <script>
 (function () {
   "use strict";
@@ -162,31 +337,61 @@
     "NDICI": "NDICI – Globalny wymiar Europy", "RFCS": "Fundusz Badawczy Węgla i Stali", "EUBA": "Agencje i organy UE",
     "NCN": "NCN – Narodowe Centrum Nauki", "NCBR": "NCBR – Narodowe Centrum Badań i Rozwoju",
     "NAWA": "NAWA – Narodowa Agencja Wymiany Akademickiej", "FNP": "FNP – Fundacja na rzecz Nauki Polskiej",
-    "MNISW": "Ministerstwo Nauki i Szkolnictwa Wyższego"
+    "MNISW": "Ministerstwo Nauki i Szkolnictwa Wyższego", "ABM": "ABM – Agencja Badań Medycznych"
+  };
+  var RODZAJE = {
+    "RIA": ["projekt badawczy", "RIA (Research and Innovation Action) – projekt badawczo-innowacyjny: nowa wiedza lub nowa technologia. Zwykle pokrywa 100% kosztów."],
+    "IA": ["projekt wdrożeniowy", "IA (Innovation Action) – rozwój, testy i demonstracja rozwiązań bliskich wdrożenia. Uczelniom pokrywa 100%, firmom zwykle 70% kosztów."],
+    "CSA": ["działania wspierające", "CSA (Coordination and Support Action) – koordynacja, sieci współpracy, analizy i upowszechnianie, bez własnych badań."],
+    "PCP": ["zamówienia przedkomercyjne", "PCP (Pre-Commercial Procurement) – instytucje publiczne wspólnie zamawiają prace B+R nad rozwiązaniami, których nie ma jeszcze na rynku."],
+    "PPI": ["zamówienie innowacji", "PPI – wspólny zakup innowacyjnych rozwiązań przez instytucje publiczne."],
+    "COFUND": ["współfinansowanie programu", "COFUND – Komisja współfinansuje program badawczy lub stypendialny prowadzony przez instytucje z kilku krajów."],
+    "RPR": ["nagroda", "Nagroda za dotychczasowe osiągnięcia (Recognition Prize), nie dotacja na projekt."],
+    "IPR": ["nagroda za rozwiązanie", "Nagroda (Inducement Prize) za rozwiązanie konkretnego problemu, przyznawana po spełnieniu warunków konkursu."],
+    "PJG": ["dotacja na projekt", "PJG (Project Grant) – dotacja na projekt w programach UE spoza Horyzontu Europa, np. EU4Health czy Kreatywna Europa."],
+    "OG": ["dotacja operacyjna", "Dofinansowanie bieżącej działalności organizacji (Operating Grant), a nie pojedynczego projektu."],
+    "FPA": ["umowa ramowa", "FPA (Framework Partnership Agreement) – wieloletnie partnerstwo z Komisją; konkretne dotacje przyznawane są potem co roku."],
+    "ERC": ["grant ERC", "Granty Europejskiej Rady ds. Badań Naukowych – dla jednego kierownika i jego zespołu, w dowolnej dziedzinie; liczy się wyłącznie doskonałość naukowa."],
+    "ERC-POC": ["ERC Proof of Concept", "Dla laureatów grantów ERC – sprawdzenie potencjału wdrożeniowego wyników."],
+    "MSCA-PF": ["MSCA: stypendium podoktorskie", "Stypendia Marii Skłodowskiej-Curie dla osób ze stopniem doktora – na pobyt badawczy w instytucji w innym kraju."],
+    "MSCA-DN": ["MSCA: sieć doktorancka", "Sieci doktoranckie Marii Skłodowskiej-Curie – międzynarodowe programy kształcenia doktorantów."],
+    "MSCA-SE": ["MSCA: wymiana pracowników", "Wymiana pracowników w działaniach Marii Skłodowskiej-Curie – wyjazdy kadry między partnerami projektu."],
+    "MSCA-COFUND": ["MSCA: współfinansowanie programu", "Współfinansowanie programów doktorskich lub podoktorskich prowadzonych przez instytucję (działania Marii Skłodowskiej-Curie)."],
+    "EIC": ["Europejska Rada ds. Innowacji", "EIC – projekty przełomowych technologii; Pathfinder dla zespołów badawczych, Accelerator dla firm."],
+    "EIC-ACC": ["EIC Accelerator", "EIC Accelerator – dla start-upów i małych firm (dotacja i inwestycja kapitałowa)."],
+    "JU": ["partnerstwo z przemysłem", "Grant wspólnego przedsięwzięcia (Joint Undertaking), np. w dziedzinie półprzewodników; zasady podobne do Horyzontu Europa."],
+    "EUBA": ["grant agencji UE", "Grant lub zamówienie agencji UE, np. Europejskiego Urzędu ds. Bezpieczeństwa Żywności (EFSA)."],
+    "CERT": ["akredytacja", "Akredytacja organizacji, np. do Europejskiego Korpusu Solidarności – nie dotacja na projekt."],
+    "EMJM": ["Erasmus Mundus", "Wspólne studia magisterskie Erasmus Mundus prowadzone przez konsorcjum uczelni."]
+  };
+  var FLAGI = {
+    "SSH": ["udział SSH", "Komisja Europejska oczekuje w tym temacie wkładu nauk społecznych i humanistycznych. Wniosek może złożyć badacz z każdej dyscypliny, ale konsorcjum potrzebuje humanistów lub specjalistów nauk społecznych – dobra okazja, by do niego dołączyć."],
+    "Widening": ["Widening", "Działania „Widening” – dla krajów, które mniej korzystają z programów badawczych UE, w tym Polski. Polskie instytucje mają tu uprzywilejowany dostęp."],
+    "FSTP": ["granty kaskadowe", "Projekt przekaże część budżetu dalej w otwartych naborach (FSTP). Warto śledzić także jako przyszły odbiorca takich grantów."],
+    "ryczałt": ["ryczałt", "Rozliczenie kwotą ryczałtową (lump sum): budżet ustala się z góry dla pakietów prac, a wypłata zależy od ich wykonania, nie od faktur. Budżet wniosku przygotowuje się inaczej niż zwykle."]
   };
   var NAJWAZNIEJSZE = ["ERC", "MSCA", "Widening"];
-  var dane = [], meta = null;
+  var GWIAZDKA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.9 6.4.7-4.8 4.3 1.4 6.3L12 16.8 6.3 20l1.4-6.3L2.9 9.4l6.4-.7z"/></svg>';
+  var KLUCZ_WYBRANYCH = "radar-naborow-wybrane";
+
+  var dane = [], meta = {}, poId = {}, widok = "wszystkie", wybrane = [], zLinku = null;
   var el = function (id) { return document.getElementById(id); };
 
   function dzisISO() {
     var d = new Date();
     return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())).toISOString().slice(0, 10);
   }
-  function dni(isoOd, isoDo) {
-    var a = isoOd.split("-").map(Number), b = isoDo.split("-").map(Number);
-    return Math.round((Date.UTC(b[0], b[1] - 1, b[2]) - Date.UTC(a[0], a[1] - 1, a[2])) / 864e5);
+  function dni(a, b) {
+    var x = a.split("-").map(Number), y = b.split("-").map(Number);
+    return Math.round((Date.UTC(y[0], y[1] - 1, y[2]) - Date.UTC(x[0], x[1] - 1, x[2])) / 864e5);
   }
-  function dataPL(iso) {
-    var c = iso.split("-").map(Number);
-    return c[2] + " " + MIES[c[1] - 1] + " " + c[0];
-  }
-  function dataKrotko(iso) {
-    var c = iso.split("-").map(Number);
-    return c[2] + " " + MIES_K[c[1] - 1] + " " + c[0];
-  }
-  function dodajMiesiace(iso, n) {
-    var c = iso.split("-").map(Number);
-    return new Date(Date.UTC(c[0], c[1] - 1 + n, c[2])).toISOString().slice(0, 10);
+  function dataPL(iso) { var c = iso.split("-").map(Number); return c[2] + " " + MIES[c[1] - 1] + " " + c[0]; }
+  function dataKrotko(iso) { var c = iso.split("-").map(Number); return c[2] + " " + MIES_K[c[1] - 1] + " " + c[0]; }
+  function dodajMiesiace(iso, n) { var c = iso.split("-").map(Number); return new Date(Date.UTC(c[0], c[1] - 1 + n, c[2])).toISOString().slice(0, 10); }
+  function odmiana(n, jeden, kilka, wiele) {
+    if (n === 1) return jeden;
+    var d = n % 10, s = n % 100;
+    return d >= 2 && d <= 4 && !(s >= 12 && s <= 14) ? kilka : wiele;
   }
   function kwota(v) {
     if (v == null) return null;
@@ -196,16 +401,11 @@
   function zakres(min, max) {
     if (!min || min === max) return "do " + kwota(max);
     if (min >= 1e6 || max < 1e6) {
-      var jedn = max >= 1e6 ? 1e6 : 1e3, opis = max >= 1e6 ? " mln EUR" : " tys. EUR";
-      var f = function (v) { return (v / jedn).toLocaleString("pl-PL", { maximumFractionDigits: 1 }); };
+      var j = max >= 1e6 ? 1e6 : 1e3, opis = max >= 1e6 ? " mln EUR" : " tys. EUR";
+      var f = function (v) { return (v / j).toLocaleString("pl-PL", { maximumFractionDigits: 1 }); };
       return f(min) + "–" + f(max) + opis;
     }
     return kwota(min) + "–" + kwota(max);
-  }
-  function odmiana(n, jeden, kilka, wiele) {
-    if (n === 1) return jeden;
-    var d = n % 10, s = n % 100;
-    return d >= 2 && d <= 4 && !(s >= 12 && s <= 14) ? kilka : wiele;
   }
   function krajowy(r) { return r.zrodlo === "krajowe"; }
   function nazwaProgramu(r) {
@@ -214,200 +414,389 @@
     if (r.program_nazwa) return r.program_nazwa.replace(/\s*\([^)]*\)\s*$/, "");
     return r.program || "inny";
   }
-  function najwazniejszy(r) {
-    return krajowy(r) || (r.flagi || []).some(function (f) { return NAJWAZNIEJSZE.indexOf(f) >= 0; });
-  }
-  function rodzaj(r) {
+  function najwazniejszy(r) { return krajowy(r) || (r.flagi || []).some(function (f) { return NAJWAZNIEJSZE.indexOf(f) >= 0; }); }
+  function rodzajKod(r) {
     if (!r.dzialanie) return null;
-    var t = r.dzialanie.split(" ")[0];
-    return t.replace(/^HORIZON-/, "").replace(/^[A-Z0-9+]+-(?=[A-Z])/, function (p) { return p === "ERC-" ? p : ""; });
+    var t = r.dzialanie.split(" ")[0].toUpperCase();
+    if (/MSCA-PF/.test(t)) return "MSCA-PF";
+    if (/MSCA-DN/.test(t)) return "MSCA-DN";
+    if (/MSCA-SE/.test(t)) return "MSCA-SE";
+    if (/MSCA-COFUND/.test(t)) return "MSCA-COFUND";
+    if (/ERC-POC/.test(t)) return "ERC-POC";
+    if (/-ERC$/.test(t)) return "ERC";
+    if (/EIC-ACC/.test(t)) return "EIC-ACC";
+    if (/-EIC/.test(t)) return "EIC";
+    if (/-JU-/.test(t)) { var r2 = t.split("-JU-")[1]; return RODZAJE[r2] ? r2 : "JU"; }
+    if (/-EMJM/.test(t)) return "EMJM";
+    if (/^EUBA/.test(t)) return "EUBA";
+    if (/-CERT$/.test(t)) return "CERT";
+    if (/-LS$/.test(t)) return null;
+    var k = t.split("-").slice(1).join("-");
+    return RODZAJE[k] ? k : null;
   }
-  function indeksTerminu(r, dzis) {
-    var t = r.terminy || [];
-    for (var i = 0; i < t.length; i++) if (t[i] >= dzis) return i;
-    return -1;
-  }
-  function najblizszyTermin(r, dzis) {
-    var i = indeksTerminu(r, dzis);
-    return i >= 0 ? r.terminy[i] : null;
-  }
-  function znacznik(tekst, klasa) {
+  function indeksTerminu(r, dzis) { var t = r.terminy || []; for (var i = 0; i < t.length; i++) if (t[i] >= dzis) return i; return -1; }
+  function najblizszy(r, dzis) { var i = indeksTerminu(r, dzis); return i >= 0 ? r.terminy[i] : null; }
+  function nowy(r, dzis) { return !!(r.pierwsze && meta.start_radaru && r.pierwsze > meta.start_radaru && dni(r.pierwsze, dzis) <= 7); }
+  function znacznik(tekst, klasa, objasnienie) {
     var s = document.createElement("span");
     s.className = "znacznik" + (klasa ? " " + klasa : "");
     s.textContent = tekst;
+    if (objasnienie) {
+      s.classList.add("objasniany"); s.tabIndex = 0;
+      s.setAttribute("data-objasnienie", objasnienie);
+      s.setAttribute("aria-label", tekst + ": " + objasnienie);
+    }
     return s;
   }
+
+  // ---------- kalendarz (.ics) ----------
   function icsTekst(s) { return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n"); }
-  function ics(r, termin) {
-    var d = termin.replace(/-/g, "");
-    var nast = new Date(Date.UTC(+termin.slice(0, 4), +termin.slice(5, 7) - 1, +termin.slice(8, 10) + 1)).toISOString().slice(0, 10).replace(/-/g, "");
-    var tytul = krajowy(r) ? r.program + ": " + r.tytul : r.tytul + " (" + r.id + ")";
-    var txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Uniwersytet Slaski//Radar naborow//PL", "BEGIN:VEVENT",
-      "UID:" + r.id + "-" + d + "@radar-naborow-us", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
-      "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + nast, "SUMMARY:" + icsTekst("Termin: " + tytul),
-      "DESCRIPTION:" + icsTekst((r.opis ? r.opis + "\n" : "") + r.link), "URL:" + r.link, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-    return URL.createObjectURL(new Blob([txt], { type: "text/calendar" }));
+  function bajty(s) { return new TextEncoder().encode(s).length; }
+  function zawin(l) {
+    var w = [], b = "", lim = 75;
+    Array.from(l).forEach(function (z) {
+      if (bajty(b + z) > lim) { w.push(b); b = z; lim = 74; } else { b += z; }
+    });
+    w.push(b);
+    return w.join("\r\n ");
+  }
+  function plikIcs(lista) {
+    var dzis = dzisISO(), stempel = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+    var linie = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Uniwersytet Slaski//Radar naborow//PL", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+    lista.forEach(function (r) {
+      var etapy = r.etapy || [];
+      (r.terminy || []).forEach(function (t, i) {
+        if (t < dzis) return;
+        var d = t.replace(/-/g, "");
+        var nast = new Date(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10) + 1)).toISOString().slice(0, 10).replace(/-/g, "");
+        var etap = etapy[i] ? " – " + etapy[i] : (r.terminy.length > 1 ? " – etap " + (i + 1) : "");
+        var tytul = (krajowy(r) ? r.program + ": " : "") + (r.tytul || r.id) + etap + (r.orientacyjny ? " (termin orientacyjny)" : "");
+        linie.push("BEGIN:VEVENT", "UID:" + r.id + "-" + d + "@radar-naborow-us", "DTSTAMP:" + stempel,
+          "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + nast, "SUMMARY:" + icsTekst("Termin: " + tytul),
+          "DESCRIPTION:" + icsTekst((r.opis ? r.opis + "\n" : "") + (krajowy(r) ? "" : r.id + " · " + nazwaProgramu(r) + "\n") + r.link),
+          "URL:" + r.link, "TRANSP:TRANSPARENT", "END:VEVENT");
+      });
+    });
+    linie.push("END:VCALENDAR");
+    return linie.map(zawin).join("\r\n") + "\r\n";
+  }
+  function pobierzIcs(lista, nazwa) {
+    var url = URL.createObjectURL(new Blob([plikIcs(lista)], { type: "text/calendar;charset=utf-8" }));
+    var a = document.createElement("a"); a.href = url; a.download = nazwa;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+  }
+  function kopiuj(tekst, komunikat, opis) {
+    var gotowe = function () { el(komunikat).textContent = opis; setTimeout(function () { el(komunikat).textContent = ""; }, 6000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(tekst).then(gotowe, function () { window.prompt("Skopiuj:", tekst); });
+    } else { window.prompt("Skopiuj:", tekst); }
   }
 
+  // ---------- wybrane ----------
+  function wczytajWybrane() {
+    try { var w = JSON.parse(localStorage.getItem(KLUCZ_WYBRANYCH) || "[]"); return Array.isArray(w) ? w : []; } catch (e) { return []; }
+  }
+  function zapiszWybrane() {
+    try { localStorage.setItem(KLUCZ_WYBRANYCH, JSON.stringify(wybrane)); } catch (e) { /* bez pamięci przeglądarki wybór działa do zamknięcia strony */ }
+  }
+  function przelaczWybrany(id) {
+    var i = wybrane.indexOf(id);
+    if (i >= 0) wybrane.splice(i, 1); else wybrane.push(id);
+    zapiszWybrane(); odswiezPasek();
+  }
+  function listaWybranych() { return wybrane.map(function (id) { return poId[id]; }).filter(Boolean); }
+  function odswiezPasek() {
+    var n = listaWybranych().length;
+    el("ile-wybranych").textContent = n;
+    el("pasek-wybranych").hidden = n === 0;
+    document.body.classList.toggle("ma-wybrane", n > 0);
+    el("opis-wybranych").textContent = "Wybrane: " + n + " " + odmiana(n, "konkurs", "konkursy", "konkursów");
+  }
+
+  // ---------- filtry w adresie strony ----------
+  var POLA = { q: "f-tekst", dziedzina: "f-dziedzina", konkursy: "f-zrodlo", okres: "f-okres", status: "f-status", program: "f-program", rodzaj: "f-rodzaj" };
+  var POLA_WYBORU = { nowe: "f-nowe", ssh: "f-ssh", widening: "f-widening", kaskadowe: "f-kaskadowe" };
+  function zapiszAdres() {
+    var p = new URLSearchParams();
+    Object.keys(POLA).forEach(function (k) { var v = el(POLA[k]).value; if (k === "okres" ? v !== "12" : v) p.set(k, v); });
+    Object.keys(POLA_WYBORU).forEach(function (k) { if (el(POLA_WYBORU[k]).checked) p.set(k, "1"); });
+    if (widok !== "wszystkie") p.set("widok", widok);
+    if (zLinku) p.set("wybrane", zLinku.join(","));
+    var q = p.toString().replace(/%2C/g, ",");
+    history.replaceState(null, "", location.pathname + (q ? "?" + q : ""));
+  }
+  function wczytajAdres() {
+    var p = new URLSearchParams(location.search);
+    if (p.get("nabory") && !p.get("konkursy")) p.set("konkursy", p.get("nabory"));
+    Object.keys(POLA).forEach(function (k) { if (p.has(k)) el(POLA[k]).value = p.get(k); });
+    Object.keys(POLA_WYBORU).forEach(function (k) { if (p.get(k) === "1") el(POLA_WYBORU[k]).checked = true; });
+    if (p.get("najwazniejsze") === "1") widok = "najwazniejsze";
+    if (["najwazniejsze", "wybrane"].indexOf(p.get("widok")) >= 0) widok = p.get("widok");
+    if (p.get("q") && !p.has("okres")) el("f-okres").value = "";
+    if (p.get("wybrane")) {
+      zLinku = p.get("wybrane").split(",").filter(function (id) { return poId[id]; });
+      if (zLinku.length) widok = "wybrane"; else zLinku = null;
+    }
+    if (["status", "program", "rodzaj"].some(function (k) { return p.get(k); }) || Object.keys(POLA_WYBORU).some(function (k) { return p.get(k) === "1"; })) {
+      el("wiecej-filtrow").hidden = false; el("wiecej").setAttribute("aria-expanded", "true");
+    }
+  }
+  function filtryAktywne() {
+    return Object.keys(POLA).some(function (k) { var v = el(POLA[k]).value; return k === "okres" ? v !== "12" : !!v; }) ||
+      Object.keys(POLA_WYBORU).some(function (k) { return el(POLA_WYBORU[k]).checked; });
+  }
+
+  // ---------- lista ----------
+  function pasujeDoFiltrow(r, dzis, f) {
+    var t = najblizszy(r, dzis);
+    if (!t) return false;
+    if (widok === "najwazniejsze" && !najwazniejszy(r)) return false;
+    if (f.granica && t > f.granica) return false;
+    if (f.zrodlo && r.zrodlo !== f.zrodlo) return false;
+    if (f.dziedzina && !(r.dziedziny || ["*"]).some(function (d) { return d === "*" || d === f.dziedzina; })) return false;
+    if (f.status && r.status !== f.status) return false;
+    if (f.program && nazwaProgramu(r) !== f.program) return false;
+    if (f.rodzaj && rodzajKod(r) !== f.rodzaj) return false;
+    if (f.nowe && !nowy(r, dzis)) return false;
+    if (f.ssh && (r.flagi || []).indexOf("SSH") < 0) return false;
+    if (f.widening && (r.flagi || []).indexOf("Widening") < 0) return false;
+    if (f.kaskadowe && (r.flagi || []).indexOf("FSTP") < 0) return false;
+    if (f.tekst) {
+      var w = [r.id, r.tytul, r.obszar, r.nabor, r.nabor_tytul, r.opis, r.slowa, nazwaProgramu(r)].join(" ").toLowerCase();
+      if (w.indexOf(f.tekst) < 0) return false;
+    }
+    return true;
+  }
   function rysuj() {
-    var dzis = dzisISO();
-    var tekst = el("f-tekst").value.trim().toLowerCase();
-    var zrodlo = el("f-zrodlo").value, program = el("f-program").value, status = el("f-status").value, okres = el("f-okres").value;
-    var granica = okres ? dodajMiesiace(dzis, +okres) : null;
-    var tylkoNajw = el("f-najwazniejsze").checked, ssh = el("f-ssh").checked, widening = el("f-widening").checked;
-    var wybrane = dane.filter(function (r) {
-      var t = najblizszyTermin(r, dzis);
-      if (!t) return false;
-      if (granica && t > granica) return false;
-      if (zrodlo && r.zrodlo !== zrodlo) return false;
-      if (program && nazwaProgramu(r) !== program) return false;
-      if (status && r.status !== status) return false;
-      if (tylkoNajw && !najwazniejszy(r)) return false;
-      if (ssh && (r.flagi || []).indexOf("SSH") < 0) return false;
-      if (widening && (r.flagi || []).indexOf("Widening") < 0) return false;
-      if (tekst) {
-        var w = [r.id, r.tytul, r.obszar, r.nabor, r.nabor_tytul, r.opis, nazwaProgramu(r)].join(" ").toLowerCase();
-        if (w.indexOf(tekst) < 0) return false;
-      }
-      return true;
-    }).sort(function (a, b) {
-      var ta = najblizszyTermin(a, dzis), tb = najblizszyTermin(b, dzis);
+    var dzis = dzisISO(), okres = el("f-okres").value;
+    var f = {
+      tekst: el("f-tekst").value.trim().toLowerCase(), dziedzina: el("f-dziedzina").value, zrodlo: el("f-zrodlo").value,
+      granica: okres ? dodajMiesiace(dzis, +okres) : null, status: el("f-status").value, program: el("f-program").value,
+      rodzaj: el("f-rodzaj").value, nowe: el("f-nowe").checked, ssh: el("f-ssh").checked,
+      widening: el("f-widening").checked, kaskadowe: el("f-kaskadowe").checked
+    };
+    document.querySelectorAll(".widok").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-widok") === widok)); });
+    var wynik;
+    if (widok === "wybrane") {
+      wynik = (zLinku || wybrane).map(function (id) { return poId[id]; }).filter(function (r) { return r && najblizszy(r, dzis); });
+    } else {
+      wynik = dane.filter(function (r) { return pasujeDoFiltrow(r, dzis, f); });
+    }
+    wynik.sort(function (a, b) {
+      var ta = najblizszy(a, dzis), tb = najblizszy(b, dzis);
       if (ta !== tb) return ta < tb ? -1 : 1;
       if (krajowy(a) !== krajowy(b)) return krajowy(a) ? -1 : 1;
       return a.id < b.id ? -1 : 1;
     });
 
+    var aktualne = dane.filter(function (r) { return najblizszy(r, dzis); });
+    var naWidoku = widok === "najwazniejsze" ? aktualne.filter(najwazniejszy).length : aktualne.length;
+    el("podsumowanie").textContent = widok === "wybrane"
+      ? (zLinku ? "Wybór przesłany w linku: " : "Twoje wybrane: ") + wynik.length + " " + odmiana(wynik.length, "konkurs", "konkursy", "konkursów") + " z terminem w przyszłości."
+      : "Pokazuję " + wynik.length.toLocaleString("pl-PL") + " z " + naWidoku.toLocaleString("pl-PL") + " " + odmiana(naWidoku, "konkursu", "konkursów", "konkursów") + " z terminem w przyszłości.";
+    el("wyczysc").hidden = widok === "wybrane" || !filtryAktywne();
+    el("filtry").style.opacity = widok === "wybrane" ? ".55" : "";
+
+    var baner = el("baner-linku");
+    baner.hidden = !(widok === "wybrane" && zLinku);
+    if (!baner.hidden) {
+      baner.textContent = "Ten link zawiera wybór " + zLinku.length + " " + odmiana(zLinku.length, "konkursu", "konkursów", "konkursów") + ". ";
+      var b1 = document.createElement("button"); b1.type = "button"; b1.className = "przycisk"; b1.textContent = "Dodaj do moich wybranych";
+      b1.addEventListener("click", function () {
+        zLinku.forEach(function (id) { if (wybrane.indexOf(id) < 0) wybrane.push(id); });
+        zLinku = null; zapiszWybrane(); odswiezPasek(); zapiszAdres(); rysuj();
+      });
+      var b2 = document.createElement("button"); b2.type = "button"; b2.className = "przycisk jasny"; b2.textContent = "Dodaj je do kalendarza";
+      b2.addEventListener("click", function () { pobierzIcs(zLinku.map(function (id) { return poId[id]; }).filter(Boolean), "radar-naborow-wybor.ics"); });
+      baner.appendChild(b1); baner.appendChild(b2);
+    }
+
     var lista = el("lista");
     lista.textContent = "";
-    var aktualne = dane.filter(function (r) { return najblizszyTermin(r, dzis); });
-    var kraj = aktualne.filter(krajowy).length;
-    el("podsumowanie").textContent = "Pokazuję " + wybrane.length.toLocaleString("pl-PL") + " z " +
-      aktualne.length.toLocaleString("pl-PL") + " pozycji z terminem w przyszłości (" +
-      (aktualne.length - kraj).toLocaleString("pl-PL") + " " + odmiana(aktualne.length - kraj, "temat unijny", "tematy unijne", "tematów unijnych") +
-      ", " + kraj + " " + odmiana(kraj, "nabór krajowy", "nabory krajowe", "naborów krajowych") + ").";
-    if (!wybrane.length) {
+    if (!wynik.length) {
       var p = document.createElement("p"); p.className = "pusto";
-      p.textContent = "Brak naborów spełniających kryteria. Zmień filtry.";
+      p.textContent = widok === "wybrane" ? "Nie masz jeszcze wybranych konkursów – zaznacz gwiazdką te, które Cię interesują." : "Brak konkursów spełniających kryteria. Zmień filtry.";
       lista.appendChild(p); return;
     }
+    var miesiace = {};
+    wynik.forEach(function (r) { var k = najblizszy(r, dzis).slice(0, 7); miesiace[k] = (miesiace[k] || 0) + 1; });
     var biezacy = "";
-    wybrane.forEach(function (r) {
-      var i = indeksTerminu(r, dzis), t = r.terminy[i], c = t.split("-").map(Number);
-      var klucz = t.slice(0, 7);
+    wynik.forEach(function (r) {
+      var i = indeksTerminu(r, dzis), t = r.terminy[i], c = t.split("-").map(Number), klucz = t.slice(0, 7);
       if (klucz !== biezacy) {
         biezacy = klucz;
         var h = document.createElement("h2"); h.className = "miesiac";
         h.textContent = MIES_M[c[1] - 1] + " " + c[0];
-        lista.appendChild(h);
+        var ile = document.createElement("span"); ile.className = "ile";
+        ile.textContent = miesiace[klucz] + " " + odmiana(miesiace[klucz], "termin", "terminy", "terminów");
+        h.appendChild(ile); lista.appendChild(h);
       }
-      var art = document.createElement("article"); art.className = "temat" + (krajowy(r) ? " krajowy" : "");
-      var kol = document.createElement("div"); kol.className = "termin";
-      kol.setAttribute("aria-label", (r.orientacyjny ? "Termin orientacyjny: " : "Termin: ") + dataPL(t));
-      var dz = document.createElement("div"); dz.className = "dzien"; dz.textContent = (r.orientacyjny ? "ok. " : "") + c[2];
-      if (r.orientacyjny) dz.style.fontSize = "22px";
-      var mc = document.createElement("div"); mc.className = "mc"; mc.textContent = MIES_K[c[1] - 1] + " " + c[0];
-      kol.appendChild(dz); kol.appendChild(mc);
+      lista.appendChild(pozycja(r, i, t, c, dzis));
+    });
+  }
+  function pozycja(r, i, t, c, dzis) {
+    var art = document.createElement("article");
+    art.className = "temat" + (krajowy(r) ? " krajowy" : "");
+    var kol = document.createElement("div"); kol.className = "termin";
+    kol.setAttribute("aria-label", (r.orientacyjny ? "Termin orientacyjny: " : "Termin: ") + dataPL(t));
+    var dz = document.createElement("div"); dz.className = "dzien" + (r.orientacyjny ? " ok" : ""); dz.textContent = (r.orientacyjny ? "ok. " : "") + c[2];
+    var mc = document.createElement("div"); mc.className = "mc"; mc.textContent = MIES_K[c[1] - 1] + " " + c[0];
+    kol.appendChild(dz); kol.appendChild(mc);
 
-      var tresc = document.createElement("div");
-      var h3 = document.createElement("h3"); h3.className = "tytul";
-      var a = document.createElement("a"); a.href = r.link; a.target = "_blank"; a.rel = "noopener";
-      a.textContent = r.tytul || r.id; h3.appendChild(a);
-      var m = document.createElement("p"); m.className = "meta";
-      m.textContent = krajowy(r) ? [r.program_nazwa, "nabór krajowy", r.sprawdzono ? "sprawdzono " + dataPL(r.sprawdzono) : null].filter(Boolean).join(" · ")
-                                 : [r.id, nazwaProgramu(r), r.obszar].filter(Boolean).join(" · ");
-      tresc.appendChild(h3); tresc.appendChild(m);
-      if (krajowy(r) && r.opis) {
-        var op = document.createElement("p"); op.className = "opis-naboru"; op.textContent = r.opis;
-        tresc.appendChild(op);
-      }
-      var z = document.createElement("div"); z.className = "znaczniki";
-      var zostalo = dni(dzis, t);
-      if (zostalo <= 30 && !r.orientacyjny) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
-      if (krajowy(r)) z.appendChild(znacznik(r.program, "krajowy"));
-      if (r.orientacyjny) z.appendChild(znacznik("termin orientacyjny", "orientacyjny"));
-      else if (r.status === "otwarty") z.appendChild(znacznik("otwarty", "mocny"));
-      else if (r.status === "zapowiedziany") z.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
-      if (r.orientacyjny && r.otwarcie && r.otwarcie > dzis) z.appendChild(znacznik("otwarcie ok. " + dataPL(r.otwarcie), "orientacyjny"));
-      if (r.godzina && !r.orientacyjny) z.appendChild(znacznik("do godz. " + r.godzina));
-      var etapy = r.etapy || [];
-      if (etapy.length) {
-        z.appendChild(znacznik("etap: " + etapy[i]));
-        if (i < etapy.length - 1) z.appendChild(znacznik("dalej: " + etapy[i + 1] + " – " + dataKrotko(r.terminy[i + 1])));
-      } else if (r.model === "two-stage" || (r.terminy || []).length > 1) {
-        z.appendChild(znacznik("2 etapy, kolejny termin: " + dataPL((r.terminy || []).slice(-1)[0])));
-      }
-      var rd = rodzaj(r); if (rd && rd !== "LS") z.appendChild(znacznik(rd));
-      var b = [];
-      if (r.budzet_tekst) b.push("budżet " + r.budzet_tekst);
-      if (r.budzet_eur) b.push("budżet tematu " + kwota(r.budzet_eur));
-      if (r.granty) b.push("ok. " + r.granty + " " + odmiana(r.granty, "grant", "granty", "grantów"));
-      if (r.kwota_max_eur) b.push(zakres(r.kwota_min_eur, r.kwota_max_eur) + " na projekt");
-      if (b.length) z.appendChild(znacznik(b.join(" · ")));
-      (r.flagi || []).forEach(function (f) { if (f !== rd) z.appendChild(znacznik(f, "flaga")); });
-      var l = document.createElement("a"); l.className = "ics"; l.textContent = "dodaj do kalendarza";
-      l.href = "#"; l.addEventListener("click", function (e) {
-        e.preventDefault();
-        var pobierz = document.createElement("a");
-        pobierz.href = ics(r, t); pobierz.download = r.id + ".ics";
-        document.body.appendChild(pobierz); pobierz.click(); pobierz.remove();
-      });
-      z.appendChild(l);
-      tresc.appendChild(z);
-      art.appendChild(kol); art.appendChild(tresc);
-      lista.appendChild(art);
+    var tresc = document.createElement("div");
+    var h3 = document.createElement("h3"); h3.className = "tytul";
+    var a = document.createElement("a"); a.href = r.link; a.target = "_blank"; a.rel = "noopener"; a.textContent = r.tytul || r.id;
+    h3.appendChild(a);
+    var m = document.createElement("p"); m.className = "meta";
+    m.textContent = krajowy(r) ? [r.program_nazwa, "konkurs krajowy", r.sprawdzono ? "sprawdzono " + dataPL(r.sprawdzono) : null].filter(Boolean).join(" · ")
+                               : [nazwaProgramu(r), r.obszar, r.id].filter(Boolean).join(" · ");
+    tresc.appendChild(h3); tresc.appendChild(m);
+    if (krajowy(r) && r.opis) { var op = document.createElement("p"); op.className = "opis-naboru"; op.textContent = r.opis; tresc.appendChild(op); }
+
+    var z = document.createElement("div"); z.className = "znaczniki";
+    var zostalo = dni(dzis, t);
+    if (nowy(r, dzis)) z.appendChild(znacznik("nowość", "nowy", "Konkurs pojawił się na radarze w ostatnim tygodniu."));
+    if (zostalo <= 30 && !r.orientacyjny) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
+    if (krajowy(r)) z.appendChild(znacznik(r.program, "instytucja"));
+    if (r.orientacyjny) z.appendChild(znacznik("termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."));
+    else if (r.status === "otwarty") z.appendChild(znacznik("otwarty", "mocny"));
+    else if (r.status === "zapowiedziany") z.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
+    if (r.godzina && !r.orientacyjny) z.appendChild(znacznik("do godz. " + r.godzina));
+    var etapy = r.etapy || [];
+    if (etapy.length) {
+      z.appendChild(znacznik("etap: " + etapy[i]));
+      if (i < etapy.length - 1) z.appendChild(znacznik("dalej: " + etapy[i + 1] + " – " + dataKrotko(r.terminy[i + 1])));
+    } else if ((r.terminy || []).length > 1 && i < r.terminy.length - 1) {
+      z.appendChild(znacznik("2 etapy, drugi termin: " + dataKrotko(r.terminy[r.terminy.length - 1]), null,
+        "Konkurs dwuetapowy: najpierw krótki wniosek wstępny, a do drugiego etapu przechodzą najlepiej ocenione projekty."));
+    }
+    var rk = rodzajKod(r);
+    if (rk && RODZAJE[rk]) z.appendChild(znacznik(RODZAJE[rk][0], null, RODZAJE[rk][1]));
+    var b = [];
+    if (r.budzet_tekst) b.push("budżet " + r.budzet_tekst);
+    if (r.budzet_eur) b.push("budżet tematu " + kwota(r.budzet_eur));
+    if (r.granty) b.push("ok. " + r.granty + " " + odmiana(r.granty, "grant", "granty", "grantów"));
+    if (r.kwota_max_eur) b.push(zakres(r.kwota_min_eur, r.kwota_max_eur) + " na projekt");
+    if (b.length) z.appendChild(znacznik(b.join(" · ")));
+    ["Widening", "SSH", "FSTP", "ryczałt"].forEach(function (fl) {
+      if ((r.flagi || []).indexOf(fl) >= 0) z.appendChild(znacznik(FLAGI[fl][0], "jasny", FLAGI[fl][1]));
+    });
+    var ics = document.createElement("button"); ics.type = "button"; ics.className = "ics"; ics.textContent = "dodaj do kalendarza";
+    ics.addEventListener("click", function () { pobierzIcs([r], r.id + ".ics"); });
+    z.appendChild(ics);
+    tresc.appendChild(z);
+
+    var g = document.createElement("button"); g.type = "button"; g.className = "gwiazdka"; g.innerHTML = GWIAZDKA;
+    var ustaw = function () {
+      var jest = wybrane.indexOf(r.id) >= 0;
+      g.setAttribute("aria-pressed", String(jest));
+      g.setAttribute("aria-label", (jest ? "Usuń z wybranych: " : "Dodaj do wybranych: ") + (r.tytul || r.id));
+      g.title = jest ? "Usuń z wybranych" : "Dodaj do wybranych";
+      art.classList.toggle("wybrany", jest);
+    };
+    ustaw();
+    g.addEventListener("click", function () { przelaczWybrany(r.id); ustaw(); if (widok === "wybrane" && !zLinku) rysuj(); });
+    art.appendChild(kol); art.appendChild(tresc); art.appendChild(g);
+    return art;
+  }
+
+  function legenda() {
+    var wpisy = [["projekt badawczy", "", RODZAJE.RIA[1]], ["projekt wdrożeniowy", "", RODZAJE.IA[1]], ["działania wspierające", "", RODZAJE.CSA[1]],
+      ["ryczałt", "jasny", FLAGI["ryczałt"][1]], ["udział SSH", "jasny", FLAGI.SSH[1]], ["Widening", "jasny", FLAGI.Widening[1]],
+      ["granty kaskadowe", "jasny", FLAGI.FSTP[1]],
+      ["termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."],
+      ["nowość", "nowy", "Konkurs pojawił się na radarze w ostatnim tygodniu."]];
+    wpisy.forEach(function (w) {
+      var dt = document.createElement("dt"), s = document.createElement("span");
+      s.className = "znacznik" + (w[1] ? " " + w[1] : ""); s.textContent = w[0]; dt.appendChild(s);
+      var dd = document.createElement("dd"); dd.textContent = w[2];
+      el("legenda").appendChild(dt); el("legenda").appendChild(dd);
     });
   }
 
-  function adresKalendarza(plik) { return new URL(plik, window.location.href).href; }
-  function kopiuj(plik, nazwa) {
-    var adres = adresKalendarza(plik), kom = el("sub-komunikat");
-    var gotowe = function () { kom.textContent = "Skopiowano adres (" + nazwa + "): " + adres + " – wklej go w Outlooku."; };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(adres).then(gotowe, function () { window.prompt("Skopiuj adres kalendarza:", adres); });
-    } else {
-      window.prompt("Skopiuj adres kalendarza:", adres);
-    }
+  function opisAktualizacji(iso) {
+    var d = new Date(iso), teraz = new Date();
+    var godz = d.toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit" });
+    var roznica = Math.round((new Date(teraz.getFullYear(), teraz.getMonth(), teraz.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5);
+    if (roznica === 0) return "dziś, " + godz;
+    if (roznica === 1) return "wczoraj, " + godz;
+    return d.toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" }) + ", " + godz;
   }
 
-  function zParametrow() {
-    var p = new URLSearchParams(window.location.search);
-    if (p.get("q")) el("f-tekst").value = p.get("q");
-    if (p.get("nabory") === "krajowe" || p.get("nabory") === "ue") el("f-zrodlo").value = p.get("nabory");
-    if (p.get("najwazniejsze") === "1") el("f-najwazniejsze").checked = true;
-    if (p.get("q")) el("f-okres").value = "";
+  function ustawDymek(e) {
+    var t = e.target.closest && e.target.closest(".objasniany");
+    if (!t) return;
+    var szer = Math.min(360, window.innerWidth * 0.8);
+    t.classList.toggle("w-lewo", t.getBoundingClientRect().left + szer > window.innerWidth - 8);
   }
 
   function start() {
-    el("sub-najwazniejsze").addEventListener("click", function () { kopiuj("kalendarz-najwazniejsze.ics", "najważniejsze"); });
-    el("sub-wszystkie").addEventListener("click", function () { kopiuj("kalendarz.ics", "wszystkie"); });
+    legenda();
+    document.addEventListener("mouseover", ustawDymek);
+    document.addEventListener("focusin", ustawDymek);
+    wybrane = wczytajWybrane();
+    el("kopiuj-subskrypcje").addEventListener("click", function () {
+      kopiuj(new URL("kalendarz-najwazniejsze.ics", location.href).href, "komunikat-sub", "Skopiowano adres – wklej go w swoim kalendarzu.");
+    });
+    el("wiecej").addEventListener("click", function () {
+      var ukryj = !el("wiecej-filtrow").hidden;
+      el("wiecej-filtrow").hidden = ukryj; el("wiecej").setAttribute("aria-expanded", String(!ukryj));
+    });
+    el("wyczysc").addEventListener("click", function () {
+      Object.keys(POLA).forEach(function (k) { el(POLA[k]).value = k === "okres" ? "12" : ""; });
+      Object.keys(POLA_WYBORU).forEach(function (k) { el(POLA_WYBORU[k]).checked = false; });
+      zapiszAdres(); rysuj();
+    });
+    el("kopiuj-widok").addEventListener("click", function () { kopiuj(location.href, "komunikat-widok", "Skopiowano link do tego widoku – możesz go wysłać."); });
+    document.querySelectorAll(".widok").forEach(function (b) {
+      b.addEventListener("click", function () { widok = b.getAttribute("data-widok"); if (widok !== "wybrane") zLinku = null; zapiszAdres(); rysuj(); });
+    });
+    el("eksport-wybranych").addEventListener("click", function () { pobierzIcs(listaWybranych(), "radar-naborow-wybrane.ics"); });
+    el("link-wybranych").addEventListener("click", function () {
+      kopiuj(location.origin + location.pathname + "?wybrane=" + wybrane.map(encodeURIComponent).join(","), "komunikat-wybrane",
+        "Skopiowano link – osoba, która go otworzy, zobaczy Twój wybór i doda go do swojego kalendarza.");
+    });
+    el("wyczysc-wybrane").addEventListener("click", function () {
+      if (!window.confirm("Wyczyścić listę wybranych konkursów?")) return;
+      wybrane = []; zapiszWybrane(); odswiezPasek(); rysuj();
+    });
+
     Promise.all([
       fetch("nabory.json", { cache: "no-cache" }).then(function (r) { return r.json(); }),
       fetch("meta.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; })
     ]).then(function (w) {
-      dane = w[0] || []; meta = w[1];
-      var liczby = {};
-      dane.forEach(function (r) { var k = nazwaProgramu(r); liczby[k] = (liczby[k] || 0) + 1; });
+      dane = w[0] || []; meta = w[1] || {};
+      dane.forEach(function (r) { poId[r.id] = r; });
+      wybrane = wybrane.filter(function (id) { return poId[id]; });
+      var dzis = dzisISO(), aktualne = dane.filter(function (r) { return najblizszy(r, dzis); });
+      el("l-otwarte").textContent = aktualne.filter(function (r) { return r.status === "otwarty"; }).length;
+      el("l-30").textContent = aktualne.filter(function (r) { return !r.orientacyjny && dni(dzis, najblizszy(r, dzis)) <= 30; }).length;
+      el("l-krajowe").textContent = aktualne.filter(krajowy).length;
+      if (meta.aktualizacja) {
+        el("l-aktualizacja").textContent = "aktualizacja: " + opisAktualizacji(meta.aktualizacja);
+        el("o-aktualizacja").textContent = "Ostatnia aktualizacja konkursów unijnych: " + opisAktualizacji(meta.aktualizacja) +
+          (meta.krajowe && meta.krajowe.sprawdzono ? "; krajowe sprawdzone " + dataPL(meta.krajowe.sprawdzono) + "." : ".");
+      }
+      var liczby = {}, rodzaje = {};
+      aktualne.forEach(function (r) {
+        var k = nazwaProgramu(r); liczby[k] = (liczby[k] || 0) + 1;
+        var rk = rodzajKod(r); if (rk && RODZAJE[rk]) rodzaje[rk] = (rodzaje[rk] || 0) + 1;
+      });
       Object.keys(liczby).sort(function (a, b) { return liczby[b] - liczby[a]; }).forEach(function (k) {
-        var o = document.createElement("option"); o.value = k;
-        o.textContent = k + " (" + liczby[k] + ")";
-        el("f-program").appendChild(o);
+        var o = document.createElement("option"); o.value = k; o.textContent = k + " (" + liczby[k] + ")"; el("f-program").appendChild(o);
       });
-      if (meta && meta.aktualizacja) {
-        var d = new Date(meta.aktualizacja), kraj = meta.krajowe || {};
-        el("zrodlo").textContent = "Źródła: Portal Funding & Tenders Komisji Europejskiej (dane publiczne, aktualizacja automatyczna; ostatnia: " +
-          d.toLocaleString("pl-PL", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }) +
-          ") oraz strony NCN, NCBR i NAWA" + (kraj.sprawdzono ? " (nabory krajowe sprawdzone " + dataPL(kraj.sprawdzono) + ")" : "") + ".";
-      }
-      if (meta && meta.kalendarze) {
-        var ile = function (n) { return n + " " + odmiana(n, "termin", "terminy", "terminów"); };
-        el("sub-najwazniejsze").textContent = "Kopiuj adres: najważniejsze (" + ile(meta.kalendarze["kalendarz-najwazniejsze.ics"]) + ")";
-        el("sub-wszystkie").textContent = "Kopiuj adres: wszystkie (" + ile(meta.kalendarze["kalendarz.ics"]) + ")";
-      }
-      zParametrow();
-      ["f-tekst", "f-zrodlo", "f-program", "f-status", "f-okres", "f-najwazniejsze", "f-ssh", "f-widening"].forEach(function (id) {
-        el(id).addEventListener(id === "f-tekst" ? "input" : "change", rysuj);
+      Object.keys(rodzaje).sort(function (a, b) { return rodzaje[b] - rodzaje[a]; }).forEach(function (k) {
+        var o = document.createElement("option"); o.value = k; o.textContent = RODZAJE[k][0] + " (" + rodzaje[k] + ")"; el("f-rodzaj").appendChild(o);
       });
-      rysuj();
+      wczytajAdres();
+      ["f-tekst", "f-dziedzina", "f-zrodlo", "f-okres", "f-status", "f-program", "f-rodzaj", "f-nowe", "f-ssh", "f-widening", "f-kaskadowe"].forEach(function (id) {
+        el(id).addEventListener(id === "f-tekst" ? "input" : "change", function () {
+          if (widok === "wybrane") { widok = "wszystkie"; zLinku = null; }
+          zapiszAdres(); rysuj();
+        });
+      });
+      odswiezPasek(); zapiszAdres(); rysuj();
     }).catch(function () {
       el("podsumowanie").textContent = "Nie udało się wczytać danych. Spróbuj odświeżyć stronę.";
     });

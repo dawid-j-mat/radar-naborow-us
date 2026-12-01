@@ -25,6 +25,7 @@ Nabory krajowe nie mają wspólnego API, więc są w pliku `data/krajowe.csv` (j
 | `id` | stały, unikalny kod, np. `NCN-SONATA-22` |
 | `instytucja` | `NCN`, `NCBR`, `NAWA`, `FNP`, `MNISW` lub `ABM` |
 | `nazwa`, `opis` | nazwa naboru i jedno–dwa zdania: dla kogo i na co |
+| `dziedziny` | `*` (konkurs dla wszystkich dziedzin) albo kody rozdzielone `\|`: `H` humanistyczne i teologiczne, `S` społeczne, `P` ścisłe i przyrodnicze, `I` inżynieryjno-techniczne, `M` medyczne i o zdrowiu |
 | `status` | `otwarty`, `zapowiedziany` albo `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat) |
 | `otwarcie` | data otwarcia naboru, `RRRR-MM-DD` (może być pusta) |
 | `terminy` | data lub kilka dat rozdzielonych `\|`, np. `2027-01-11\|2027-06-16` |
@@ -35,14 +36,13 @@ Nabory krajowe nie mają wspólnego API, więc są w pliku `data/krajowe.csv` (j
 
 Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia się na otwarty w dniu otwarcia.
 
-## Kalendarze do subskrypcji (Outlook, Google, Apple)
+## Kalendarz na stronie i w kalendarzach osobistych
 
-| Adres | Zawartość |
-| --- | --- |
-| `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz-najwazniejsze.ics` | nabory krajowe oraz ERC, MSCA i Widening |
-| `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz.ics` | wszystkie terminy; tematy UE jednego naboru z tym samym terminem jako jedno wydarzenie |
-
-W Outlooku: „Dodaj kalendarz” → subskrypcja z internetu → wklejenie adresu. Kalendarz odświeża się sam.
+- **Dziedziny.** Tematy UE dostają dziedziny z reguł (program, klaster, oznaczenie SSH – `dziedziny_ue` w `scripts/kalendarz.py`); konkursy otwarte dla wszystkich (ERC, MSCA, NCN) pokazują się przy każdej dziedzinie. Przypisanie jest orientacyjne.
+- **Nowości.** `data/historia.json` zapamiętuje, kiedy konkurs pojawił się na radarze; przez 7 dni ma znacznik „nowość”.
+- **Wybrane.** Gwiazdka zapisuje konkurs w przeglądarce; wybrane można dodać razem do kalendarza (jeden plik .ics) albo wysłać jako link `?wybrane=KOD1,KOD2`.
+- **Linki do widoków.** Filtry zapisują się w adresie strony (np. `?dziedzina=H&konkursy=krajowe`), więc widok można wysłać.
+- **Subskrypcja.** `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz-najwazniejsze.ics` – nabory krajowe oraz ERC, MSCA i Widening; kalendarz odświeża się sam (Outlook, Google, Apple). Plik `kalendarz.ics` ze wszystkimi terminami powstaje nadal, ale nie jest pokazywany na stronie.
 
 ## Pliki z danymi
 
@@ -54,7 +54,9 @@ W Outlooku: „Dodaj kalendarz” → subskrypcja z internetu → wklejenie adre
 | `data/inne.json` | pozostałe wyniki wyszukiwarki, np. nabory finansowania kaskadowego |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
+| `data/historia.json` | data pierwszego pojawienia się każdego konkursu na radarze |
 | `docs/nabory.json`, `docs/meta.json`, `docs/*.ics` | dane strony i kalendarze (tworzone automatycznie – nie edytować ręcznie) |
+| `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
 
 ## Uruchomienie lokalne
 

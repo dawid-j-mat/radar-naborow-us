@@ -22,6 +22,11 @@ NCN-ZLA-DATA,NCN,Zła data,x,otwarty,,2027-13-01,,,,https://www.ncn.gov.pl/,NCN,
 NCN-ZLE-ETAPY,NCN,Złe etapy,x,otwarty,,2027-01-01|2027-02-01,jeden,,,https://www.ncn.gov.pl/,NCN,2026-12-01
 NCN-HTTP,NCN,Zły link,x,otwarty,,2027-01-01,,,,http://www.ncn.gov.pl/,NCN,2026-12-01
 """
+CSV_DZIEDZINY = """id,instytucja,nazwa,opis,dziedziny,status,otwarcie,terminy,etapy,godzina,budzet,link,zrodlo,sprawdzono
+NCN-RCH,NCN,RCH,x,H|P|I,otwarty,,2027-01-11,,,,https://ncn.gov.pl/,NCN,2026-12-01
+NCN-ZLE-DZ,NCN,Zła dziedzina,x,H|X,otwarty,,2027-01-11,,,,https://ncn.gov.pl/,NCN,2026-12-01
+NCN-PUSTE,NCN,Bez dziedzin,x,,otwarty,,2027-01-11,,,,https://ncn.gov.pl/,NCN,2026-12-01
+"""
 
 UE = [
     {"id": "HORIZON-CL2-2027-01-DEMO-01", "tytul": "Democracy A", "nabor": "HORIZON-CL2-2027-01", "program": "HORIZON",
@@ -70,6 +75,36 @@ def test_krajowe_z_csv():
         shutil.rmtree(tmp)
 
 
+def test_dziedziny():
+    assert kal.dziedziny_ue({"id": "ERC-2027-COG", "program": "HORIZON", "flagi": ["ERC"]}) == ["*"]
+    assert kal.dziedziny_ue({"id": "HORIZON-CL2-2027-01-DEMO-01", "program": "HORIZON"}) == ["H", "S"]
+    assert kal.dziedziny_ue({"id": "HORIZON-CL5-2027-01-X", "program": "HORIZON", "flagi": ["SSH"]}) == ["H", "I", "P", "S"]
+    assert kal.dziedziny_ue({"id": "CREA-MEDIA-2027-DEVSLATE", "program": "CREA2027"}) == []
+    assert kal.dziedziny_ue({"id": "EU4H-2027-PJ-01", "program": "EU4H"}) == ["M"]
+    tmp = tempfile.mkdtemp()
+    try:
+        sciezka = os.path.join(tmp, "d.csv")
+        with open(sciezka, "w", encoding="utf-8") as f:
+            f.write(CSV_DZIEDZINY)
+        kal.LOG.clear()
+        wynik = {r["id"]: r for r in kal.wczytaj_krajowe(sciezka, DZIS)}
+        assert wynik["NCN-RCH"]["dziedziny"] == ["H", "P", "I"] and wynik["NCN-PUSTE"]["dziedziny"] == ["*"]
+        assert "NCN-ZLE-DZ" not in wynik and "dziedziny „H|X”" in "\n".join(kal.LOG)
+    finally:
+        shutil.rmtree(tmp)
+
+
+def test_historia():
+    tmp = przygotuj()
+    try:
+        h = kal.historia_naborow([{"id": "A"}, {"id": "B"}], "2026-12-01")
+        assert h == {"A": kal.START_RADARU, "B": kal.START_RADARU}          # pierwsze uruchomienie – bez „nowości”
+        h = kal.historia_naborow([{"id": "A"}, {"id": "C"}], "2026-12-05")
+        assert h["C"] == "2026-12-05" and h["A"] == kal.START_RADARU and "B" in h
+    finally:
+        shutil.rmtree(tmp)
+
+
 def test_wydarzenia_i_ics():
     krajowe = [{"id": "NCN-OPUS-33", "tytul": "OPUS 33", "program": "NCN", "terminy": ["2027-06-15"], "etapy": [],
                 "opis": "Termin orientacyjny.", "godzina": None, "orientacyjny": True, "link": "https://www.ncn.gov.pl/"}]
@@ -103,6 +138,8 @@ def test_przebieg():
         assert meta["liczba_tematow"] == len(UE) and meta["krajowe"]["liczba"] == 4
         assert meta["krajowe"]["wg_instytucji"] == {"NCN": 4} and meta["krajowe"]["orientacyjne"] == 1
         assert os.path.exists(os.path.join(kal.DANE, "krajowe.json"))
+        assert all("dziedziny" in r and r.get("pierwsze") for r in strona)
+        assert meta["start_radaru"] == kal.START_RADARU
         for plik in ("kalendarz.ics", "kalendarz-najwazniejsze.ics"):
             tekst = open(os.path.join(kal.STRONA, plik), encoding="utf-8", newline="").read()
             assert tekst.startswith("BEGIN:VCALENDAR") and "\r\n" in tekst
@@ -113,6 +150,8 @@ def test_przebieg():
 
 if __name__ == "__main__":
     test_krajowe_z_csv()
+    test_dziedziny()
+    test_historia()
     test_wydarzenia_i_ics()
     test_przebieg()
     print("testy kalendarza OK")

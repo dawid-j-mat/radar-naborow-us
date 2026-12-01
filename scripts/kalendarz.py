@@ -10,9 +10,10 @@ Wejście:
 
 Wynik:
   data/krajowe.json                – nabory krajowe po sprawdzeniu (do dopasowań)
-  docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem
-  docs/kalendarz.ics               – subskrypcja: wszystkie terminy (tematy UE zgrupowane według naboru)
+  data/historia.json               – kiedy każdy nabór pojawił się na radarze (znacznik „nowość”)
+  docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem (z dziedzinami i słowami kluczowymi)
   docs/kalendarz-najwazniejsze.ics – subskrypcja: nabory krajowe, ERC, MSCA i Widening
+  docs/kalendarz.ics               – wszystkie terminy (nie pokazujemy go na stronie; zostaje dla dawnych subskrypcji)
 """
 import csv
 import datetime as dt
@@ -42,6 +43,10 @@ PROGRAMY_UE = {
     "SMP": "Jednolity Rynek", "CEF": "Łącząc Europę", "EMFAF": "EFMRA", "ISF": "Fundusz Bezpieczeństwa Wewnętrznego",
 }
 STATUSY = {"otwarty", "zapowiedziany", "przewidywany"}
+# Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
+# I – inżynieryjno-techniczne, M – medyczne i o zdrowiu; „*” – konkurs otwarty dla wszystkich dziedzin.
+DZIEDZINY = {"H", "S", "P", "I", "M"}
+START_RADARU = "2026-11-30"  # wszystko, co było na radarze w dniu startu, nie jest „nowością”
 NAJWAZNIEJSZE_FLAGI = {"ERC", "MSCA", "Widening"}
 HORYZONT_MIESIECY = 18
 LOG = []
@@ -112,6 +117,9 @@ def wczytaj_krajowe(sciezka, dzis):
                     raise ValueError("link musi zaczynać się od https://")
                 otwarcie = data_iso(w.get("otwarcie"))
                 sprawdzono = data_iso(w.get("sprawdzono"))
+                dziedziny = [d.strip().upper() for d in (w.get("dziedziny") or "*").split("|") if d.strip()]
+                if dziedziny != ["*"] and not set(dziedziny) <= DZIEDZINY:
+                    raise ValueError(f"dziedziny „{w.get('dziedziny')}” – dozwolone: * albo H, S, P, I, M rozdzielone |")
             except (KeyError, ValueError) as blad:
                 odrzucone.append(f"wiersz {nr}: {blad}")
                 continue
@@ -138,6 +146,7 @@ def wczytaj_krajowe(sciezka, dzis):
                 "budzet_tekst": w.get("budzet") or None,
                 "opis": w.get("opis") or None,
                 "orientacyjny": status == "przewidywany",
+                "dziedziny": dziedziny,
                 "flagi": [],
                 "link": w["link"],
                 "zrodlo": "krajowe",
@@ -148,6 +157,71 @@ def wczytaj_krajowe(sciezka, dzis):
     for wpis in odrzucone:
         log("  odrzucony " + wpis)
     return wynik
+
+
+# ---------- tematy UE: dziedziny i słowa kluczowe ----------
+
+# Programy, które nie finansują badań (np. przemysł audiowizualny, punkty informacyjne, pomoc humanitarna):
+# widać je na liście, ale nie po wybraniu dziedziny.
+BEZ_DZIEDZINY = ("CREA-MEDIA", "ED-", "IMREG", "IMCAP", "HUMA", "ESC", "PPPA", "NDICI")
+
+
+def dziedziny_ue(r):
+    """Przybliżone przypisanie dziedzin na podstawie programu i obszaru tematu (do filtra na stronie)."""
+    ident = (r.get("id") or "").upper()
+    if ident.startswith(BEZ_DZIEDZINY):
+        return []
+    program = re.sub(r"\d{4}$", "", (r.get("program") or "").upper()).rstrip("+")
+    nazwa = f"{r.get('nabor_tytul') or ''} {r.get('obszar') or ''}".upper()
+    flagi = set(r.get("flagi") or [])
+    if (ident.startswith("ERC-") or "MSCA" in ident or "WIDERA" in ident or "HORIZON-INFRA" in ident
+            or flagi & {"ERC", "MSCA", "Widening"}):
+        return ["*"]
+    d = set()
+    reguly = [
+        ("HORIZON-HLTH", "MP"), ("HORIZON-CL2", "HS"), ("HORIZON-CL3", "SIP"), ("HORIZON-CL4", "IP"),
+        ("HORIZON-CL5", "IP"), ("HORIZON-CL6", "P"), ("HORIZON-NEB", "HSI"), ("HORIZON-EIC", "IPM"),
+        ("HORIZON-EIE", "IS"), ("HORIZON-EIT", "IS"), ("HORIZON-JU", "IP"), ("HORIZON-MISS", "PIS"),
+        ("HORIZON-NATURE", "PS"), ("HORIZON-BRIDGING", "SIP"),
+    ]
+    for prefiks, kody in reguly:
+        if ident.startswith(prefiks):
+            d |= set(kody)
+    d |= {
+        "EU4H": set("M"), "DIGITAL": set("IP"), "CREA": set("H"), "CERV": set("SH"), "JUST": set("S"),
+        "EDF": set("IP"), "ISF": set("SI"), "LIFE": set("P"), "EURATOM": set("PI"), "EMFAF": set("PS"),
+        "JTM": set("SI"), "SMP": set("IS"), "CEF": set("I"), "RFCS": set("IP"), "EUBA": set("PM"),
+        "ERASMUS": set("S"),
+    }.get(program, set())
+    if "CANCER" in nazwa or "HEALTH" in nazwa:
+        d.add("M")
+    if "SSH" in flagi:
+        d |= {"H", "S"}
+    return sorted(d) if d else ["*"]
+
+
+def slowa_kluczowe(ident):
+    """Słowa kluczowe i tagi tematu z pliku szczegółów – do wyszukiwarki na stronie."""
+    szcz = wczytaj_json(os.path.join(DANE, "szczegoly", re.sub(r"[^A-Za-z0-9._-]", "_", ident) + ".json"), {}) or {}
+    widziane, wynik = set(), []
+    for s in (szcz.get("slowa_kluczowe") or []) + (szcz.get("tagi") or []):
+        s = str(s).strip()[:60]
+        if s and s.lower() not in widziane:
+            widziane.add(s.lower())
+            wynik.append(s)
+    return " · ".join(wynik)[:400] or None
+
+
+def historia_naborow(razem, dzis):
+    """Zapamiętuje, kiedy każdy nabór pierwszy raz pojawił się na radarze."""
+    sciezka = os.path.join(DANE, "historia.json")
+    historia = wczytaj_json(sciezka, None)
+    pierwszy_raz = historia is None
+    historia = historia or {}
+    for r in razem:
+        historia.setdefault(r["id"], START_RADARU if pierwszy_raz else dzis)
+    zapisz_json(sciezka, dict(sorted(historia.items())))
+    return historia
 
 
 # ---------- pliki kalendarza (iCalendar, RFC 5545) ----------
@@ -262,8 +336,11 @@ def main(dzis=None):
     krajowe = wczytaj_krajowe(os.path.join(DANE, "krajowe.csv"), dzis)
     log(f"UE: {len(tematy_ue)} tematów z automatu")
 
-    razem = [dict(r, zrodlo="ue") for r in tematy_ue] + krajowe
+    razem = [dict(r, zrodlo="ue", dziedziny=dziedziny_ue(r), slowa=slowa_kluczowe(r["id"])) for r in tematy_ue] + krajowe
     razem.sort(key=lambda r: (next((t for t in r.get("terminy") or [] if t >= dzis), "9999-12-31"), r["id"]))
+    historia = historia_naborow(razem, dzis)
+    for r in razem:
+        r["pierwsze"] = historia.get(r["id"])
 
     lista = wydarzenia(tematy_ue, krajowe, dzis, granica)
     najwazniejsze = [w for w in lista if w["najwazniejsze"]]
@@ -285,9 +362,11 @@ def main(dzis=None):
     }
     meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-najwazniejsze.ics": len(najwazniejsze)}
     meta["strona_zlozona"] = teraz.isoformat(timespec="seconds")
+    meta["start_radaru"] = START_RADARU
 
     zapisz_json(os.path.join(DANE, "krajowe.json"), krajowe)
-    zapisz_json(os.path.join(STRONA, "nabory.json"), razem)
+    with open(os.path.join(STRONA, "nabory.json"), "w", encoding="utf-8") as f:
+        json.dump(razem, f, ensure_ascii=False, separators=(",", ":"))
     zapisz_json(os.path.join(STRONA, "meta.json"), meta)
     for nazwa, tresc in pliki.items():
         with open(os.path.join(STRONA, nazwa), "w", encoding="utf-8", newline="") as f:
