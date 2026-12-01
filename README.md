@@ -12,13 +12,21 @@ Kalendarz: **https://dawid-j-mat.github.io/radar-naborow-us/**
 | --- | --- |
 | `.github/workflows/radar.yml` | codziennie ok. 5:17 i 16:47 (albo ręcznie: Actions → Radar naborów → Run workflow, albo po zmianie naborów krajowych) uruchamia testy i oba skrypty, a zmiany zapisuje w repozytorium |
 | `scripts/pobierz_nabory.py` | pyta wyszukiwarkę portalu KE o otwarte i zapowiedziane tematy, pobiera szczegóły każdego tematu i zapisuje je w `data/` |
+| `scripts/straznik_zrodel.py` | codziennie sprawdza strony instytucji z `zrodla/zrodla.csv` i odkłada nowe ogłoszenia do sprawdzenia |
+| `agent/INSTRUKCJA.md` | instrukcja dla asystenta AI, który dopisuje nabory krajowe i zagraniczne |
 | `scripts/kalendarz.py` | łączy tematy UE z naborami krajowymi z `data/krajowe.csv` i zapisuje stronę (`docs/nabory.json`, `docs/meta.json`) oraz kalendarze do subskrypcji (`docs/*.ics`) |
 | `docs/index.html` | strona z kalendarzem naborów (GitHub Pages z katalogu `docs/`) |
 | `tests/` | testy bez dostępu do sieci |
 
-## Nabory krajowe – jak dopisać lub poprawić
+## Nabory krajowe i zagraniczne – jak trafiają na radar
 
-Nabory krajowe nie mają wspólnego API, więc są w pliku `data/krajowe.csv` (jeden wiersz = jeden nabór). Plik można edytować w przeglądarce na GitHubie (ikona ołówka) albo w Excelu (zapis jako CSV UTF-8). Po zapisaniu zmian automat sam przebuduje kalendarz; błędny wiersz zostanie pominięty, a powód trafi do dziennika `data/ostatnie_uruchomienie.txt`.
+Instytucje krajowe nie mają wspólnego API, więc działa to w trzech krokach:
+
+1. **Strażnik źródeł** (`scripts/straznik_zrodel.py`, codziennie w automacie) odwiedza strony z `zrodla/zrodla.csv` – NCN, NCBR, NAWA, FNP, ministerstwo, Fundusz Wyszehradzki, COST, EMBO i inne – i każdy nowy link (np. ogłoszenie naboru, także pod nową nazwą programu) dopisuje do kolejki `data/zrodla/nowe.json`.
+2. **Asystent AI** (zadanie zaplanowane w Claude, dwa razy w tygodniu, według `agent/INSTRUKCJA.md`) przegląda kolejkę, sprawdza ogłoszenia u źródła, dopisuje lub poprawia nabory w `data/krajowe.csv` i weryfikuje terminy orientacyjne.
+3. **Automat** składa z tego kalendarz. Błędny wiersz pomija, a powód zapisuje w dzienniku `data/ostatnie_uruchomienie.txt`.
+
+Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na GitHubie (ikona ołówka) albo w Excelu (zapis jako CSV UTF-8).
 
 | Kolumna | Co wpisać |
 | --- | --- |
@@ -54,6 +62,8 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/inne.json` | pozostałe wyniki wyszukiwarki, np. nabory finansowania kaskadowego |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
+| `zrodla/zrodla.csv` | rejestr oficjalnych źródeł spoza Portalu F&T (adres listy ogłoszeń i co na niej śledzić) |
+| `data/zrodla/stan/*.json`, `data/zrodla/nowe.json`, `data/zrodla/przetworzone.json` | ostatni stan każdej strony, kolejka nowych ogłoszeń do sprawdzenia i decyzje asystenta |
 | `data/historia.json` | data pierwszego pojawienia się każdego konkursu na radarze |
 | `docs/nabory.json`, `docs/meta.json`, `docs/*.ics` | dane strony i kalendarze (tworzone automatycznie – nie edytować ręcznie) |
 | `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
@@ -62,7 +72,7 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 
 ```
 python3 -m venv .venv && .venv/bin/pip install requests
-.venv/bin/python tests/test_pobierz_nabory.py && .venv/bin/python tests/test_kalendarz.py
+.venv/bin/python tests/test_pobierz_nabory.py && .venv/bin/python tests/test_kalendarz.py && .venv/bin/python tests/test_straznik.py
 .venv/bin/python scripts/pobierz_nabory.py && .venv/bin/python scripts/kalendarz.py
 ```
 

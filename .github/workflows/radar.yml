@@ -12,6 +12,7 @@ on:
       - "scripts/**"
       - "tests/**"
       - "data/krajowe.csv"
+      - "zrodla/**"
       - ".github/workflows/radar.yml"
 
 permissions:
@@ -38,6 +39,7 @@ jobs:
         run: |
           .venv/bin/python tests/test_pobierz_nabory.py
           .venv/bin/python tests/test_kalendarz.py
+          .venv/bin/python tests/test_straznik.py
 
       - name: Pobierz nabory z Portalu F&T
         run: .venv/bin/python scripts/pobierz_nabory.py
@@ -46,6 +48,13 @@ jobs:
       - name: Złóż kalendarz (UE + nabory krajowe, pliki .ics)
         if: always() && steps.testy.outcome == 'success'
         run: .venv/bin/python scripts/kalendarz.py
+
+      # Nowe ogłoszenia na stronach NCN, NCBR, NAWA, FNP, ministerstwa i innych trafiają do kolejki
+      # data/zrodla/nowe.json, którą przegląda asystent AI (agent/INSTRUKCJA.md).
+      - name: Strażnik źródeł krajowych i zagranicznych
+        if: always() && steps.testy.outcome == 'success'
+        continue-on-error: true
+        run: .venv/bin/python scripts/straznik_zrodel.py
 
       - name: Zapisz zmiany w repozytorium
         if: always()

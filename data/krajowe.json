@@ -407,5 +407,33 @@
   "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
   "sprawdzono": "2026-12-01",
   "pierwsze": "2026-11-30"
+ },
+ {
+  "id": "FNP-BLUEOCEAN-2026",
+  "tytul": "BlueOcean – projekty o przełomowym potencjale",
+  "nabor": null,
+  "program": "FNP",
+  "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-05",
+  "terminy": [
+   "2027-02-01"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 350 tys. zł na projekt",
+  "opis": "Niekonwencjonalne pomysły badawcze w każdej dyscyplinie: do 350 tys. zł na maks. 18 miesięcy, dla badaczy zatrudnionych w polskich organizacjach badawczych. Wniosek po angielsku, potem rozmowa z komitetem programu.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.fnp.org.pl/component/fnp_programs/program/blueocean",
+  "zrodlo": "krajowe",
+  "zrodlo_opis": "FNP: aktualność z 5.11.2026",
+  "sprawdzono": "2026-12-01",
+  "pierwsze": "2026-12-01"
  }
 ]

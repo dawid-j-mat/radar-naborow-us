@@ -635,6 +635,20 @@ URL:https://www.gov.pl/web/ncbr/feng0101-ip01-00426-sciezka-smart-projekty-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:5e555bb919f80013c70a@radar-naborow-us
+DTSTAMP:20261201T143541Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FNP: BlueOcean – projekty o przełomowym potencjale – termin
+DESCRIPTION:Niekonwencjonalne pomysły badawcze w każdej dyscyplinie: do 3
+ 50 tys. zł na maks. 18 miesięcy\, dla badaczy zatrudnionych w polskich o
+ rganizacjach badawczych. Wniosek po angielsku\, potem rozmowa z komitetem 
+ programu.\nSzczegóły: https://www.fnp.org.pl/component/fnp_programs/prog
+ ram/blueocean
+URL:https://www.fnp.org.pl/component/fnp_programs/program/blueocean
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20e0db628179dfb13a12@radar-naborow-us
 DTSTAMP:20261201T143308Z
 DTSTART;VALUE=DATE:20270201

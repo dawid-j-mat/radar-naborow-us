@@ -1,0 +1,19 @@
+id,instytucja,nazwa,adres,zakres,co_sledzic
+NCN,NCN,Narodowe Centrum Nauki – harmonogram i otwarte konkursy,https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram,krajowy,"nowe konkursy (także międzynarodowe z NCN jako agencją), harmonogram na kolejny rok"
+NCN-EN,NCN,NCN – aktualności po angielsku (konkursy międzynarodowe),https://ncn.gov.pl/en/aktualnosci,krajowy,"ogłoszenia konkursów wielostronnych (CHANSE, Weave, partnerstwa europejskie)"
+NCBR,NCBR,Narodowe Centrum Badań i Rozwoju – strona główna,https://www.gov.pl/web/ncbr,krajowy,"ogłoszone konkursy i nabory, w których mogą startować uczelnie"
+NAWA,NAWA,Narodowa Agencja Wymiany Akademickiej – aktualności,https://nawa.gov.pl/nawa/aktualnosci,krajowy,nabory w programach dla naukowców i uczelni
+FNP,FNP,Fundacja na rzecz Nauki Polskiej – aktualności,https://www.fnp.org.pl/aktualnosci/,krajowy,nabory w programach FNP i FENG prowadzonych przez FNP
+MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna,https://www.gov.pl/web/nauka,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Społeczeństwa)"
+MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
+ABM,ABM,Agencja Badań Medycznych – konkursy,https://abm.gov.pl/pl/konkursy,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
+KPK,KPK,Krajowy Punkt Kontaktowy Programów Badawczych UE,https://www.kpk.gov.pl/,krajowy,dni informacyjne i szkolenia o konkursach UE
+VISEGRAD,IVF,Międzynarodowy Fundusz Wyszehradzki – granty,https://www.visegradfund.org/apply/grants/,zagraniczny,terminy naborów grantów wyszehradzkich
+COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call/,unijny,terminy zbierania wniosków (collection dates)
+EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
+HFSP,HFSP,Human Frontier Science Program – finansowanie,https://www.hfsp.org/funding,zagraniczny,granty badawcze i stypendia podoktorskie
+FULBRIGHT,Fulbright,Polsko-Amerykańska Komisja Fulbrighta,https://fulbright.edu.pl/,zagraniczny,"nabory na stypendia dla naukowców (Senior Award, Junior Research Award)"
+DAAD,DAAD,DAAD w Polsce,https://www.daad.pl/pl/,zagraniczny,stypendia badawcze w Niemczech
+HUMBOLDT,Humboldt,Fundacja Alexandra von Humboldta – programy,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes,zagraniczny,stypendia i nagrody dla badaczy
+INTERREG-CZPL,Interreg,Interreg Czechy–Polska,https://www.cz-pl.eu/,unijny,nabory w programie transgranicznym (region śląski)
+INTERREG-CE,Interreg,Interreg Central Europe,https://www.interreg-central.eu/,unijny,nabory projektów ponadnarodowych
