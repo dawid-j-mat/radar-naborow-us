@@ -35,20 +35,21 @@
  "bledy": 0,
  "czas_s": 98.1,
  "krajowe": {
-  "liczba": 15,
+  "liczba": 16,
   "wg_instytucji": {
    "NCN": 11,
    "NCBR": 2,
    "NAWA": 1,
-   "FNP": 1
+   "FNP": 1,
+   "MNISW": 1
   },
   "orientacyjne": 5,
   "sprawdzono": "2026-12-01"
  },
  "kalendarze": {
-  "kalendarz.ics": 177,
-  "kalendarz-najwazniejsze.ics": 34
+  "kalendarz.ics": 178,
+  "kalendarz-najwazniejsze.ics": 35
  },
- "strona_zlozona": "2026-12-01T14:37:48+00:00",
+ "strona_zlozona": "2026-12-01T14:47:03+00:00",
  "start_radaru": "2026-11-30"
 }

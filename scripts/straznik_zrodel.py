@@ -25,7 +25,13 @@ REJESTR = os.path.join(KATALOG, "zrodla", "zrodla.csv")
 STAN = os.path.join(KATALOG, "data", "zrodla", "stan")
 KOLEJKA = os.path.join(KATALOG, "data", "zrodla", "nowe.json")
 UA = "radar-naborow-us/0.2 (prototyp Dzialu Nauki Uniwersytetu Slaskiego; https://github.com/dawid-j-mat/radar-naborow-us)"
-MIN_DLUGOSC = 12        # krótsze napisy to zwykle menu („Kontakt”, „English”)
+MIN_DLUGOSC = 4         # krótkie nazwy konkursów („OPUS 33”, „GRIEG”) muszą przejść
+WERSJA_REGUL = 2        # po zmianie reguł wyciągania linków źródło dostaje nowy stan wyjściowy (bez fałszywych „nowości”)
+OGOLNIKI = {  # napisy linków, które nic nie mówią o treści (cel i tak trafia do stanu pod lepszym tytułem)
+    "więcej", "czytaj więcej", "zobacz więcej", "dowiedz się więcej", "przeczytaj", "szczegóły", "zobacz", "pobierz",
+    "dalej", "wstecz", "następna", "poprzednia", "kontakt", "english", "polski", "strona główna", "mapa strony",
+    "read more", "more", "learn more", "details", "next", "previous", "home", "contact", "deutsch", "česky",
+}
 MAKS_LINKOW = 400
 MAKS_KOLEJKA = 300
 POMIJAJ = re.compile(r"(?i)^(mailto:|tel:|javascript:)|\.(jpg|jpeg|png|gif|svg|css|js)(\?|$)|(facebook|twitter|x|linkedin|instagram|youtube)\.com")
@@ -60,7 +66,8 @@ class Linki(HTMLParser):
             href, czesci = self.biezacy
             self.biezacy = None
             tekst = re.sub(r"\s+", " ", " ".join(czesci)).strip()
-            if len(tekst) >= MIN_DLUGOSC and not POMIJAJ.search(href) and not href.startswith("#"):
+            if (len(tekst) >= MIN_DLUGOSC and tekst.lower().rstrip(" .:»›>") not in OGOLNIKI
+                    and not POMIJAJ.search(href) and not href.startswith("#")):
                 url = urldefrag(urljoin(self.adres, href))[0].rstrip("/")
                 if url.startswith("http") and url != self.adres.rstrip("/"):
                     self.linki.append({"tekst": tekst[:240], "url": url})
@@ -121,12 +128,20 @@ def sprawdz_zrodlo(zrodlo, dzis, pobieranie=pobierz):
         return []
     linki = wyciagnij_linki(html, adres_koncowy)
     znane = {l["url"] for l in (poprzedni or {}).get("linki", [])} | set((poprzedni or {}).get("archiwum", []))
-    nowe = [l for l in linki if l["url"] not in znane] if poprzedni is not None else []
+    # Stan wyjściowy (bez kolejki): pierwsza wizyta, zmiana adresu źródła albo zmiana reguł wyciągania linków.
+    od_nowa = (poprzedni is None or poprzedni.get("adres") != zrodlo["adres"]
+               or poprzedni.get("wersja_regul") != WERSJA_REGUL)
+    nowe = [] if od_nowa else [l for l in linki if l["url"] not in znane]
     archiwum = sorted((znane | {l["url"] for l in linki}))[-3000:]
     zapisz(sciezka, {"id": zrodlo["id"], "adres": zrodlo["adres"], "adres_koncowy": adres_koncowy, "status": status,
-                     "sprawdzono": dzis, "linki": linki, "archiwum": archiwum})
+                     "sprawdzono": dzis, "wersja_regul": WERSJA_REGUL, "linki": linki, "archiwum": archiwum})
     przekierowanie = f" (przekierowanie: {adres_koncowy})" if adres_koncowy.rstrip("/") != zrodlo["adres"].rstrip("/") else ""
-    opis = "pierwsze odwiedziny – zapisany stan wyjściowy" if poprzedni is None else f"nowych linków: {len(nowe)}"
+    if poprzedni is None:
+        opis = "pierwsze odwiedziny – zapisany stan wyjściowy"
+    elif od_nowa:
+        opis = "nowy adres lub nowe reguły – zapisany nowy stan wyjściowy"
+    else:
+        opis = f"nowych linków: {len(nowe)}"
     log(f"  {zrodlo['id']}: HTTP {status}, linków {len(linki)}; {opis}{przekierowanie}")
     return nowe
 

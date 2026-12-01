@@ -243,9 +243,12 @@ def zawin(linia):
     return "\r\n ".join(kawalki)
 
 
+SKROTY = {"MNISW": "MNiSW"}  # zapis skrótu instytucji w tytułach wydarzeń
+
+
 def nazwa_programu(r):
     if r.get("zrodlo") == "krajowe":
-        return r.get("program") or "krajowy"
+        return SKROTY.get(r.get("program"), r.get("program") or "krajowy")
     klucz = re.sub(r"\d{4}$", "", r.get("program") or "").rstrip("+")
     return PROGRAMY_UE.get(klucz) or (r.get("program_nazwa") or klucz or "UE").split(" (")[0]
 

@@ -195,7 +195,7 @@
         <h2>Skąd są dane</h2>
         <ul>
           <li><strong>Konkursy unijne</strong> – z Portalu Funding &amp; Tenders Komisji Europejskiej. Pobieramy je automatycznie dwa razy dziennie, ok. 5:15 i 16:45.</li>
-          <li><strong>Konkursy krajowe</strong> – z oficjalnych stron NCN, NCBR i NAWA. Każdy wpis sprawdzamy u źródła, a terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
+          <li><strong>Konkursy krajowe i zagraniczne spoza UE</strong> – z oficjalnych stron instytucji (m.in. NCN, NCBR, NAWA, FNP, ABM, MNiSW, Fundusze EOG i szwajcarskie, COST). Strony sprawdzamy codziennie, a każdy nowy wpis weryfikujemy u źródła. Terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
           <li id="o-aktualizacja">Ostatnia aktualizacja: –</li>
         </ul>
       </div>
@@ -339,6 +339,7 @@
     "NAWA": "NAWA – Narodowa Agencja Wymiany Akademickiej", "FNP": "FNP – Fundacja na rzecz Nauki Polskiej",
     "MNISW": "Ministerstwo Nauki i Szkolnictwa Wyższego", "ABM": "ABM – Agencja Badań Medycznych"
   };
+  function skrot(p) { return p === "MNISW" ? "MNiSW" : p; }
   var RODZAJE = {
     "RIA": ["projekt badawczy", "RIA (Research and Innovation Action) – projekt badawczo-innowacyjny: nowa wiedza lub nowa technologia. Zwykle pokrywa 100% kosztów."],
     "IA": ["projekt wdrożeniowy", "IA (Innovation Action) – rozwój, testy i demonstracja rozwiązań bliskich wdrożenia. Uczelniom pokrywa 100%, firmom zwykle 70% kosztów."],
@@ -470,7 +471,7 @@
         var d = t.replace(/-/g, "");
         var nast = new Date(Date.UTC(+t.slice(0, 4), +t.slice(5, 7) - 1, +t.slice(8, 10) + 1)).toISOString().slice(0, 10).replace(/-/g, "");
         var etap = etapy[i] ? " – " + etapy[i] : (r.terminy.length > 1 ? " – etap " + (i + 1) : "");
-        var tytul = (krajowy(r) ? r.program + ": " : "") + (r.tytul || r.id) + etap + (r.orientacyjny ? " (termin orientacyjny)" : "");
+        var tytul = (krajowy(r) ? skrot(r.program) + ": " : "") + (r.tytul || r.id) + etap + (r.orientacyjny ? " (termin orientacyjny)" : "");
         linie.push("BEGIN:VEVENT", "UID:" + r.id + "-" + d + "@radar-naborow-us", "DTSTAMP:" + stempel,
           "DTSTART;VALUE=DATE:" + d, "DTEND;VALUE=DATE:" + nast, "SUMMARY:" + icsTekst("Termin: " + tytul),
           "DESCRIPTION:" + icsTekst((r.opis ? r.opis + "\n" : "") + (krajowy(r) ? "" : r.id + " · " + nazwaProgramu(r) + "\n") + r.link),
@@ -658,7 +659,7 @@
     var zostalo = dni(dzis, t);
     if (nowy(r, dzis)) z.appendChild(znacznik("nowość", "nowy", "Konkurs pojawił się na radarze w ostatnim tygodniu."));
     if (zostalo <= 30 && !r.orientacyjny) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
-    if (krajowy(r)) z.appendChild(znacznik(r.program, "instytucja"));
+    if (krajowy(r)) z.appendChild(znacznik(skrot(r.program), "instytucja"));
     if (r.orientacyjny) z.appendChild(znacznik("termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."));
     else if (r.status === "otwarty") z.appendChild(znacznik("otwarty", "mocny"));
     else if (r.status === "zapowiedziany") z.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));

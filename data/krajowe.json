@@ -435,5 +435,33 @@
   "zrodlo_opis": "FNP: aktualność z 5.11.2026",
   "sprawdzono": "2026-12-01",
   "pierwsze": "2026-12-01"
+ },
+ {
+  "id": "MNISW-NPRH-2026",
+  "tytul": "Narodowy Program Rozwoju Humanistyki 2026",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-02",
+  "terminy": [
+   "2026-12-31"
+  ],
+  "etapy": [],
+  "godzina": "16:00",
+  "budzet_tekst": "do 1,5 mln zł na projekt",
+  "opis": "Cztery moduły: Dziedzictwo oraz Nowe Wyzwania Humanistyki (do 36 mies., do 1,5 mln zł), Uniwersalia (do 24 mies., do 350 tys. zł) i Sokrates – publikacja popularnonaukowa (do 18 mies., do 40 tys. zł). Wnioskodawcą jest instytucja, np. uczelnia.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026",
+  "zrodlo": "krajowe",
+  "zrodlo_opis": "MNiSW: strona NPRH 2026 (komunikat z 25.09.2026)",
+  "sprawdzono": "2026-12-01",
+  "pierwsze": "2026-12-01"
  }
 ]

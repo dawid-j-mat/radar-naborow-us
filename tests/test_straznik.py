@@ -14,6 +14,9 @@ STRONA_1 = """<html><body><nav><a href="/kontakt-i-dane-instytucji">Kontakt i da
 <main><h1>Aktualności</h1>
 <a href="/aktualnosci/nabor-opus-33">Nabór OPUS 33 – ogłoszenie konkursu</a>
 <a href="/aktualnosci/wyniki">Wyniki</a>
+<a href="/ogloszenia/konkursy/opus33">OPUS 33</a>
+<a href="/ogloszenia/konkursy/opus33">Więcej</a>
+<a href="/aktualnosci/inne">Czytaj więcej »</a>
 <a href="mailto:biuro@example.org">Napisz do nas w sprawie naboru</a>
 <a href="https://instytucja.example.org/aktualnosci/dzien-informacyjny#szczegoly">Dzień informacyjny o konkursach</a>
 </main><footer><a href="/polityka-prywatnosci-strony">Polityka prywatności strony</a></footer></body></html>"""
@@ -24,7 +27,9 @@ def test_wyciaganie_linkow():
     linki = st.wyciagnij_linki(STRONA_1, "https://instytucja.example.org/aktualnosci")
     adresy = [l["url"] for l in linki]
     assert adresy == ["https://instytucja.example.org/aktualnosci/nabor-opus-33",
-                      "https://instytucja.example.org/aktualnosci/dzien-informacyjny"], adresy
+                      "https://instytucja.example.org/aktualnosci/wyniki",
+                      "https://instytucja.example.org/ogloszenia/konkursy/opus33",   # krótka nazwa konkursu zostaje
+                      "https://instytucja.example.org/aktualnosci/dzien-informacyjny"], adresy  # „Więcej” i menu – nie
 
 
 def test_przebieg():
@@ -59,6 +64,15 @@ def test_przebieg():
         assert any("ZEPSUTE: BŁĄD" in l for l in st.LOG), st.LOG
         st.main("2026-12-03", pobieranie)                                    # ten sam link nie wraca do kolejki
         assert len(json.load(open(st.KOLEJKA, encoding="utf-8"))) == 1
+        # zmiana reguł wyciągania linków: nowy stan wyjściowy, bez fałszywych „nowości”
+        sciezka = os.path.join(st.STAN, "MNISW.json")
+        stan = json.load(open(sciezka, encoding="utf-8"))
+        stan.update({"wersja_regul": 1, "linki": [], "archiwum": []})
+        json.dump(stan, open(sciezka, "w", encoding="utf-8"))
+        st.LOG.clear()
+        st.main("2026-12-04", pobieranie)
+        assert len(json.load(open(st.KOLEJKA, encoding="utf-8"))) == 1, "po zmianie reguł nic nie trafia do kolejki"
+        assert any("nowy stan wyjściowy" in l for l in st.LOG), st.LOG
     finally:
         st.REJESTR, st.STAN, st.KOLEJKA, st.KATALOG = stare
         shutil.rmtree(tmp)

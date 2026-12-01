@@ -1,17 +1,22 @@
 id,instytucja,nazwa,adres,zakres,co_sledzic
-NCN,NCN,Narodowe Centrum Nauki – harmonogram i otwarte konkursy,https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram,krajowy,"nowe konkursy (także międzynarodowe z NCN jako agencją), harmonogram na kolejny rok"
-NCN-EN,NCN,NCN – aktualności po angielsku (konkursy międzynarodowe),https://ncn.gov.pl/en/aktualnosci,krajowy,"ogłoszenia konkursów wielostronnych (CHANSE, Weave, partnerstwa europejskie)"
+NCN,NCN,Narodowe Centrum Nauki – harmonogram i otwarte konkursy,https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram,krajowy,"nowe konkursy, harmonogram na kolejny rok"
+NCN-AKTUALNOSCI,NCN,NCN – aktualności,https://www.ncn.gov.pl/aktualnosci,krajowy,"zapowiedzi i ogłoszenia konkursów, także z Funduszy EOG i norweskich (GRIEG, LANGSPIL) i szwajcarskich"
+NCN-WIELOSTRONNE,NCN,NCN – harmonogram konkursów wielostronnych (sieci międzynarodowe),https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow,zagraniczny,"konkursy partnerstw europejskich i sieci (CHANSE, T-AP, Biodiversa+, QuantERA, Weave)"
 NCBR,NCBR,Narodowe Centrum Badań i Rozwoju – strona główna,https://www.gov.pl/web/ncbr,krajowy,"ogłoszone konkursy i nabory, w których mogą startować uczelnie"
+NCBR-HARMONOGRAM,NCBR,NCBR – harmonogram konkursów 2026,https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026,krajowy,planowane nabory; gdy pojawi się harmonogram na 2027 – podmienić adres
+NCBR-ZAPOWIEDZI,NCBR,NCBR – zapowiedzi naborów,https://www.gov.pl/web/ncbr/zapowiedzi,krajowy,daty otwarcia i zamknięcia najbliższych naborów
+NCBR-EOG,NCBR,NCBR – Fundusze EOG 2021–2028 (program Badania stosowane i innowacje),https://www.gov.pl/web/ncbr/iv-edycja-funduszy-eog,zagraniczny,"konkursy z partnerami z Norwegii, Islandii i Liechtensteinu (np. POLNORIS)"
+NCBR-SZWAJCARIA,NCBR,NCBR – Szwajcarsko-Polski Program Współpracy (aktualności),https://www.gov.pl/web/ncbr/aktualnosci-szwajcaria-polska,zagraniczny,nabory z Funduszy Szwajcarskich (projekty z partnerem ze Szwajcarii)
 NAWA,NAWA,Narodowa Agencja Wymiany Akademickiej – aktualności,https://nawa.gov.pl/nawa/aktualnosci,krajowy,nabory w programach dla naukowców i uczelni
+NAWA-NABORY,NAWA,NAWA – nabory trwające (BIP),https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace,krajowy,lista wszystkich otwartych naborów NAWA
 FNP,FNP,Fundacja na rzecz Nauki Polskiej – aktualności,https://www.fnp.org.pl/aktualnosci/,krajowy,nabory w programach FNP i FENG prowadzonych przez FNP
-MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna,https://www.gov.pl/web/nauka,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Społeczeństwa)"
+MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – aktualności,https://www.gov.pl/web/nauka/aktualnosci,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Rozwoju Społeczeństwa, Wektory Nauki)"
+MNISW-START,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna,https://www.gov.pl/web/nauka,krajowy,wyróżnione programy i komunikaty
 MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
-ABM,ABM,Agencja Badań Medycznych – konkursy,https://abm.gov.pl/pl/konkursy,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
-KPK,KPK,Krajowy Punkt Kontaktowy Programów Badawczych UE,https://www.kpk.gov.pl/,krajowy,dni informacyjne i szkolenia o konkursach UE
-VISEGRAD,IVF,Międzynarodowy Fundusz Wyszehradzki – granty,https://www.visegradfund.org/apply/grants/,zagraniczny,terminy naborów grantów wyszehradzkich
-COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call/,unijny,terminy zbierania wniosków (collection dates)
+ABM,ABM,Agencja Badań Medycznych – aktualne nabory,https://abm.gov.pl/pl/konkursy/aktualne-nabory-1,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
+PNFN,PNFN,Polsko-Niemiecka Fundacja na rzecz Nauki,https://www.pnfn.pl/,zagraniczny,"konkursy na projekty polsko-niemieckie (także nauki humanistyczne i społeczne)"
+COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/how-to-get-funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
 EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
-HFSP,HFSP,Human Frontier Science Program – finansowanie,https://www.hfsp.org/funding,zagraniczny,granty badawcze i stypendia podoktorskie
 FULBRIGHT,Fulbright,Polsko-Amerykańska Komisja Fulbrighta,https://fulbright.edu.pl/,zagraniczny,"nabory na stypendia dla naukowców (Senior Award, Junior Research Award)"
 DAAD,DAAD,DAAD w Polsce,https://www.daad.pl/pl/,zagraniczny,stypendia badawcze w Niemczech
 HUMBOLDT,Humboldt,Fundacja Alexandra von Humboldta – programy,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes,zagraniczny,stypendia i nagrody dla badaczy
