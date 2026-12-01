@@ -1,473 +1,5 @@
 [
  {
-  "id": "CREA-MEDIA-2027-DEVSLATE",
-  "tytul": "European slate development",
-  "nabor": "CREA-MEDIA-2027-DEVSLATE",
-  "nabor_tytul": "European slate development",
-  "program": "CREA2027",
-  "program_nazwa": "Creative Europe Programme (CREA)",
-  "obszar": "European slate development",
-  "dzialanie": "CREA-LS CREA Lump Sum Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-09-30",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 22374320,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-devslate"
- },
- {
-  "id": "DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "tytul": "AI compute evaluation and deployment platform for EU infrastructure",
-  "nabor": "DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI-GFP",
-  "program": "DIGITAL",
-  "program_nazwa": "Digital Europe Programme (DIGITAL)",
-  "obszar": "DIGITAL",
-  "dzialanie": "DIGITAL-JU-GP DIGITAL JU Grants for Procurement",
-  "status": "otwarty",
-  "otwarcie": "2026-07-07",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 70000000,
-  "granty": 1,
-  "kwota_min_eur": 50000000,
-  "kwota_max_eur": 70000000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai-gfp"
- },
- {
-  "id": "DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "tytul": "AI chip demonstrators for EU compute infrastructure",
-  "nabor": "DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "nabor_tytul": "DIGITAL-JU-CHIPS-2026-AI1-SG",
-  "program": "DIGITAL",
-  "program_nazwa": "Digital Europe Programme (DIGITAL)",
-  "obszar": "DIGITAL",
-  "dzialanie": "DIGITAL-JU-SIMPLE DIGITAL JU Simple Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-07-07",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 10000000,
-  "granty": 10,
-  "kwota_min_eur": 500000,
-  "kwota_max_eur": 1000000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai1-sg"
- },
- {
-  "id": "HORIZON-CL5-2026-11-D3-04",
-  "tytul": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-  "nabor": "HORIZON-CL5-2026-11",
-  "nabor_tytul": "ENERGY",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Energy Supply",
-  "dzialanie": "HORIZON-PCP HORIZON Pre-commercial Procurement",
-  "status": "otwarty",
-  "otwarcie": "2026-08-04",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 40000000,
-  "granty": 1,
-  "kwota_min_eur": 40000000,
-  "kwota_max_eur": 40000000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-04"
- },
- {
-  "id": "HORIZON-CL5-2026-11-D3-05",
-  "tytul": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains",
-  "nabor": "HORIZON-CL5-2026-11",
-  "nabor_tytul": "ENERGY",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Energy Supply",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-08-04",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 13500000,
-  "granty": 2,
-  "kwota_min_eur": 6750000,
-  "kwota_max_eur": 6750000,
-  "flagi": [
-   "SSH"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05"
- },
- {
-  "id": "HORIZON-CL5-2026-11-D3-06",
-  "tytul": "Resource assessment for deep sedimentary and basement reservoirs",
-  "nabor": "HORIZON-CL5-2026-11",
-  "nabor_tytul": "ENERGY",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Energy Supply",
-  "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-08-04",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 18000000,
-  "granty": 4,
-  "kwota_min_eur": 4500000,
-  "kwota_max_eur": 4500000,
-  "flagi": [
-   "SSH",
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-06"
- },
- {
-  "id": "HORIZON-CL5-2026-11-D3-14",
-  "tytul": "Improved system design for innovative PV applications (EUPI-PV Partnership)",
-  "nabor": "HORIZON-CL5-2026-11",
-  "nabor_tytul": "ENERGY",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Energy Supply",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-08-04",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 30000000,
-  "granty": 4,
-  "kwota_min_eur": 7500000,
-  "kwota_max_eur": 7500000,
-  "flagi": [
-   "SSH",
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-14"
- },
- {
-  "id": "HORIZON-CL5-2026-11-D3-23",
-  "tytul": "Data sharing to support the training and development of AI foundation models in the energy sector",
-  "nabor": "HORIZON-CL5-2026-11",
-  "nabor_tytul": "ENERGY",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Energy Systems and Grids",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-08-04",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 30000000,
-  "granty": 3,
-  "kwota_min_eur": 10000000,
-  "kwota_max_eur": 10000000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-23"
- },
- {
-  "id": "HORIZON-EIC-2026-PRIZE-WIP",
-  "tytul": "The European Prize for Women Innovators",
-  "nabor": "HORIZON-EIC-2026-PRIZE-WIP",
-  "nabor_tytul": "The European Prize for Women Innovators",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Additional EIC activities",
-  "dzialanie": "HORIZON-RPr HORIZON Recognition Prize",
-  "status": "otwarty",
-  "otwarcie": "2026-09-02",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 220000,
-  "granty": 3,
-  "kwota_min_eur": 50000,
-  "kwota_max_eur": 100000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-wip"
- },
- {
-  "id": "HORIZON-EIC-2026-PRIZE-WIP-RISINGINNOVATORS",
-  "tytul": "Rising Innovators category",
-  "nabor": "HORIZON-EIC-2026-PRIZE-WIP",
-  "nabor_tytul": "The European Prize for Women Innovators",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Additional EIC activities",
-  "dzialanie": "HORIZON-RPr HORIZON Recognition Prize",
-  "status": "otwarty",
-  "otwarcie": "2026-09-02",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 100000,
-  "granty": 3,
-  "kwota_min_eur": 20000,
-  "kwota_max_eur": 50000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-wip-risinginnovators"
- },
- {
-  "id": "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-  "tytul": "Women Leadership Category",
-  "nabor": "HORIZON-EIT-2026-PRIZE-WIP",
-  "nabor_tytul": "The European Prize for Women Innovators",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Innovative Europe",
-  "dzialanie": "HORIZON-RPr HORIZON Recognition Prize",
-  "status": "otwarty",
-  "otwarcie": "2026-09-02",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 100000,
-  "granty": 3,
-  "kwota_min_eur": 20000,
-  "kwota_max_eur": 50000,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eit-2026-prize-wip-leadership"
- },
- {
-  "id": "HORIZON-NEB-2026-01-BUSINESS-01",
-  "tytul": "Structurally addressing homelessness through coordinated social infrastructure and services in neighbourhoods",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 10500000,
-  "granty": 3,
-  "kwota_min_eur": 3500000,
-  "kwota_max_eur": 3500000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-business-01"
- },
- {
-  "id": "HORIZON-NEB-2026-01-BUSINESS-02",
-  "tytul": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 7000000,
-  "granty": 2,
-  "kwota_min_eur": 3500000,
-  "kwota_max_eur": 3500000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-business-02"
- },
- {
-  "id": "HORIZON-NEB-2026-01-BUSINESS-03",
-  "tytul": "Approaches to reuse vacant, obsolete or underutilised spaces",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 9000000,
-  "granty": 2,
-  "kwota_min_eur": 4500000,
-  "kwota_max_eur": 4500000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-business-03"
- },
- {
-  "id": "HORIZON-NEB-2026-01-PARTICIPATION-01",
-  "tytul": "Addressing homelessness through housing-led approaches aligned with the New European Bauhaus",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 12600000,
-  "granty": 2,
-  "kwota_min_eur": 6300000,
-  "kwota_max_eur": 6300000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-participation-01"
- },
- {
-  "id": "HORIZON-NEB-2026-01-PARTICIPATION-02",
-  "tytul": "Innovative approaches for the spatial design of neighbourhoods",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 10000000,
-  "granty": 2,
-  "kwota_min_eur": 5000000,
-  "kwota_max_eur": 5000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-participation-02"
- },
- {
-  "id": "HORIZON-NEB-2026-01-PARTICIPATION-03",
-  "tytul": "Understanding inhabitant’s experiences of neighbourhoods to support their health and well-being",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 15000000,
-  "granty": 3,
-  "kwota_min_eur": 5000000,
-  "kwota_max_eur": 5000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-participation-03"
- },
- {
-  "id": "HORIZON-NEB-2026-01-REGEN-01",
-  "tytul": "Sustainable, inclusive, affordable and beautiful solutions for thermal comfort in buildings",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 12000000,
-  "granty": 3,
-  "kwota_min_eur": 4000000,
-  "kwota_max_eur": 4000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-regen-01"
- },
- {
-  "id": "HORIZON-NEB-2026-01-REGEN-02",
-  "tytul": "Advancing sustainable maintenance and repair measures for existing buildings",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 10000000,
-  "granty": 2,
-  "kwota_min_eur": 5000000,
-  "kwota_max_eur": 5000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-regen-02"
- },
- {
-  "id": "HORIZON-NEB-2026-01-REGEN-03",
-  "tytul": "Innovative solutions for the sustainable and beautiful use of vertical space",
-  "nabor": "HORIZON-NEB-2026-01",
-  "nabor_tytul": "Beautiful, inclusive and sustainable neighbourhoods for communities",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "otwarty",
-  "otwarcie": "2026-05-05",
-  "terminy": [
-   "2026-12-01"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 15000000,
-  "granty": 3,
-  "kwota_min_eur": 5000000,
-  "kwota_max_eur": 5000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-regen-03"
- },
- {
   "id": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
   "tytul": "International collaboration EU and Japan on semiconductors",
   "nabor": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
@@ -1246,6 +778,28 @@
   "kwota_max_eur": 0,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imcap-2027-infome"
+ },
+ {
+  "id": "CREA-CROSS-2027-MFP",
+  "tytul": "NEWS - Media Freedom Rapid Response Mechanism",
+  "nabor": "CREA-CROSS-2027-MFP",
+  "nabor_tytul": "NEWS - Media Freedom Rapid Response Mechanism",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": "Rapid response mechanism",
+  "dzialanie": "CREA-PJG CREA Project Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-10-22",
+  "terminy": [
+   "2027-01-27"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2027-mfp"
  },
  {
   "id": "CREA-CULT-2027-LIT",
@@ -3849,7 +3403,7 @@
   "program_nazwa": "Programme for the Environment and Climate Action (LIFE)",
   "obszar": "Involving and empowering citizens",
   "dzialanie": "LIFE-PJG LIFE Project Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-01",
   "terminy": [
    "2027-03-02"
@@ -5131,6 +4685,31 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-01-two-stage"
  },
  {
+  "id": "HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE",
+  "tytul": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal",
+  "nabor": "HORIZON-CL6-2027-01-two-stage",
+  "nabor_tytul": "Call 01 - two stage (2027)",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Circular Systems",
+  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-04",
+  "terminy": [
+   "2027-04-08",
+   "2027-09-16"
+  ],
+  "model": "two-stage",
+  "budzet_eur": 18000000,
+  "granty": 3,
+  "kwota_min_eur": 6000000,
+  "kwota_max_eur": 6000000,
+  "flagi": [
+   "SSH"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-02-two-stage"
+ },
+ {
   "id": "HORIZON-CL6-2027-02-CLIMATE-01-TWO-STAGE",
   "tytul": "Open topic: Innovative solutions for the European Water Resilience Strategy",
   "nabor": "HORIZON-CL6-2027-02-two-stage",
@@ -5307,6 +4886,31 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-04-two-stage"
+ },
+ {
+  "id": "HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE",
+  "tytul": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness and resilience",
+  "nabor": "HORIZON-MISS-2027-05-two-stage",
+  "nabor_tytul": "Supporting the implementation of the Soil Deal for Europe Mission",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-04",
+  "terminy": [
+   "2027-04-08",
+   "2027-09-14"
+  ],
+  "model": "two-stage",
+  "budzet_eur": 12800000,
+  "granty": 2,
+  "kwota_min_eur": 6400000,
+  "kwota_max_eur": 6400000,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-05-two-stage"
  },
  {
   "id": "HORIZON-MISS-2027-05-SOIL-06-TWO-STAGE",
@@ -6178,9 +5782,9 @@
   "nabor_tytul": "EIC STEP Scale Up Defence",
   "program": "HORIZON",
   "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Innovative Europe",
+  "obszar": "Horizon Europe (HORIZON)",
   "dzialanie": "HORIZON-EIC-EQU HORIZON EIC Equity Only",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-01",
   "terminy": [
    "2027-06-01"
@@ -9024,30 +8628,6 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-01"
  },
  {
-  "id": "HORIZON-CL6-2027-02-FARM2FORK-02",
-  "tytul": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
-  "nabor": "HORIZON-CL6-2027-02",
-  "nabor_tytul": "Call 02 - single stage (2027)",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Agriculture, Forestry and Rural Areas",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-04-20",
-  "terminy": [
-   "2027-09-23"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 12000000,
-  "granty": 2,
-  "kwota_min_eur": 6000000,
-  "kwota_max_eur": 6000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-02"
- },
- {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-03",
   "tytul": "Microbiome for terrestrial livestock sustainability and health within a One Health approach",
   "nabor": "HORIZON-CL6-2027-02",
@@ -9070,30 +8650,6 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-03"
- },
- {
-  "id": "HORIZON-CL6-2027-02-FARM2FORK-04",
-  "tytul": "Improving understanding of the contribution of the organic farming sector to sustainability",
-  "nabor": "HORIZON-CL6-2027-02",
-  "nabor_tytul": "Call 02 - single stage (2027)",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Agriculture, Forestry and Rural Areas",
-  "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-04-20",
-  "terminy": [
-   "2027-09-23"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 6000000,
-  "granty": 1,
-  "kwota_min_eur": 6000000,
-  "kwota_max_eur": 6000000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-04"
  },
  {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-05",

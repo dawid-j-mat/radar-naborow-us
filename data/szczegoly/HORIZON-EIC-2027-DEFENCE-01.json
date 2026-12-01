@@ -5,9 +5,9 @@
  "nabor_tytul": "EIC STEP Scale Up Defence",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
- "obszar": "Innovative Europe",
+ "obszar": "Horizon Europe (HORIZON)",
  "dzialanie": "HORIZON-EIC-EQU HORIZON EIC Equity Only",
- "status": "zapowiedziany",
+ "status": "otwarty",
  "otwarcie": "2026-12-01",
  "terminy": [
   "2027-06-01"
@@ -23,7 +23,8 @@
  "obszary": [
   "The Accelerator",
   "The European Innovation Council (EIC)",
-  "Innovative Europe"
+  "Innovative Europe",
+  "Horizon Europe (HORIZON)"
  ],
  "dzialania": [
   "HORIZON-EIC-EQU HORIZON EIC Equity Only"
