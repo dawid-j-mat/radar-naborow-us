@@ -1,6 +1,5 @@
 id,instytucja,nazwa,adres,zakres,co_sledzic
-NCN,NCN,Narodowe Centrum Nauki – harmonogram i otwarte konkursy,https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram,krajowy,"nowe konkursy, harmonogram na kolejny rok"
-NCN-AKTUALNOSCI,NCN,NCN – aktualności,https://www.ncn.gov.pl/aktualnosci,krajowy,"zapowiedzi i ogłoszenia konkursów, także z Funduszy EOG i norweskich (GRIEG, LANGSPIL) i szwajcarskich"
+NCN,NCN,Narodowe Centrum Nauki – harmonogram i otwarte konkursy,https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram,krajowy,"nowe konkursy (także z Funduszy EOG i norweskich), harmonogram na kolejny rok"
 NCN-WIELOSTRONNE,NCN,NCN – harmonogram konkursów wielostronnych (sieci międzynarodowe),https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow,zagraniczny,"konkursy partnerstw europejskich i sieci (CHANSE, T-AP, Biodiversa+, QuantERA, Weave)"
 NCBR,NCBR,Narodowe Centrum Badań i Rozwoju – strona główna,https://www.gov.pl/web/ncbr,krajowy,"ogłoszone konkursy i nabory, w których mogą startować uczelnie"
 NCBR-HARMONOGRAM,NCBR,NCBR – harmonogram konkursów 2026,https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026,krajowy,planowane nabory; gdy pojawi się harmonogram na 2027 – podmienić adres
@@ -15,7 +14,7 @@ MNISW-START,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna
 MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
 ABM,ABM,Agencja Badań Medycznych – aktualne nabory,https://abm.gov.pl/pl/konkursy/aktualne-nabory-1,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
 PNFN,PNFN,Polsko-Niemiecka Fundacja na rzecz Nauki,https://www.pnfn.pl/,zagraniczny,"konkursy na projekty polsko-niemieckie (także nauki humanistyczne i społeczne)"
-COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/how-to-get-funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
+COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
 EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
 FULBRIGHT,Fulbright,Polsko-Amerykańska Komisja Fulbrighta,https://fulbright.edu.pl/,zagraniczny,"nabory na stypendia dla naukowców (Senior Award, Junior Research Award)"
 DAAD,DAAD,DAAD w Polsce,https://www.daad.pl/pl/,zagraniczny,stypendia badawcze w Niemczech
