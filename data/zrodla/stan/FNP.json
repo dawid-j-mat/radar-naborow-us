@@ -23,6 +23,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej"
   },
   {
+   "tekst": "Nagrody Fundacji na rzecz Nauki Polskiej 2026 przyznane",
+   "url": "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2"
+  },
+  {
    "tekst": "Działanie PoC: Nabór 1/2026 w działaniu Proof of Concept FENG rozstrzygnięty",
    "url": "https://www.fnp.org.pl/aktualnosci/dzialanie-poc-nabor-1-2026-w-dzialaniu-proof-of-concept-feng-rozstrzygniety"
   },
@@ -97,10 +101,6 @@
   {
    "tekst": "O jak Ocena gotowości technologicznej (TRL)",
    "url": "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl"
-  },
-  {
-   "tekst": "Lindau oczami stypendystów programu START. Relacja dr. Radosława Rzeplińskiego ze spotkania z noblistami",
-   "url": "https://www.fnp.org.pl/aktualnosci/lindau-oczami-stypendystow-programu-start-relacja-dr-radoslawa-rzeplinskiego-ze-spotkania-z-noblistami"
   },
   {
    "tekst": "Aktualności programowe",
@@ -195,6 +195,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=103"
   },
   {
+   "tekst": "Nagroda FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=20"
+  },
+  {
    "tekst": "Mentoring",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=92"
   },
@@ -225,10 +229,6 @@
   {
    "tekst": "Programy badawcze",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=31"
-  },
-  {
-   "tekst": "Nagroda FNP",
-   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=20"
   },
   {
    "tekst": "COVID-19",
@@ -348,6 +348,7 @@
   "https://www.fnp.org.pl/aktualnosci/lindau-oczami-stypendystow-programu-start-relacja-dr-radoslawa-rzeplinskiego-ze-spotkania-z-noblistami",
   "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-45-runda",
   "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-46-runda",
+  "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2",
   "https://www.fnp.org.pl/aktualnosci/nauka-made-in-poland-co-wyroznia-krajowe-badania",
   "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl",
   "https://www.fnp.org.pl/aktualnosci/od-startupowego-festiwalu-po-akademicki-ekosystem-innowacji-grantobiorcy-programu-prime-z-wizyta-studyjna-w-monachium",
