@@ -11,11 +11,11 @@ on:
     paths:
       - "scripts/**"
       - "tests/**"
+      - "data/krajowe.csv"
       - ".github/workflows/radar.yml"
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: radar-naborow
@@ -34,10 +34,18 @@ jobs:
           .venv/bin/pip install --quiet requests==2.32.3
 
       - name: Testy bez sieci
-        run: .venv/bin/python tests/test_pobierz_nabory.py
+        id: testy
+        run: |
+          .venv/bin/python tests/test_pobierz_nabory.py
+          .venv/bin/python tests/test_kalendarz.py
 
       - name: Pobierz nabory z Portalu F&T
         run: .venv/bin/python scripts/pobierz_nabory.py
+
+      # Strona i pliki .ics powstają także wtedy, gdy portal KE nie odpowie – z ostatnich danych UE i z naborów krajowych.
+      - name: Złóż kalendarz (UE + nabory krajowe, pliki .ics)
+        if: always() && steps.testy.outcome == 'success'
+        run: .venv/bin/python scripts/kalendarz.py
 
       - name: Zapisz zmiany w repozytorium
         if: always()
@@ -49,11 +57,6 @@ jobs:
             echo "Bez zmian w danych."
           else
             git commit -m "Aktualizacja naborów $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           fi
-
-      - name: Odśwież stronę z kalendarzem (GitHub Pages)
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Nie udało się zlecić przebudowy strony – zostanie odświeżona przy następnej zmianie."

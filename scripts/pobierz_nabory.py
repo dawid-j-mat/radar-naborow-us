@@ -9,7 +9,8 @@ Wynik:
   data/inne.json                  – pozostałe wyniki wyszukiwarki (np. finansowanie kaskadowe)
   data/meta.json                  – data aktualizacji i liczby
   data/ostatnie_uruchomienie.txt  – dziennik ostatniego uruchomienia
-  docs/nabory.json, docs/meta.json – kopie dla strony z kalendarzem
+
+Stronę z kalendarzem (docs/) składa potem scripts/kalendarz.py – dokłada nabory krajowe i pliki .ics.
 """
 import datetime as dt
 import html
@@ -26,7 +27,6 @@ import requests
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DANE = os.path.join(KATALOG, "data")
 SZCZEGOLY = os.path.join(DANE, "szczegoly")
-STRONA = os.path.join(KATALOG, "docs")
 
 SEARCH_URL = "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
 DETAILS_URL = "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/{}.json"
@@ -246,6 +246,7 @@ def normalizuj(szcz, status_wyszukiwarki=None):
         "id": ident,
         "tytul": (szcz.get("title") or "").strip(),
         "nabor": szcz.get("callIdentifier"),
+        "nabor_tytul": szcz.get("callTitle"),
         "program": program.get("abbreviation"),
         "program_nazwa": program.get("description"),
         "obszar": podzial[-1].get("description") if podzial else None,
@@ -263,7 +264,6 @@ def normalizuj(szcz, status_wyszukiwarki=None):
     }
     pelny = dict(lekki)
     pelny.update({
-        "nabor_tytul": szcz.get("callTitle"),
         "publikacja": data_z_ms(szcz.get("publicationDateLong")),
         "obszary": [p.get("description") for p in podzial],
         "dzialania": dzialania,
@@ -370,8 +370,6 @@ def main():
     zapisz_json(os.path.join(DANE, "nabory.json"), lekkie)
     zapisz_json(os.path.join(DANE, "inne.json"), inne)
     zapisz_json(os.path.join(DANE, "meta.json"), meta)
-    zapisz_json(os.path.join(STRONA, "nabory.json"), lekkie)
-    zapisz_json(os.path.join(STRONA, "meta.json"), meta)
     log("meta: " + json.dumps(meta, ensure_ascii=False))
     zapisz_dziennik()
     return 0

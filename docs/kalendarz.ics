@@ -1,0 +1,3085 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Uniwersytet Slaski//Radar naborow//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar naborów UŚ – wszystkie terminy
+X-WR-CALDESC:Terminy naborów UE (tematy jednego naboru razem) i krajowych.
+  https://dawid-j-mat.github.io/radar-naborow-us/
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:335d240960c6ad33febd@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Cyfrowa Europa: AI chip demonstrators for EU compute infrastructure
+  – termin
+DESCRIPTION:Nabór DIGITAL-JU-CHIPS-2026-AI1-SG\n• AI chip demonstrators 
+ for EU compute infrastructure (DIGITAL-JU-CHIPS-2026-AI1-SG)\nSzczegóły:
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
+ ortunities/topic-details/digital-ju-chips-2026-ai1-sg
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/digital-ju-chips-2026-ai1-sg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9ba35d622705c9a856@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Cyfrowa Europa: AI compute evaluation and deployment platform for E
+ U infrastructure – termin
+DESCRIPTION:Nabór DIGITAL-JU-CHIPS-2026-AI-GFP\n• AI compute evaluation 
+ and deployment platform for EU infrastructure (DIGITAL-JU-CHIPS-2026-AI-GF
+ P)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/p
+ ortal/screen/opportunities/topic-details/digital-ju-chips-2026-ai-gfp
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/digital-ju-chips-2026-ai-gfp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:389d1a3980996eebd9d1@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Horyzont Europa: Women Leadership Category – termin
+DESCRIPTION:Nabór HORIZON-EIT-2026-PRIZE-WIP\n• Women Leadership Categor
+ y (HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP)\nSzczegóły: https://ec.europa.
+ eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-de
+ tails/horizon-eit-2026-prize-wip-leadership
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eit-2026-prize-wip-leadership
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42fea3c5b8ec499fa75c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2026-11 – termin (5 tematów)
+DESCRIPTION:Nabór HORIZON-CL5-2026-11\n• De-risking renewable fuel techn
+ ologies through transnational pre-commercial procurement of renewable fuel
+  industrial value chains (HORIZON-CL5-2026-11-D3-04)\n• Demonstration of
+  solid biofuel supply and conversion to high efficiency CHP from fully sus
+ tainable regional value chains (HORIZON-CL5-2026-11-D3-05)\n• Resource a
+ ssessment for deep sedimentary and basement reservoirs (HORIZON-CL5-2026-1
+ 1-D3-06)\n• Improved system design for innovative PV applications (EUPI-
+ PV Partnership) (HORIZON-CL5-2026-11-D3-14)\n• Data sharing to support t
+ he training and development of AI foundation models in the energy sector (
+ HORIZON-CL5-2026-11-D3-23)\nSzczegóły: https://dawid-j-mat.github.io/rad
+ ar-naborow-us/?q=HORIZON-CL5-2026-11
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2026-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15808645e5020894f77e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Horyzont Europa: nabór HORIZON-EIC-2026-PRIZE-WIP – termin (2 te
+ maty)
+DESCRIPTION:Nabór HORIZON-EIC-2026-PRIZE-WIP\n• The European Prize for W
+ omen Innovators (HORIZON-EIC-2026-PRIZE-WIP)\n• Rising Innovators catego
+ ry (HORIZON-EIC-2026-PRIZE-WIP-RISINGINNOVATORS)\nSzczegóły: https://daw
+ id-j-mat.github.io/radar-naborow-us/?q=HORIZON-EIC-2026-PRIZE-WIP
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-EIC-2026-PRIZ
+ E-WIP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1185de9d0b18580d60c8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Horyzont Europa: nabór HORIZON-NEB-2026-01 – termin (9 tematów)
+DESCRIPTION:Nabór HORIZON-NEB-2026-01\n• Structurally addressing homeles
+ sness through coordinated social infrastructure and services in neighbourh
+ oods (HORIZON-NEB-2026-01-BUSINESS-01)\n• Understanding capital market d
+ ynamics for increased investment in New European Bauhaus projects in neigh
+ bourhoods (HORIZON-NEB-2026-01-BUSINESS-02)\n• Approaches to reuse vacan
+ t\, obsolete or underutilised spaces (HORIZON-NEB-2026-01-BUSINESS-03)\n
+ • Addressing homelessness through housing-led approaches aligned with th
+ e New European Bauhaus (HORIZON-NEB-2026-01-PARTICIPATION-01)\n• Innovat
+ ive approaches for the spatial design of neighbourhoods (HORIZON-NEB-2026-
+ 01-PARTICIPATION-02)\n• Understanding inhabitant’s experiences of neig
+ hbourhoods to support their health and well-being (HORIZON-NEB-2026-01-PAR
+ TICIPATION-03)\n• Sustainable\, inclusive\, affordable and beautiful sol
+ utions for thermal comfort in buildings (HORIZON-NEB-2026-01-REGEN-01)\n
+ • Advancing sustainable maintenance and repair measures for existing bui
+ ldings (HORIZON-NEB-2026-01-REGEN-02)\n• Innovative solutions for the su
+ stainable and beautiful use of vertical space (HORIZON-NEB-2026-01-REGEN-0
+ 3)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON
+ -NEB-2026-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-NEB-2026-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a00975ad717da12c0b8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Kreatywna Europa: European slate development – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-DEVSLATE\n• European slate development
+  (CREA-MEDIA-2027-DEVSLATE)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/crea-med
+ ia-2027-devslate
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-devslate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15bf0add5975d80c2798@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Cyfrowa Europa: International collaboration EU and Japan on semicon
+ ductors – termin
+DESCRIPTION:Nabór DIGITAL-JU-CHIPS-2026-SG-JAPAN\n• International collab
+ oration EU and Japan on semiconductors (DIGITAL-JU-CHIPS-2026-SG-JAPAN)\nS
+ zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
+ /screen/opportunities/topic-details/digital-ju-chips-2026-sg-japan
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/digital-ju-chips-2026-sg-japan
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c83699627d6ca277a4a7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:EU Bodies and Agencies: Database on alternatives to pesticides (eme
+ rgency authorisations) – termin
+DESCRIPTION:Nabór EUBA-EFSA-2026-PLANTS-02\n• Database on alternatives t
+ o pesticides (emergency authorisations) (EUBA-EFSA-2026-PLANTS-02)\nSzczeg
+ óły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/scre
+ en/opportunities/topic-details/euba-efsa-2026-plants-02
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/euba-efsa-2026-plants-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7bc9bade6eeb5452652@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:EU Bodies and Agencies: Support to EFSA in the risk assessment of a
+ lternative methods for the use and disposal of animal by-products and deri
+ ved products – termin
+DESCRIPTION:Nabór EUBA-EFSA-2026-BIOHAW-01\n• Support to EFSA in the ris
+ k assessment of alternative methods for the use and disposal of animal by-
+ products and derived products (EUBA-EFSA-2026-BIOHAW-01)\nSzczegóły: htt
+ ps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportu
+ nities/topic-details/euba-efsa-2026-biohaw-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/euba-efsa-2026-biohaw-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d23532951a10cc0d94b7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Europejski Fundusz Obronny: Maturing projects for possible future E
+ uropean Defence Projects of Common Interest and preparing their implementa
+ tion roadmap – termin
+DESCRIPTION:Nabór EDF-EDIP-P-2026-FNLC-CSA\n• Maturing projects for poss
+ ible future European Defence Projects of Common Interest and preparing the
+ ir implementation roadmap (EDF-EDIP-P-2026-FNLC-CSA-PREP)\nSzczegóły: ht
+ tps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opport
+ unities/topic-details/edf-edip-p-2026-fnlc-csa-prep
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-p-2026-fnlc-csa-prep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:063b37e77bea4970c194@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Fundusz Bezpieczeństwa Wewnętrznego: nabór ISF-2026-TF2-AG-CYBER
+  – termin (2 tematy)
+DESCRIPTION:Nabór ISF-2026-TF2-AG-CYBER\n• Digital Investigations (ISF-2
+ 026-TF2-AG-CYBER-DIGITAL)\n• Standardisation (ISF-2026-TF2-AG-CYBER-STAN
+ DARD)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ISF-
+ 2026-TF2-AG-CYBER
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ISF-2026-TF2-AG-CYBER
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c099d243d5158da64f2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:NCN: OPUS 32 (także OPUS LAP/Weave) – termin
+DESCRIPTION:Projekty badawcze dla badaczy na każdym etapie kariery\, bez w
+ zględu na stopień\; wersja LAP/Weave – ze współpracą z zespołem za
+ granicznym.\nSzczegóły: https://www.ncn.gov.pl/ogloszenia/konkursy/opus3
+ 2
+URL:https://www.ncn.gov.pl/ogloszenia/konkursy/opus32
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c3230c2c206d4bd5daf@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:NCN: SONATA 22 – termin
+DESCRIPTION:Projekty badawcze osób\, które uzyskały stopień doktora 2
+ –7 lat przed rokiem złożenia wniosku (w tym naborze: od 1.01.2019 do 3
+ 1.12.2024). Godzina: 14:00.\nSzczegóły: https://www.ncn.gov.pl/ogloszeni
+ a/konkursy/sonata22
+URL:https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e706a0e23e93ce9bd49@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:NCBR: POLNORIS – projekty B+R z partnerem z Norwegii\, Islandii l
+ ub Liechtensteinu – termin
+DESCRIPTION:Fundusze EOG\, program Badania stosowane i innowacje: badania p
+ rzemysłowe i prace rozwojowe w konsorcjach z partnerem z państw-darczyń
+ ców\; promotorem projektu może być organizacja badawcza z Polski. Godzi
+ na: 15:00.\nSzczegóły: https://www.gov.pl/web/ncbr/konkurs-polnoris
+URL:https://www.gov.pl/web/ncbr/konkurs-polnoris
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbd4decceaec5852b332@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:NAWA: Polskie Powroty NAWA 2026 – termin
+DESCRIPTION:Zatrudnienie w Polsce naukowca wracającego z zagranicy: Junior
+  Fellow (doktorat nie wcześniej niż 7 lat przed wnioskiem) do 1\,24 mln 
+ zł\, Senior Fellow (min. 4 lata pracy naukowej za granicą) do 2\,38 mln 
+ zł\; wniosek składa uczelnia. Godzina: 15:00.\nSzczegóły: https://nawa
+ .gov.pl/naukowcy/polskie-powroty/ogloszenie
+URL:https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac04722c8dda5b4fca7d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Horyzont Europa: European Startup and Scaleup Hubs pilot – termin
+DESCRIPTION:Nabór HORIZON-EIE-2027-02\n• European Startup and Scaleup Hu
+ bs pilot (HORIZON-EIE-2027-02-CONNECT-01)\nSzczegóły: https://ec.europa.
+ eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-de
+ tails/horizon-eie-2027-02-connect-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eie-2027-02-connect-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a68fe3f9c4077d6a1cb5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Europe Direct: Selection of partners to carry out EUROPE DIRECT act
+ ivities in CZECHIA (2027-2030) – termin
+DESCRIPTION:Nabór ED-2026-CZECHIA-FPA\n• Selection of partners to carry 
+ out EUROPE DIRECT activities in CZECHIA (2027-2030) (ED-2026-CZECHIA-FPA)\
+ nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
+ al/screen/opportunities/topic-details/ed-2026-czechia-fpa
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/ed-2026-czechia-fpa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:905cec2c828b2be8ed83@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Pilot Projects and Preparation Actions: Sport Supports - emergency 
+ sport actions for youth – termin
+DESCRIPTION:Nabór PPPA-SPORT-2026-EMERGENCY-YOUTH\n• Sport Supports - em
+ ergency sport actions for youth (PPPA-SPORT-2026-EMERGENCY-YOUTH)\nSzczeg
+ óły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/scre
+ en/opportunities/topic-details/pppa-sport-2026-emergency-youth
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/pppa-sport-2026-emergency-youth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:408cf7e2a96d41bf1885@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
+ niosek wstępny (EPSS)
+DESCRIPTION:Międzynarodowe projekty (co najmniej 3 zespoły z 3 krajów) o
+  ochronie dziedzictwa kulturowego przed skutkami zmian klimatu\; Partnerst
+ wo Europejskie Resilient Cultural Heritage. Godzina: 14:00.\nSzczegóły: 
+ https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe6a93ea3d9ced52c51@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Horyzont Europa: ERC Consolidator Grant – termin
+DESCRIPTION:Nabór ERC-2027-COG\n• ERC Consolidator Grant (ERC-2027-COG)\
+ nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
+ al/screen/opportunities/topic-details/erc-2027-cog
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erc-2027-cog
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86c7c75a7944da4076da@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Horyzont Europa: Demonstrating place-based experimentation and inno
+ vation spaces as enabling environments for scaling EU Missions – termin
+DESCRIPTION:Nabór HORIZON-MISS-2026-07\n• Demonstrating place-based expe
+ rimentation and innovation spaces as enabling environments for scaling EU 
+ Missions (HORIZON-MISS-2026-07-CROSS-04)\nSzczegóły: https://ec.europa.e
+ u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
+ ails/horizon-miss-2026-07-cross-04
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-miss-2026-07-cross-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fbe5907ab99fbc224c2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Information Measures for the EU Cohesion policy: Information measur
+ es for the EU Cohesion policy for 2026 – termin
+DESCRIPTION:Nabór IMREG-2026-INFOME\n• Information measures for the EU C
+ ohesion policy for 2026 (IMREG-2026-INFOME)\nSzczegóły: https://ec.europ
+ a.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-
+ details/imreg-2026-infome
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/imreg-2026-infome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb3655f38af5fbb2977@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cyfrowa Europa: nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-11 – termin
+  (7 tematów)
+DESCRIPTION:Nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-11\n• Strengthening cyb
+ ersecurity capacities of European SMEs  with cybersecure AI-powered soluti
+ ons (DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME)\n• Coordinated preparedne
+ ss testing and other preparedness actions (DIGITAL-ECCC-2027-DEPLOY-CYBER-
+ 11-COORDPREP)\n• Cybersecure tools\, technologies and services relying o
+ n AI (DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI)\n• Dual-use technologie
+ s (DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE)\n• Strengthening EU cybers
+ ecurity capacities & capabilities in line with legislative requirements (D
+ IGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG)\n• Enhancing the NCC Network (DI
+ GITAL-ECCC-2027-DEPLOY-CYBER-11-NCC)\n• Regional Cable Hubs (DIGITAL-ECC
+ C-2027-DEPLOY-CYBER-11-REGCABH)\nSzczegóły: https://dawid-j-mat.github.i
+ o/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEPLOY-CYBER-11
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEP
+ LOY-CYBER-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4989e0c81a50dfe75039@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Horyzont Europa: nabór HORIZON-NATURE-2027-01 – termin (3 tematy
+ )
+DESCRIPTION:Nabór HORIZON-NATURE-2027-01\n• Understanding the nature and
+  the extent of the effects of PFAS on biodiversity and ecosystem services 
+ (HORIZON-NATURE-2027-01-01)\n• Better understanding\, anticipating
+  and addressing the biodiversity benefits and impacts of the clean and
+  digital industries (HORIZON-NATURE-2027-01-02)\n• Systemic approaches t
+ o accelerate transformative change for biodiversity (HORIZON-NATURE-2027-0
+ 1-03)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORI
+ ZON-NATURE-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-NATURE-2027-0
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a2f22d8a80df8b68c29@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Horyzont Europa: nabór HORIZON-NATURE-2027-02 – termin (5 temat
+ ów)
+DESCRIPTION:Nabór HORIZON-NATURE-2027-02\n• Assessing direct and indirec
+ t drivers of biodiversity decline of invertebrates (HORIZON-NATURE-2027-02
+ -01)\n• Living labs co-creating solutions for the restoration of ecosyst
+ ems addressing implementation bottlenecks and improving resilience to risk
+ s (HORIZON-NATURE-2027-02-02)\n• Networking to scale up living labs for 
+ nature restoration solutions and to address bottlenecks to implementation 
+ (HORIZON-NATURE-2027-02-03)\n• Innovative solutions to fight wildlife tr
+ afficking and to reduce invasion of invasive alien species (HORIZON-NATURE
+ -2027-02-04)\n• Cost-effective biodiversity monitoring for EU policies (
+ HORIZON-NATURE-2027-02-05)\nSzczegóły: https://dawid-j-mat.github.io/rad
+ ar-naborow-us/?q=HORIZON-NATURE-2027-02
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-NATURE-2027-0
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94305bb64f203810e835@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Kreatywna Europa: Innovative tools and business models – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-INNOVBUSMOD\n• Innovative tools and bu
+ siness models (CREA-MEDIA-2027-INNOVBUSMOD)\nSzczegóły: https://ec.europ
+ a.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-
+ details/crea-media-2027-innovbusmod
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-innovbusmod
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c34761f79e2984552f6@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:EU4Health: Call for proposals for operating grants in 2027 to non-g
+ overnmental organisations: financial contribution to the functioning of he
+ alth non-governmental organisations implementing one or more specific obje
+ ctives of Regulation (EU) 2021/522  (OA-g-26-91 ) – termin
+DESCRIPTION:Nabór EU4H-2027-SANTE-OG\n• Call for proposals for operating
+  grants in 2027 to non-governmental organisations: financial contribution 
+ to the functioning of health non-governmental organisations implementing o
+ ne or more specific objectives of Regulation (EU) 2021/522  (OA-g-26-91 ) 
+ (EU4H-2027-SANTE-OG)\nSzczegóły: https://ec.europa.eu/info/funding-tende
+ rs/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante
+ -og
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/eu4h-2027-sante-og
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a26d67beb9d97ba7dd2e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Erasmus+: Large scale not-for-profit European sport event – termi
+ n
+DESCRIPTION:Nabór ERASMUS-SPORT-2027-LSSNCESE\n• Large scale not-for-pro
+ fit European sport event (ERASMUS-SPORT-2027-LSSNCESE)\nSzczegóły: https
+ ://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportuni
+ ties/topic-details/erasmus-sport-2027-lssncese
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-sport-2027-lssncese
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d460949419f612a894f8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Erasmus+: Not-for-profit European sport events – termin
+DESCRIPTION:Nabór ERASMUS-SPORT-2027-SNCESE\n• Not-for-profit European s
+ port events (ERASMUS-SPORT-2027-SNCESE)\nSzczegóły: https://ec.europa.eu
+ /info/funding-tenders/opportunities/portal/screen/opportunities/topic-deta
+ ils/erasmus-sport-2027-sncese
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-sport-2027-sncese
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a102615653e3823f75e6@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Kreatywna Europa: NEWS - Media Literacy – termin
+DESCRIPTION:Nabór CREA-CROSS-2027-MEDIALITERACY\n• NEWS - Media Literacy
+  (CREA-CROSS-2027-MEDIALITERACY)\nSzczegóły: https://ec.europa.eu/info/f
+ unding-tenders/opportunities/portal/screen/opportunities/topic-details/cre
+ a-cross-2027-medialiteracy
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-cross-2027-medialiteracy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:848e42a99c501dfff188@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Information Measures for the Common Agricultural Policy: Support fo
+ r information measures relating to the common agricultural policy (IMCAP) 
+ – termin
+DESCRIPTION:Nabór IMCAP-2027-INFOME\n• Support for information measures 
+ relating to the common agricultural policy (IMCAP) (IMCAP-2027-INFOME)\nSz
+ czegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/
+ screen/opportunities/topic-details/imcap-2027-infome
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/imcap-2027-infome
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fee0372231dbc45e816e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Kreatywna Europa: Films on the Move – termin (etap 1)
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE\n• Films on the Move (CREA-MED
+ IA-2027-FILMOVE)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/o
+ pportunities/portal/screen/opportunities/topic-details/crea-media-2027-fil
+ move
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-filmove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79c26545f5e424b8c667@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Kreatywna Europa: Circulation of European literary works – termin
+DESCRIPTION:Nabór CREA-CULT-2027-LIT\n• Circulation of European literary
+  works (CREA-CULT-2027-LIT)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cul
+ t-2027-lit
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-cult-2027-lit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:692d97ff994b10421366@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:EU Bodies and Agencies: Support to the re-evaluation of approved fo
+ od additives under Regulation (EU) No 257/2010 – termin
+DESCRIPTION:Nabór EUBA-EFSA-2027-FIP-01\n• Support to the re-evaluation 
+ of approved food additives under Regulation (EU) No 257/2010 (EUBA-EFSA-20
+ 27-FIP-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportu
+ nities/portal/screen/opportunities/topic-details/euba-efsa-2027-fip-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/euba-efsa-2027-fip-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b60fa1b918aee28e0b5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Horyzont Europa: Advancing promising results from Pillar II collabo
+ rative research through the innovation journey – termin
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-02\n• Advancing promising result
+ s from Pillar II collaborative research through the innovation journey (HO
+ RIZON-BRIDGING-2027-02-05)\nSzczegóły: https://ec.europa.eu/info/funding
+ -tenders/opportunities/portal/screen/opportunities/topic-details/horizon-b
+ ridging-2027-02-05
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-bridging-2027-02-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3b2d97ddb327f9229b@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Horyzont Europa: Quantum Machine Learning – termin
+DESCRIPTION:Nabór HORIZON-JU-EUROHPC-2026-QML-07\n• Quantum Machine Lear
+ ning (HORIZON-JU-EUROHPC-2026-QML-07-01)\nSzczegóły: https://ec.europa.e
+ u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
+ ails/horizon-ju-eurohpc-2026-qml-07-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ae2623478cd6b09a2c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:NCBR: Ścieżka SMART – projekty w konsorcjach (FENG\, nabór 004
+ /26) – termin
+DESCRIPTION:Projekty badawczo-rozwojowe konsorcjów\, którym przewodzi prz
+ edsiębiorstwo\; uczelnia może być członkiem konsorcjum. Godzina: 16:00
+ .\nSzczegóły: https://www.gov.pl/web/ncbr/feng0101-ip01-00426-sciezka-sm
+ art-projekty-realizowane-w-konsorcjach
+URL:https://www.gov.pl/web/ncbr/feng0101-ip01-00426-sciezka-smart-projekty-
+ realizowane-w-konsorcjach
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20e0db628179dfb13a12@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
+ – wniosek wstępny
+DESCRIPTION:Międzynarodowe\, interdyscyplinarne projekty (co najmniej 3 ze
+ społy z 3 krajów) o powstawaniu i rozprzestrzenianiu się oporności na 
+ środki przeciwdrobnoustrojowe\; Partnerstwo Europejskie One Health AMR. G
+ odzina: 13:00.\nSzczegóły: https://ncn.gov.pl/ogloszenia/konkursy/ohamr2
+ 027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b2372a371de7478928c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-01 – termin (11 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL4-2027-01\n• Advanced manufacturing for key 
+ products (IA) (Made in Europe partnership) (HORIZON-CL4-2027-01-MAT-PROD-0
+ 2)\n• Factory processes and automation for de- and re-manufacturing (RIA
+ ) (Made in Europe partnership) (HORIZON-CL4-2027-01-MAT-PROD-03)\n• Circ
+ ular innovative advanced materials: facilitating the transition from desig
+ n to markets (RIA) (Innovative Advanced Materials for the EU and Made in E
+ urope partnerships) (HORIZON-CL4-2027-01-MAT-PROD-06)\n• Textile circula
+ rity through advanced processing and manufacturing technologies and system
+  approaches (IA) (Textiles for the Future partnership) (HORIZON-CL4-2027-0
+ 1-MAT-PROD-08)\n• Technologies for innovative processing of raw material
+ s (IA) (HORIZON-CL4-2027-01-MAT-PROD-16)\n• Expert network on Critical r
+ aw materials (CSA) (HORIZON-CL4-2027-01-MAT-PROD-17)\n• Innovative advan
+ ced materials and new production processes – reducing dependencies on Cr
+ itical and Strategic Raw Materials (IA) (Innovative Advanced Materials for
+  the EU and Processes4Planet partnerships) (HORIZON-CL4-2027-01-MAT-PROD-2
+ 2)\n• Unlocking the potential of academic intellectual assets for indust
+ ry\, SMEs and startups (CSA) (HORIZON-CL4-2027-01-MAT-PROD-42)\n• Pilot 
+ access schemes to Technology Infrastructures for European startups\, scale
+ ups and innovative SMEs (CSA) (HORIZON-CL4-2027-01-MAT-PROD-47)\n• ‘Pr
+ oof of market’ to improve valorisation and commercialisation of Horizon 
+ generated R&I results (IA) (HORIZON-CL4-2027-01-MAT-PROD-49)\n• European
+  network for upscaling venture builders’ roles in research performing or
+ ganisations (CSA) (HORIZON-CL4-2027-01-MAT-PROD-50)\nSzczegóły: https://
+ dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22ec32438c8a0b9e45ca@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-02-two-stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL4-2027-02-two-stage\n• New approaches for Hu
+ man/AI collaboration for the workforce of the future (RIA) (Made in Europe
+  and AI\, Data and Robotics partnerships) (HORIZON-CL4-2027-02-DIGITAL-EME
+ RGING-52-TWO-STAGE)\n• Efficient energy input from renewable sources and
+  energy management in the process industries (IA) (Processes4Planet and In
+ novative Advanced Materials for the EU partnerships) (HORIZON-CL4-2027-02-
+ MAT-PROD-32-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-CL4-2027-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-02-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2df1bc4ed99e1a06932@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-06 – termin (2 tematy)
+DESCRIPTION:Nabór HORIZON-CL4-2027-06\n• Fast Track to Research and Inno
+ vation for breakthroughs in industrial technologies (Research and Innovati
+ on Action) (HORIZON-CL4-2027-01-MAT-PROD-61)\n• Fast Track to Innovation
+  for breakthroughs in the Chemical Industry Action Plan  (Research and Inn
+ ovation Action) (HORIZON-CL4-2027-01-MAT-PROD-62)\nSzczegóły: https://da
+ wid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-06
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6f14dd4678ecb6b5d4@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Horyzont Europa: nabór HORIZON-RAISE-2027-01 – termin (3 tematy)
+DESCRIPTION:Nabór HORIZON-RAISE-2027-01\n• Automated Scientific Discover
+ y - Materials Science (RAISE pilot) (RIA) (HORIZON-RAISE-2027-01-01)\n• 
+ Automated Scientific Discovery – Food (RAISE pilot) (HORIZON-RAISE-2027-
+ 01-02)\n• Developing a model for a Data Lab for Science linking with EOS
+ C and RAISE (RAISE pilot) (CSA) (HORIZON-RAISE-2027-01-04)\nSzczegóły: h
+ ttps://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-RAISE-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-RAISE-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12b99c1b8245fc383c9d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Kreatywna Europa: European video games and immersive content – te
+ rmin
+DESCRIPTION:Nabór CREA-MEDIA-2027-DEVVGIM\n• European video games and im
+ mersive content (CREA-MEDIA-2027-DEVVGIM)\nSzczegóły: https://ec.europa.
+ eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-de
+ tails/crea-media-2027-devvgim
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-devvgim
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6afede13c1838f28ed@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Neighbourhood\, Development and International Cooperation Instrumen
+ t – Global Europe: Intra-Africa Academic Mobility Scheme – termin
+DESCRIPTION:Nabór NDICI-2026-MOBAF\n• Intra-Africa Academic Mobility Sch
+ eme (NDICI-2026-MOBAF)\nSzczegóły: https://ec.europa.eu/info/funding-ten
+ ders/opportunities/portal/screen/opportunities/topic-details/ndici-2026-mo
+ baf
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/ndici-2026-mobaf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66c3b7bb8eb2424a136e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: Jean Monnet Actions for other fields of Education and Tra
+ ining: Learning EU – termin
+DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-LEARNING-EU\n• Jean Monnet Actio
+ ns for other fields of Education and Training: Learning EU (ERASMUS-JMO-20
+ 27-OFET-LEARNING-EU)\nSzczegóły: https://ec.europa.eu/info/funding-tende
+ rs/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-202
+ 7-ofet-learning-eu
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c6435c68340da787ef@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: Jean Monnet Actions for other fields of Education and Tra
+ ining: Teacher Training – termin
+DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-TT\n• Jean Monnet Actions for ot
+ her fields of Education and Training: Teacher Training (ERASMUS-JMO-2027-O
+ FET-TT)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunit
+ ies/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-tt
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-jmo-2027-ofet-tt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb9707d2763dccf39b46@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: nabór ERASMUS-JMO-2027-HEI-TCH-RSCH – termin (3 tematy
+ )
+DESCRIPTION:Nabór ERASMUS-JMO-2027-HEI-TCH-RSCH\n• ERASMUS-JMO-2027-CHAI
+ R (ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR)\n• ERASMUS-JMO-2027-CoE (ERASMUS
+ -JMO-2027-HEI-TCH-RSCH-COE)\n• ERASMUS-JMO-2027-MODULE (ERASMUS-JMO-2027
+ -HEI-TCH-RSCH-MODULE)\nSzczegóły: https://dawid-j-mat.github.io/radar-na
+ borow-us/?q=ERASMUS-JMO-2027-HEI-TCH-RSCH
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-JMO-2027-HEI-
+ TCH-RSCH
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e62a68699ae901046abb@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: nabór ERASMUS-JMO-2027-NETWORKS – termin (5 tematów)
+DESCRIPTION:Nabór ERASMUS-JMO-2027-NETWORKS\n• Jean Monnet Networks on i
+ nternal policy: Strategic autonomy of the European political area – digi
+ tal and economic independence (ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO)\n
+ • Jean Monnet Network on internal policy: The role of education and cult
+ ure for integration and cooperation in Europe (ERASMUS-JMO-2027-NETWORKS-H
+ EI-EU-EDU-CUL)\n• Jean Monnet Network on external policy: EU-Canada (ERA
+ SMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA)\n• Jean Monnet Network on exte
+ rnal policy: EU-Ukraine-Moldova (ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-M
+ LD)\n• Jean Monnet Networks in other fields of education and training (E
+ RASMUS-JMO-2027-NETWORKS-SCHOOLS)\nSzczegóły: https://dawid-j-mat.github
+ .io/radar-naborow-us/?q=ERASMUS-JMO-2027-NETWORKS
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-JMO-2027-NETW
+ ORKS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56857e1c1422168a2a90@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Kreatywna Europa: nabór CREA-CROSS-2027-JOURPART – termin (2 tem
+ aty)
+DESCRIPTION:Nabór CREA-CROSS-2027-JOURPART\n• NEWS - JOURNALISM PARTNERS
+ HIPS - COLLABORATIONS (CREA-CROSS-2027-JOURPART-COLLABORATIONS)\n• NEWS 
+ - JOURNALISM PARTNERSHIPS - PLURALISM (CREA-CROSS-2027-JOURPART-PLURALISM)
+ \nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-CROS
+ S-2027-JOURPART
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-CROSS-2027-JOURP
+ ART
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d811b308524aee140f0@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Erasmus+: nabór ERASMUS-EDU-2027-CBHE – termin (11 tematów)
+DESCRIPTION:Nabór ERASMUS-EDU-2027-CBHE\n• Capacity Building in Higher E
+ ducation: Cross-Regional (ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL)\n• Capac
+ ity Building in Higher Education: Western Balkans (ERASMUS-EDU-2027-CBHE-R
+ EGION-1)\n• Capacity Building in Higher Education: Latin America (ERASMU
+ S-EDU-2027-CBHE-REGION-10)\n• Capacity Building in Higher Education: Car
+ ibbean (ERASMUS-EDU-2027-CBHE-REGION-11)\n• Capacity Building in Higher 
+ Education: Neighbourhood East (ERASMUS-EDU-2027-CBHE-REGION-2)\n• Capaci
+ ty Building in Higher Education: South Mediterranean (ERASMUS-EDU-2027-CBH
+ E-REGION-3)\n• Capacity Building in Higher Education: Asia (ERASMUS-EDU-
+ 2027-CBHE-REGION-5A)\n• Capacity Building in Higher Education: Central A
+ sia (ERASMUS-EDU-2027-CBHE-REGION-6)\n• Capacity Building in Higher Educ
+ ation: Middle East (ERASMUS-EDU-2027-CBHE-REGION-7A)\n• Capacity Buildin
+ g in Higher Education: Pacific (ERASMUS-EDU-2027-CBHE-REGION-8A)\n• Capa
+ city Building in Higher Education: Sub-Saharan Africa (ERASMUS-EDU-2027-CB
+ HE-REGION-9)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/
+ ?q=ERASMUS-EDU-2027-CBHE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-CBHE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f3046e46068fb6e2207@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Kreatywna Europa: nabór CREA-MEDIA-2027-TVONLINE – termin (3 tem
+ aty)
+DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE\n• TV and online content Anim
+ ation projects (CREA-MEDIA-2027-TVONLINE-1)\n• TV and online content Doc
+ umentary projects (CREA-MEDIA-2027-TVONLINE-2)\n• TV and online content 
+ Fiction projects (CREA-MEDIA-2027-TVONLINE-3)\nSzczegóły: https://dawid-
+ j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONLINE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONL
+ INE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7addf00c4cc7fc51898@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Erasmus+: Erasmus Mundus Design Measures – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-EMJM-DESIGN\n• Erasmus Mundus Design 
+ Measures (ERASMUS-EDU-2027-EMJM-DESIGN)\nSzczegóły: https://ec.europa.eu
+ /info/funding-tenders/opportunities/portal/screen/opportunities/topic-deta
+ ils/erasmus-edu-2027-emjm-design
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-emjm-design
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5dca0f6bdf11f999f140@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Erasmus+: Erasmus Mundus Joint Masters – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-EMJM-MOB\n• Erasmus Mundus Joint 
+ Masters (ERASMUS-EDU-2027-PEX-EMJM-MOB)\nSzczegóły: https://ec.europa.eu
+ /info/funding-tenders/opportunities/portal/screen/opportunities/topic-deta
+ ils/erasmus-edu-2027-pex-emjm-mob
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-pex-emjm-mob
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7373010c14ddc76f2ff2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Europejski Fundusz Obronny: Support for the functioning of SEAPs\, 
+ including  for the purpose of establishing\, managing and maintaining defe
+ nce industrial readiness pools – termin
+DESCRIPTION:Nabór EDF-EDIP-P-2026-2027-FNLC-SA\n• Support for the functi
+ oning of SEAPs\, including  for the purpose of establishing\, managing and
+  maintaining defence industrial readiness pools (EDF-EDIP-P-2026-2027-FNLC
+ -SA-SEAP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
+ ities/portal/screen/opportunities/topic-details/edf-edip-p-2026-2027-fnlc-
+ sa-seap
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-p-2026-2027-fnlc-sa-seap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63bf363f147b3b74b9e3@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Europejski Fundusz Obronny: Unmanned systems and counter-unmanned s
+ ystems – termin
+DESCRIPTION:Nabór EDF-EDIP-USI-2027-LS-IRA\n• Unmanned systems and count
+ er-unmanned systems (EDF-EDIP-USI-2027-LS-IRA-CUXS)\nSzczegóły: https://
+ ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunitie
+ s/topic-details/edf-edip-usi-2027-ls-ira-cuxs
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-usi-2027-ls-ira-cuxs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6d9520a4a6bc44d38d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Europejski Fundusz Obronny: nabór EDF-EDIP-P-2027-FNLC-CPA – ter
+ min (3 tematy)
+DESCRIPTION:Nabór EDF-EDIP-P-2027-FNLC-CPA\n• Air and missile defence sy
+ stems (EDF-EDIP-P-2027-FNLC-CPA-AMDS)\n• C5ISR and other space-related p
+ roducts (EDF-EDIP-P-2027-FNLC-CPA-C5ISRS)\n• Ground and naval platforms 
+ and systems (EDF-EDIP-P-2027-FNLC-CPA-GNPS)\nSzczegóły: https://dawid-j-
+ mat.github.io/radar-naborow-us/?q=EDF-EDIP-P-2027-FNLC-CPA
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=EDF-EDIP-P-2027-FNLC-
+ CPA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:413b4ecba3c768992590@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Europejski Fundusz Obronny: nabór EDF-EDIP-P-2027-LS-IRA – termi
+ n (2 tematy)
+DESCRIPTION:Nabór EDF-EDIP-P-2027-LS-IRA\n• Key electronic components (E
+ DF-EDIP-P-2027-LS-IRA-KEC)\n• Platforms and end-products (EDF-EDIP-P-202
+ 7-LS-IRA-PE)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/
+ ?q=EDF-EDIP-P-2027-LS-IRA
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=EDF-EDIP-P-2027-LS-IR
+ A
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:385bcba7e736f575d1aa@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Horyzont Europa: A stronger Global Ocean Observing System to enhanc
+ e Europe’s strategic autonomy\, climate resilience and biodiversity cons
+ ervation – termin
+DESCRIPTION:Nabór HORIZON-NATURE-2027-04\n• A stronger Global Ocean Obse
+ rving System to enhance Europe’s strategic autonomy\, climate resilience
+  and biodiversity conservation (HORIZON-NATURE-2027-04-01)\nSzczegóły: h
+ ttps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/oppor
+ tunities/topic-details/horizon-nature-2027-04-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-nature-2027-04-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e6d9d18c1d89b0965e8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Horyzont Europa: Valorising Horizon project results via innovation 
+ ecosystems – termin
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-06\n• Valorising Horizon project
+  results via innovation ecosystems (HORIZON-BRIDGING-2027-06-02)\nSzczegó
+ ły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen
+ /opportunities/topic-details/horizon-bridging-2027-06-02
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-bridging-2027-06-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0251b7fe290f52c5d929@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Horyzont Europa: nabór HORIZON-BRIDGING-2027-01 – termin (4 tema
+ ty)
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-01\n• EU AI Media Platform – m
+ odular multilingual public-interest infrastructure for European news and a
+ udiovisual media (IA) - Apply AI (HORIZON-BRIDGING-2027-01-09)\n• Autono
+ mous Drive Ambition Cities (IA) - Apply AI (HORIZON-BRIDGING-2027-01-10)\n
+ • Large-Scale piloting of next-generation AI-driven digital platforms fo
+ r a more affordable\, secure and sustainable European energy system (IA) -
+  Apply AI (HORIZON-BRIDGING-2027-01-12)\n• EU Frontier AI Initiative: Ad
+ vanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI 
+ (HORIZON-BRIDGING-2027-01-13)\nSzczegóły: https://dawid-j-mat.github.io/
+ radar-naborow-us/?q=HORIZON-BRIDGING-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027
+ -01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e857b945548deba4360@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Horyzont Europa: nabór HORIZON-BRIDGING-2027-04 – termin (3 tema
+ ty)
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-04\n• Bringing innovative climat
+ e preparedness and resilience solutions closer to the market (HORIZON-BRID
+ GING-2027-04-03)\n• Sustainability and resilience of climate projections
+  and related data records for European and global science and policy (HORI
+ ZON-BRIDGING-2027-04-08)\n• Detection\, monitoring\, modelling\, and att
+ ribution capabilities for Solar Radiation Modification (SRM) activities an
+ d assessing their impacts on Earth's climate and ecosystems (HORIZON-BRIDG
+ ING-2027-04-11)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-
+ us/?q=HORIZON-BRIDGING-2027-04
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027
+ -04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:77b78fc7554179c20e7c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Horyzont Europa: nabór HORIZON-HLTH-2027-01 – termin (10 temató
+ w)
+DESCRIPTION:Nabór HORIZON-HLTH-2027-01\n• Personalised approaches to red
+ uce risks from Adverse Drug Reactions due to administration of multiple me
+ dications (HORIZON-HLTH-2027-01-CARE-02)\n• Development of novel small m
+ olecule antiviral therapeutics for pathogens with epidemic potential (HORI
+ ZON-HLTH-2027-01-DISEASE-05)\n• Development of monoclonal antibodies to 
+ prevent and treat infections from Flaviviruses (HORIZON-HLTH-2027-01-DISEA
+ SE-06)\n• Development of monoclonal antibodies to prevent and treat infe
+ ctions from Filo-\, Nairo-\, Phenui-\, Picorna- and Toga viruses (HORIZON-
+ HLTH-2027-01-DISEASE-07)\n• Development of innovative antimicrobials aga
+ inst pathogens resistant to antimicrobials (HORIZON-HLTH-2027-01-DISEASE-0
+ 8)\n• Prevention and management of chronic non-communicable diseases in 
+ children and young people (GACD) (HORIZON-HLTH-2027-01-DISEASE-10)\n• In
+ tegrating climate-related exposures into the human exposome and characteri
+ sing its changes in response to climate change (HORIZON-HLTH-2027-01-ENVHL
+ TH-02)\n• Tools and technologies to support health adaptation to climate
+  change (HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03)\n• Development of ce
+ ll-free protein synthesis platforms for discovery and/or production of bio
+ logicals (HORIZON-HLTH-2027-01-IND-01)\n• Addressing disabilities throug
+ h the life course to support independent living and inclusion (HORIZON-HLT
+ H-2027-01-STAYHLTH-01)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-HLTH-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a7e42534cc905053891@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Horyzont Europa: nabór HORIZON-HLTH-2027-02-two-stage – termin (
+ 4 tematy)
+DESCRIPTION:Nabór HORIZON-HLTH-2027-02-two-stage\n• Innovative healthcar
+ e interventions for non-communicable diseases (HORIZON-HLTH-2027-02-DISEAS
+ E-01-TWO-STAGE)\n• Clinical trials for advancing innovative intervention
+ s for neurodegenerative diseases (HORIZON-HLTH-2027-02-DISEASE-14-TWO-STAG
+ E)\n• Portable and versatile Point-of-care diagnostics (HORIZON-HLTH-202
+ 7-02-IND-02-TWO-STAGE)\n• Development of predictive biomarkers of diseas
+ e progression and treatment response by using AI methodologies for chronic
+  non-communicable diseases (HORIZON-HLTH-2027-02-TOOL-01-TWO-STAGE)\nSzcze
+ góły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-202
+ 7-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-02-
+ two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f35151f8eb773c9c4bf@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Erasmus+: European Degree Exploratory Action – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2026-EUED\n• European Degree Exploratory A
+ ction (ERASMUS-EDU-2026-EUED)\nSzczegóły: https://ec.europa.eu/info/fund
+ ing-tenders/opportunities/portal/screen/opportunities/topic-details/erasmu
+ s-edu-2026-eued
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2026-eued
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc9341256d71f2e5efb6@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:EFMRA: Improving scientific knowledge to strengthen the science-bas
+ is of management decisions under the CFP – termin
+DESCRIPTION:Nabór EMFAF-2027-PIA-ScientificAdviceFisheries\n• Improving 
+ scientific knowledge to strengthen the science-basis of management decisio
+ ns under the CFP (EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES)\nSzczegóły: 
+ https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/oppo
+ rtunities/topic-details/emfaf-2027-pia-scientificadvicefisheries
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/emfaf-2027-pia-scientificadvicefisheries
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89e02a7759c790394ad5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Erasmus+: Erasmus + Teacher Academies – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-TEACH-ACA\n• Erasmus + Teacher Ac
+ ademies (ERASMUS-EDU-2027-PEX-TEACH-ACA)\nSzczegóły: https://ec.europa.e
+ u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
+ ails/erasmus-edu-2027-pex-teach-aca
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-pex-teach-aca
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef96bb6541bc06f82fda@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:CERV: CERV-2026-CITIZENS-VALUES – termin
+DESCRIPTION:Nabór CERV-2026-CITIZENS-VALUES\n• CERV-2026-CITIZENS-VALUES
+  (CERV-2026-CITIZENS-VALUES)\nSzczegóły: https://ec.europa.eu/info/fundi
+ ng-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-20
+ 26-citizens-values
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/cerv-2026-citizens-values
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a4b89a1c49d0205169@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:CERV: nabór CERV-2026-CITIZENS-REM – termin (5 tematów)
+DESCRIPTION:Nabór CERV-2026-CITIZENS-REM\n• Strengthening the remembranc
+ e of Roma victims (CERV-2026-CITIZENS-REM-GENCRIME-1)\n• Strengthening t
+ he remembrance of LGBTIQ+ victims and other victims (CERV-2026-CITIZENS-RE
+ M-GENCRIME-2)\n• Fostering remembrance of the legacy of colonialism\, sl
+ avery\, and migration\, and their impact on contemporary multicultural Eur
+ opean societies. (CERV-2026-CITIZENS-REM-HISTMIGRATION)\n• Strengthening
+  the remembrance of the Holocaust against Jewish people. (CERV-2026-CITIZE
+ NS-REM-HOLOCAUSTJEW)\n• Remembering democratic transitions\, the (re-)bu
+ ilding of democratic institutions\, and strengthening society based on the
+  rule of law\, democracy\, and fundamental rights. (CERV-2026-CITIZENS-REM
+ -TRANSITION)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/
+ ?q=CERV-2026-CITIZENS-REM
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CERV-2026-CITIZENS-RE
+ M
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb9d85eec1104e7d8ba@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:EU Bodies and Agencies: Selection of hosting sites and fellows for 
+ EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme – te
+ rmin
+DESCRIPTION:Nabór EUBA-EFSA-2027-ENREL-01\n• Selection of hosting sites 
+ and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) 
+ Programme (EUBA-EFSA-2027-ENREL-01)\nSzczegóły: https://ec.europa.eu/inf
+ o/funding-tenders/opportunities/portal/screen/opportunities/topic-details/
+ euba-efsa-2027-enrel-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/euba-efsa-2027-enrel-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca38cb75b5ef044873d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:EU4Health: nabór EU4H-2027-SANTE-01-PJ – termin (11 tematów)
+DESCRIPTION:Nabór EU4H-2027-SANTE-01-PJ\n• Call for proposals to support
+  action for addressing health inequalities in people with intellectual and
+  developmental disabilities across the EU\, focusing on cardiovascular hea
+ lth (DG SANTE) - DP-g-26-09 (EU4H-2027-SANTE-01-PJ-01)\n• Call for propo
+ sals to address the broader impacts of social media on health and well-bei
+ ng\, focusing on the mental health of children and young people (DG SANTE)
+  - DP-g-26-10 (EU4H-2027-SANTE-01-PJ-02)\n• Call for proposals to suppor
+ t dissemination and evaluating the awareness level of the 5th edition of t
+ he European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13 (EU4H-2027-
+ SANTE-01-PJ-03)\n• Call for proposals to support the continued implement
+ ation and sustainability of the inter-specialty cancer training programme 
+ (DG SANTE) - CR/CV&NCD-g-26-14 (EU4H-2027-SANTE-01-PJ-04)\n• Call for pr
+ oposals to support an EU flagship programme on cardiovascular diseases: a 
+ multidisciplinary and patient-centred approach to prevention\, early detec
+ tion\, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15 (EU4H-2027-SANTE-
+ 01-PJ-05)\n• Call for proposals to facilitate the use of emerging AI too
+ ls in primary care and the required health workforce skills (DG SANTE) - H
+ S-g-26-16 (EU4H-2027-SANTE-01-PJ-06)\n• Call for proposals for European 
+ Health Data Space Readiness Package for secondary use of health data (DG S
+ ANTE) - DI-g-26-23 (EU4H-2027-SANTE-01-PJ-07)\n• Call for proposals for 
+ Artificial Intelligence for smart European Health Data Space compliance su
+ pport (DG SANTE) - DI-g-26-24 (EU4H-2027-SANTE-01-PJ-08)\n• Call for pro
+ posals for advancing Artificial Intelligence in healthcare through local p
+ erformance assessment (DG SANTE) - DI-g-26-25 (EU4H-2027-SANTE-01-PJ-09)\n
+ • Call for proposals for designing the ecosystem for multimodal Artifici
+ al Intelligence driven prevention and early detection of neurodegenerative
+  diseases (DG SANTE) - DI-g-26-26 (EU4H-2027-SANTE-01-PJ-10)\n• Call for
+  proposals to contribute to the organisation of conferences (DG SANTE) - O
+ A-g-26-27 (EU4H-2027-SANTE-01-PJ-11)\nSzczegóły: https://dawid-j-mat.git
+ hub.io/radar-naborow-us/?q=EU4H-2027-SANTE-01-PJ
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=EU4H-2027-SANTE-01-PJ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b564c6ee30666d2991@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Horyzont Europa: HORIZON-EIC-2027-PATHFINDEROPEN-two-stage – term
+ in (etap 1)
+DESCRIPTION:Nabór HORIZON-EIC-2027-PATHFINDEROPEN-two-stage\n• HORIZON-E
+ IC-2027-PATHFINDEROPEN-two-stage (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAG
+ E)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/p
+ ortal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-t
+ wo-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ccba20113a041abedc1@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Erasmus+: European Youth Together 2027 – termin
+DESCRIPTION:Nabór ERASMUS-YOUTH-2027-YOUTH-TOG\n• European Youth Togethe
+ r 2027 (ERASMUS-YOUTH-2027-YOUTH-TOG)\nSzczegóły: https://ec.europa.eu/i
+ nfo/funding-tenders/opportunities/portal/screen/opportunities/topic-detail
+ s/erasmus-youth-2027-youth-tog
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-youth-2027-youth-tog
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc2ebf910621aac9dce7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Erasmus+: nabór ERASMUS-YOUTH-2027-CB – termin (4 tematy)
+DESCRIPTION:Nabór ERASMUS-YOUTH-2027-CB\n• Capacity Building in the fiel
+ d of Youth in Neighborhood East (ERASMUS-YOUTH-2027-CB-NE)\n• Capacity B
+ uilding in the field of Youth in South Mediterranean Countries (ERASMUS-YO
+ UTH-2027-CB-SMC)\n• Capacity Building in the field of Youth in Sub-Sahar
+ an Africa (ERASMUS-YOUTH-2027-CB-SSA)\n• Capacity Building in the field 
+ of Youth in Western Balkans (ERASMUS-YOUTH-2027-CB-WB)\nSzczegóły: https
+ ://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-YOUTH-2027-CB
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-YOUTH-2027-CB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f26cf7a83770e4aa23ef@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Kreatywna Europa: Audience Development and Film Education – termi
+ n
+DESCRIPTION:Nabór CREA-MEDIA-2027-AUDFILMEDU\n• Audience Development and
+  Film Education (CREA-MEDIA-2027-AUDFILMEDU)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/crea-media-2027-audfilmedu
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-audfilmedu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc0e6dc2edaa3fe6624@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Kreatywna Europa: European co-development – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-CODEV\n• European co-development (CREA
+ -MEDIA-2027-CODEV)\nSzczegóły: https://ec.europa.eu/info/funding-tenders
+ /opportunities/portal/screen/opportunities/topic-details/crea-media-2027-c
+ odev
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-codev
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f2dff872b9bee1da79@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:LIFE: European Energy Communities Facility – termin
+DESCRIPTION:Nabór LIFE-2027-CET-ENERCOMFACILITY\n• European Energy Commu
+ nities Facility (LIFE-2027-CET-ENERCOMFACILITY)\nSzczegóły: https://ec.e
+ uropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/to
+ pic-details/life-2027-cet-enercomfacility
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/life-2027-cet-enercomfacility
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cff9a73bfa0b3f31e9a2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Horyzont Europa: Skills for innovative SMEs – termin
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-05\n• Skills for innovative SMEs
+  (HORIZON-BRIDGING-2027-05-01)\nSzczegóły: https://ec.europa.eu/info/fun
+ ding-tenders/opportunities/portal/screen/opportunities/topic-details/horiz
+ on-bridging-2027-05-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-bridging-2027-05-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e573c97e23044e5e820a@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Erasmus+: European Universities – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-EUR-UNIV\n• European Universities (ER
+ ASMUS-EDU-2027-EUR-UNIV)\nSzczegóły: https://ec.europa.eu/info/funding-t
+ enders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu
+ -2027-eur-univ
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-eur-univ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e08e2db32dd436d26aca@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Euratom: Key enabling technologies for fusion power plants (Europea
+ n Partnership on Fusion Energy) – termin
+DESCRIPTION:Nabór HORIZON-EURATOM-2027-01\n• Key enabling technologies f
+ or fusion power plants (European Partnership on Fusion Energy) (HORIZON-EU
+ RATOM-2027-01-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/
+ opportunities/portal/screen/opportunities/topic-details/horizon-euratom-20
+ 27-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-euratom-2027-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d976d3631174038889a@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Europejski Korpus Solidarności: ESC-SOLID-2027-VTHPA – termin
+DESCRIPTION:Nabór ESC-SOLID-2027-VTHPA\n• ESC-SOLID-2027-VTHPA (ESC-SOLI
+ D-2027-VTHPA)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/oppo
+ rtunities/portal/screen/opportunities/topic-details/esc-solid-2027-vthpa
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/esc-solid-2027-vthpa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:212f63fac0cb77dc7414@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Horyzont Europa: Excellence Hubs – termin
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-04\n• Excellence Hubs (HORIZON-WID
+ ERA-2027-04-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-t
+ enders/opportunities/portal/screen/opportunities/topic-details/horizon-wid
+ era-2027-04-widening-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-widera-2027-04-widening-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3ca0391654412be6d53@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-01 – termin (7 tematów)
+DESCRIPTION:Nabór HORIZON-CL5-2027-01\n• Advancing understanding\, model
+ ling and prediction of extreme events in a changing climate (HORIZON-CL5-2
+ 027-01-D1-07)\n• Palaeoclimate science for a better understanding of Ear
+ th system dynamics (HORIZON-CL5-2027-01-D1-08)\n• Assessing the performa
+ nce of policy instruments to inform climate change mitigation action (HORI
+ ZON-CL5-2027-01-D1-09)\n• Understanding and avoiding maladaptation to cl
+ imate change (HORIZON-CL5-2027-01-D1-10)\n• Africa-EU CO-FUND action on 
+ climate (HORIZON-CL5-2027-01-D1-11)\n• Better understanding and attribut
+ ion of land and ocean carbon sources and sinks (HORIZON-CL5-2027-01-D1-12)
+ \n• Next generation scenarios for informing climate and sustainability t
+ ransitions (HORIZON-CL5-2027-01-D1-13)\nSzczegóły: https://dawid-j-mat.g
+ ithub.io/radar-naborow-us/?q=HORIZON-CL5-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c96fde3a440f9bf2cd1e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Sprawiedliwość: Call for proposals for action grants to support t
+ ransnational projects on judicial training covering civil law\, criminal l
+ aw or fundamental rights – termin
+DESCRIPTION:Nabór JUST-2027-JTRA\n• Call for proposals for action grants
+  to support transnational projects on judicial training covering civil law
+ \, criminal law or fundamental rights (JUST-2027-JTRA)\nSzczegóły: https
+ ://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportuni
+ ties/topic-details/just-2027-jtra
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/just-2027-jtra
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d118242e2cc356f2ce37@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: ERASMUS-SPORT-2027-CB - Capacity Building in the Field of
+  Sport – termin
+DESCRIPTION:Nabór ERASMUS-SPORT-2027-CB\n• ERASMUS-SPORT-2027-CB - Capac
+ ity Building in the Field of Sport (ERASMUS-SPORT-2027-CB)\nSzczegóły: h
+ ttps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/oppor
+ tunities/topic-details/erasmus-sport-2027-cb
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-sport-2027-cb
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60de4bc082eedb128685@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: Partnerships for Cooperation - Cooperation Partnerships i
+ n the field of Youth submitted by European NGOs 2027 – termin
+DESCRIPTION:Nabór ERASMUS-YOUTH-2027-PCOOP-ENGO\n• Partnerships for Coop
+ eration - Cooperation Partnerships in the field of Youth submitted by Euro
+ pean NGOs 2027 (ERASMUS-YOUTH-2027-PCOOP-ENGO)\nSzczegóły: https://ec.eu
+ ropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/top
+ ic-details/erasmus-youth-2027-pcoop-engo
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-youth-2027-pcoop-engo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be792e60ab3be28366e8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: Partnerships for Cooperation - Cooperation Partnerships i
+ n the field of education and training submitted by European NGOs – termi
+ n
+DESCRIPTION:Nabór ERASMUS-EDU-2027-PCOOP-ENGO\n• Partnerships for Cooper
+ ation - Cooperation Partnerships in the field of education and training su
+ bmitted by European NGOs (ERASMUS-EDU-2027-PCOOP-ENGO)\nSzczegóły: https
+ ://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportuni
+ ties/topic-details/erasmus-edu-2027-pcoop-engo
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-pcoop-engo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42d084a7e5efdbd05c91@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: nabór ERASMUS-SPORT-2027 – termin (2 tematy)
+DESCRIPTION:Nabór ERASMUS-SPORT-2027\n• Cooperation Partnerships (ERASMU
+ S-SPORT-2027-SCP)\n• Small-scale Partnerships (ERASMUS-SPORT-2027-SSCP)\
+ nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-SP
+ ORT-2027
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-SPORT-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35489e1ec106d06cdc36@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Horyzont Europa: Proof of Concept Grant – termin (etap 1)
+DESCRIPTION:Nabór ERC-2027-POC\n• Proof of Concept Grant (ERC-2027-POC)\
+ nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
+ al/screen/opportunities/topic-details/erc-2027-poc
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erc-2027-poc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3222f7e861f97b343c3@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Horyzont Europa: nabór HORIZON-WIDERA-2027-05 – termin (5 temat
+ ów)
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-05\n• Pillar I: Facilitating devel
+ opment of institutional open access policies through the retention of inte
+ llectual property rights (HORIZON-WIDERA-2027-05-ERA-01)\n• Pillar II: T
+ alent ecosystems for attractive early research careers (HORIZON-WIDERA-202
+ 7-05-ERA-02)\n• Pillar III: Science comes to town 2029 (HORIZON-WIDERA-2
+ 027-05-ERA-03)\n• Pillar III: Promoting public engagement in R&I and sci
+ entific literacy (HORIZON-WIDERA-2027-05-ERA-04)\n• Pillar IV: Upgrading
+  the EU’s independent knowledge on China's Science\, Technology and Inno
+ vation system (HORIZON-WIDERA-2027-05-ERA-05)\nSzczegóły: https://dawid-
+ j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-05
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
+ 5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dce9addd3404f02cd629@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:NCN: SONATINA 11 – termin
+DESCRIPTION:Projekty badawcze osób\, które uzyskały stopień doktora w c
+ iągu 3 lat przed rokiem złożenia wniosku\, ze stażem w zagranicznym o
+ środku.\nSzczegóły: https://www.ncn.gov.pl/finansowanie-nauki/konkursy/
+ harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f73c9df29e00d491eb3@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Cyfrowa Europa: nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-12 – termin
+  (2 tematy)
+DESCRIPTION:Nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-12\n• Cross-border Cybe
+ r Hubs (DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH)\n• National Cyber Hubs (
+ DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH)\nSzczegóły: https://dawid-j-mat
+ .github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEPLOY-CYBER-12
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEP
+ LOY-CYBER-12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d750b283eb9bbeafc50@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:NCN: LANGSPIL – badania interdyscyplinarne z partnerem z Norwegii
+ \, Islandii lub Liechtensteinu – termin
+DESCRIPTION:Fundusze EOG\, program Badania podstawowe: projekty w obszarach
+  zielonej transformacji\, demokracji\, praworządności i praw człowieka 
+ oraz włączenia społecznego i odporności\; kierownik ze stopniem co naj
+ mniej doktora. Godzina: 14:00.\nSzczegóły: https://ncn.gov.pl/ogloszenia
+ /konkursy/langspil
+URL:https://ncn.gov.pl/ogloszenia/konkursy/langspil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:725f16afb1f06c981ae4@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Horyzont Europa: Advanced integrated photonic devices for extended 
+ features and ultra-low power consumption (RIA) (Photonics Partnership) –
+  termin
+DESCRIPTION:Nabór HORIZON-CL4-2027-05\n• Advanced integrated photonic de
+ vices for extended features and ultra-low power consumption (RIA) (Photoni
+ cs Partnership) (HORIZON-CL4-2027-05-DIGITAL-EMERGING-03)\nSzczegóły: ht
+ tps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opport
+ unities/topic-details/horizon-cl4-2027-05-digital-emerging-03
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5d08897d08d2d32b0f6@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-04 – termin (11 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL4-2027-04\n• New approaches for decentralize
+ d\, federated and sustainable AI data processing (RIA) (HORIZON-CL4-2027-0
+ 4-DATA-03)\n• Demand-side 3C pilot demonstrators on converged Telco Edge
+  Cloud Infrastructure (IA) (HORIZON-CL4-2027-04-DATA-08)\n• Energy effic
+ iency and sustainability of AI data processing in Data Centres (IA) (HORIZ
+ ON-CL4-2027-04-DATA-09)\n• Apply AI: Challenge-Driven AI Innovation Boos
+ ter in Apply AI prioritised sectors (RIA) (Partnership in AI\, Data and Ro
+ botics) (HORIZON-CL4-2027-04-DIGITAL-EMERGING-04)\n• Apply AI: AI-Driven
+  Robotics for Industry: Enabling System Integration and Adoption (IA) (Par
+ tnership in AI\, Data and Robotics) (HORIZON-CL4-2027-04-DIGITAL-EMERGING-
+ 05)\n• International cooperation in AI (IA) (HORIZON-CL4-2027-04-DIGITAL
+ -EMERGING-06)\n• Horizon scanning and foresight in future enabling digit
+ al technologies (CSA) (HORIZON-CL4-2027-04-DIGITAL-EMERGING-10)\n• EU Fr
+ ontier AI Initiative:  Developing frontier AI solutions that are safe and 
+ computationally efficient within Apply AI (RIA) (HORIZON-CL4-2027-04-DIGIT
+ AL-EMERGING-11)\n• Advanced and Innovative hardware components for Virtu
+ al Worlds (RIA) (Virtual Worlds Partnership) (HORIZON-CL4-2027-04-HUMAN-01
+ )\n• Create a thriving and competitive Virtual Worlds and Web 4.0 ecosys
+ tem (CSA) (Virtual Worlds Partnership) (HORIZON-CL4-2027-04-HUMAN-02)\n•
+  Facilitate the engagement of European stakeholders in international digit
+ al standardisation (CSA) (HORIZON-CL4-2027-04-HUMAN-07)\nSzczegóły: http
+ s://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-04
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c422f6664dd8c35f1ea7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Horyzont Europa: Design Ecosystem and Enabling Quantum Design Tools
+  Innovation – termin
+DESCRIPTION:Nabór HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA\n• Design Ecosyste
+ m and Enabling Quantum Design Tools Innovation (HORIZON-JU-CHIPS-2026-QUAN
+ TUM-1-RIA)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportu
+ nities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-qua
+ ntum-1-ria
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c219c4466c806a975e9@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Horyzont Europa: Quantum Chips: Enabling Technologies – termin
+DESCRIPTION:Nabór HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA\n• Quantum Chips: 
+ Enabling Technologies (HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA)\nSzczegóły: 
+ https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/oppo
+ rtunities/topic-details/horizon-ju-chips-2026-quantum-2-ria
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be043e75dc2026e5d803@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-02 – termin (10 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL5-2027-02\n• Improvement of Adaptability\, F
+ lexibility and Efficiency of Existing Recycling Processes (BATT4EU Partner
+ ship) (HORIZON-CL5-2027-02-D2-05)\n• Sustainable and Competitive Cell Pr
+ oduction Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Part
+ nership) (HORIZON-CL5-2027-02-D2-06)\n• Concentrated solar thermal syste
+ ms for decarbonising industrial processes (HORIZON-CL5-2027-02-D3-07)\n•
+  Co-funding Strategic Energy Technology (SET) Plan renewable fuel value ch
+ ains at EU\, national\, regional\, and local level (HORIZON-CL5-2027-02-D3
+ -08)\n• Innovative technologies and solutions to improve wave and tidal 
+ energy systems (HORIZON-CL5-2027-02-D3-09)\n• Renewable Energy Valleys i
+ n Africa to increase energy security and energy access in Africa (HORIZON-
+ CL5-2027-02-D3-10)\n• Production technologies for solar photovoltaics be
+ yond the state-of-the-art (EUPI-PV Partnership) (HORIZON-CL5-2027-02-D3-15
+ )\n• Large scale operational validation and upscaling of state-of-the-ar
+ t (Generative) AI tools and models powering a next generation digital ener
+ gy system (HORIZON-CL5-2027-02-D3-24)\n• Advancements in Direct Air Capt
+ ure (HORIZON-CL5-2027-02-D3-30)\n• Support to the SET Plan stakeholders
+ ’ groups in geothermal energy (HORIZON-CL5-2027-02-D3-33)\nSzczegóły: 
+ https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-02
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6e242e786ce8b979a7d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Horyzont Europa: MSCA COFUND 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-01\n• MSCA COFUND 2027 (HORIZ
+ ON-MSCA-2027-COFUND-01-01)\nSzczegóły: https://ec.europa.eu/info/funding
+ -tenders/opportunities/portal/screen/opportunities/topic-details/horizon-m
+ sca-2027-cofund-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-cofund-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a57b61f2c95283c578@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Horyzont Europa: MSCA Choose Europe for Science 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-02\n• MSCA Choose Europe for 
+ Science 2027 (HORIZON-MSCA-2027-COFUND-02-01)\nSzczegóły: https://ec.eur
+ opa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topi
+ c-details/horizon-msca-2027-cofund-02-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-cofund-02-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:417c6ca3fb9e8ed2eb67@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-01-two-stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL6-2027-01-two-stage\n• Deploying circular sy
+ stemic solutions through living labs in cities and regions (Circular Citie
+ s and Regions Initiative topic) (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)
+ \n• Open topic: Using the Circular Cities and Regions Initiative to stre
+ ngthen urban manufacturing in support of the Clean Industrial Deal (HORIZO
+ N-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.gith
+ ub.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:007af7d7917a3e9c30c1@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-02-two-stage – termin (3
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL6-2027-02-two-stage\n• Open topic: Innovativ
+ e solutions for the European Water Resilience Strategy (HORIZON-CL6-2027-0
+ 2-CLIMATE-01-TWO-STAGE)\n• Strengthening plant health: addressing emergi
+ ng plant pest risks (HORIZON-CL6-2027-02-FARM2FORK-01-TWO-STAGE)\n• Opti
+ mising the water-nutrient-energy nexus for sustainable and climate smart a
+ griculture in Africa (FNSSA) (HORIZON-CL6-2027-02-FARM2FORK-02-TWO-STAGE)\
+ nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL
+ 6-2027-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-02-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815cf3ffb4794c6368e5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-05-two-stage – termin (
+ 6 tematów)
+DESCRIPTION:Nabór HORIZON-MISS-2027-05-two-stage\n• Living labs to enhan
+ ce soil health in Continental\, Black Sea\, Pannonian and Steppic biogeogr
+ aphical regions (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Living Labs 
+ for co-creating solutions to reduce eutrophication from agriculture (HORIZ
+ ON-MISS-2027-05-SOIL-02-TWO-STAGE)\n• Agroforestry for soil health at la
+ ndscape level (HORIZON-MISS-2027-05-SOIL-03-TWO-STAGE)\n• Participatory 
+ research on the health of communities in contact with polluted soils (HORI
+ ZON-MISS-2027-05-SOIL-04-TWO-STAGE)\n• Innovative biotechnologies to res
+ tore soil health and improve agricultural competitiveness and resilience (
+ HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Long-term drivers and consequ
+ ences of soil degradation: learning from the past to improve future soil h
+ ealth (HORIZON-MISS-2027-05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid
+ -j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-
+ two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b7318451703e5d5d887@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Kreatywna Europa: European Film Distribution – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMDIST\n• European Film Distribution
+  (CREA-MEDIA-2027-FILMDIST)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/crea-med
+ ia-2027-filmdist
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-filmdist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd71cfe7023e61e987d8@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Horyzont Europa: European Partnership for Pandemic Preparedness (Ph
+ ase 2) – termin
+DESCRIPTION:Nabór HORIZON-HLTH-2026-03\n• European Partnership for Pande
+ mic Preparedness (Phase 2) (HORIZON-HLTH-2026-03-DISEASE-13)\nSzczegóły:
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
+ ortunities/topic-details/horizon-hlth-2026-03-disease-13
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-hlth-2026-03-disease-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9de0dcdc5e884a9667a0@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Horyzont Europa: MSCA Staff Exchanges 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-SE-01\n• MSCA Staff Exchanges 2027 (
+ HORIZON-MSCA-2027-SE-01-01)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-
+ msca-2027-se-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-se-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f277eb0e407d2ac1b63@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-03 – termin (11 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL5-2027-03\n• Data-driven circular economy fo
+ r e-mobility ecosystem (2ZERO Partnership) (HORIZON-CL5-2027-03-D5-03)\n
+ • Demonstration of zero emission coaches and buses in long distance oper
+ ations (2ZERO Partnership) (HORIZON-CL5-2027-03-D5-04)\n• Higher Voltage
+ \, Megawatt Charging System compatible\, modular powertrain for Heavy Duty
+  Vehicles (HDV) (2ZERO Partnership) (HORIZON-CL5-2027-03-D5-05)\n• Fire 
+ prevention and mitigation for EVs in confined areas (2ZERO Partnership) (H
+ ORIZON-CL5-2027-03-D5-06)\n• Sustainable aircraft circular design and ad
+ ditive manufacturing\, towards a climate neutral aviation (HORIZON-CL5-202
+ 7-03-D5-08)\n• Onboard renewable energy solutions and energy saving meas
+ ures to reduce the fuel consumption of ships by at least 55% (ZEWT Partner
+ ship) (HORIZON-CL5-2027-03-D5-14)\n• Prospective evaluation of nuclear p
+ ower potential for shipping (ZEWT Partnership) (HORIZON-CL5-2027-03-D5-15)
+ \n• Autonomous vessels in short sea shipping and inland waterways (HORIZ
+ ON-CL5-2027-03-D5-16)\n• Innovative Solutions for mitigating the environ
+ mental impact of waterborne transport in marine and aquatic Ecosystems (ZE
+ WT Partnership) (HORIZON-CL5-2027-03-D5-17)\n• Enhanced electric operati
+ on and battery durability (ZEWT Partnership) (HORIZON-CL5-2027-03-D5-18)\n
+ • Assessing the effect of airport operations on air quality and noise in
+  nearby communities (HORIZON-CL5-2027-03-D5-20)\nSzczegóły: https://dawi
+ d-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a63425e95e05618294c1@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-04-Two-Stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL5-2027-04-Two-Stage\n• Novel approaches towa
+ rds next-generation battery concepts\, leveraging the enabling role of inn
+ ovative advanced materials (BATT4EU and IAM4EU Partnerships) (HORIZON-CL5-
+ 2027-04-TWO-STAGE-D2-07)\n• Noise reduction breakthroughs for new ultrae
+ fficient aircraft (HORIZON-CL5-2027-04-TWO-STAGE-D5-09)\nSzczegóły: http
+ s://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-04-Two-Stag
+ e
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-04-T
+ wo-Stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55351a17090bcf7b519d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sprawiedliwość: nabór JUST-2027-JCOO – termin (2 tematy)
+DESCRIPTION:Nabór JUST-2027-JCOO\n• Call for proposals for action grants
+  to promote judicial cooperation in civil and criminal matters. Priorities
+  Civil Matters and EJN (JUST-2027-JCOO-CIVIL-EJN)\n• Call for proposals 
+ for action grants to promote judicial cooperation in civil and criminal ma
+ tters. Priority Criminal Matters (JUST-2027-JCOO-CRIMINAL)\nSzczegóły: h
+ ttps://dawid-j-mat.github.io/radar-naborow-us/?q=JUST-2027-JCOO
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=JUST-2027-JCOO
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6088a44990338fd3faba@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Europejski Korpus Solidarności: Volunteering in support of humanit
+ arian aid operations – termin
+DESCRIPTION:Nabór ESC-HUMAID-2027-VOLUN\n• Volunteering in support of hu
+ manitarian aid operations (ESC-HUMAID-2027-VOLUN)\nSzczegóły: https://ec
+ .europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/
+ topic-details/esc-humaid-2027-volun
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/esc-humaid-2027-volun
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82b55054b16a70ccef49@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Kreatywna Europa: Creative Innovation Lab – termin
+DESCRIPTION:Nabór CREA-CROSS-2027-INNOVLAB\n• Creative Innovation Lab (C
+ REA-CROSS-2027-INNOVLAB)\nSzczegóły: https://ec.europa.eu/info/funding-t
+ enders/opportunities/portal/screen/opportunities/topic-details/crea-cross-
+ 2027-innovlab
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-cross-2027-innovlab
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b13f464ba0824a0943c2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Horyzont Europa: nabór HORIZON-CL2-2027-02-TWO-STAGE – termin (3
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL2-2027-02-TWO-STAGE\n• Open topic on reinvig
+ orating and shielding European democracy (HORIZON-CL2-2027-02-DEMOCRACY-09
+ -TWO-STAGE)\n• Open topic: Impact-driven research on realising the full 
+ potential of cultural heritage\, arts and cultural and creative industries
+  (HORIZON-CL2-2027-02-HERITAGE-09-TWO-STAGE)\n• Improving socio-economic
+  outcomes for persons with dementia and informal caregivers (HORIZON-CL2-2
+ 027-02-TRANSFO-09-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/r
+ adar-naborow-us/?q=HORIZON-CL2-2027-02-TWO-STAGE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL2-2027-02-T
+ WO-STAGE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a31ce6e76e3fefdd76bc@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-03 – termin (7 tematów)
+DESCRIPTION:Nabór HORIZON-CL6-2027-03\n• Strengthening the resilience of
+  European farmers through improved capacity in coping with risks and crise
+ s (HORIZON-CL6-2027-03-GOVERNANCE-01)\n• Improving analytical capacity f
+ or sustainable competitiveness of the agricultural sector (HORIZON-CL6-202
+ 7-03-GOVERNANCE-02)\n• International dimension of the circular bio-based
+  economy: seeking win-win opportunities (HORIZON-CL6-2027-03-GOVERNANCE-03
+ )\n• AI supporting informed advice for farmers and foresters to improve 
+ competitiveness and sustainability (HORIZON-CL6-2027-03-GOVERNANCE-04)\n
+ • Increasing knowledge flows to practice within AKIS via EU thematic kno
+ wledge hubs (HORIZON-CL6-2027-03-GOVERNANCE-05)\n• Fostering generationa
+ l renewal in agriculture via EU advisory network (HORIZON-CL6-2027-03-GOVE
+ RNANCE-06)\n• Strengthening strategic advice and synergies between EU an
+ d national Research and Innovation agendas and investments (HORIZON-CL6-20
+ 27-03-GOVERNANCE-07)\nSzczegóły: https://dawid-j-mat.github.io/radar-nab
+ orow-us/?q=HORIZON-CL6-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05385e5ffb6e7e6fd408@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Erasmus+: nabór ERASMUS-EDU-2027-CB-VET – termin (6 tematów)
+DESCRIPTION:Nabór ERASMUS-EDU-2027-CB-VET\n• Capacity building in VET in
+  Caribbean (ERASMUS-EDU-2027-CB-VET-CA)\n• Capacity building in VET in L
+ atin America (ERASMUS-EDU-2027-CB-VET-LA)\n• Capacity building in VET in
+  Neighborhood East (ERASMUS-EDU-2027-CB-VET-NE)\n• Capacity building in 
+ VET in South Mediterranean Countries (ERASMUS-EDU-2027-CB-VET-SMC)\n• Ca
+ pacity building in VET in Sub-Saharan Africa (ERASMUS-EDU-2027-CB-VET-SSA)
+ \n• Capacity building in VET in Western Balkans (ERASMUS-EDU-2027-CB-VET
+ -WB)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASM
+ US-EDU-2027-CB-VET
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-CB-V
+ ET
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0900b8e831afd9afc490@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Horyzont Europa: EIC STEP Defence – termin
+DESCRIPTION:Nabór HORIZON-EIC-2027-DEFENCE-01\n• EIC STEP Defence (HORIZ
+ ON-EIC-2027-DEFENCE-01)\nSzczegóły: https://ec.europa.eu/info/funding-te
+ nders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-
+ 2027-defence-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eic-2027-defence-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e375fe58ea6840fdae9@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Horyzont Europa: MSCA and Citizens 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-CITIZENS-01\n• MSCA and Citizens 202
+ 7 (HORIZON-MSCA-2027-CITIZENS-01-01)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /horizon-msca-2027-citizens-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-citizens-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d162c16b67a3639972bb@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Horyzont Europa: nabór HORIZON-BRIDGING-2027-03 – termin (3 tema
+ ty)
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-03\n• Supporting the long-term r
+ esilience and European sovereignty of critical research data and knowledge
+  repositories and scientific services for the life sciences (HORIZON-BRIDG
+ ING-2027-03-04)\n• Access to research infrastructure services to enable 
+ R&I addressing industry needs in priority areas (HORIZON-BRIDGING-2027-03-
+ 06)\n• Europe’s world class research and technology infrastructures as
+  strategic assets for talent to Choose Europe (HORIZON-BRIDGING-2027-03-07
+ )\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-
+ BRIDGING-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027
+ -03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7044c7c4788dbef061da@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Horyzont Europa: nabór HORIZON-INFRA-2027-01 – termin (10 temat
+ ów)
+DESCRIPTION:Nabór HORIZON-INFRA-2027-01\n• Expanding and deepening the E
+ OSC Federation (EOSC Partnership) (HORIZON-INFRA-2027-01-EOSC-01)\n• Str
+ engthening the potential of the EOSC for knowledge valorisation and indust
+ ry-academia collaboration (EOSC Partnership) (HORIZON-INFRA-2027-01-EOSC-0
+ 2)\n• Preparatory phase of new ESFRI research infrastructure projects (H
+ ORIZON-INFRA-2027-DEV-01-01)\n• Consolidation of the research infrastruc
+ ture landscape – development of complementarities\, synergies and/or int
+ egration between a set of pan-European research infrastructures (HORIZON-I
+ NFRA-2027-DEV-01-02)\n• Consolidation of the research infrastructure lan
+ dscape – individual support for evolution\, long-term sustainability and
+  emerging needs of pan-European research infrastructures (HORIZON-INFRA-20
+ 27-DEV-01-03)\n• Access to research infrastructures\, their resources an
+ d services: large-scale pilots for more integrated scheme across (sub)doma
+ ins (HORIZON-INFRA-2027-SERV-01-01)\n• Access to research infrastructure
+  services to enable R&I addressing EU priorities and emerging challenges (
+ HORIZON-INFRA-2027-SERV-01-02)\n• Connecting research infrastructures an
+ d a wider user community across the European Research Area through access 
+ to advanced research infrastructure services (HORIZON-INFRA-2027-SERV-01-0
+ 3)\n• Testing and optimising models of co-creation of advanced research 
+ infrastructure technologies (HORIZON-INFRA-2027-TECH-01-01)\n• Pioneerin
+ g Destination Earth for a Sustainable Future: Large-Scale Pilots and Demon
+ strators (HORIZON-INFRA-2027-TECH-01-02)\nSzczegóły: https://dawid-j-mat
+ .github.io/radar-naborow-us/?q=HORIZON-INFRA-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-INFRA-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c20b3e95f15b47b76430@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:NCN: OPUS 33 – termin orientacyjny
+DESCRIPTION:Projekty badawcze dla badaczy na każdym etapie kariery. Termin
+  orientacyjny według rytmu NCN z lat poprzednich\; harmonogram na 2027 r.
+  NCN publikuje zwykle w grudniu.\nSzczegóły: https://www.ncn.gov.pl/fina
+ nsowanie-nauki/konkursy/harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2494957c402b6196ba5e@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:NCN: PRELUDIUM 26 – termin orientacyjny
+DESCRIPTION:Projekty badawcze osób bez stopnia doktora. Termin orientacyjn
+ y według rytmu NCN z lat poprzednich\; harmonogram na 2027 r. NCN publiku
+ je zwykle w grudniu.\nSzczegóły: https://www.ncn.gov.pl/finansowanie-nau
+ ki/konkursy/harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d90dfc4ebaf24e1e3846@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
+ niosek pełny (EPSS)
+DESCRIPTION:Międzynarodowe projekty (co najmniej 3 zespoły z 3 krajów) o
+  ochronie dziedzictwa kulturowego przed skutkami zmian klimatu\; Partnerst
+ wo Europejskie Resilient Cultural Heritage. Godzina: 14:00.\nSzczegóły: 
+ https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ded2923b54726c7674a@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Kreatywna Europa: European Film sales agent – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMSALES\n• European Film sales agent
+  (CREA-MEDIA-2027-FILMSALES)\nSzczegóły: https://ec.europa.eu/info/fundi
+ ng-tenders/opportunities/portal/screen/opportunities/topic-details/crea-me
+ dia-2027-filmsales
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-filmsales
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:34f506f8f48a1af625e2@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
+ – wniosek pełny
+DESCRIPTION:Międzynarodowe\, interdyscyplinarne projekty (co najmniej 3 ze
+ społy z 3 krajów) o powstawaniu i rozprzestrzenianiu się oporności na 
+ środki przeciwdrobnoustrojowe\; Partnerstwo Europejskie One Health AMR. G
+ odzina: 13:00.\nSzczegóły: https://ncn.gov.pl/ogloszenia/konkursy/ohamr2
+ 027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddf83e9a287570ac6fec@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
+ niosek krajowy (OSF)
+DESCRIPTION:Międzynarodowe projekty (co najmniej 3 zespoły z 3 krajów) o
+  ochronie dziedzictwa kulturowego przed skutkami zmian klimatu\; Partnerst
+ wo Europejskie Resilient Cultural Heritage. Godzina: 14:00.\nSzczegóły: 
+ https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f821ca48108009764499@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
+ – wniosek krajowy (OSF)
+DESCRIPTION:Międzynarodowe\, interdyscyplinarne projekty (co najmniej 3 ze
+ społy z 3 krajów) o powstawaniu i rozprzestrzenianiu się oporności na 
+ środki przeciwdrobnoustrojowe\; Partnerstwo Europejskie One Health AMR. G
+ odzina: 13:00.\nSzczegóły: https://ncn.gov.pl/ogloszenia/konkursy/ohamr2
+ 027
+URL:https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0828850c9eca79a54130@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Kreatywna Europa: Films on the Move – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE\n• Films on the Move (CREA-MED
+ IA-2027-FILMOVE)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/o
+ pportunities/portal/screen/opportunities/topic-details/crea-media-2027-fil
+ move
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-filmove
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:999d2ad7e87722343bb5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:NCN: MINIATURA 11 – termin orientacyjny
+DESCRIPTION:Finansowanie pojedynczego działania naukowego w trybie ciągł
+ ego naboru. Termin orientacyjny według rytmu NCN z lat poprzednich\; harm
+ onogram na 2027 r. NCN publikuje zwykle w grudniu.\nSzczegóły: https://w
+ ww.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7f75fb58b3c954eb4f@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-02-two-stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL4-2027-02-two-stage\n• New approaches for Hu
+ man/AI collaboration for the workforce of the future (RIA) (Made in Europe
+  and AI\, Data and Robotics partnerships) (HORIZON-CL4-2027-02-DIGITAL-EME
+ RGING-52-TWO-STAGE)\n• Efficient energy input from renewable sources and
+  energy management in the process industries (IA) (Processes4Planet and In
+ novative Advanced Materials for the EU partnerships) (HORIZON-CL4-2027-02-
+ MAT-PROD-32-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-CL4-2027-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-02-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b55f4828df75d71511d@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-03 – termin (5 tematów)
+DESCRIPTION:Nabór HORIZON-CL4-2027-03\n• Digital solutions for autonomy 
+ for space transportation systems\, design and simulation tools - Digital e
+ nablers and building blocks (Space Partnership) (HORIZON-CL4-2027-SPACE-03
+ -12)\n• ISOS4I Pilot Mission Integrated Ground Test and consolidation of
+  space-compatible USI solutions (HORIZON-CL4-2027-SPACE-03-21)\n• Digita
+ l enablers and building blocks for collaborative Earth Observation and Sat
+ ellite telecommunications for Space solutions (Space Partnership) (HORIZON
+ -CL4-2027-SPACE-03-33)\n• Preparing demonstration missions for collabora
+ tive Earth Observation and Satellite telecommunication for Space solutions
+  (Space Partnership) (HORIZON-CL4-2027-SPACE-03-34)\n• Quantum Space Gra
+ vimetry topic (HORIZON-CL4-2027-SPACE-03-71)\nSzczegóły: https://dawid-j
+ -mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc0bb3a3e124faaf861@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Horyzont Europa: ERA Fellowships – termin
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-03\n• ERA Fellowships (HORIZON-WID
+ ERA-2027-03-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-t
+ enders/opportunities/portal/screen/opportunities/topic-details/horizon-wid
+ era-2027-03-widening-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-widera-2027-03-widening-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:426e8d0fe4df359034d7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Horyzont Europa: MSCA Postdoctoral Fellowships 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-PF-01\n• MSCA Postdoctoral Fellowshi
+ ps 2027 (HORIZON-MSCA-2027-PF-01-01)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /horizon-msca-2027-pf-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-pf-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5befa11b48912d59ab49@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-02-two-stage – termin (3
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL6-2027-02-two-stage\n• Open topic: Innovativ
+ e solutions for the European Water Resilience Strategy (HORIZON-CL6-2027-0
+ 2-CLIMATE-01-TWO-STAGE)\n• Strengthening plant health: addressing emergi
+ ng plant pest risks (HORIZON-CL6-2027-02-FARM2FORK-01-TWO-STAGE)\n• Opti
+ mising the water-nutrient-energy nexus for sustainable and climate smart a
+ griculture in Africa (FNSSA) (HORIZON-CL6-2027-02-FARM2FORK-02-TWO-STAGE)\
+ nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL
+ 6-2027-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-02-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d622daceffc8a44624c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-05-two-stage – termin (
+ 6 tematów)
+DESCRIPTION:Nabór HORIZON-MISS-2027-05-two-stage\n• Living labs to enhan
+ ce soil health in Continental\, Black Sea\, Pannonian and Steppic biogeogr
+ aphical regions (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Living Labs 
+ for co-creating solutions to reduce eutrophication from agriculture (HORIZ
+ ON-MISS-2027-05-SOIL-02-TWO-STAGE)\n• Agroforestry for soil health at la
+ ndscape level (HORIZON-MISS-2027-05-SOIL-03-TWO-STAGE)\n• Participatory 
+ research on the health of communities in contact with polluted soils (HORI
+ ZON-MISS-2027-05-SOIL-04-TWO-STAGE)\n• Innovative biotechnologies to res
+ tore soil health and improve agricultural competitiveness and resilience (
+ HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Long-term drivers and consequ
+ ences of soil degradation: learning from the past to improve future soil h
+ ealth (HORIZON-MISS-2027-05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid
+ -j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-
+ two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11c4ea73e8041f45168f@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Horyzont Europa: nabór HORIZON-WIDERA-2027-02 – termin (2 tematy
+ )
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-02\n• ERA Chairs (HORIZON-WIDERA-2
+ 027-02-WIDENING-01)\n• ERA Research Managers (HORIZON-WIDERA-2027-02-WID
+ ENING-02)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=
+ HORIZON-WIDERA-2027-02
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
+ 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2091b835bcc309700e1b@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Horyzont Europa: Reducing soil sealing through sustainable urban an
+ d territorial design in the New European Bauhaus – termin
+DESCRIPTION:Nabór HORIZON-NEB-2027-02\n• Reducing soil sealing through s
+ ustainable urban and territorial design in the New European Bauhaus (HORIZ
+ ON-NEB-2027-02-NEB-SOIL-01)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-
+ neb-2027-02-neb-soil-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-neb-2027-02-neb-soil-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4497cff50992dd8546c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Horyzont Europa: nabór HORIZON-CID-2027-01 – termin (2 tematy)
+DESCRIPTION:Nabór HORIZON-CID-2027-01\n• R&I in Support of the Clean Ind
+ ustrial Deal: Decarbonisation of energy intensive industries (IA) (Process
+ es4Planet and Clean Steel partnerships) (HORIZON-CID-2027-01-01)\n• R&I 
+ in Support of the Clean Industrial Deal: Clean Technologies for Climate Ac
+ tion (HORIZON-CID-2027-01-02)\nSzczegóły: https://dawid-j-mat.github.io/
+ radar-naborow-us/?q=HORIZON-CID-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CID-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e98624f4dba4dc6cf929@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Horyzont Europa: nabór HORIZON-CL3-2027-02-CS-ECCC – termin (4 t
+ ematy)
+DESCRIPTION:Nabór HORIZON-CL3-2027-02-CS-ECCC\n• Artificial Intelligence
+  for Cybersecurity applications (HORIZON-CL3-2027-02-CS-ECCC-01)\n• Secu
+ re Computing Continuum (IoT\, Edge\, Cloud\, Data spaces) (HORIZON-CL3-202
+ 7-02-CS-ECCC-02)\n• Secure PQC implementations\, Cryptanalysis and Post-
+ quantum Digital Trust (HORIZON-CL3-2027-02-CS-ECCC-03)\n• New primitives
+  and protocols for functionalities of future hybrid classical-hybrid and q
+ uantum networks (HORIZON-CL3-2027-02-CS-ECCC-04)\nSzczegóły: https://daw
+ id-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL3-2027-02-CS-ECCC
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL3-2027-02-C
+ S-ECCC
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be6a0c380d349faf0e1b@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-05 – termin (6 tematów)
+DESCRIPTION:Nabór HORIZON-CL5-2027-05\n• Demonstration for Long-duration
+  Battery Energy Storage Systems (BATT4EU Partnership) (HORIZON-CL5-2027-05
+ -D2-08)\n• Support to the implementation of an EU policy framework for C
+ O2 transport and storage infrastructure (HORIZON-CL5-2027-05-D3-31)\n• O
+ n-site robotic and automated techniques for building renovation and new co
+ nstruction (HORIZON-CL5-2027-05-D4-05)\n• Thermal energy optimisation an
+ d waste heat recovery of high energy demand IT rooms in buildings or small
+  edge data centres (HORIZON-CL5-2027-05-D4-06)\n• Integrating circularit
+ y in LCA-based modelling frameworks for renovation of buildings (Built4Peo
+ ple Partnership) (HORIZON-CL5-2027-05-D4-07)\n• Demonstration of industr
+ ial excess/waste heat conversion to mechanical or electrical power (HORIZO
+ N-CL5-2027-05-D4-09)\nSzczegóły: https://dawid-j-mat.github.io/radar-nab
+ orow-us/?q=HORIZON-CL5-2027-05
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8555fe5cc87bb1185a84@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Horyzont Europa: nabór HORIZON-EIE-2027-01 – termin (3 tematy)
+DESCRIPTION:Nabór HORIZON-EIE-2027-01\n• Startup Europe - CANCELLED (HOR
+ IZON-EIE-2027-01-CONNECT-01-CANCELLED)\n• Reinforcing synergies between 
+ experimentation spaces and innovation procurement (HORIZON-EIE-2027-01-CON
+ NECT-02)\n• Enhancing the involvement of philanthropic organisations in 
+ innovation ecosystems (HORIZON-EIE-2027-01-CONNECT-03)\nSzczegóły: https
+ ://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-EIE-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-EIE-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81fd9bcf76513070e9ae@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Kreatywna Europa: nabór CREA-MEDIA-2027-TVONLINE – termin (3 tem
+ aty)
+DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE\n• TV and online content Anim
+ ation projects (CREA-MEDIA-2027-TVONLINE-1)\n• TV and online content Doc
+ umentary projects (CREA-MEDIA-2027-TVONLINE-2)\n• TV and online content 
+ Fiction projects (CREA-MEDIA-2027-TVONLINE-3)\nSzczegóły: https://dawid-
+ j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONLINE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONL
+ INE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5d524e1d8d15d7ac7c4@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:NCN: MAESTRO 19 – termin orientacyjny
+DESCRIPTION:Pionierskie badania doświadczonych naukowców\, także interdy
+ scyplinarne. Termin orientacyjny według rytmu NCN z lat poprzednich\; har
+ monogram na 2027 r. NCN publikuje zwykle w grudniu.\nSzczegóły: https://
+ www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f9fa675514fac31fef0@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:NCN: SONATA BIS 17 – termin orientacyjny
+DESCRIPTION:Projekty powołujące nowy zespół badawczy\, dla osób ze sto
+ pniem doktora uzyskanym 5–12 lat przed rokiem złożenia wniosku. Termin
+  orientacyjny według rytmu NCN z lat poprzednich\; harmonogram na 2027 r.
+  NCN publikuje zwykle w grudniu.\nSzczegóły: https://www.ncn.gov.pl/fina
+ nsowanie-nauki/konkursy/harmonogram
+URL:https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16268d100de3f9c6cb38@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Erasmus+: nabór ERASMUS-EDU-2027-PEX-COVE – termin (2 tematy)
+DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-COVE\n• Centres of Vocational Exc
+ ellence (ERASMUS-EDU-2027-PEX-COVE-TOP1)\n• Community of practice (ERASM
+ US-EDU-2027-PEX-COVE-TOP2)\nSzczegóły: https://dawid-j-mat.github.io/rad
+ ar-naborow-us/?q=ERASMUS-EDU-2027-PEX-COVE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-PEX-
+ COVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4287203c3b9be7b57b3c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: Advancing interdisciplinary\, data-driven research
+  at the biodiversity- health interface under a One Health approach – ter
+ min
+DESCRIPTION:Nabór HORIZON-NATURE-2027-03\n• Advancing interdisciplinary\
+ , data-driven research at the biodiversity- health interface under a One H
+ ealth approach (HORIZON-NATURE-2027-03-01)\nSzczegóły: https://ec.europa
+ .eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-d
+ etails/horizon-nature-2027-03-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-nature-2027-03-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f96443cfe0c53c5a1f51@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: HORIZON-EIC-2027-PATHFINDEROPEN-two-stage – term
+ in
+DESCRIPTION:Nabór HORIZON-EIC-2027-PATHFINDEROPEN-two-stage\n• HORIZON-E
+ IC-2027-PATHFINDEROPEN-two-stage (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAG
+ E)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/p
+ ortal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-t
+ wo-stage
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:56e40c9ee9b444e1538b@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: Proof of Concept Grant – termin
+DESCRIPTION:Nabór ERC-2027-POC\n• Proof of Concept Grant (ERC-2027-POC)\
+ nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
+ al/screen/opportunities/topic-details/erc-2027-poc
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erc-2027-poc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b3460ec578a91aaeb0c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-01-two-stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL6-2027-01-two-stage\n• Deploying circular sy
+ stemic solutions through living labs in cities and regions (Circular Citie
+ s and Regions Initiative topic) (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)
+ \n• Open topic: Using the Circular Cities and Regions Initiative to stre
+ ngthen urban manufacturing in support of the Clean Industrial Deal (HORIZO
+ N-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.gith
+ ub.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-t
+ wo-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e5aebe99d730848a31@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: nabór HORIZON-HLTH-2027-02-two-stage – termin (
+ 4 tematy)
+DESCRIPTION:Nabór HORIZON-HLTH-2027-02-two-stage\n• Innovative healthcar
+ e interventions for non-communicable diseases (HORIZON-HLTH-2027-02-DISEAS
+ E-01-TWO-STAGE)\n• Clinical trials for advancing innovative intervention
+ s for neurodegenerative diseases (HORIZON-HLTH-2027-02-DISEASE-14-TWO-STAG
+ E)\n• Portable and versatile Point-of-care diagnostics (HORIZON-HLTH-202
+ 7-02-IND-02-TWO-STAGE)\n• Development of predictive biomarkers of diseas
+ e progression and treatment response by using AI methodologies for chronic
+  non-communicable diseases (HORIZON-HLTH-2027-02-TOOL-01-TWO-STAGE)\nSzcze
+ góły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-202
+ 7-02-two-stage
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-02-
+ two-stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eebe0c0ab2627e4943b5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: nabór HORIZON-HLTH-2027-03 – termin (3 tematy)
+DESCRIPTION:Nabór HORIZON-HLTH-2027-03\n• Advancing bio-printing of livi
+ ng cells for regenerative medicine (HORIZON-HLTH-2027-03-TOOL-02)\n• Vir
+ tual Human Twins (VHTs) for integrated clinical decision support in preven
+ tion and diagnosis (HORIZON-HLTH-2027-03-TOOL-04)\n• Towards the next ge
+ neration of frontier Artificial Intelligence models for healthcare (HORIZO
+ N-HLTH-2027-03-TOOL-08)\nSzczegóły: https://dawid-j-mat.github.io/radar-
+ naborow-us/?q=HORIZON-HLTH-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64620fbb903f1d53be6f@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-02 – termin (6 tematów
+ )
+DESCRIPTION:Nabór HORIZON-MISS-2027-02\n• Leveraging functional genomics
+  to reveal novel targets for cancer treatment (HORIZON-MISS-2027-02-CANCER
+ -01)\n• Clinical research by Comprehensive Cancer Infrastructures for th
+ e benefit of patients with common cancers (HORIZON-MISS-2027-02-CANCER-02)
+ \n• Phase 1 including first-in-human clinical trials to test biomarker-g
+ uided medicines or multi-modal treatment interventions for patients with r
+ are or very rare cancers or cancer subtypes (HORIZON-MISS-2027-02-CANCER-0
+ 3)\n• Improving equitable health outcomes and added value for and with c
+ ancer patients through health-economics research\, health systems research
+  and outcomes research (HORIZON-MISS-2027-02-CANCER-04)\n• Pre-commercia
+ l procurement of affordable solutions for healthcare systems in the areas 
+ of cancer technologies\, cancer medical devices\, or cancer medicines (HOR
+ IZON-MISS-2027-02-CANCER-05)\n• Support a Young Cancer Survivor Quality 
+ of Life (QoL) research programme by cancer charities and funding agencies 
+ (HORIZON-MISS-2027-02-CANCER-06)\nSzczegóły: https://dawid-j-mat.github.
+ io/radar-naborow-us/?q=HORIZON-MISS-2027-02
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1812181dd6f6fbd90f@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Europejski Korpus Solidarności: Quality Label Humanitarian Aid Str
+ and – termin
+DESCRIPTION:Nabór ESC-HUMAID-2027-QUAL-LABEL\n• Quality Label Humanitari
+ an Aid Strand (ESC-HUMAID-2027-QUAL-LABEL)\nSzczegóły: https://ec.europa
+ .eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-d
+ etails/esc-humaid-2027-qual-label
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/esc-humaid-2027-qual-label
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b9a26fe4edf5cd68f0@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Horyzont Europa: Living labs to monitor and mitigate carcinogenic s
+ ubstances in and originating from soils: Evaluating their effects on human
+  cancer risks – termin
+DESCRIPTION:Nabór HORIZON-MISS-2027-06\n• Living labs to monitor and mit
+ igate carcinogenic substances in and originating from soils: Evaluating th
+ eir effects on human cancer risks (HORIZON-MISS-2027-06-SOIL-CANCER)\nSzcz
+ egóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/sc
+ reen/opportunities/topic-details/horizon-miss-2027-06-soil-cancer
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-miss-2027-06-soil-cancer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85f6c2c8e0e9861dce46@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-01 – termin (2 tematy)
+DESCRIPTION:Nabór HORIZON-MISS-2027-01\n• Demonstrating transformative s
+ olutions to increase cross-border climate resilience (HORIZON-MISS-2027-01
+ -CLIMA-01)\n• Researching and applying the potential of Artificial Intel
+ ligence to foster climate resilience at the regional and local levels (HOR
+ IZON-MISS-2027-01-CLIMA-02)\nSzczegóły: https://dawid-j-mat.github.io/ra
+ dar-naborow-us/?q=HORIZON-MISS-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37a5c2a8dee49da05ddc@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-03 – termin (5 tematów
+ )
+DESCRIPTION:Nabór HORIZON-MISS-2027-03\n• Increasing riparian and coasta
+ l areas resilience to climate change\, including in waterfront cities and 
+ islands. (HORIZON-MISS-2027-03-OCEAN-01)\n• Circularity of seafood suppl
+ y chain (HORIZON-MISS-2027-03-OCEAN-02)\n• Green\, circular and resilien
+ t harbours (HORIZON-MISS-2027-03-OCEAN-03)\n• Towards community-driven b
+ usiness models: coastal and freshwaters sustainable tourism (HORIZON-MISS-
+ 2027-03-OCEAN-04)\n• Large-scale demonstration of protection\, restorati
+ on and management of blue forest ecosystems in European sea basins (HORIZO
+ N-MISS-2027-03-OCEAN-05)\nSzczegóły: https://dawid-j-mat.github.io/radar
+ -naborow-us/?q=HORIZON-MISS-2027-03
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41b7e6dd8f0942bb56e5@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-01 – termin (23 tematy)
+DESCRIPTION:Nabór HORIZON-CL6-2027-01\n• Integrating Remote Sensing and 
+ in-situ observations of Biodiversity\, towards a fully interoperable obser
+ vation and data framework (HORIZON-CL6-2027-01-BIODIV-01)\n• Science-pol
+ icy support to the implementation of EU and global biodiversity policies a
+ nd strategies (HORIZON-CL6-2027-01-BIODIV-02)\n• Technical innovation to
+  protect ecosystems and to scale up their restoration (HORIZON-CL6-2027-01
+ -BIODIV-03)\n• Living Labs for the eradication and/or management of inva
+ sive alien species (HORIZON-CL6-2027-01-BIODIV-04)\n• Accelerating the t
+ ransition to a nature positive economy: Integrating biodiversity into the 
+ private sector (HORIZON-CL6-2027-01-BIODIV-05)\n• Living labs driving tr
+ ansformative change via knowledge integration and inclusive governance (HO
+ RIZON-CL6-2027-01-BIODIV-06)\n• Health of ecosystems and wild species\, 
+ predictions and impacts on human health\, in the face of existing and emer
+ ging stressors\, from a One Health approach (HORIZON-CL6-2027-01-BIODIV-07
+ )\n• Fostering common farmland birds and mammals for resilient food prod
+ uction systems (HORIZON-CL6-2027-01-BIODIV-08)\n• Enhancing the competit
+ iveness of organic crop breeding: focus on intercropping adapted varieties
+  (HORIZON-CL6-2027-01-BIODIV-09)\n• Enhancing ecodesign and circularity 
+ of consumer electronics (HORIZON-CL6-2027-01-CIRCBIO-01)\n• Enhancing ec
+ odesign and circularity of construction products (HORIZON-CL6-2027-01-CIRC
+ BIO-02)\n• Developing novel recycling technologies for complex plastic m
+ aterials applying biotech solutions (HORIZON-CL6-2027-01-CIRCBIO-03)\n• 
+ Capacity building for extending product lifecycles through repair and refu
+ rbishment (HORIZON-CL6-2027-01-CIRCBIO-04)\n• Innovative circular soluti
+ ons for end-of-life footwear through collection\, sorting and recycling (H
+ ORIZON-CL6-2027-01-CIRCBIO-05)\n• Towards a Europe of Bioeconomy Places 
+ (HORIZON-CL6-2027-01-CIRCBIO-06)\n… i 8 innych\nSzczegóły: https://daw
+ id-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e60a538b688b642c98c1@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-07 – termin (2 tematy)
+DESCRIPTION:Nabór HORIZON-MISS-2027-07\n• Deploying innovative wastewate
+ r management\, treatment and valorisation solutions in European cities and
+  regions in the context of climate change (HORIZON-MISS-2027-07-CLIMA-CIT-
+ CCRI-02)\n• Urban nature: supporting restoration of urban ecosystems\, a
+ long urban transport networks and in the built environment (HORIZON-MISS-2
+ 027-07-CLIMA-CIT-NEB-01)\nSzczegóły: https://dawid-j-mat.github.io/radar
+ -naborow-us/?q=HORIZON-MISS-2027-07
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf78f39622850763755@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Just Transition Mechanism: nabór JTM-2026-PSLF – termin (2 temat
+ y)
+DESCRIPTION:Nabór JTM-2026-PSLF\n• Framework Loans (JTM-2026-PSLF-FRAMEW
+ ORK-LOANS)\n• Standalone projects (JTM-2026-PSLF-STANDALONE-PROJECTS)\nS
+ zczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=JTM-2026-PSL
+ F
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=JTM-2026-PSLF
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acdb66670139dd0cd796@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Horyzont Europa: nabór HORIZON-CL2-2027-01 – termin (24 tematy)
+DESCRIPTION:Nabór HORIZON-CL2-2027-01\n• Advisory support and network fo
+ r countering and preventing radicalisation\, extremism\, hate speech and p
+ olarisation (HORIZON-CL2-2027-01-DEMOCRACY-01)\n• Women’s\, LGBTIQ and
+  minority rights in a context of autocracy\, conflict and geopolitical shi
+ fts (HORIZON-CL2-2027-01-DEMOCRACY-02)\n• Student and family engagement 
+ for developing a culture of democratic/civic participation (HORIZON-CL2-20
+ 27-01-DEMOCRACY-03)\n• Addressing the impact of artificial intelligence\
+ , cyberviolence\, and deepfakes on equality\, democracy and inclusive soci
+ eties (HORIZON-CL2-2027-01-DEMOCRACY-04)\n• Development aid and democrat
+ ic governance (HORIZON-CL2-2027-01-DEMOCRACY-05)\n• Identifying user-foc
+ used solutions to support news media freedom (HORIZON-CL2-2027-01-DEMOCRAC
+ Y-06)\n• The role of private companies in democracy (HORIZON-CL2-2027-01
+ -DEMOCRACY-07)\n• Global Human Rights and EU values (HORIZON-CL2-2027-01
+ -DEMOCRACY-08)\n• Towards a consolidated culture and creativity driven E
+ uropean innovation ecosystem (HORIZON-CL2-2027-01-HERITAGE-01)\n• AI4Cre
+ atives Support Platform: embracing a fair AI revolution (HORIZON-CL2-2027-
+ 01-HERITAGE-02)\n• Crafting routes to a circular economy (HORIZON-CL2-20
+ 27-01-HERITAGE-03)\n• Culture\, heritage and creative industries for hea
+ lth and well-being (HORIZON-CL2-2027-01-HERITAGE-04)\n• Re-imagining the
+  creative economy: the interplay between the cultural and creative sectors
+  and industries and the social economy (HORIZON-CL2-2027-01-HERITAGE-05)\n
+ • Future-proofing sustainable cultural tourism (HORIZON-CL2-2027-01-HERI
+ TAGE-06)\n• Societal impact of cultural heritage (HORIZON-CL2-2027-01-HE
+ RITAGE-07)\n… i 9 innych\nSzczegóły: https://dawid-j-mat.github.io/rad
+ ar-naborow-us/?q=HORIZON-CL2-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL2-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b515ccc4956aa26362d6@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-02 – termin (15 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL6-2027-02\n• Governance\, sustainable develo
+ pment and international politics of a future ice-free Arctic (HORIZON-CL6-
+ 2027-02-CLIMATE-01)\n• Strengthening evidence-based policies for the res
+ ilience of European agriculture and forestry and related supply chains aga
+ inst crises and systemic risks (HORIZON-CL6-2027-02-CLIMATE-02)\n• Carbo
+ n farming innovation and scale-up (HORIZON-CL6-2027-02-CLIMATE-03)\n• Un
+ locking a safe operating space for Antarctica and the Southern Ocean (HORI
+ ZON-CL6-2027-02-CLIMATE-04)\n• Strengthening rural communities' resilien
+ ce to shocks (HORIZON-CL6-2027-02-COMMUNITIES-01)\n• Empowering local ur
+ ban food systems entrepreneurship and innovation (HORIZON-CL6-2027-02-COMM
+ UNITIES-02)\n• Increasing the resilience of agriculture in water and nut
+ rient-scarce environments through digital innovations (HORIZON-CL6-2027-02
+ -FARM2FORK-01)\n• Increasing mitigation of GHG emissions and feed effici
+ ency through feed additives (HORIZON-CL6-2027-02-FARM2FORK-02)\n• Microb
+ iome for terrestrial livestock sustainability and health within a One Heal
+ th approach (HORIZON-CL6-2027-02-FARM2FORK-03)\n• Improving understandin
+ g of the contribution of the organic farming sector to sustainability (HOR
+ IZON-CL6-2027-02-FARM2FORK-04)\n• Enhancing farmer's profitability and r
+ esilience through innovations for diversified crops and value chains (HORI
+ ZON-CL6-2027-02-FARM2FORK-05)\n• Unleashing the potential of sustainable
+  small-scale aquatic food production and recreational fisheries for prospe
+ rous local communities (HORIZON-CL6-2027-02-FARM2FORK-06)\n• Towards com
+ mercialization of food systems microbiome solutions (HORIZON-CL6-2027-02-F
+ ARM2FORK-07)\n• AI-powered foodome characterization (HORIZON-CL6-2027-02
+ -FARM2FORK-08)\n• African Union – European Union Partnership on Food a
+ nd Nutrition Security and Sustainable Agriculture (FNSSA) (HORIZON-CL6-202
+ 7-02-FARM2FORK-09)\nSzczegóły: https://dawid-j-mat.github.io/radar-nabor
+ ow-us/?q=HORIZON-CL6-2027-02
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-02
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e2cc15c7731ad6aa2ea@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Europejski Fundusz Obronny: Support for the functioning of SEAPs\, 
+ including  for the purpose of establishing\, managing and maintaining defe
+ nce industrial readiness pools – termin
+DESCRIPTION:Nabór EDF-EDIP-P-2026-2027-FNLC-SA\n• Support for the functi
+ oning of SEAPs\, including  for the purpose of establishing\, managing and
+  maintaining defence industrial readiness pools (EDF-EDIP-P-2026-2027-FNLC
+ -SA-SEAP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
+ ities/portal/screen/opportunities/topic-details/edf-edip-p-2026-2027-fnlc-
+ sa-seap
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-p-2026-2027-fnlc-sa-seap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:49877bf9b2ee34324dbd@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Horyzont Europa: nabór HORIZON-CL2-2027-02-TWO-STAGE – termin (3
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL2-2027-02-TWO-STAGE\n• Open topic on reinvig
+ orating and shielding European democracy (HORIZON-CL2-2027-02-DEMOCRACY-09
+ -TWO-STAGE)\n• Open topic: Impact-driven research on realising the full 
+ potential of cultural heritage\, arts and cultural and creative industries
+  (HORIZON-CL2-2027-02-HERITAGE-09-TWO-STAGE)\n• Improving socio-economic
+  outcomes for persons with dementia and informal caregivers (HORIZON-CL2-2
+ 027-02-TRANSFO-09-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/r
+ adar-naborow-us/?q=HORIZON-CL2-2027-02-TWO-STAGE
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL2-2027-02-T
+ WO-STAGE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bfd8068112e1213c3ae@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-04-Two-Stage – termin (2
+  tematy)
+DESCRIPTION:Nabór HORIZON-CL5-2027-04-Two-Stage\n• Novel approaches towa
+ rds next-generation battery concepts\, leveraging the enabling role of inn
+ ovative advanced materials (BATT4EU and IAM4EU Partnerships) (HORIZON-CL5-
+ 2027-04-TWO-STAGE-D2-07)\n• Noise reduction breakthroughs for new ultrae
+ fficient aircraft (HORIZON-CL5-2027-04-TWO-STAGE-D5-09)\nSzczegóły: http
+ s://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-04-Two-Stag
+ e
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-04-T
+ wo-Stage
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:314cd3959638d3364a6c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-06 – termin (5 tematów)
+DESCRIPTION:Nabór HORIZON-CL5-2027-06\n• Holistic solutions for CCAM int
+ egration in critical scenarios (CCAM Partnership) (HORIZON-CL5-2027-06-D6-
+ 04)\n• European CCAM knowledge hub and tools for safe and scalable deplo
+ yment (CCAM Partnership) (HORIZON-CL5-2027-06-D6-05)\n• Enhancing Mobili
+ ty for All: affordable\, reliable\, and accessible multimodal transport fo
+ r inclusive rural and urban connectivity – Societal Readiness pilot (HOR
+ IZON-CL5-2027-06-D6-08)\n• Enhancing Resilience and Accuracy in Position
+ ing\, Navigation\, and Timing (PNT) Systems and e-conspicuity solutions (H
+ ORIZON-CL5-2027-06-D6-11)\n• Support for dissemination events in the fie
+ ld of Transport Research (HORIZON-CL5-2027-06-D6-12)\nSzczegóły: https:/
+ /dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-06
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae277932f5e36c9fba9c@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Horyzont Europa: nabór HORIZON-MISS-2027-04 – termin (5 tematów
+ )
+DESCRIPTION:Nabór HORIZON-MISS-2027-04\n• Innovative microgrids for impr
+ oved energy system integration and efficiency in urban contexts (HORIZON-M
+ ISS-2027-04-CIT-01)\n• Hydrogen cities (HORIZON-MISS-2027-04-CIT-02)\n
+ • Inclusive and climate resilient multimodal passenger hubs enhancing mo
+ dal shift towards sustainable transport and shared mobility (HORIZON-MISS-
+ 2027-04-CIT-03)\n• Boosting the transformation towards climate-neutral c
+ ities\, the net-zero economy and open strategic autonomy through Pre-Comme
+ rcial Procurement (PCP) (HORIZON-MISS-2027-04-CIT-05)\n• Advancing circu
+ lar logistics solutions in cities (HORIZON-MISS-2027-04-CIT-CCRI-04)\nSzcz
+ egóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-20
+ 27-04
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-04
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96efa6016965a446c4c7@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Erasmus+: nabór ERASMUS-EDU-2027-VIRT-EXCH – termin (4 tematy)
+DESCRIPTION:Nabór ERASMUS-EDU-2027-VIRT-EXCH\n• Erasmus+ Virtual Exchang
+ es in Neighborhood East (ERASMUS-EDU-2027-VIRT-EXCH-NE)\n• Erasmus+ Virt
+ ual Exchanges in South Mediterranean Countries (ERASMUS-EDU-2027-VIRT-EXCH
+ -SMC)\n• Erasmus+ Virtual Exchanges in Sub-Saharan Africa (ERASMUS-EDU-2
+ 027-VIRT-EXCH-SSA)\n• Erasmus+ Virtual Exchanges in Western Balkans (ERA
+ SMUS-EDU-2027-VIRT-EXCH-WB)\nSzczegóły: https://dawid-j-mat.github.io/ra
+ dar-naborow-us/?q=ERASMUS-EDU-2027-VIRT-EXCH
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-VIRT
+ -EXCH
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d39fd8406c4825f935a@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Euratom: Key enabling technologies for fusion power plants (Europea
+ n Partnership on Fusion Energy) – termin
+DESCRIPTION:Nabór HORIZON-EURATOM-2027-02\n• Key enabling technologies f
+ or fusion power plants (European Partnership on Fusion Energy) (HORIZON-EU
+ RATOM-2027-02-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/
+ opportunities/portal/screen/opportunities/topic-details/horizon-euratom-20
+ 27-02-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-euratom-2027-02-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:047862cd3df3039ea016@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Horyzont Europa: nabór HORIZON-CL3-2027-01 – termin (17 tematów
+ )
+DESCRIPTION:Nabór HORIZON-CL3-2027-01\n• Open topic on research and inno
+ vation for effective management of EU external borders that promotes funda
+ mental rights and EU values (HORIZON-CL3-2027-01-BM-01)\n• Trusted\, sec
+ ure\, quality future digital travel credentials (HORIZON-CL3-2027-01-BM-02
+ )\n• Detection and characterisation of threats or illegal/ smuggled good
+ s in cargo (HORIZON-CL3-2027-01-BM-03)\n• Open Topic on advanced protect
+ ive gear optimized for CBRN-E (Chemical\, Biological\, Radiological\, Nucl
+ ear\, Explosives) environments and new generation of smart protective equi
+ pment for disaster responders (HORIZON-CL3-2027-01-DRS-01)\n• Societal r
+ esilience\, engagement of the younger generations and digital innovation f
+ or disaster resilience (HORIZON-CL3-2027-01-DRS-02)\n• Enhancing decisio
+ n support system for disaster crises: leveraging emerging technologies for
+  improved civil preparedness and crisis management (HORIZON-CL3-2027-01-DR
+ S-03)\n• Enhancing preparedness for large-scale cross-border disasters (
+ HORIZON-CL3-2027-01-DRS-04)\n• Online harms detection and investigation 
+ tools using a short development cycle model (HORIZON-CL3-2027-01-FCT-01)\n
+ • Community policing in diverse societies in Europe (HORIZON-CL3-2027-01
+ -FCT-02)\n• Open topic on enhanced prevention\, detection and deterrence
+  of societal issues related to various forms of crime (HORIZON-CL3-2027-01
+ -FCT-03)\n• Open topic on increasing security of citizens against terror
+ ism\, including in public spaces (HORIZON-CL3-2027-01-FCT-04)\n• Effecti
+ ve and evidence-based responses to the increased availability and use of s
+ ynthetic drugs and stimulants in Europe (HORIZON-CL3-2027-01-FCT-05)\n• 
+ Enhancing physical protection of critical infrastructures (HORIZON-CL3-202
+ 7-01-INFRA-01)\n• Impact of malicious use of Open-Source Intelligence on
+  critical infrastructure business continuity (HORIZON-CL3-2027-01-INFRA-02
+ )\n• Accelerating uptake through open proposals for advanced SME innovat
+ ion (HORIZON-CL3-2027-01-SSRI-01)\n… i 2 innych\nSzczegóły: https://da
+ wid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL3-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL3-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71f8d5596ee96e253913@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:Horyzont Europa: EIC Pre-accelerator - Widening – termin
+DESCRIPTION:Nabór HORIZON-WIDERA-2027-01\n• EIC Pre-accelerator - Wideni
+ ng (HORIZON-WIDERA-2027-01-WIDENING-01)\nSzczegóły: https://ec.europa.eu
+ /info/funding-tenders/opportunities/portal/screen/opportunities/topic-deta
+ ils/horizon-widera-2027-01-widening-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-widera-2027-01-widening-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10d0e1c26d793ae69226@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Horyzont Europa: MSCA Doctoral Networks 2027 – termin
+DESCRIPTION:Nabór HORIZON-MSCA-2027-DN-01\n• MSCA Doctoral Networks 2027
+  (HORIZON-MSCA-2027-DN-01-01)\nSzczegóły: https://ec.europa.eu/info/fund
+ ing-tenders/opportunities/portal/screen/opportunities/topic-details/horizo
+ n-msca-2027-dn-01-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-msca-2027-dn-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ef480105a8e09c41936@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Horyzont Europa: EIC STEP Scale Up – termin
+DESCRIPTION:Nabór HORIZON-EIC-2027-STEP\n• EIC STEP Scale Up (HORIZON-EI
+ C-2027-STEP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/oppor
+ tunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eic-2027-step
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:71ab361e6e5f54454723@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Horyzont Europa: nabór HORIZON-CL5-2027-07 – termin (8 tematów)
+DESCRIPTION:Nabór HORIZON-CL5-2027-07\n• Demonstration of hydropower tec
+ hnologies for efficient and forward-looking refurbishment of existing hydr
+ opower plants (HORIZON-CL5-2027-07-D3-11)\n• Industrial processes and eq
+ uipment for innovative\, reliable and scalable tandem technologies (EUPI-P
+ V Partnership) (HORIZON-CL5-2027-07-D3-16)\n• PV based electrification o
+ f the economy: Designing & optimising PV systems supporting industrial ele
+ ctrification and promoting participation in electricity markets (EUPI-PV P
+ artnership) (HORIZON-CL5-2027-07-D3-17)\n• Advanced TSO control rooms to
+  enhance grid observability\, stability and resilience (HORIZON-CL5-2027-0
+ 7-D3-25)\n• Advanced Distribution Management Systems (ADSM) for more eff
+ icient and flexible distribution grids (HORIZON-CL5-2027-07-D3-26)\n• In
+ tegrated Approaches for Retrofitting Infrastructures with Innovative Energ
+ y Storage Technologies (HORIZON-CL5-2027-07-D3-27)\n• Community of pract
+ ice - Data-Driven Decision-Making in Energy (HORIZON-CL5-2027-07-D3-28)\n
+ • Delivery of industrial CCUS clusters – Societal Readiness pilot (HOR
+ IZON-CL5-2027-07-D3-32)\nSzczegóły: https://dawid-j-mat.github.io/radar-
+ naborow-us/?q=HORIZON-CL5-2027-07
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:187b6f3d4a090aec2dee@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Horyzont Europa: nabór HORIZON-NEB-2027-01 – termin (10 tematów
+ )
+DESCRIPTION:Nabór HORIZON-NEB-2027-01\n• Mass customisation of offsite m
+ anufactured modular construction components to transform the existing buil
+ t environment (HORIZON-NEB-2027-01-BUSINESS-01)\n• Innovative models for
+  collective community investment and ownership (HORIZON-NEB-2027-01-BUSINE
+ SS-02)\n• Anticipating the long-term future of neighbourhoods in line wi
+ th the New European Bauhaus (HORIZON-NEB-2027-01-BUSINESS-03)\n• The tra
+ nsformative potential of co-governance in the green transition of neighbou
+ rhoods (HORIZON-NEB-2027-01-PARTICIPATION-01)\n• Intergenerational neigh
+ bourhoods and communities aligned with the New European Bauhaus (HORIZON-N
+ EB-2027-01-PARTICIPATION-02)\n• Novel combinations of knowledge and rese
+ arch methods to address social issues and advance a fair green transitio
+ n of neighbourhoods (HORIZON-NEB-2027-01-PARTICIPATION-03)\n• Combining 
+ conventional and innovative construction materials\, products and techniqu
+ es for sustainable and beautiful buildings (HORIZON-NEB-2027-01-REGEN-01)\
+ n• Sustainable\, beautiful and healthy construction and renovation sites
+  (HORIZON-NEB-2027-01-REGEN-02)\n• Revitalising neighbourhoods around ex
+ isting railway and motorway corridors (HORIZON-NEB-2027-01-REGEN-03-CANCEL
+ LED)\n• Enabling environments for a sustainable and circular constructio
+ n sector (HORIZON-NEB-2027-01-REGEN-04)\nSzczegóły: https://dawid-j-mat.
+ github.io/radar-naborow-us/?q=HORIZON-NEB-2027-01
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-NEB-2027-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbfa26dc515ecf464811@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Horyzont Europa: Short proposal – termin
+DESCRIPTION:Nabór HORIZON-EIC-2027-ACCELERATOR-01\n• Short proposal (HOR
+ IZON-EIC-2027-ACCELERATOR-01)\nSzczegóły: https://ec.europa.eu/info/fund
+ ing-tenders/opportunities/portal/screen/opportunities/topic-details/horizo
+ n-eic-2027-accelerator-01
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-eic-2027-accelerator-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03cef6e0dfb22b28a666@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:Horyzont Europa: nabór HORIZON-CL4-2027-07 – termin (2 tematy)
+DESCRIPTION:Nabór HORIZON-CL4-2027-07\n• Space critical EEE components f
+ or EU non-dependence (HORIZON-CL4-2027-SPACE-07-83)\n• Space critical eq
+ uipment for EU non-dependence (HORIZON-CL4-2027-SPACE-07-84)\nSzczegóły:
+  https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-07
+URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec903ceed0d207070e85@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20280127
+DTEND;VALUE=DATE:20280128
+SUMMARY:Europejski Fundusz Obronny: Support for the functioning of SEAPs\, 
+ including  for the purpose of establishing\, managing and maintaining defe
+ nce industrial readiness pools – termin
+DESCRIPTION:Nabór EDF-EDIP-P-2026-2027-FNLC-SA\n• Support for the functi
+ oning of SEAPs\, including  for the purpose of establishing\, managing and
+  maintaining defence industrial readiness pools (EDF-EDIP-P-2026-2027-FNLC
+ -SA-SEAP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
+ ities/portal/screen/opportunities/topic-details/edf-edip-p-2026-2027-fnlc-
+ sa-seap
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-p-2026-2027-fnlc-sa-seap
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4f2d8a3fdc4b38aba7b@radar-naborow-us
+DTSTAMP:20261201T130115Z
+DTSTART;VALUE=DATE:20280530
+DTEND;VALUE=DATE:20280531
+SUMMARY:Europejski Fundusz Obronny: Support for the functioning of SEAPs\, 
+ including  for the purpose of establishing\, managing and maintaining defe
+ nce industrial readiness pools – termin
+DESCRIPTION:Nabór EDF-EDIP-P-2026-2027-FNLC-SA\n• Support for the functi
+ oning of SEAPs\, including  for the purpose of establishing\, managing and
+  maintaining defence industrial readiness pools (EDF-EDIP-P-2026-2027-FNLC
+ -SA-SEAP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
+ ities/portal/screen/opportunities/topic-details/edf-edip-p-2026-2027-fnlc-
+ sa-seap
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/edf-edip-p-2026-2027-fnlc-sa-seap
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

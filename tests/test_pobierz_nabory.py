@@ -50,7 +50,6 @@ def test_przebieg_bez_sieci():
     try:
         pn.DANE = os.path.join(tmp, "data")
         pn.SZCZEGOLY = os.path.join(pn.DANE, "szczegoly")
-        pn.STRONA = os.path.join(tmp, "docs")
         zamkniety = json.loads(json.dumps(SZCZ))
         zamkniety["identifier"] = "HORIZON-CL6-2024-01-STARY-01"
         zamkniety["actions"][0]["status"] = {"abbreviation": "Closed"}
@@ -65,7 +64,7 @@ def test_przebieg_bez_sieci():
                                      "BRAK-1": "otwarty", "ZLY-1": "otwarty"}, [{"typ": "8", "tytul": "x"}])
         pn.pobierz_szczegoly = szczegoly
         assert pn.main() == 0
-        nabory = json.load(open(os.path.join(tmp, "docs", "nabory.json"), encoding="utf-8"))
+        nabory = json.load(open(os.path.join(tmp, "data", "nabory.json"), encoding="utf-8"))
         meta = json.load(open(os.path.join(tmp, "data", "meta.json"), encoding="utf-8"))
         assert len(nabory) == 1 and meta["liczba_tematow"] == 1 and meta["z_flaga_ssh"] == 1
         assert os.path.exists(os.path.join(tmp, "data", "szczegoly", "HORIZON-CL6-2027-01-BIODIV-04.json"))

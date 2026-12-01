@@ -33,5 +33,20 @@
  "inne_wyniki": 203,
  "nieaktualne": 585,
  "bledy": 0,
- "czas_s": 68.9
+ "czas_s": 68.9,
+ "krajowe": {
+  "liczba": 14,
+  "wg_instytucji": {
+   "NCN": 11,
+   "NCBR": 2,
+   "NAWA": 1
+  },
+  "orientacyjne": 5,
+  "sprawdzono": "2026-12-01"
+ },
+ "kalendarze": {
+  "kalendarz.ics": 176,
+  "kalendarz-najwazniejsze.ics": 33
+ },
+ "strona_zlozona": "2026-12-01T13:01:15+00:00"
 }
