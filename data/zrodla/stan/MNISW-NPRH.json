@@ -4,7 +4,12 @@
  "adres_koncowy": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Powrót",
+   "url": "https://www.gov.pl/web/nauka/programy-aktywne"
+  },
   {
    "tekst": "Narodowy Program Rozwoju Humanistyki 2026",
    "url": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026"
@@ -21,6 +26,7 @@
  "archiwum": [
   "https://www.gov.pl/web/nauka/informacje-o-nprh",
   "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2025",
-  "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026"
+  "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026",
+  "https://www.gov.pl/web/nauka/programy-aktywne"
  ]
 }

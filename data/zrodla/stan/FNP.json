@@ -4,6 +4,7 @@
  "adres_koncowy": "https://www.fnp.org.pl/aktualnosci/",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Polscy naukowcy stworzą cyfrowego bliźniaka Bałtyku",
@@ -66,6 +67,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci/od-startupowego-festiwalu-po-akademicki-ekosystem-innowacji-grantobiorcy-programu-prime-z-wizyta-studyjna-w-monachium"
   },
   {
+   "tekst": "U jak UVP",
+   "url": "https://www.fnp.org.pl/aktualnosci/u-jak-uvp"
+  },
+  {
    "tekst": "T jak Transfer wiedzy i technologii",
    "url": "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii"
   },
@@ -102,16 +107,40 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44"
   },
   {
+   "tekst": "FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=5"
+  },
+  {
    "tekst": "Sukcesy laureatów",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=59"
+  },
+  {
+   "tekst": "MAB FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=4"
   },
   {
    "tekst": "First Team FENG",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6"
   },
   {
+   "tekst": "Podatek",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=82"
+  },
+  {
+   "tekst": "PRIME",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=9"
+  },
+  {
    "tekst": "FNP dla Ukrainy",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=60"
+  },
+  {
+   "tekst": "MONOGRAFIE",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=22"
+  },
+  {
+   "tekst": "DLA UKRAINY",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=24"
   },
   {
    "tekst": "Eksperci FENG",
@@ -124,6 +153,14 @@
   {
    "tekst": "Publikacje wspierane środkami UE",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=38"
+  },
+  {
+   "tekst": "POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=69"
+  },
+  {
+   "tekst": "START",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=19"
   },
   {
    "tekst": "Program START",
@@ -146,6 +183,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=80"
   },
   {
+   "tekst": "Lindau",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=93"
+  },
+  {
    "tekst": "FE dla nauki w PL",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=68"
   },
@@ -154,8 +195,16 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=103"
   },
   {
+   "tekst": "Mentoring",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=92"
+  },
+  {
    "tekst": "TEAM TECH Core Facility POIR",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=15"
+  },
+  {
+   "tekst": "PoC FENG",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=7"
   },
   {
    "tekst": "NAGRODA COPERNICUS",
@@ -166,8 +215,24 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=97"
   },
   {
+   "tekst": "Laureaci",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=32"
+  },
+  {
+   "tekst": "Pyrć",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=95"
+  },
+  {
    "tekst": "Programy badawcze",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=31"
+  },
+  {
+   "tekst": "Nagroda FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=20"
+  },
+  {
+   "tekst": "COVID-19",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=58"
   },
   {
    "tekst": "Relacje z wydarzeń",
@@ -180,6 +245,10 @@
   {
    "tekst": "Wydarzenia START",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=3"
+  },
+  {
+   "tekst": "MAB POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=10"
   },
   {
    "tekst": "First Team POIR",
@@ -206,8 +275,28 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=78"
   },
   {
+   "tekst": "Perkowski",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=96"
+  },
+  {
+   "tekst": "Zarząd FNP",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=94"
+  },
+  {
    "tekst": "Nauka i biznes",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=46"
+  },
+  {
+   "tekst": "TEAM POIR",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=13"
+  },
+  {
+   "tekst": "Szkolenia",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=99"
+  },
+  {
+   "tekst": "Opinie",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=48"
   },
   {
    "tekst": "Skarbiec Nauki Polskiej - audycja Programu 2 Polskiego Radia",
@@ -222,8 +311,20 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=36"
   },
   {
+   "tekst": "konferencje",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=102"
+  },
+  {
+   "tekst": "Zamówienia",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=49"
+  },
+  {
    "tekst": "biuro prasowe",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=67"
+  },
+  {
+   "tekst": "HOMING",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=70"
   },
   {
    "tekst": "TEAM TECH POIR",
@@ -259,27 +360,41 @@
   "https://www.fnp.org.pl/aktualnosci/s-jak-spin-off",
   "https://www.fnp.org.pl/aktualnosci/stypendia-start-2026-wreczone",
   "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii",
+  "https://www.fnp.org.pl/aktualnosci/u-jak-uvp",
   "https://www.fnp.org.pl/aktualnosci/w-jak-wlasnosc-intelektualna",
   "https://www.fnp.org.pl/aktualnosci/z-jak-zespol",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=10",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=101",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=102",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=103",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=12",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=13",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=14",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=15",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=18",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=19",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=20",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=21",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=22",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=24",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=26",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=3",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=31",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=32",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=35",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=36",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=38",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=39",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=4",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=45",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=46",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=48",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=49",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=5",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=55",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=57",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=58",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=59",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=60",
@@ -287,14 +402,25 @@
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=64",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=67",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=68",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=69",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=7",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=70",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=73",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=76",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=78",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=8",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=80",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=81",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=82",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=84",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=9",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=92",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=93",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=94",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=95",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=96",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=97",
+  "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=99",
   "https://www.fnp.org.pl/component/fnp_pages/page/klauzula-informacyjna",
   "https://www.fnp.org.pl/dzialanie-poc-feng---wyniki-ii-etapu-oceny-projektow-w-naborze-1-2026"
  ]

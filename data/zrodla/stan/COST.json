@@ -1,9 +1,10 @@
 {
  "id": "COST",
- "adres": "https://www.cost.eu/funding/open-call/",
- "adres_koncowy": "https://www.cost.eu/open-call-2022-analysis/",
+ "adres": "https://www.cost.eu/funding/how-to-get-funding/open-call-a-simple-one-step-application-process/",
+ "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "What are COST Actions?",
@@ -22,8 +23,20 @@
    "url": "https://www.cost.eu/about/members"
   },
   {
+   "tekst": "Events",
+   "url": "https://www.cost.eu/events"
+  },
+  {
+   "tekst": "News",
+   "url": "https://www.cost.eu/news"
+  },
+  {
    "tekst": "COST Documents",
    "url": "https://www.cost.eu/funding/documents-guidelines"
+  },
+  {
+   "tekst": "Multimedia",
+   "url": "https://www.cost.eu/multimedia"
   },
   {
    "tekst": "Publications",
@@ -44,18 +57,46 @@
   {
    "tekst": "Women in Engineering Workshop (online) by FABER",
    "url": "https://www.cost.eu/cost-events/women-in-engineering-workshop-online-faber-2026"
+  },
+  {
+   "tekst": "How to apply?",
+   "url": "https://www.cost.eu/how-to-apply"
+  },
+  {
+   "tekst": "What do we fund?",
+   "url": "https://www.cost.eu/what-do-we-fund"
+  },
+  {
+   "tekst": "COST National Coordinator",
+   "url": "https://www.cost.eu/about/who-is-who"
+  },
+  {
+   "tekst": "What’s new in the COST Open Call 2026?",
+   "url": "https://www.cost.eu/open-call-2026-whats-new"
+  },
+  {
+   "tekst": "e-COST",
+   "url": "https://e-services.cost.eu/user/login"
   }
  ],
  "archiwum": [
+  "https://e-services.cost.eu/user/login",
   "https://www.cost.eu/about/members",
+  "https://www.cost.eu/about/who-is-who",
   "https://www.cost.eu/about/working-with-us",
   "https://www.cost.eu/cost-actions-event/browse-actions",
   "https://www.cost.eu/cost-actions/what-are-cost-actions",
   "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts",
   "https://www.cost.eu/cost-events/women-in-engineering-workshop-online-faber-2026",
   "https://www.cost.eu/cost-newsletter-november-2026",
+  "https://www.cost.eu/events",
   "https://www.cost.eu/funding/documents-guidelines",
   "https://www.cost.eu/how-epi-catch-is-teaching-plants-new-tricks",
-  "https://www.cost.eu/publications"
+  "https://www.cost.eu/how-to-apply",
+  "https://www.cost.eu/multimedia",
+  "https://www.cost.eu/news",
+  "https://www.cost.eu/open-call-2026-whats-new",
+  "https://www.cost.eu/publications",
+  "https://www.cost.eu/what-do-we-fund"
  ]
 }

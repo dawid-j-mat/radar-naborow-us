@@ -4,6 +4,7 @@
  "adres_koncowy": "https://www.gov.pl/web/ncbr",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Znajdź dofinansowanie",
@@ -100,10 +101,6 @@
   {
    "tekst": "LIDER Badań i Rozwoju - dr inż. Paweł Stabla",
    "url": "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-pawel-stabla2"
-  },
-  {
-   "tekst": "Zobacz więcej",
-   "url": "https://www.gov.pl/web/ncbr/zobacz-wiecej"
   },
   {
    "tekst": "STARTER - Twój program w NCBR",

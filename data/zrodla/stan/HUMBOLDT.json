@@ -4,7 +4,16 @@
  "adres_koncowy": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Awards",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=9955391b72751cfc987801cb4cb59340"
+  },
+  {
+   "tekst": "Fellowships",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=5be887c8156f79e61faefccc8290f187"
+  },
   {
    "tekst": "Programme search",
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programme-search"
@@ -21,6 +30,8 @@
  "archiwum": [
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programme-search",
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=9955391b72751cfc987801cb4cb59340",
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=5be887c8156f79e61faefccc8290f187",
   "https://www.humboldt-foundation.de/en/privacy-policy"
  ]
 }

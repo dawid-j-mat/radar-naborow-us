@@ -1,0 +1,182 @@
+{
+ "id": "NAWA-NABORY",
+ "adres": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
+ "adres_koncowy": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Status prawny",
+   "url": "https://nawa.gov.pl/bip/status-prawny"
+  },
+  {
+   "tekst": "Przedmiot działalności",
+   "url": "https://nawa.gov.pl/bip/przedmiot-dzialalnosci"
+  },
+  {
+   "tekst": "Nabory zakończone",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone"
+  },
+  {
+   "tekst": "Ogłoszenia wyników naborów",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow"
+  },
+  {
+   "tekst": "Certyfikacja języka polskiego",
+   "url": "https://nawa.gov.pl/bip/certyfikacja-jezyka-polskiego"
+  },
+  {
+   "tekst": "Plany, sprawozdania, inne dokumenty",
+   "url": "https://nawa.gov.pl/bip/plany-sprawozdania-inne-dokumenty"
+  },
+  {
+   "tekst": "Plan postępowań o udzielenie zamówień",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/plan-postepowan-o-udzielenie-zamowien"
+  },
+  {
+   "tekst": "Podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/podlegajace-ustawie-prawo-zamowien-publicznych"
+  },
+  {
+   "tekst": "Nie podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/nie-podlegajace-ustawie-prawo-zamowien-publicznych"
+  },
+  {
+   "tekst": "Zakończone podlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp"
+  },
+  {
+   "tekst": "Zakończone niepodlegające ustawie Prawo zamówień publicznych",
+   "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp"
+  },
+  {
+   "tekst": "Aktualne",
+   "url": "https://nawa.gov.pl/bip/oferty-pracy/aktualne"
+  },
+  {
+   "tekst": "Zakończone",
+   "url": "https://nawa.gov.pl/bip/oferty-pracy/zakonczone"
+  },
+  {
+   "tekst": "Dostęp do informacji publicznej",
+   "url": "https://nawa.gov.pl/bip/dostep-do-informacji-publicznej"
+  },
+  {
+   "tekst": "Skargi i wnioski",
+   "url": "https://nawa.gov.pl/bip/informacja-o-skargach-i-wnioskach"
+  },
+  {
+   "tekst": "Instrukcja korzystania z BIP NAWA",
+   "url": "https://nawa.gov.pl/bip/instrukcja-korzystania-z-bip-nawa"
+  },
+  {
+   "tekst": "Regulamin korzystania z systemu NAWA",
+   "url": "https://nawa.gov.pl/bip/regulamin-korzystania-z-systemu-nawa"
+  },
+  {
+   "tekst": "Redakcja BIP",
+   "url": "https://nawa.gov.pl/bip/redakcja-bip"
+  },
+  {
+   "tekst": "Przetwarzanie danych",
+   "url": "https://nawa.gov.pl/bip/przetwarzanie-danych"
+  },
+  {
+   "tekst": "Informacja o przetwarzaniu danych osobowych zawartych w korespondencji elektronicznej",
+   "url": "https://nawa.gov.pl/bip/przetwarzanie-danych/informacja-o-przetwarzaniu-danych-osobowych-zawartych-w-korespondencji-elektronicznej"
+  },
+  {
+   "tekst": "Majątek NAWA",
+   "url": "https://nawa.gov.pl/bip/majatek-nawa"
+  },
+  {
+   "tekst": "Dofinansowania / Obowiązek informacyjny",
+   "url": "https://nawa.gov.pl/bip/dofinansowania-obowiazek-informacyjny"
+  },
+  {
+   "tekst": "Plan równości płci",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci"
+  },
+  {
+   "tekst": "2022-2024",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2022-2024"
+  },
+  {
+   "tekst": "2026-2029",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029"
+  },
+  {
+   "tekst": "Więcej informacji",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/zmiana-ogloszenia-18-24"
+  },
+  {
+   "tekst": "Nabory trwające",
+   "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/trwajace"
+  },
+  {
+   "tekst": "Harmonogram naborów",
+   "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/harmonogram-naborow"
+  },
+  {
+   "tekst": "Nabory trwające",
+   "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/programy"
+  },
+  {
+   "tekst": "Nabory zakończone",
+   "url": "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone"
+  },
+  {
+   "tekst": "Polskie Powroty 2026",
+   "url": "https://nawa.gov.pl/trwajace-2/polskie-powroty-2026"
+  },
+  {
+   "tekst": "Partnerstwa strategiczne – nabór 2026",
+   "url": "https://nawa.gov.pl/trwajace-2/partnerstwa-strategiczne-nabor-2026"
+  },
+  {
+   "tekst": "Ogłoszenie nr 33/2026 z dnia 18 listopada 2026 r. o naborze – Partnerstwa strategiczne – nabór 2026",
+   "url": "https://nawa.gov.pl/images/2026/Partnerstwa-Strategiczne-11.2026/Ogloszenie-PST-2026.pdf"
+  },
+  {
+   "tekst": "NAWA PRELUDIUM BIS 2-5",
+   "url": "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5"
+  }
+ ],
+ "archiwum": [
+  "https://nawa.gov.pl/bip/certyfikacja-jezyka-polskiego",
+  "https://nawa.gov.pl/bip/dofinansowania-obowiazek-informacyjny",
+  "https://nawa.gov.pl/bip/dostep-do-informacji-publicznej",
+  "https://nawa.gov.pl/bip/informacja-o-skargach-i-wnioskach",
+  "https://nawa.gov.pl/bip/instrukcja-korzystania-z-bip-nawa",
+  "https://nawa.gov.pl/bip/majatek-nawa",
+  "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone",
+  "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow",
+  "https://nawa.gov.pl/bip/nabory-do-programow/zmiana-ogloszenia-18-24",
+  "https://nawa.gov.pl/bip/oferty-pracy/aktualne",
+  "https://nawa.gov.pl/bip/oferty-pracy/zakonczone",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci/2022-2024",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029",
+  "https://nawa.gov.pl/bip/plany-sprawozdania-inne-dokumenty",
+  "https://nawa.gov.pl/bip/przedmiot-dzialalnosci",
+  "https://nawa.gov.pl/bip/przetwarzanie-danych",
+  "https://nawa.gov.pl/bip/przetwarzanie-danych/informacja-o-przetwarzaniu-danych-osobowych-zawartych-w-korespondencji-elektronicznej",
+  "https://nawa.gov.pl/bip/redakcja-bip",
+  "https://nawa.gov.pl/bip/regulamin-korzystania-z-systemu-nawa",
+  "https://nawa.gov.pl/bip/status-prawny",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/nie-podlegajace-ustawie-prawo-zamowien-publicznych",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/plan-postepowan-o-udzielenie-zamowien",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/podlegajace-ustawie-prawo-zamowien-publicznych",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp",
+  "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp",
+  "https://nawa.gov.pl/images/2026/Partnerstwa-Strategiczne-11.2026/Ogloszenie-PST-2026.pdf",
+  "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/harmonogram-naborow",
+  "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/programy",
+  "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/trwajace",
+  "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5",
+  "https://nawa.gov.pl/trwajace-2/partnerstwa-strategiczne-nabor-2026",
+  "https://nawa.gov.pl/trwajace-2/polskie-powroty-2026",
+  "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone"
+ ]
+}

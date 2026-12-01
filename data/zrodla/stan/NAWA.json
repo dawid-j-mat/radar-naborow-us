@@ -4,6 +4,7 @@
  "adres_koncowy": "https://nawa.gov.pl/nawa/aktualnosci",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Status prawny",
@@ -54,6 +55,14 @@
    "url": "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp"
   },
   {
+   "tekst": "Aktualne",
+   "url": "https://nawa.gov.pl/bip/oferty-pracy/aktualne"
+  },
+  {
+   "tekst": "Zakończone",
+   "url": "https://nawa.gov.pl/bip/oferty-pracy/zakonczone"
+  },
+  {
    "tekst": "Dostęp do informacji publicznej",
    "url": "https://nawa.gov.pl/bip/dostep-do-informacji-publicznej"
   },
@@ -94,6 +103,14 @@
    "url": "https://nawa.gov.pl/bip/plan-rownosci-plci"
   },
   {
+   "tekst": "2022-2024",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2022-2024"
+  },
+  {
+   "tekst": "2026-2029",
+   "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029"
+  },
+  {
    "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
    "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026"
   },
@@ -110,8 +127,24 @@
    "url": "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026"
   },
   {
+   "tekst": "Następny",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=4"
+  },
+  {
+   "tekst": "Koniec",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1696"
+  },
+  {
+   "tekst": "O NAWA",
+   "url": "https://nawa.gov.pl/nawa"
+  },
+  {
    "tekst": "Struktura NAWA",
    "url": "https://nawa.gov.pl/nawa/struktura-nawa/dyrekcja"
+  },
+  {
+   "tekst": "Rada NAWA",
+   "url": "https://nawa.gov.pl/nawa/rada-nawa/sklad-osobowy-rady"
   },
   {
    "tekst": "Eksperci NAWA",
@@ -132,7 +165,11 @@
   "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
   "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone",
   "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow",
+  "https://nawa.gov.pl/bip/oferty-pracy/aktualne",
+  "https://nawa.gov.pl/bip/oferty-pracy/zakonczone",
   "https://nawa.gov.pl/bip/plan-rownosci-plci",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci/2022-2024",
+  "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029",
   "https://nawa.gov.pl/bip/plany-sprawozdania-inne-dokumenty",
   "https://nawa.gov.pl/bip/przedmiot-dzialalnosci",
   "https://nawa.gov.pl/bip/przetwarzanie-danych",
@@ -145,12 +182,16 @@
   "https://nawa.gov.pl/bip/zamowienia-publiczne/podlegajace-ustawie-prawo-zamowien-publicznych",
   "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp",
   "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp",
+  "https://nawa.gov.pl/nawa",
   "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
   "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie",
   "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa",
   "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026",
+  "https://nawa.gov.pl/nawa/aktualnosci?start=1696",
+  "https://nawa.gov.pl/nawa/aktualnosci?start=4",
   "https://nawa.gov.pl/nawa/eksperci-nawa/nabor-ekspertow",
   "https://nawa.gov.pl/nawa/projekty-fers",
+  "https://nawa.gov.pl/nawa/rada-nawa/sklad-osobowy-rady",
   "https://nawa.gov.pl/nawa/struktura-nawa/dyrekcja"
  ]
 }

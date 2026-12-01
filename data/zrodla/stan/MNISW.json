@@ -1,21 +1,42 @@
 {
  "id": "MNISW",
- "adres": "https://www.gov.pl/web/nauka",
- "adres_koncowy": "https://www.gov.pl/web/nauka",
+ "adres": "https://www.gov.pl/web/nauka/aktualnosci",
+ "adres_koncowy": "https://www.gov.pl/web/nauka/wiadomosci",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Komunikaty",
+   "url": "https://www.gov.pl/web/nauka/komunikaty-mnisw"
+  },
+  {
+   "tekst": "20 lat Polski w UE",
+   "url": "https://www.gov.pl/web/nauka/20-lat-polski-w-ue"
+  },
+  {
+   "tekst": "Wiadomości i komunikaty archiwalne",
+   "url": "https://www.gov.pl/web/nauka/wiadomosci-archiwalne"
+  },
+  {
+   "tekst": "Uczelnia dla Was - Університет для вас",
+   "url": "https://www.gov.pl/web/nauka/uczelnia-dla-was"
+  },
+  {
+   "tekst": "Zapowiedzi prasowe",
+   "url": "https://www.gov.pl/web/nauka/media"
+  },
   {
    "tekst": "Powołania nowych członków Rady Narodowego Centrum Nauki",
    "url": "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki"
   },
   {
-   "tekst": "KRAUM o przyszłości kształcenia medycznego i badań dla zdrowia",
-   "url": "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia"
-  },
-  {
    "tekst": "Bezpieczny kampus: wzmacniamy współpracę na rzecz bezpieczeństwa środowiska akademickiego",
    "url": "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego"
+  },
+  {
+   "tekst": "KRAUM o przyszłości kształcenia medycznego i badań dla zdrowia",
+   "url": "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia"
   },
   {
    "tekst": "Polska nauka dla innowacyjnej gospodarki",
@@ -34,55 +55,20 @@
    "url": "https://www.gov.pl/web/nauka/najpopularniejsze-uczelnie-i-kierunki-studiow-w-roku-akademickim-20262027"
   },
   {
-   "tekst": "Pracownicy uczelni",
-   "url": "https://www.gov.pl/web/nauka/pracownicyuczelni"
+   "tekst": "Rozpoczynamy Tydzień Walki z Dezinformacją Naukową",
+   "url": "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa"
   },
   {
-   "tekst": "Kandydaci na studia",
-   "url": "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow"
+   "tekst": "Nowy potencjał dla polskiej gospodarki, nauki i obronności. Powstaje Łukasiewicz - Małopolski Instytut Technologiczny",
+   "url": "https://www.gov.pl/web/nauka/nowy-potencjal-dla-polskiej-gospodarki-nauki-i-obronnosci-powstaje-lukasiewicz--malopolski-instytut-technologiczny"
   },
   {
-   "tekst": "Przedsiębiorcy i innowatorzy",
-   "url": "https://www.gov.pl/web/nauka/innowacjedlagospodarki"
-  },
-  {
-   "tekst": "Praca w MNiSW",
-   "url": "https://www.gov.pl/web/nauka/praca-w-mnisw"
-  },
-  {
-   "tekst": "Fundusze Europejskie dla Nowoczesnej Gospodarki",
-   "url": "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027"
-  },
-  {
-   "tekst": "Fundusze Europejskie dla Rozwoju Społecznego",
-   "url": "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027"
-  },
-  {
-   "tekst": "Fundusze Europejskie na Rozwój Cyfrowy",
-   "url": "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027"
-  },
-  {
-   "tekst": "Marcin Kulasek",
-   "url": "https://www.gov.pl/web/nauka/marcin-kulasek"
-  },
-  {
-   "tekst": "Karolina Zioło-Pużuk",
-   "url": "https://www.gov.pl/web/nauka/karolina-ziolo-puzuk"
-  },
-  {
-   "tekst": "Maria Mrówczyńska",
-   "url": "https://www.gov.pl/web/nauka/mariamrowczynska"
-  },
-  {
-   "tekst": "Andrzej Szeptycki",
-   "url": "https://www.gov.pl/web/nauka/andrzej-szeptycki2"
-  },
-  {
-   "tekst": "Marcin Iskra",
-   "url": "https://www.gov.pl/web/nauka/marcin-iskra"
+   "tekst": "Oxford-Poland Hub wzmacnia współpracę naukową Polski i Oksfordu",
+   "url": "https://www.gov.pl/web/nauka/oxford-poland-hub-wzmacnia-wspolprace-naukowa-polski-i-oksfordu"
   }
  ],
  "archiwum": [
+  "https://www.gov.pl/web/nauka/20-lat-polski-w-ue",
   "https://www.gov.pl/web/nauka/andrzej-szeptycki2",
   "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego",
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
@@ -90,17 +76,24 @@
   "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
   "https://www.gov.pl/web/nauka/innowacjedlagospodarki",
   "https://www.gov.pl/web/nauka/karolina-ziolo-puzuk",
+  "https://www.gov.pl/web/nauka/komunikaty-mnisw",
   "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia",
   "https://www.gov.pl/web/nauka/marcin-iskra",
   "https://www.gov.pl/web/nauka/marcin-kulasek",
   "https://www.gov.pl/web/nauka/mariamrowczynska",
+  "https://www.gov.pl/web/nauka/media",
   "https://www.gov.pl/web/nauka/ministerstwo-wzmacnia-udzial-polski-w-inicjatywie-uniwersytetow-europejskich",
   "https://www.gov.pl/web/nauka/najpopularniejsze-uczelnie-i-kierunki-studiow-w-roku-akademickim-20262027",
   "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki",
+  "https://www.gov.pl/web/nauka/nowy-potencjal-dla-polskiej-gospodarki-nauki-i-obronnosci-powstaje-lukasiewicz--malopolski-instytut-technologiczny",
+  "https://www.gov.pl/web/nauka/oxford-poland-hub-wzmacnia-wspolprace-naukowa-polski-i-oksfordu",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",
   "https://www.gov.pl/web/nauka/pracownicyuczelni",
-  "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027"
+  "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
+  "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa",
+  "https://www.gov.pl/web/nauka/uczelnia-dla-was",
+  "https://www.gov.pl/web/nauka/wiadomosci-archiwalne"
  ]
 }

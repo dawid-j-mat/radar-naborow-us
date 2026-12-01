@@ -3921,7 +3921,7 @@
   "program_nazwa": "European Solidarity Corps (ESC)",
   "obszar": "Volunteering Teams in High Priority Areas",
   "dzialanie": "ESC-SOLID-UN ESC Solidarity Volunteering Unit Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-11-26",
   "terminy": [
    "2027-03-04"
@@ -9024,6 +9024,30 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-01"
  },
  {
+  "id": "HORIZON-CL6-2027-02-FARM2FORK-02",
+  "tytul": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
+  "nabor": "HORIZON-CL6-2027-02",
+  "nabor_tytul": "Call 02 - single stage (2027)",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Agriculture, Forestry and Rural Areas",
+  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-20",
+  "terminy": [
+   "2027-09-23"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 12000000,
+  "granty": 2,
+  "kwota_min_eur": 6000000,
+  "kwota_max_eur": 6000000,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-02"
+ },
+ {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-03",
   "tytul": "Microbiome for terrestrial livestock sustainability and health within a One Health approach",
   "nabor": "HORIZON-CL6-2027-02",
@@ -9046,6 +9070,30 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-03"
+ },
+ {
+  "id": "HORIZON-CL6-2027-02-FARM2FORK-04",
+  "tytul": "Improving understanding of the contribution of the organic farming sector to sustainability",
+  "nabor": "HORIZON-CL6-2027-02",
+  "nabor_tytul": "Call 02 - single stage (2027)",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Agriculture, Forestry and Rural Areas",
+  "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-20",
+  "terminy": [
+   "2027-09-23"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 6000000,
+  "granty": 1,
+  "kwota_min_eur": 6000000,
+  "kwota_max_eur": 6000000,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-04"
  },
  {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-05",

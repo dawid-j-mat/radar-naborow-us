@@ -1,0 +1,67 @@
+{
+ "id": "NCBR-SZWAJCARIA",
+ "adres": "https://www.gov.pl/web/ncbr/aktualnosci-szwajcaria-polska",
+ "adres_koncowy": "https://www.gov.pl/web/ncbr/aktualnosci-szwajcaria-polska",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Powrót",
+   "url": "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy"
+  },
+  {
+   "tekst": "Polsko-szwajcarskie partnerstwa rozwijają innowacje dla cyrkularnej przyszłości",
+   "url": "https://www.gov.pl/web/ncbr/polsko-szwajcarskie-partnerstwa-rozwijaja-innowacje-dla-cyrkularnej-przyszlosci2"
+  },
+  {
+   "tekst": "GOZ przyspiesza dzięki współpracy. Polsko-szwajcarski model budowania odpornego przemysłu",
+   "url": "https://www.gov.pl/web/ncbr/goz-przyspiesza-dzieki-wspolpracy-polsko-szwajcarski-model-budowania-odpornego-przemyslu2"
+  },
+  {
+   "tekst": "Nakarm mnie, mamo. Innowacyjne technologie wzbogacania mleka kobiecego dla wcześniaków",
+   "url": "https://www.gov.pl/web/ncbr/nakarm-mnie-mamo-innowacyjne-technologie-wzbogacania-mleka-kobiecego-dla-wczesniakow2"
+  },
+  {
+   "tekst": "ECOLABEL: nowa generacja etykietowania opon dla zrównoważonego transportu",
+   "url": "https://www.gov.pl/web/ncbr/ecolabel-nowa-generacja-etykietowania-opon-dla-zrownowazonego-transportu"
+  },
+  {
+   "tekst": "Cohousing - wspólnota przyszłości. Innowacyjny projekt SPPW odpowiada na wyzwania społeczne",
+   "url": "https://www.gov.pl/web/ncbr/cohousing--wspolnota-przyszlosci-innowacyjny-projekt-sppw-odpowiada-na-wyzwania-spoleczne"
+  },
+  {
+   "tekst": "Projekty SPPW na Impact'26",
+   "url": "https://www.gov.pl/web/ncbr/projekty-sppw-na-impact26"
+  },
+  {
+   "tekst": "Katalog innowacji - poznaj projekty Szwajcarsko-Polskiego Programu Współpracy",
+   "url": "https://www.gov.pl/web/ncbr/katalog-innowacji--poznaj-projekty-szwajcarsko-polskiego-programu-wspolpracy2"
+  },
+  {
+   "tekst": "Łączenie potencjału nauki i biznesu - Szwajcarsko-Polski Program Współpracy",
+   "url": "https://www.gov.pl/web/ncbr/laczenie-potencjalu-nauki-i-biznesu---szwajcarsko-polski-program-wspolpracy2"
+  },
+  {
+   "tekst": "Wyniki oceny merytorycznej Call 2025",
+   "url": "https://www.gov.pl/web/ncbr/wyniki-oceny-merytorycznej-call-2025"
+  },
+  {
+   "tekst": "Dokumenty wymagane na etapie podpisywania umów o dofinansowanie",
+   "url": "https://www.gov.pl/web/ncbr/dokumenty-wymagane-na-etapie-podpisywania-umow-o-dofinansowanie"
+  }
+ ],
+ "archiwum": [
+  "https://www.gov.pl/web/ncbr/cohousing--wspolnota-przyszlosci-innowacyjny-projekt-sppw-odpowiada-na-wyzwania-spoleczne",
+  "https://www.gov.pl/web/ncbr/dokumenty-wymagane-na-etapie-podpisywania-umow-o-dofinansowanie",
+  "https://www.gov.pl/web/ncbr/ecolabel-nowa-generacja-etykietowania-opon-dla-zrownowazonego-transportu",
+  "https://www.gov.pl/web/ncbr/goz-przyspiesza-dzieki-wspolpracy-polsko-szwajcarski-model-budowania-odpornego-przemyslu2",
+  "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy",
+  "https://www.gov.pl/web/ncbr/katalog-innowacji--poznaj-projekty-szwajcarsko-polskiego-programu-wspolpracy2",
+  "https://www.gov.pl/web/ncbr/laczenie-potencjalu-nauki-i-biznesu---szwajcarsko-polski-program-wspolpracy2",
+  "https://www.gov.pl/web/ncbr/nakarm-mnie-mamo-innowacyjne-technologie-wzbogacania-mleka-kobiecego-dla-wczesniakow2",
+  "https://www.gov.pl/web/ncbr/polsko-szwajcarskie-partnerstwa-rozwijaja-innowacje-dla-cyrkularnej-przyszlosci2",
+  "https://www.gov.pl/web/ncbr/projekty-sppw-na-impact26",
+  "https://www.gov.pl/web/ncbr/wyniki-oceny-merytorycznej-call-2025"
+ ]
+}

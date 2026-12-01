@@ -1,0 +1,112 @@
+{
+ "id": "NCBR-EOG",
+ "adres": "https://www.gov.pl/web/ncbr/iv-edycja-funduszy-eog",
+ "adres_koncowy": "https://www.gov.pl/web/ncbr/iv-edycja-funduszy-eog",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Współpraca wielostronna",
+   "url": "https://www.gov.pl/web/ncbr/wspolpraca-wielostronna"
+  },
+  {
+   "tekst": "Współpraca dwustronna",
+   "url": "https://www.gov.pl/web/ncbr/wspolpraca-dwustronna"
+  },
+  {
+   "tekst": "II edycja Szwajcarsko-Polskiego Programu Współpracy",
+   "url": "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy"
+  },
+  {
+   "tekst": "III edycja Funduszy Norweskich i EOG",
+   "url": "https://www.gov.pl/web/ncbr/iii-edycja-funduszy-norweskich-i-eog"
+  },
+  {
+   "tekst": "II edycja Funduszy Norweskich",
+   "url": "https://www.gov.pl/web/ncbr/ii-edycja-funduszy-norweskich"
+  },
+  {
+   "tekst": "Inne inicjatywy",
+   "url": "https://www.gov.pl/web/ncbr/inne-inicjatywy"
+  },
+  {
+   "tekst": "Wzory dokumentów",
+   "url": "https://www.gov.pl/web/ncbr/wzory-dokumentow2"
+  },
+  {
+   "tekst": "Konferencje / Wydarzenia",
+   "url": "https://www.gov.pl/web/ncbr/konferencjewydarzenia"
+  },
+  {
+   "tekst": "Programy zakończone",
+   "url": "https://www.gov.pl/web/ncbr/programy-zakonczone"
+  },
+  {
+   "tekst": "Aktualności",
+   "url": "https://www.gov.pl/web/ncbr/aktualnosci-miedzynarodowe"
+  },
+  {
+   "tekst": "Aktualności",
+   "url": "https://www.gov.pl/web/ncbr/aktualnosci-eog"
+  },
+  {
+   "tekst": "Konkurs POLNORIS",
+   "url": "https://www.gov.pl/web/ncbr/konkurs-polnoris"
+  },
+  {
+   "tekst": "FAQ POLNORIS",
+   "url": "https://www.gov.pl/web/ncbr/faq-polnoris"
+  },
+  {
+   "tekst": "Konkurs EEA SGS 2027",
+   "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027"
+  },
+  {
+   "tekst": "Konkurs EEA ValoRISE",
+   "url": "https://www.gov.pl/web/ncbr/konkurs-valorise"
+  },
+  {
+   "tekst": "Konferencje/szkolenia",
+   "url": "https://www.gov.pl/web/ncbr/konferencjeszkolenia-eog-iv"
+  },
+  {
+   "tekst": "Matchmaking/Szukanie partnera do projektu",
+   "url": "https://www.gov.pl/web/ncbr/matchmaking-szukanie-partnera-do-projektu"
+  },
+  {
+   "tekst": "The Research Council of Norway (RCN)",
+   "url": "https://www.forskningsradet.no/en"
+  },
+  {
+   "tekst": "The Icelandic Centre for Research (Rannis)",
+   "url": "https://en.rannis.is"
+  },
+  {
+   "tekst": "Niebieskiej Księdze",
+   "url": "https://eeagrants.org/en/fmo/documents-library/blue-book-programme-areas-and-funds-eea-and-norway-grants-2021-2028"
+  }
+ ],
+ "archiwum": [
+  "https://eeagrants.org/en/fmo/documents-library/blue-book-programme-areas-and-funds-eea-and-norway-grants-2021-2028",
+  "https://en.rannis.is",
+  "https://www.forskningsradet.no/en",
+  "https://www.gov.pl/web/ncbr/aktualnosci-eog",
+  "https://www.gov.pl/web/ncbr/aktualnosci-miedzynarodowe",
+  "https://www.gov.pl/web/ncbr/faq-polnoris",
+  "https://www.gov.pl/web/ncbr/ii-edycja-funduszy-norweskich",
+  "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy",
+  "https://www.gov.pl/web/ncbr/iii-edycja-funduszy-norweskich-i-eog",
+  "https://www.gov.pl/web/ncbr/inne-inicjatywy",
+  "https://www.gov.pl/web/ncbr/konferencjeszkolenia-eog-iv",
+  "https://www.gov.pl/web/ncbr/konferencjewydarzenia",
+  "https://www.gov.pl/web/ncbr/konkurs-polnoris",
+  "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
+  "https://www.gov.pl/web/ncbr/konkurs-valorise",
+  "https://www.gov.pl/web/ncbr/matchmaking-szukanie-partnera-do-projektu",
+  "https://www.gov.pl/web/ncbr/programy-zakonczone",
+  "https://www.gov.pl/web/ncbr/wspolpraca-dwustronna",
+  "https://www.gov.pl/web/ncbr/wspolpraca-wielostronna",
+  "https://www.gov.pl/web/ncbr/wzory-dokumentow2"
+ ]
+}

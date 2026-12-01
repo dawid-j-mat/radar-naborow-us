@@ -1,0 +1,67 @@
+{
+ "id": "NCBR-HARMONOGRAM",
+ "adres": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
+ "adres_koncowy": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Harmonogram konkursów 2022",
+   "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2022"
+  },
+  {
+   "tekst": "Harmonogram konkursów 2023",
+   "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow--2023"
+  },
+  {
+   "tekst": "Harmonogram konkursów 2024",
+   "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2024"
+  },
+  {
+   "tekst": "Harmonogram konkursów 2025",
+   "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2025"
+  },
+  {
+   "tekst": "Punktem Informacyjnym",
+   "url": "https://www.gov.pl/web/ncbr/punkt-informacyjny"
+  },
+  {
+   "tekst": "​ Kliknij, aby dowiedzieć się więcej.",
+   "url": "https://www.gov.pl/web/ncbr/seal-of-excellence-feng0209-ip01-00126"
+  },
+  {
+   "tekst": "​ Kliknij, aby dowiedzieć się więcej.",
+   "url": "https://www.gov.pl/web/ncbr/step--ipcei-med4cure"
+  },
+  {
+   "tekst": "​ Kliknij, aby dowiedzieć się więcej.",
+   "url": "https://www.gov.pl/web/ncbr/innovative-smes--10-konkurs-eurostars-3-call-10"
+  },
+  {
+   "tekst": "​ Kliknij, aby dowiedzieć się więcej.",
+   "url": "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health2"
+  },
+  {
+   "tekst": "​ Kliknij, aby dowiedzieć się więcej.",
+   "url": "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health"
+  },
+  {
+   "tekst": "Harmonogram konkursów Horyzontu Europa",
+   "url": "https://www.kpk.gov.pl/konkursy-w-programie-horyzont-europa"
+  }
+ ],
+ "archiwum": [
+  "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health",
+  "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health2",
+  "https://www.gov.pl/web/ncbr/harmonogram-konkursow--2023",
+  "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2022",
+  "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2024",
+  "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2025",
+  "https://www.gov.pl/web/ncbr/innovative-smes--10-konkurs-eurostars-3-call-10",
+  "https://www.gov.pl/web/ncbr/punkt-informacyjny",
+  "https://www.gov.pl/web/ncbr/seal-of-excellence-feng0209-ip01-00126",
+  "https://www.gov.pl/web/ncbr/step--ipcei-med4cure",
+  "https://www.kpk.gov.pl/konkursy-w-programie-horyzont-europa"
+ ]
+}

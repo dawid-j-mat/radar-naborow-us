@@ -4,6 +4,7 @@
  "adres_koncowy": "https://www.interreg-central.eu/",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Future programme",
@@ -26,12 +27,36 @@
    "url": "https://keep.eu/api/programme/367?response_type=lop"
   },
   {
+   "tekst": "SMART",
+   "url": "https://www.interreg-central.eu/smart"
+  },
+  {
+   "tekst": "GREEN",
+   "url": "https://www.interreg-central.eu/green"
+  },
+  {
+   "tekst": "CONNECTED",
+   "url": "https://www.interreg-central.eu/connected"
+  },
+  {
+   "tekst": "GOVERNANCE",
+   "url": "https://www.interreg-central.eu/governance"
+  },
+  {
    "tekst": "Programme NEWS 10.11.2026 Better together: Where project synergies met future ambitions Around 200 participants came together in Vienna to explore new synergies, exchange ideas and help shape the future of Interreg CENTRAL EUROPE. A day ful",
    "url": "https://www.interreg-central.eu/news/better-together-where-project-synergies-met-future-ambitions"
   },
   {
    "tekst": "Canva Programme NEWS 20.10.2026 REGIOSTARS 2026: Celebrating the winners The REGIOSTARS Awards concluded on 14 October. Although our finalist DREAM_PACE did not win, we are proud for them to come this far. Thank you to everyone who voted an",
    "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/15-10-2026-commission-awards-six-projects-making-lasting-contributions-for-europe-s-cohesion-at-regiostars-ceremony_en?utm_source=brevo&utm_medium=email&utm_campaign=Newsletter%20October%202026"
+  },
+  {
+   "tekst": "More news",
+   "url": "https://www.interreg-central.eu/news-overview"
+  },
+  {
+   "tekst": "More events",
+   "url": "https://www.interreg-central.eu/event-calendar/?date=upcoming"
   },
   {
    "tekst": "Subscribe now",
@@ -46,11 +71,17 @@
   "https://cookiedatabase.org/tcf/purposes",
   "https://ec.europa.eu/regional_policy/whats-new/newsroom/15-10-2026-commission-awards-six-projects-making-lasting-contributions-for-europe-s-cohesion-at-regiostars-ceremony_en?utm_source=brevo&utm_medium=email&utm_campaign=Newsletter%20October%202026",
   "https://keep.eu/api/programme/367?response_type=lop",
+  "https://www.interreg-central.eu/connected",
+  "https://www.interreg-central.eu/event-calendar/?date=upcoming",
   "https://www.interreg-central.eu/future-programme",
+  "https://www.interreg-central.eu/governance",
+  "https://www.interreg-central.eu/green",
+  "https://www.interreg-central.eu/news-overview",
   "https://www.interreg-central.eu/news/better-together-where-project-synergies-met-future-ambitions",
   "https://www.interreg-central.eu/newsletter-subscription",
   "https://www.interreg-central.eu/our-programme",
   "https://www.interreg-central.eu/project-gateway/?&call=04",
+  "https://www.interreg-central.eu/smart",
   "https://www.interreg-central.eu/stories"
  ]
 }

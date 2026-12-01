@@ -1,0 +1,77 @@
+{
+ "id": "PNFN",
+ "adres": "https://www.pnfn.pl/",
+ "adres_koncowy": "https://www.pnfn.pl/",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Publikacja",
+   "url": "https://www.deutsches-polen-institut.de/themen-projekte/wissenschaft/forschungsprojekte/eine-zeitenwende-in-den-deutsch-polnischen-beziehungen-die-neue-rolle-polens-in-europa-nach-dem-24-februar-2022/publikationen"
+  },
+  {
+   "tekst": "członkowie władz Fundacji",
+   "url": "https://www.pnfn.pl/fundacja/czlonkowie-wladz"
+  },
+  {
+   "tekst": "Informacje prasowe",
+   "url": "https://www.pnfn.pl/fundacja/komunikaty-prasowe/minister-stanu-florian-hahn-nowym-przewodniczacym-polsko-niemieckiej-fundacji-na-rzecz-nauki"
+  },
+  {
+   "tekst": "Przeczytaj: Tekst żałobny autorstwa Cornelii Pieper",
+   "url": "https://www.pnfn.pl/fundacja/komunikaty-prasowe/rita-suessmuth-ku-czci-jej-pamieci"
+  },
+  {
+   "tekst": "konkursu specjalnego",
+   "url": "https://www.pnfn.pl/dotacje/sonderausschreibung/aktualny-konkurs-specjalny"
+  },
+  {
+   "tekst": "obchodziła swoje 15-lecie 12 lutego 2025 r .",
+   "url": "https://www.pnfn.pl/fundacja/15-lat-pnfn"
+  },
+  {
+   "tekst": "Komunikat prasowy, 21.06.2023 r.",
+   "url": "https://www.pnfn.pl/fundacja/komunikaty-prasowe/umowa-miedzyrzadowa-umozliwi-polsko-niemieckiej-fundacji-na-rzecz-nauki-dodatkowe-wspieranie-transgranicznych-projektow"
+  },
+  {
+   "tekst": "„Aktorzy, obszary, sposoby – komunikacja polsko-niemiecka: ze sobą i o sobie”",
+   "url": "https://www.pnfn.pl/projekty/przykladowe-projekty/aktorzy-obszary-sposoby-komunikacja-polsko-niemiecka"
+  },
+  {
+   "tekst": "„Emocjonalne sąsiedztwo. Afekty w polsko-niemieckich dyskursach medialnych od przystąpienia Polski do UE”",
+   "url": "https://www.pnfn.pl/projekty/przykladowe-projekty/emocjonalne-sasiedztwo-afekty-w-polsko-niemieckich-dyskursach-medialnych"
+  },
+  {
+   "tekst": "Konkurs główny",
+   "url": "https://www.pnfn.pl/dotacje/glowny-konkurs"
+  },
+  {
+   "tekst": "Konkurs uproszczony",
+   "url": "https://www.pnfn.pl/dotacje/uproszczony-konkurs"
+  },
+  {
+   "tekst": "informacje dla wnioskodawców",
+   "url": "https://www.pnfn.pl/dotacje/informacje-dla-wnioskodawcow"
+  },
+  {
+   "tekst": "565 projektom",
+   "url": "https://www.pnfn.pl/projekty"
+  }
+ ],
+ "archiwum": [
+  "https://www.deutsches-polen-institut.de/themen-projekte/wissenschaft/forschungsprojekte/eine-zeitenwende-in-den-deutsch-polnischen-beziehungen-die-neue-rolle-polens-in-europa-nach-dem-24-februar-2022/publikationen",
+  "https://www.pnfn.pl/dotacje/glowny-konkurs",
+  "https://www.pnfn.pl/dotacje/informacje-dla-wnioskodawcow",
+  "https://www.pnfn.pl/dotacje/sonderausschreibung/aktualny-konkurs-specjalny",
+  "https://www.pnfn.pl/dotacje/uproszczony-konkurs",
+  "https://www.pnfn.pl/fundacja/15-lat-pnfn",
+  "https://www.pnfn.pl/fundacja/czlonkowie-wladz",
+  "https://www.pnfn.pl/fundacja/komunikaty-prasowe/minister-stanu-florian-hahn-nowym-przewodniczacym-polsko-niemieckiej-fundacji-na-rzecz-nauki",
+  "https://www.pnfn.pl/fundacja/komunikaty-prasowe/rita-suessmuth-ku-czci-jej-pamieci",
+  "https://www.pnfn.pl/fundacja/komunikaty-prasowe/umowa-miedzyrzadowa-umozliwi-polsko-niemieckiej-fundacji-na-rzecz-nauki-dodatkowe-wspieranie-transgranicznych-projektow",
+  "https://www.pnfn.pl/projekty",
+  "https://www.pnfn.pl/projekty/przykladowe-projekty/aktorzy-obszary-sposoby-komunikacja-polsko-niemiecka",
+  "https://www.pnfn.pl/projekty/przykladowe-projekty/emocjonalne-sasiedztwo-afekty-w-polsko-niemieckich-dyskursach-medialnych"
+ ]
+}

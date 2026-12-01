@@ -1,32 +1,34 @@
-start: 2026-12-01T14:36:10+00:00
+start: 2026-12-01T14:47:37+00:00
 wyszukiwarka: totalResults = 1245
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
-tematy do pobrania: 1025; inne wyniki wyszukiwarki: 203
-aktualne tematy: 446; nieaktualne (zamknięte lub po terminie): 578; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-01T14:37:48+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 446, "wg_statusu": {"zapowiedziany": 262, "otwarty": 184}, "wg_programu": {"HORIZON": 318, "ERASMUS2027": 50, "CREA2027": 16, "DIGITAL": 12, "EU4H": 12, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 26, "inne_wyniki": 203, "nieaktualne": 578, "bledy": 0, "czas_s": 98.1}
-krajowe: 15 aktualnych; po terminie: 0; odrzucone: 0
-UE: 446 tematów z automatu
-kalendarz: 461 pozycji na stronie; wydarzenia: 177 (najważniejsze: 34)
-strażnik: 18 źródeł
-  NCN: HTTP 200, linków 12; pierwsze odwiedziny – zapisany stan wyjściowy
-  NCN-EN: HTTP 200, linków 5; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://ncn.gov.pl/strona-nieznaleziona)
-  NCBR: HTTP 200, linków 26; pierwsze odwiedziny – zapisany stan wyjściowy
-  NAWA: HTTP 200, linków 29; pierwsze odwiedziny – zapisany stan wyjściowy
-  FNP: HTTP 200, linków 58; pierwsze odwiedziny – zapisany stan wyjściowy
-  MNISW: HTTP 200, linków 19; pierwsze odwiedziny – zapisany stan wyjściowy
-  MNISW-NPRH: HTTP 200, linków 3; pierwsze odwiedziny – zapisany stan wyjściowy
-  ABM: HTTP 200, linków 8; pierwsze odwiedziny – zapisany stan wyjściowy
-  KPK: HTTP 200, linków 0; pierwsze odwiedziny – zapisany stan wyjściowy
-  VISEGRAD: HTTP 200, linków 0; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.visegradfund.org/grants)
-  COST: HTTP 200, linków 10; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.cost.eu/open-call-2022-analysis/)
-  EMBO: HTTP 200, linków 64; pierwsze odwiedziny – zapisany stan wyjściowy
-  HFSP: HTTP 403 – bez zmian w stanie
-  FULBRIGHT: HTTP 200, linków 41; pierwsze odwiedziny – zapisany stan wyjściowy
-  DAAD: HTTP 200, linków 13; pierwsze odwiedziny – zapisany stan wyjściowy
-  HUMBOLDT: HTTP 200, linków 3; pierwsze odwiedziny – zapisany stan wyjściowy
-  INTERREG-CZPL: HTTP 200, linków 16; pierwsze odwiedziny – zapisany stan wyjściowy
-  INTERREG-CE: HTTP 200, linków 9; pierwsze odwiedziny – zapisany stan wyjściowy
-strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 0)
+tematy do pobrania: 1031; inne wyniki wyszukiwarki: 203
+aktualne tematy: 448; nieaktualne (zamknięte lub po terminie): 582; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
+meta: {"aktualizacja": "2026-12-01T14:49:18+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 448, "wg_statusu": {"zapowiedziany": 263, "otwarty": 185}, "wg_programu": {"HORIZON": 320, "ERASMUS2027": 50, "CREA2027": 16, "DIGITAL": 12, "EU4H": 12, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 26, "inne_wyniki": 203, "nieaktualne": 582, "bledy": 0, "czas_s": 100.9}
 krajowe: 16 aktualnych; po terminie: 0; odrzucone: 0
-UE: 446 tematów z automatu
-kalendarz: 462 pozycji na stronie; wydarzenia: 178 (najważniejsze: 35)
+UE: 448 tematów z automatu
+kalendarz: 464 pozycji na stronie; wydarzenia: 178 (najważniejsze: 35)
+strażnik: 23 źródeł
+  NCN: HTTP 200, linków 24; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  NCN-AKTUALNOSCI: HTTP 200, linków 8; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://ncn.gov.pl/strona-nieznaleziona)
+  NCN-WIELOSTRONNE: HTTP 200, linków 25; pierwsze odwiedziny – zapisany stan wyjściowy
+  NCBR: HTTP 200, linków 25; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  NCBR-HARMONOGRAM: HTTP 200, linków 11; pierwsze odwiedziny – zapisany stan wyjściowy
+  NCBR-ZAPOWIEDZI: HTTP 200, linków 11; pierwsze odwiedziny – zapisany stan wyjściowy
+  NCBR-EOG: HTTP 200, linków 20; pierwsze odwiedziny – zapisany stan wyjściowy
+  NCBR-SZWAJCARIA: HTTP 200, linków 11; pierwsze odwiedziny – zapisany stan wyjściowy
+  NAWA: HTTP 200, linków 37; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  NAWA-NABORY: HTTP 200, linków 34; pierwsze odwiedziny – zapisany stan wyjściowy
+  FNP: HTTP 200, linków 83; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  MNISW: HTTP 200, linków 15; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy (przekierowanie: https://www.gov.pl/web/nauka/wiadomosci)
+  MNISW-START: HTTP 200, linków 22; pierwsze odwiedziny – zapisany stan wyjściowy
+  MNISW-NPRH: HTTP 200, linków 4; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  ABM: HTTP 200, linków 9; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  PNFN: HTTP 200, linków 13; pierwsze odwiedziny – zapisany stan wyjściowy
+  COST: HTTP 200, linków 18; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy (przekierowanie: https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/)
+  EMBO: HTTP 200, linków 71; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  FULBRIGHT: HTTP 200, linków 52; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  DAAD: HTTP 200, linków 13; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  HUMBOLDT: HTTP 200, linków 5; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  INTERREG-CZPL: HTTP 200, linków 17; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  INTERREG-CE: HTTP 200, linków 15; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 0)

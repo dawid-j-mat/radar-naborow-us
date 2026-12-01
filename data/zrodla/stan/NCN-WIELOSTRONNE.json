@@ -1,0 +1,137 @@
+{
+ "id": "NCN-WIELOSTRONNE",
+ "adres": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
+ "adres_koncowy": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
+ "status": 200,
+ "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "OPUS 32 LAP/Weave",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32"
+  },
+  {
+   "tekst": "SONATA 22",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22"
+  },
+  {
+   "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025"
+  },
+  {
+   "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025"
+  },
+  {
+   "tekst": "RCH Call 2027",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/rch-call-2027"
+  },
+  {
+   "tekst": "OH AMR 2027",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/ohamr2027"
+  },
+  {
+   "tekst": "LANGSPIL",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil"
+  },
+  {
+   "tekst": "Weave-UNISONO",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/weave-unisono"
+  },
+  {
+   "tekst": "LUKE - Linking Ukraine to the European Research Area",
+   "url": "https://horizon-europe.org.ua/en/luke/joint-call"
+  },
+  {
+   "tekst": "Partnerstwo Europejskie European Biodiversity Partnership – Biodiversa+",
+   "url": "https://www.biodiversa.eu"
+  },
+  {
+   "tekst": "Partnerstwo Europejskie One Health/AMR Antimicrobial Resistance",
+   "url": "https://ohamr.eu"
+  },
+  {
+   "tekst": "M-ERA.NET",
+   "url": "https://www.m-era.net"
+  },
+  {
+   "tekst": "Transatlantic Platform for Social Sciences and Humanities",
+   "url": "https://www.transatlanticplatform.com"
+  },
+  {
+   "tekst": "CHIST-ERA European Coordinated Research on Long-term Challenges in Information and Communication Sciences & Technologies",
+   "url": "https://www.chistera.eu"
+  },
+  {
+   "tekst": "CHIST-ERA Call 2025",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/chist-era-2025"
+  },
+  {
+   "tekst": "BiodivConnect",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/biodivconnect"
+  },
+  {
+   "tekst": "JPND - EU Joint Programme – Neurodegenerative Disease Research",
+   "url": "https://neurodegenerationresearch.eu"
+  },
+  {
+   "tekst": "JPND Call 2025",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/jpnd-2025"
+  },
+  {
+   "tekst": "One Health/AMR Antimicrobial Resistance",
+   "url": "https://www.jpiamr.eu/activities/one-health-amr"
+  },
+  {
+   "tekst": "OHAMR Call 2026",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/ohtreat"
+  },
+  {
+   "tekst": "M-ERA.NET Call 2025",
+   "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/wspolpraca-wielostronna/konkurs-mera/ogloszenie2025"
+  },
+  {
+   "tekst": "QuantERA Cofund in Quantum Technologies",
+   "url": "https://quantera.eu"
+  },
+  {
+   "tekst": "QuantERA Call 2025",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025"
+  },
+  {
+   "tekst": "LEAP-RE Long-Term Joint European Union - African Union Research and Innovation Partnership on Renewable Energy",
+   "url": "https://www.leap-re.eu"
+  },
+  {
+   "tekst": "LEAP-SE Call 2026",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/leap-se-2026"
+  }
+ ],
+ "archiwum": [
+  "https://horizon-europe.org.ua/en/luke/joint-call",
+  "https://neurodegenerationresearch.eu",
+  "https://ohamr.eu",
+  "https://quantera.eu",
+  "https://www.biodiversa.eu",
+  "https://www.chistera.eu",
+  "https://www.jpiamr.eu/activities/one-health-amr",
+  "https://www.leap-re.eu",
+  "https://www.m-era.net",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/biodivconnect",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/chist-era-2025",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/jpnd-2025",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/leap-se-2026",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/ohamr2027",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/ohtreat",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025",
+  "https://www.ncn.gov.pl/ogloszenia/konkursy/weave-unisono",
+  "https://www.ncn.gov.pl/wspolpraca-zagraniczna/wspolpraca-wielostronna/konkurs-mera/ogloszenie2025",
+  "https://www.transatlanticplatform.com"
+ ]
+}

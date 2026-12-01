@@ -4,7 +4,32 @@
  "adres_koncowy": "https://fulbright.edu.pl/",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Aktualności",
+   "url": "https://fulbright.edu.pl/aktualnosci"
+  },
+  {
+   "tekst": "Newsletter",
+   "url": "https://fulbright.edu.pl/newsletter"
+  },
+  {
+   "tekst": "O nas",
+   "url": "https://fulbright.edu.pl/kim-jestesmy"
+  },
+  {
+   "tekst": "Rada",
+   "url": "https://fulbright.edu.pl/rada"
+  },
+  {
+   "tekst": "Dokumenty",
+   "url": "https://fulbright.edu.pl/dokumenty"
+  },
+  {
+   "tekst": "Historia",
+   "url": "https://fulbright.edu.pl/historia"
+  },
   {
    "tekst": "60-lecie Programu w Polsce",
    "url": "https://fulbright.edu.pl/historia/60-lecie"
@@ -16,6 +41,10 @@
   {
    "tekst": "75-lecie Programu na świecie",
    "url": "https://fulbright.edu.pl/75-lecie-programu-fulbrighta"
+  },
+  {
+   "tekst": "Patronat",
+   "url": "https://fulbright.edu.pl/patronat"
   },
   {
    "tekst": "Nasze programy",
@@ -126,12 +155,12 @@
    "url": "https://fulbright.edu.pl/fulbright-buddies"
   },
   {
-   "tekst": "View on YouTube",
-   "url": "https://youtu.be/OKOWmWqxBsM?feature=shared"
+   "tekst": "Wesprzyj",
+   "url": "https://fulbright.edu.pl/wesprzyj-nas"
   },
   {
-   "tekst": "Kim jesteśmy",
-   "url": "https://fulbright.edu.pl/kim-jestesmy"
+   "tekst": "View on YouTube",
+   "url": "https://youtu.be/OKOWmWqxBsM?feature=shared"
   },
   {
    "tekst": "Program EducationUSA",
@@ -146,8 +175,16 @@
    "url": "https://fulbright.edu.pl/tedxsgh-taboo-beyond-the-obvious"
   },
   {
+   "tekst": "Aktualności",
+   "url": "https://fulbright.edu.pl/category/aktualnosci"
+  },
+  {
    "tekst": "Alumni meeting w Chicago",
    "url": "https://fulbright.edu.pl/alumni-meeting-w-chicago"
+  },
+  {
+   "tekst": "BioLAB",
+   "url": "https://fulbright.edu.pl/category/testimoniale/biolab"
   },
   {
    "tekst": "Relacje absolwentów",
@@ -156,6 +193,10 @@
   {
    "tekst": "Maria Narożna",
    "url": "https://fulbright.edu.pl/maria-narozna"
+  },
+  {
+   "tekst": "Wydarzenia",
+   "url": "https://fulbright.edu.pl/category/wydarzenia"
   },
   {
    "tekst": "Fulbright na Śląskim Festiwalu Nauki",
@@ -168,6 +209,10 @@
   {
    "tekst": "Programy do Polski",
    "url": "https://fulbright.edu.pl/category/programy/programy-do-polski-pl"
+  },
+  {
+   "tekst": "Trwa nabór",
+   "url": "https://fulbright.edu.pl/category/trwa-nabor"
   }
  ],
  "archiwum": [
@@ -176,28 +221,38 @@
   "https://fulbright.edu.pl/65-lecie",
   "https://fulbright.edu.pl/75-lecie-programu-fulbrighta",
   "https://fulbright.edu.pl/absolwenci",
+  "https://fulbright.edu.pl/aktualnosci",
   "https://fulbright.edu.pl/alumni-meeting-w-chicago",
   "https://fulbright.edu.pl/ambasadorzy",
   "https://fulbright.edu.pl/amerykanie-w-polsce",
   "https://fulbright.edu.pl/amerykanscy-stypendysci",
   "https://fulbright.edu.pl/biolab",
+  "https://fulbright.edu.pl/category/aktualnosci",
   "https://fulbright.edu.pl/category/programy/programy-do-polski-pl",
   "https://fulbright.edu.pl/category/testimoniale",
+  "https://fulbright.edu.pl/category/testimoniale/biolab",
+  "https://fulbright.edu.pl/category/trwa-nabor",
   "https://fulbright.edu.pl/category/wspolpraca",
+  "https://fulbright.edu.pl/category/wydarzenia",
   "https://fulbright.edu.pl/dla-instytucji",
+  "https://fulbright.edu.pl/dokumenty",
   "https://fulbright.edu.pl/eta",
   "https://fulbright.edu.pl/fulbright-buddies",
   "https://fulbright.edu.pl/fulbright-talks",
   "https://fulbright.edu.pl/graduate-student-award",
+  "https://fulbright.edu.pl/historia",
   "https://fulbright.edu.pl/historia/60-lecie",
   "https://fulbright.edu.pl/inter-country",
   "https://fulbright.edu.pl/junior-research",
   "https://fulbright.edu.pl/kim-jestesmy",
   "https://fulbright.edu.pl/maria-narozna",
+  "https://fulbright.edu.pl/newsletter",
   "https://fulbright.edu.pl/notre-dame-llm",
+  "https://fulbright.edu.pl/patronat",
   "https://fulbright.edu.pl/polish-scholar",
   "https://fulbright.edu.pl/polish-studies",
   "https://fulbright.edu.pl/polscy-stypendysci",
+  "https://fulbright.edu.pl/rada",
   "https://fulbright.edu.pl/recenzenci",
   "https://fulbright.edu.pl/relacje",
   "https://fulbright.edu.pl/research-stanford",
@@ -210,6 +265,7 @@
   "https://fulbright.edu.pl/szczepan-olszewski",
   "https://fulbright.edu.pl/tedxsgh-taboo-beyond-the-obvious",
   "https://fulbright.edu.pl/uczestnicy-biolab",
+  "https://fulbright.edu.pl/wesprzyj-nas",
   "https://topminds.pl",
   "https://youtu.be/OKOWmWqxBsM?feature=shared"
  ]

@@ -1,25 +1,26 @@
 {
  "id": "ABM",
- "adres": "https://abm.gov.pl/pl/konkursy",
- "adres_koncowy": "https://abm.gov.pl/pl/konkursy",
+ "adres": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1",
+ "adres_koncowy": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Przejdź do wyszukiwarki",
    "url": "https://abm.gov.pl/pl/search"
   },
   {
-   "tekst": "Strona główna",
-   "url": "https://abm.gov.pl/pl"
+   "tekst": "Konkursy",
+   "url": "https://abm.gov.pl/pl/konkursy"
   },
   {
    "tekst": "System do składania wniosków o dofinansowanie",
    "url": "https://abm.gov.pl/pl/konkursy/system-do-skladania-wni"
   },
   {
-   "tekst": "Aktualne nabory",
-   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1"
+   "tekst": "2027",
+   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027"
   },
   {
    "tekst": "Archiwalne nabory",
@@ -28,6 +29,10 @@
   {
    "tekst": "Zostań Ekspertem",
    "url": "https://abm.gov.pl/pl/konkursy/zostan-ekspertem"
+  },
+  {
+   "tekst": "Kontakty",
+   "url": "https://abm.gov.pl/pl/konkursy/kontakty"
   },
   {
    "tekst": "Poznaj cykl życia wniosku",
@@ -40,8 +45,11 @@
  ],
  "archiwum": [
   "https://abm.gov.pl/pl",
+  "https://abm.gov.pl/pl/konkursy",
   "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1",
+  "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
   "https://abm.gov.pl/pl/konkursy/archiwalne-nabory-1",
+  "https://abm.gov.pl/pl/konkursy/kontakty",
   "https://abm.gov.pl/pl/konkursy/poznaj-cykl-zycia-wnios",
   "https://abm.gov.pl/pl/konkursy/system-do-skladania-wni",
   "https://abm.gov.pl/pl/konkursy/zasady-oceny-projektow",

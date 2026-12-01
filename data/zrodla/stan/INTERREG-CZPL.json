@@ -4,6 +4,7 @@
  "adres_koncowy": "https://www.cz-pl.eu/",
  "status": 200,
  "sprawdzono": "2026-12-01",
+ "wersja_regul": 2,
  "linki": [
   {
    "tekst": "období 2014 - 2020",
@@ -14,12 +15,12 @@
    "url": "https://docs.google.com/spreadsheets/d/1tBMmgSeGVjkHQjrffJECjkyUr_mwjy723GykVMEb1Dw/edit"
   },
   {
-   "tekst": "mapa.cz-pl.eu",
-   "url": "https://mapa.cz-pl.eu"
+   "tekst": "Výzva",
+   "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani"
   },
   {
-   "tekst": "2.1_Lepší přeshraniční využití potenciálu udržitelného cestovního ruchu pro hospodářský rozvoj česko-polského pohraničí_VZDĚLÁVÁNÍ_záměr do 16. 09. 2026",
-   "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani"
+   "tekst": "mapa.cz-pl.eu",
+   "url": "https://mapa.cz-pl.eu"
   },
   {
    "tekst": "zobrazit všechny výzvy",
@@ -44,6 +45,10 @@
   {
    "tekst": "10. 06. 2026 1. zasedání pracovní skupiny pro přípravu Programu pro období 2028-2034",
    "url": "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny"
+  },
+  {
+   "tekst": "více",
+   "url": "https://www.cz-pl.eu/udalosti"
   },
   {
    "tekst": "další novinky",
@@ -81,6 +86,7 @@
   "https://www.cz-pl.eu/blog/125/manual-loga-interreg",
   "https://www.cz-pl.eu/blog/126/video-z-vyrocni-akce-programu-2026",
   "https://www.cz-pl.eu/blog/127/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "https://www.cz-pl.eu/udalosti",
   "https://www.cz-pl.eu/udalosti/54/vyrocni-akce",
   "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny",
   "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027",
