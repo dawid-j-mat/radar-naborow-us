@@ -1,13 +1,13 @@
 {
- "aktualizacja": "2026-12-01T13:03:33+00:00",
+ "aktualizacja": "2026-12-01T14:33:08+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 450,
+ "liczba_tematow": 448,
  "wg_statusu": {
-  "zapowiedziany": 266,
+  "zapowiedziany": 264,
   "otwarty": 184
  },
  "wg_programu": {
-  "HORIZON": 322,
+  "HORIZON": 320,
   "ERASMUS2027": 50,
   "CREA2027": 16,
   "DIGITAL": 12,
@@ -29,9 +29,9 @@
   "LIFE2027": 1,
   "HUMA2034": 1
  },
- "z_flaga_ssh": 27,
+ "z_flaga_ssh": 26,
  "inne_wyniki": 203,
- "nieaktualne": 589,
+ "nieaktualne": 577,
  "bledy": 0,
- "czas_s": 105.6
+ "czas_s": 84.8
 }

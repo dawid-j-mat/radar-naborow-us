@@ -5131,31 +5131,6 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-01-two-stage"
  },
  {
-  "id": "HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE",
-  "tytul": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal",
-  "nabor": "HORIZON-CL6-2027-01-two-stage",
-  "nabor_tytul": "Call 01 - two stage (2027)",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Circular Systems",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-02-04",
-  "terminy": [
-   "2027-04-08",
-   "2027-09-16"
-  ],
-  "model": "two-stage",
-  "budzet_eur": 18000000,
-  "granty": 3,
-  "kwota_min_eur": 6000000,
-  "kwota_max_eur": 6000000,
-  "flagi": [
-   "SSH"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-02-two-stage"
- },
- {
   "id": "HORIZON-CL6-2027-02-CLIMATE-01-TWO-STAGE",
   "tytul": "Open topic: Innovative solutions for the European Water Resilience Strategy",
   "nabor": "HORIZON-CL6-2027-02-two-stage",
@@ -5332,31 +5307,6 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-04-two-stage"
- },
- {
-  "id": "HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE",
-  "tytul": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness and resilience",
-  "nabor": "HORIZON-MISS-2027-05-two-stage",
-  "nabor_tytul": "Supporting the implementation of the Soil Deal for Europe Mission",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
-  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-02-04",
-  "terminy": [
-   "2027-04-08",
-   "2027-09-14"
-  ],
-  "model": "two-stage",
-  "budzet_eur": 12800000,
-  "granty": 2,
-  "kwota_min_eur": 6400000,
-  "kwota_max_eur": 6400000,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-05-two-stage"
  },
  {
   "id": "HORIZON-MISS-2027-05-SOIL-06-TWO-STAGE",
