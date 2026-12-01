@@ -2,7 +2,9 @@ name: Radar naborów
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # codziennie ok. 5:17 czasu polskiego (zimą)
+    # dwa razy dziennie: GitHub przy dużym obciążeniu potrafi pominąć pojedyncze uruchomienie
+    - cron: "17 4 * * *"    # ok. 5:17 czasu polskiego (zimą)
+    - cron: "47 15 * * *"   # ok. 16:47 czasu polskiego (zimą)
   workflow_dispatch:        # uruchomienie ręczne: Actions → Radar naborów → Run workflow
   push:
     branches: [main]
@@ -13,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: radar-naborow
@@ -48,3 +51,9 @@ jobs:
             git commit -m "Aktualizacja naborów $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      - name: Odśwież stronę z kalendarzem (GitHub Pages)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || echo "Nie udało się zlecić przebudowy strony – zostanie odświeżona przy następnej zmianie."
