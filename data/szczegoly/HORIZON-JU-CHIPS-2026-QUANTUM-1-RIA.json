@@ -1,0 +1,35 @@
+{
+ "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+ "tytul": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+ "nabor": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Digital, Industry and Space",
+ "dzialanie": "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-12-01",
+ "terminy": [
+  "2027-03-31"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 20000000,
+ "granty": 1,
+ "kwota_min_eur": 1000000,
+ "kwota_max_eur": 20000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria",
+ "nabor_tytul": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+ "publikacja": "2026-12-01",
+ "obszary": [
+  "Horizon Europe (HORIZON)",
+  "Global Challenges and European Industrial Competitiveness",
+  "Digital, Industry and Space"
+ ],
+ "dzialania": [
+  "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Objective:\n• A new quantum design facility under the Chips JU, fully integrated with the European cloud-based semiconductor Design Platform and connected with the Quantum Pilots.\n• A validated, interoperable suite of European quantum design tools for multiple quantum platforms, including open-source components where appropriate.\n• Operational front-to-back quantum design flows and Quantum Design Enablement Team support, lowering onboarding barriers for pilots and SMEs.\n• A common quantum design framework for Europe, with harmonised PDK references, shared data and format specifications, and reference libraries integrated in the European Design Platform.\n• Standardised workflows, efficient design practices, seamless integration with existing semiconductor infrastructure, and operational service level agreements and technical interfaces enabling routine MPW and pilot-line submissions.\nScope:\nBuilding on strong European expertise and added value, the action will foster a pan-European community around quantum chip design, closely integrated with the European Design Platform under the Chips for Europe Initiative, and coordinated with the Quantum Pilots, European foundries and relevant Design Enablement Teams of the microelectronics sector.\nThe action will include research, development and validation of European quantum design tools covering chip design, layout, simulation, verification and flow integration, including PDK interface coding, software layers, APIs, and data structures enabling interaction with PDKs.\nWork will be structured in two sequential work streams. This call will fund only the Work Stream 1: convergence and mapping. This includes survey and mapping of quantum design tools, workflows and data models across platforms; identification of components suitable for near-term integration; identification of design needs and required functionalities; improvement of physical modelling and design tools for quantum devices; enhancement of cryogenic compact models; development of models for scalable interconnections between control-readout electronics and quantum devices; co-design of quantum devices and cryogenic electronics; initiation of quantum simulation tools linking theory, design and calibration; exploration of industrialisation pathways; definition of reference exchange formats and minimum compliance artefacts for PDKs; development of initial reusable libraries; and implementation of a hands-on training plan.",
+ "warunki": "\">General conditions\n1. Admissibility conditions: Proposal page limit and layout\nProposal page limits and layout: detailed in Part B of the Application Form, which you can access from the Call documents section on the Chips JU website's Call page\nThe following information are all described in the Appendix 8 of the Chips JU Workprogramme\n2. Eligible countries\n3. Other Eligibility Conditions\n4. Financial and operational capacity and exclusion\n5a. Evaluation and award: Award criteria, scoring and thresholds\n5b. Evaluation and award: Submission and evaluation processes\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\n6. Legal and financial set-up of the grants\nSpecific conditions\nApplication and evaluation forms and model grant agreement (MGA):\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nHE MGA\nCall-specific instructions\nInformation on financial support to third parties (HE)\nInformation on clinical studies (HE)\nAdditional documents:\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}

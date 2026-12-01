@@ -17,6 +17,14 @@
  },
  {
   "typ": "2",
+  "id": "EUROPEAID/188187/DD/ACT/DZ",
+  "tytul": "Appui au renforcement du dispositif d’accompagnement des microentreprises de valorisation et de transformation agroalimentaire en Algérie",
+  "status": "otwarty",
+  "termin": "2027-01-26T16:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188187PROSPECTSEN"
+ },
+ {
+  "typ": "2",
   "id": "EUROPEAID/188186/DD/ACT/AL",
   "tytul": "Support for the establishment of a fully functional Paying Agency and Integrated Administration and Control System (IACS)",
   "status": "otwarty",
@@ -89,19 +97,19 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
-  "tytul": "Enhancing working conditions and strengthening the work force through digital and data technologies – the potential of robotics and augmented reality in agriculture",
-  "status": "otwarty",
-  "termin": "2027-01-25T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
- },
- {
-  "typ": "8",
   "id": "HORIZON-HLTH-2024-DISEASE-09-01",
   "tytul": "European Partnership: One Health Anti-Microbial Resistance",
   "status": "otwarty",
   "termin": "2027-02-01T13:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455"
+ },
+ {
+  "typ": "8",
+  "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
+  "tytul": "Enhancing working conditions and strengthening the work force through digital and data technologies – the potential of robotics and augmented reality in agriculture",
+  "status": "otwarty",
+  "termin": "2027-01-25T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
  },
  {
   "typ": "8",
@@ -201,14 +209,6 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-EIC-2023-TALENTS-01-01",
-  "tytul": "Next Generation Innovation Talents",
-  "status": "otwarty",
-  "termin": "2027-07-31T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
- },
- {
-  "typ": "8",
   "id": "HORIZON-EIT-2025-KIC-IBA-F",
   "tytul": "EITFOOD Business Plan 2026",
   "status": "otwarty",
@@ -230,6 +230,14 @@
   "status": "otwarty",
   "termin": "2026-12-16T12:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719"
+ },
+ {
+  "typ": "8",
+  "id": "HORIZON-EIC-2023-TALENTS-01-01",
+  "tytul": "Next Generation Innovation Talents",
+  "status": "otwarty",
+  "termin": "2027-07-31T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
  },
  {
   "typ": "8",
@@ -532,7 +540,7 @@
   "id": "EUROPEAID/187670/DD/ACT/MULTI",
   "tytul": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
   "status": "otwarty",
-  "termin": "2027-01-15T11:00:16.000+0000",
+  "termin": "2027-01-15T11:00:11.000+0000",
   "link": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187670"
  },
  {
@@ -617,27 +625,11 @@
  },
  {
   "typ": "8",
-  "id": "SMP-COSME-2024-CLUSTER-01",
-  "tytul": "Joint Cluster Initiatives (EUROCLUSTERS) for Europe’s recovery",
-  "status": "otwarty",
-  "termin": "2026-11-30T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47108154"
- },
- {
-  "typ": "8",
   "id": "HORIZON-EIT-2025-KIC-IBA-CC",
   "tytul": "EITCULTURE Business Plan 2026",
   "status": "otwarty",
   "termin": "2026-10-30T17:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939704"
- },
- {
-  "typ": "8",
-  "id": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-  "tytul": "Deploying The Network of National Coordination Centres with Member States",
-  "status": "otwarty",
-  "termin": "2026-11-30T19:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
  },
  {
   "typ": "8",

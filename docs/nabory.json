@@ -1194,27 +1194,6 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imcap-2027-infome"
  },
  {
-  "id": "CREA-CROSS-2027-MFP",
-  "tytul": "NEWS - Media Freedom Rapid Response Mechanism",
-  "nabor": "CREA-CROSS-2027-MFP",
-  "program": "CREA2027",
-  "program_nazwa": "Creative Europe Programme (CREA)",
-  "obszar": "Rapid response mechanism",
-  "dzialanie": "CREA-PJG CREA Project Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-10-22",
-  "terminy": [
-   "2027-01-27"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 3000000,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2027-mfp"
- },
- {
   "id": "CREA-CULT-2027-LIT",
   "tytul": "Circulation of European literary works",
   "nabor": "CREA-CULT-2027-LIT",
@@ -3697,14 +3676,37 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-youth-tog"
  },
  {
+  "id": "LIFE-2027-CET-ENERCOMFACILITY",
+  "tytul": "European Energy Communities Facility",
+  "nabor": "LIFE-2027-CET-ENERCOMFACILITY",
+  "program": "LIFE2027",
+  "program_nazwa": "Programme for the Environment and Climate Action (LIFE)",
+  "obszar": "Involving and empowering citizens",
+  "dzialanie": "LIFE-PJG LIFE Project Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-01",
+  "terminy": [
+   "2027-03-02"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 15000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "FSTP"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/life-2027-cet-enercomfacility"
+ },
+ {
   "id": "HORIZON-BRIDGING-2027-05-01",
   "tytul": "Skills for innovative SMEs",
   "nabor": "HORIZON-BRIDGING-2027-05",
   "program": "HORIZON",
   "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Horizon Europe (HORIZON)",
+  "obszar": "Marie Skłodowska-Curie Actions (MSCA)",
   "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-01",
   "terminy": [
    "2027-03-03"
@@ -4773,6 +4775,48 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33"
+ },
+ {
+  "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+  "tytul": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+  "nabor": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Digital, Industry and Space",
+  "dzialanie": "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions",
+  "status": "otwarty",
+  "otwarcie": "2026-12-01",
+  "terminy": [
+   "2027-03-31"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 20000000,
+  "granty": 1,
+  "kwota_min_eur": 1000000,
+  "kwota_max_eur": 20000000,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria"
+ },
+ {
+  "id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "tytul": "Quantum Chips: Enabling Technologies",
+  "nabor": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Horizon Europe (HORIZON)",
+  "dzialanie": "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions",
+  "status": "otwarty",
+  "otwarcie": "2026-12-01",
+  "terminy": [
+   "2027-03-31"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 30000000,
+  "granty": 4,
+  "kwota_min_eur": 1000000,
+  "kwota_max_eur": 10000000,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria"
  },
  {
   "id": "HORIZON-MSCA-2027-COFUND-01-01",
@@ -8738,6 +8782,29 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-05"
  },
  {
+  "id": "HORIZON-CL6-2027-02-FARM2FORK-06",
+  "tytul": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries for prosperous local communities",
+  "nabor": "HORIZON-CL6-2027-02",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Seas, Oceans and Inland Waters",
+  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-20",
+  "terminy": [
+   "2027-09-23"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 10000000,
+  "granty": 2,
+  "kwota_min_eur": 5000000,
+  "kwota_max_eur": 5000000,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-06"
+ },
+ {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-07",
   "tytul": "Towards commercialization of food systems microbiome solutions",
   "nabor": "HORIZON-CL6-2027-02",
@@ -8757,6 +8824,27 @@
   "kwota_max_eur": 8000000,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-07"
+ },
+ {
+  "id": "HORIZON-CL6-2027-02-FARM2FORK-08",
+  "tytul": "AI-powered foodome characterization",
+  "nabor": "HORIZON-CL6-2027-02",
+  "program": "HORIZON",
+  "program_nazwa": "Horizon Europe (HORIZON)",
+  "obszar": "Food Systems",
+  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-20",
+  "terminy": [
+   "2027-09-23"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 7800000,
+  "granty": 1,
+  "kwota_min_eur": 7800000,
+  "kwota_max_eur": 7800000,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08"
  },
  {
   "id": "HORIZON-CL6-2027-02-FARM2FORK-09",

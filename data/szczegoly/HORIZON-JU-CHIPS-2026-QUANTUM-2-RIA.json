@@ -1,0 +1,35 @@
+{
+ "id": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+ "tytul": "Quantum Chips: Enabling Technologies",
+ "nabor": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+ "program": "HORIZON",
+ "program_nazwa": "Horizon Europe (HORIZON)",
+ "obszar": "Horizon Europe (HORIZON)",
+ "dzialanie": "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions",
+ "status": "otwarty",
+ "otwarcie": "2026-12-01",
+ "terminy": [
+  "2027-03-31"
+ ],
+ "model": "single-stage",
+ "budzet_eur": 30000000,
+ "granty": 4,
+ "kwota_min_eur": 1000000,
+ "kwota_max_eur": 10000000,
+ "flagi": [],
+ "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria",
+ "nabor_tytul": "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
+ "publikacja": "2026-12-01",
+ "obszary": [
+  "Digital, Industry and Space",
+  "Global Challenges and European Industrial Competitiveness",
+  "Horizon Europe (HORIZON)"
+ ],
+ "dzialania": [
+  "HORIZON-JU-RIA HORIZON JU Research and Innovation Actions"
+ ],
+ "slowa_kluczowe": [],
+ "tagi": [],
+ "opis": "Expected Outcome:\nProjects are encouraged to demonstrate:\n• Platform-agnostic usability of enabling subsystems across at least two quantum platforms, with documented interfaces to foundries or pilot lines.\n• Miniaturisation and subsystem assembling enabling higher-scale quantum systems via co-packaging, heterogeneous integration or monolithic integration;\n• Manufacturability and reliability gains, evidenced via pilot-line runs/MPWs, test reports and BoMs.\n• Strengthened European supply capability and reduced dependency on non-EU sources for critical parts, through EU-based components and supply agreements.\n• Compatibility with microelectronics infrastructure, and new paradigms enabling low-power and low-size enabling technologies (e.g. control and readout electronics), up to monolithic integration if/where possible.\nAll proposals should:\n• Respect the boundary condition that this topic does not fund the manufacturing of quantum chips/QPUs.\n• Clearly state interfaces (e.g. LoIs/MoUs) to at least one EU foundry/pilot line and provide a bench-plus-pilot-line/MPW validation plan.\n• Provide quantitative metrics/targets (e.g. noise figure, dynamic range, cryo power, thermal load, channel count, footprint, reliability) demonstrating miniaturisation, integration and manufacturability progress.\n• Deliver reference designs, design kits or integration notes enabling reuse across platforms and uptake by SMEs and pilot lines, with IPR and supply-chain plans ensuring EU access.\nScope:\nThis topic focuses on enabling technologies that support, control, and read out quantum systems. Proposals should develop components and subsystems that ensure stable, high-fidelity, low-latency operation, maintain coherence, mitigate errors, and enable scaling across multiple quantum platforms.\nProposals should target system-level integration and interfaces and validate solutions in relevant environments, preferably via EU pilot lines/MPWs. Solutions may include, for example:\n• Control and readout electronics across temperature stages including cryogenic.\n• Photonic/optical components for routing, modulation, detection and timing.\n• Transduction and networking technologies such as microwave-optical conversion.\n• Cryogenics, interconnects, packaging and heterogeneous integration for modular assemblies.\nThe topic covers two complementary categories of enabling technologies: Process Enabling Technologies and Operations Enabling Technologies.\nThis topic does not fund the manufacturing of core quantum chips/QPUs. It supports enabling subsystems up to pilot-line validation / MPW tape-out where relevant, in alignment with Chips JU pilot-line access.",
+ "warunki": "\">General conditions\n1. Admissibility conditions: Proposal page limit and layout\nProposal page limits and layout: detailed in Part B of the Application Form, which you can access from the Call documents section on the Chips JU website's Call page\nThe following information are all described in the Appendix 8 of the Chips JU Workprogramme﻿\n2. Eligible countries\n3. Other Eligibility Conditions\n4. Financial and operational capacity and exclusion\n5a. Evaluation and award: Award criteria, scoring and thresholds\n5b. Evaluation and award: Submission and evaluation processes\n5c. Evaluation and award: Indicative timeline for evaluation and grant agreement\n6. Legal and financial set-up of the grants\nSpecific conditions\nApplication and evaluation forms and model grant agreement (MGA):\nGuidance\nHE Programme Guide\nModel Grant Agreements (MGA)\nHE MGA\nCall-specific instructions\nInformation on financial support to third parties (HE)\nInformation on clinical studies (HE)\nAdditional documents:\nEU Financial Regulation 2024/2509\nRules for Legal Entity Validation, LEAR Appointment and Financial Capacity Assessment\nEU Grants AGA — Annotated Model Grant Agreement\nFunding & Tenders Portal Online Manual\nFunding & Tenders Portal Terms and Conditions\nFunding & Tenders Portal Privacy Statement"
+}
