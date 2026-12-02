@@ -34,13 +34,14 @@ Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na Gi
 | `instytucja` | `NCN`, `NCBR`, `NAWA`, `FNP`, `MNISW` lub `ABM` |
 | `nazwa`, `opis` | nazwa naboru i jedno–dwa zdania: dla kogo i na co |
 | `dziedziny` | `*` (konkurs dla wszystkich dziedzin) albo kody rozdzielone `\|`: `H` humanistyczne i teologiczne, `S` społeczne, `P` ścisłe i przyrodnicze, `I` inżynieryjno-techniczne, `M` medyczne i o zdrowiu |
-| `status` | `otwarty`, `zapowiedziany` albo `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat) |
+| `status` | `otwarty`, `zapowiedziany`, `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat) albo `ciągły` (nabór bez terminu; w `terminy` najwyżej data końca naboru) |
 | `otwarcie` | data otwarcia naboru, `RRRR-MM-DD` (może być pusta) |
 | `terminy` | data lub kilka dat rozdzielonych `\|`, np. `2027-01-11\|2027-06-16` |
 | `etapy` | opcjonalnie nazwy etapów w tej samej kolejności co terminy, np. `wniosek wstępny\|wniosek pełny` |
 | `godzina`, `budzet` | opcjonalnie, np. `14:00`, `200 mln zł` |
 | `link` | adres ogłoszenia u źródła (https://) |
 | `zrodlo`, `sprawdzono` | skąd pochodzi informacja i kiedy ją sprawdzono |
+| `ogloszono` | data opublikowania ogłoszenia (opcjonalnie) – dzięki niej nabór dopisany później nie udaje „nowości” |
 
 Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia się na otwarty w dniu otwarcia.
 

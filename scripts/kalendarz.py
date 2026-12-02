@@ -12,7 +12,7 @@ Wynik:
   data/krajowe.json                – nabory krajowe po sprawdzeniu (do dopasowań)
   data/historia.json               – kiedy każdy nabór pojawił się na radarze (znacznik „nowość”)
   docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem (z dziedzinami i słowami kluczowymi)
-  docs/kalendarz-najwazniejsze.ics – subskrypcja: nabory krajowe, ERC, MSCA i Widening
+  docs/kalendarz-najwazniejsze.ics – subskrypcja: ERC, MSCA, Widening i nabory krajowe
   docs/kalendarz.ics               – wszystkie terminy (nie pokazujemy go na stronie; zostaje dla dawnych subskrypcji)
 """
 import csv
@@ -35,6 +35,13 @@ INSTYTUCJE = {
     "FNP": "Fundacja na rzecz Nauki Polskiej",
     "MNISW": "Ministerstwo Nauki i Szkolnictwa Wyższego",
     "ABM": "Agencja Badań Medycznych",
+    "VISEGRAD": "Międzynarodowy Fundusz Wyszehradzki",
+    "PNFN": "Polsko-Niemiecka Fundacja na rzecz Nauki",
+    "COST": "COST – Europejska Współpraca w Dziedzinie Nauki i Technologii",
+    "EMBO": "EMBO – Europejska Organizacja Biologii Molekularnej",
+    "DAAD": "DAAD – Niemiecka Centrala Wymiany Akademickiej",
+    "FULBRIGHT": "Polsko-Amerykańska Komisja Fulbrighta",
+    "HUMBOLDT": "Fundacja Alexandra von Humboldta",
 }
 PROGRAMY_UE = {
     "HORIZON": "Horyzont Europa", "DIGITAL": "Cyfrowa Europa", "LIFE": "LIFE", "ERASMUS": "Erasmus+",
@@ -42,7 +49,9 @@ PROGRAMY_UE = {
     "ESC": "Europejski Korpus Solidarności", "JUST": "Sprawiedliwość", "EURATOM": "Euratom",
     "SMP": "Jednolity Rynek", "CEF": "Łącząc Europę", "EMFAF": "EFMRA", "ISF": "Fundusz Bezpieczeństwa Wewnętrznego",
 }
-STATUSY = {"otwarty", "zapowiedziany", "przewidywany"}
+# Instytucje zagraniczne (spoza UE) – ich nabory też są w data/krajowe.csv, ale strona oznacza je jako zagraniczne.
+ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG"}
+STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: bez terminu, w „terminy” najwyżej data końca naboru
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
 # I – inżynieryjno-techniczne, M – medyczne i o zdrowiu; „*” – konkurs otwarty dla wszystkich dziedzin.
 DZIEDZINY = {"H", "S", "P", "I", "M"}
@@ -108,8 +117,11 @@ def wczytaj_krajowe(sciezka, dzis):
                 if w["status"] not in STATUSY:
                     raise ValueError(f"status „{w['status']}” – dozwolone: {', '.join(sorted(STATUSY))}")
                 terminy = [data_iso(t) for t in w["terminy"].split("|") if t.strip()]
-                if not terminy:
+                ciagly = w["status"] == "ciągły"
+                if not terminy and not ciagly:
                     raise ValueError("brak terminu")
+                if ciagly and len(terminy) > 1:
+                    raise ValueError("nabór ciągły: w kolumnie terminy najwyżej jedna data (koniec naboru)")
                 etapy = [e.strip() for e in w.get("etapy", "").split("|")] if w.get("etapy") else []
                 if etapy and len(etapy) != len(terminy):
                     raise ValueError("liczba etapów różni się od liczby terminów")
@@ -117,17 +129,21 @@ def wczytaj_krajowe(sciezka, dzis):
                     raise ValueError("link musi zaczynać się od https://")
                 otwarcie = data_iso(w.get("otwarcie"))
                 sprawdzono = data_iso(w.get("sprawdzono"))
+                ogloszono = data_iso(w.get("ogloszono"))
                 dziedziny = [d.strip().upper() for d in (w.get("dziedziny") or "*").split("|") if d.strip()]
                 if dziedziny != ["*"] and not set(dziedziny) <= DZIEDZINY:
                     raise ValueError(f"dziedziny „{w.get('dziedziny')}” – dozwolone: * albo H, S, P, I, M rozdzielone |")
             except (KeyError, ValueError) as blad:
                 odrzucone.append(f"wiersz {nr}: {blad}")
                 continue
-            pary = sorted(zip(terminy, etapy or [""] * len(terminy)))
-            if max(t for t, _ in pary) < dzis:
+            pary = [] if ciagly else sorted(zip(terminy, etapy or [""] * len(terminy)))
+            koniec = max(terminy) if terminy else None
+            if koniec and koniec < dzis:
                 po_terminie += 1
                 continue
             status = w["status"]
+            if ciagly:
+                status = "zapowiedziany" if otwarcie and otwarcie > dzis else "otwarty"
             if status == "zapowiedziany" and otwarcie and otwarcie <= dzis:
                 status = "otwarty"
             wynik.append({
@@ -150,8 +166,12 @@ def wczytaj_krajowe(sciezka, dzis):
                 "flagi": [],
                 "link": w["link"],
                 "zrodlo": "krajowe",
+                "zasieg": "zagraniczny" if instytucja in ZAGRANICZNE else "krajowy",
                 "zrodlo_opis": w.get("zrodlo") or None,
                 "sprawdzono": sprawdzono,
+                "ogloszono": ogloszono,
+                "ciagly": ciagly,
+                "ciagly_do": koniec if ciagly else None,
             })
     log(f"krajowe: {len(wynik)} aktualnych; po terminie: {po_terminie}; odrzucone: {len(odrzucone)}")
     for wpis in odrzucone:
@@ -243,7 +263,7 @@ def zawin(linia):
     return "\r\n ".join(kawalki)
 
 
-SKROTY = {"MNISW": "MNiSW"}  # zapis skrótu instytucji w tytułach wydarzeń
+SKROTY = {"MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta"}  # zapis instytucji w tytułach wydarzeń
 
 
 def nazwa_programu(r):
@@ -302,9 +322,9 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
                 dopisek += " orientacyjny" if dopisek == "termin" else " (termin orientacyjny)"
             godzina = f" Godzina: {r['godzina']}." if r.get("godzina") else ""
             wynik.append({"klucz": f"{r['id']}|{termin}", "data": termin,
-                          "tytul": f"{r['program']}: {r['tytul']} – {dopisek}",
+                          "tytul": f"{SKROTY.get(r['program'], r['program'])}: {r['tytul']} – {dopisek}",
                           "opis": f"{r.get('opis') or ''}{godzina}\nSzczegóły: {r['link']}",
-                          "url": r["link"], "najwazniejsze": True})
+                          "url": r["link"], "najwazniejsze": r.get("zasieg") != "zagraniczny"})
     wynik.sort(key=lambda w: (w["data"], w["tytul"]))
     return wynik
 
@@ -344,6 +364,12 @@ def main(dzis=None):
     historia = historia_naborow(razem, dzis)
     for r in razem:
         r["pierwsze"] = historia.get(r["id"])
+        if r.get("zrodlo") == "krajowe" and r["pierwsze"]:
+            # „Nowość” ma znaczyć nowy nabór, a nie nowy wpis: nabór ogłoszony lub otwarty wcześniej,
+            # a dopisany dopiero przy przeglądzie, dostaje datę ogłoszenia albo otwarcia.
+            wczesniej = [d for d in (r.get("ogloszono"), r.get("otwarcie")) if d and d < r["pierwsze"]]
+            if wczesniej:
+                r["pierwsze"] = min(wczesniej)
 
     lista = wydarzenia(tematy_ue, krajowe, dzis, granica)
     najwazniejsze = [w for w in lista if w["najwazniejsze"]]
@@ -351,7 +377,7 @@ def main(dzis=None):
         "kalendarz.ics": plik_ics(lista, "Radar naborów UŚ – wszystkie terminy",
                                   "Terminy naborów UE (tematy jednego naboru razem) i krajowych. " + ADRES_STRONY, teraz),
         "kalendarz-najwazniejsze.ics": plik_ics(najwazniejsze, "Radar naborów UŚ – najważniejsze",
-                                                "Nabory krajowe oraz ERC, MSCA i Widening. " + ADRES_STRONY, teraz),
+                                                "Konkursy ERC, MSCA i Widening oraz nabory krajowe. " + ADRES_STRONY, teraz),
     }
     wg_instytucji = {}
     for r in krajowe:
@@ -359,10 +385,12 @@ def main(dzis=None):
     meta = dict(meta)
     meta["krajowe"] = {
         "liczba": len(krajowe),
+        "zagraniczne": sum(1 for r in krajowe if r.get("zasieg") == "zagraniczny"),
         "wg_instytucji": wg_instytucji,
         "orientacyjne": sum(1 for r in krajowe if r["orientacyjny"]),
         "sprawdzono": max((r["sprawdzono"] for r in krajowe if r["sprawdzono"]), default=None),
     }
+    meta["przeglad"] = wczytaj_json(os.path.join(DANE, "zrodla", "przeglad.json"), None)
     meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-najwazniejsze.ics": len(najwazniejsze)}
     meta["strona_zlozona"] = teraz.isoformat(timespec="seconds")
     meta["start_radaru"] = START_RADARU

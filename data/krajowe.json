@@ -23,9 +23,13 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram konkursów 2026",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-09-15"
  },
  {
   "id": "NCN-SONATA-22",
@@ -51,9 +55,13 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie SONATA 22",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-09-15"
  },
  {
   "id": "NCN-SONATINA-11",
@@ -79,8 +87,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram konkursów 2026",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -115,9 +127,13 @@
   "flagi": [],
   "link": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie RCH Call 2027",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-11-04"
  },
  {
   "id": "NCN-OHAMR-2027",
@@ -150,9 +166,13 @@
   "flagi": [],
   "link": "https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie OH AMR 2027",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-11-18"
  },
  {
   "id": "NCN-LANGSPIL",
@@ -178,8 +198,12 @@
   "flagi": [],
   "link": "https://ncn.gov.pl/ogloszenia/konkursy/langspil",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie LANGSPIL",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -206,8 +230,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MINIATURA 10: 2.02–31.07.2026)",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -234,8 +262,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (OPUS 31: 16.03–16.06.2026)",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -262,8 +294,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (PRELUDIUM 25: 16.03–16.06.2026)",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -290,8 +326,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (SONATA BIS 16: 15.06–15.09.2026)",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -318,8 +358,12 @@
   "flagi": [],
   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MAESTRO 18: 15.06–15.09.2026)",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -347,9 +391,13 @@
   "flagi": [],
   "link": "https://www.gov.pl/web/ncbr/konkurs-polnoris",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona konkursu POLNORIS",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-09-17"
  },
  {
   "id": "NCBR-SMART-KONSORCJA-004-26",
@@ -376,8 +424,12 @@
   "flagi": [],
   "link": "https://www.gov.pl/web/ncbr/feng0101-ip01-00426-sciezka-smart-projekty-realizowane-w-konsorcjach",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona naboru FENG.01.01-IP.01-004/26",
   "sprawdzono": "2026-12-01",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -404,9 +456,13 @@
   "flagi": [],
   "link": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-11-30"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-09-29"
  },
  {
   "id": "FNP-BLUEOCEAN-2026",
@@ -432,9 +488,13 @@
   "flagi": [],
   "link": "https://www.fnp.org.pl/component/fnp_programs/program/blueocean",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "FNP: aktualność z 5.11.2026",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-12-01"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-11-05"
  },
  {
   "id": "MNISW-NPRH-2026",
@@ -460,8 +520,44 @@
   "flagi": [],
   "link": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026",
   "zrodlo": "krajowe",
+  "zasieg": "krajowy",
   "zrodlo_opis": "MNiSW: strona NPRH 2026 (komunikat z 25.09.2026)",
   "sprawdzono": "2026-12-01",
-  "pierwsze": "2026-12-01"
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-11-02"
+ },
+ {
+  "id": "VISEGRAD-GRANTS-2027-02",
+  "tytul": "Visegrad Grants – runda lutowa 2027",
+  "nabor": null,
+  "program": "VISEGRAD",
+  "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-01",
+  "terminy": [
+   "2027-02-01"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": null,
+  "opis": "Projekty współpracy organizacji z co najmniej trzech krajów V4 (z dwóch sąsiednich – projekty transgraniczne), m.in. kultura, edukacja, badania i innowacje, rozwój społeczny; do 18 mies., do 100% kosztów, w tym 15% kosztów pośrednich. Fundusz ma stały rytm rund: 1 lutego, 1 czerwca i 1 października.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.visegradfund.org/visegrad-grants-apply",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona programu (harmonogram rund)",
+  "sprawdzono": "2026-12-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "ciagly_do": null,
+  "pierwsze": "2026-12-02"
  }
 ]

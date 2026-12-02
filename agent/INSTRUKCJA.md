@@ -15,21 +15,25 @@ Kalendarz https://dawid-j-mat.github.io/radar-naborow-us/ ma zawierać aktualne 
    - daty i godziny wyłącznie z ogłoszenia lub regulaminu u źródła; nigdy ich nie zgaduj;
    - `opis`: jedno–dwa zdania po polsku – dla kogo i na co, z najważniejszym warunkiem (np. staż po doktoracie) i kwotą, jeśli jest podana;
    - `dziedziny`: `*` dla konkursów otwartych dla wszystkich dziedzin, w przeciwnym razie kody `H`, `S`, `P`, `I`, `M`;
-   - `status`: `otwarty`, gdy nabór trwa; `zapowiedziany`, gdy instytucja podała daty, ale nabór jeszcze się nie zaczął; `przewidywany` tylko wtedy, gdy terminu nie ogłoszono, a podajesz go z rytmu poprzednich lat (napisz to w opisie);
+   - `status`: `otwarty`, gdy nabór trwa; `zapowiedziany`, gdy instytucja podała daty, ale nabór jeszcze się nie zaczął; `przewidywany` tylko wtedy, gdy terminu nie ogłoszono, a podajesz go z rytmu poprzednich lat (napisz to w opisie); `ciągły` dla naborów bez terminu końcowego (np. Weave-UNISONO) – w `terminy` wpisz wtedy najwyżej datę końca naboru albo zostaw puste;
+   - `ogloszono`: data publikacji ogłoszenia u źródła, jeśli ją widać – dzięki temu nabór dopisany po czasie nie pokaże się na stronie jako „nowość”;
    - `link`: ogłoszenie konkursu u źródła (https), `zrodlo`: skąd informacja, `sprawdzono`: dzisiejsza data;
    - nabory etapowe: wszystkie terminy w `terminy`, nazwy etapów w `etapy`, w tej samej kolejności;
    - nabory zagraniczne (np. Fundusze EOG i szwajcarskie, PNFN, EMBO, Fulbright) też wpisujesz do `data/krajowe.csv`, z instytucją jako skrótem w kolumnie `instytucja`;
-   - nabór ciągły bez terminu końcowego (np. Weave-UNISONO) – kalendarz na razie wymaga daty, więc nie dopisuj go; w `przetworzone.json` zapisz decyzję `nabór ciągły` – zbierzemy je, gdy strona dostanie osobną sekcję.
-5. **Stan wyjściowy źródeł.** Strażnik kolejkuje tylko linki, które pojawiły się *po* pierwszej wizycie na stronie, więc nabory widoczne już wtedy nie trafiają do kolejki. Dlatego przy pierwszym uruchomieniu, a potem raz w miesiącu, przejrzyj listy `linki` w plikach `data/zrodla/stan/*.json` (zwłaszcza NCN, NAWA-NABORY, NCBR-ZAPOWIEDZI, MNISW) i dopisz trwające albo zapowiedziane nabory, których brakuje w `data/krajowe.csv`.
+   - nabory ciągłe strona pokazuje w osobnej sekcji na końcu listy, więc dopisuj je tak jak pozostałe.
+5. **Stan wyjściowy źródeł.** Strażnik kolejkuje tylko linki, które pojawiły się *po* pierwszej wizycie na stronie, więc nabory widoczne już wtedy nie trafiają do kolejki. Dlatego przy pierwszym uruchomieniu, a potem raz w miesiącu, przejrzyj listy `linki` w plikach `data/zrodla/stan/*.json` (zwłaszcza NAWA-NABORY, NCN, NCN-WIELOSTRONNE, NCBR-ZAPOWIEDZI, MNISW, PNFN i VISEGRAD; NAWA i fundusze zagraniczne są dla uczelni szczególnie ważne) i dopisz trwające albo zapowiedziane nabory, których brakuje w `data/krajowe.csv`.
 6. **Przegląd istniejących wierszy.** Sprawdź u źródła wiersze ze statusem `przewidywany` (czy instytucja ogłosiła już daty) i te z terminem w ciągu najbliższych 21 dni (czy termin się nie zmienił). Popraw to, co się zmieniło, i ustaw nową datę w `sprawdzono`. Wierszy po terminie nie usuwaj – kalendarz sam je ukrywa.
 7. **Źródła.** Jeśli w dzienniku `data/ostatnie_uruchomienie.txt` któreś źródło ma błąd (np. HTTP 403), zero linków albo przekierowanie na stronę główną lub stronę „nie znaleziono”, znajdź aktualny adres listy ogłoszeń na oficjalnej stronie instytucji i popraw go w `zrodla/zrodla.csv`. Nowe wartościowe źródło możesz dopisać.
-8. **Kolejka po pracy.** Przenieś przejrzane pozycje z `data/zrodla/nowe.json` do `data/zrodla/przetworzone.json`, dopisując do każdej pole `decyzja` (`dodano`, `zaktualizowano` albo `pominięto`) i krótkie `uzasadnienie`.
-9. Uruchom testy: `python3 tests/test_kalendarz.py && python3 tests/test_straznik.py`, a potem `python3 scripts/kalendarz.py`, żeby sprawdzić, że żaden wiersz nie został odrzucony (dziennik wypisze powód). Napraw błędy przed zapisem.
-10. Zrób commit (autor: Claude <noreply@anthropic.com>) z komunikatem w rodzaju „Nabory krajowe: dodano X, zaktualizowano Y” i listą zmian w treści, a potem `git pull --rebase` i `git push`. Automat na GitHubie sam przebuduje kalendarz.
-11. Na koniec napisz krótkie podsumowanie: co dodano, co zmieniono, czego nie udało się sprawdzić.
+8. **Automat.** Jeśli pole `strona_zlozona` w `docs/meta.json` jest starsze niż 30 godzin, automat na GitHubie nie ruszył (GitHub bywa mocno spóźniony). Uruchom go wtedy poleceniem `gh workflow run radar.yml -R dawid-j-mat/radar-naborow-us`, jeśli `gh` jest dostępne; jeśli nie – zanotuj to w podsumowaniu.
+9. **Kolejka po pracy.** Przenieś przejrzane pozycje z `data/zrodla/nowe.json` do `data/zrodla/przetworzone.json`, dopisując do każdej pole `decyzja` (`dodano`, `zaktualizowano` albo `pominięto`) i krótkie `uzasadnienie`.
+10. Uruchom testy: `python3 tests/test_kalendarz.py && python3 tests/test_straznik.py`, a potem `python3 scripts/kalendarz.py`, żeby sprawdzić, że żaden wiersz nie został odrzucony (dziennik wypisze powód). Napraw błędy przed zapisem.
+11. Zapisz w `data/zrodla/przeglad.json` datę przeglądu i liczby, np. `{"data": "2026-12-03", "dodano": 2, "zaktualizowano": 1, "pominieto": 5}` – strona pokazuje tę datę jako ostatni przegląd ogłoszeń.
+12. Zrób commit (autor: Claude <noreply@anthropic.com>) z komunikatem w rodzaju „Nabory krajowe: dodano X, zaktualizowano Y” i listą zmian w treści, a potem `git pull --rebase` i `git push`. Jeśli rebase zatrzyma się na konflikcie w `data/zrodla/nowe.json` (strażnik dopisał w tym czasie nowe linki), weź wersję z GitHuba i usuń z niej tylko pozycje, które przejrzałeś. Automat na GitHubie sam przebuduje kalendarz.
+13. Na koniec napisz krótkie podsumowanie: co dodano, co zmieniono, czego nie udało się sprawdzić.
 
 ## Granice
 
 - Wyłącznie dane publiczne z oficjalnych stron instytucji; żadnych danych osobowych.
 - Nie zmieniaj kodu w `scripts/`, `docs/` ani w `.github/` – tylko `data/krajowe.csv`, `data/zrodla/*.json` i `zrodla/zrodla.csv`.
+- Nie wysyłaj e-maili ani wiadomości, nie wypełniaj formularzy i nie loguj się na stronach – tylko czytasz.
 - Gdy nie masz pewności, czy nabór dotyczy uczelni albo jaki jest termin, nie dopisuj go – zostaw pozycję w kolejce z polem `uwaga` i opisz wątpliwość w podsumowaniu.

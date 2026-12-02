@@ -148,10 +148,54 @@ def test_przebieg():
         shutil.rmtree(tmp)
 
 
+CSV_CIAGLE = """id,instytucja,nazwa,opis,status,otwarcie,terminy,etapy,godzina,budzet,link,zrodlo,sprawdzono,ogloszono
+NCN-WEAVE-UNISONO,NCN,Weave-UNISONO,Nabór ciągły.,ciągły,,,,,,https://www.ncn.gov.pl/,NCN,2026-12-01,
+NAWA-PST,NAWA,Partnerstwa,Do końca programu.,ciągły,2026-01-01,2028-09-30,,,,https://nawa.gov.pl/,NAWA,2026-12-01,
+NAWA-STARY,NAWA,Stary,Zamknięty.,ciągły,,2026-01-31,,,,https://nawa.gov.pl/,NAWA,2026-12-01,
+NAWA-ZLY,NAWA,Zły,Dwie daty.,ciągły,,2027-01-31|2027-03-31,,,,https://nawa.gov.pl/,NAWA,2026-12-01,
+"""
+
+
+def test_nabory_ciagle():
+    tmp = tempfile.mkdtemp()
+    try:
+        sciezka = os.path.join(tmp, "c.csv")
+        with open(sciezka, "w", encoding="utf-8") as f:
+            f.write(CSV_CIAGLE)
+        kal.LOG.clear()
+        wynik = {r["id"]: r for r in kal.wczytaj_krajowe(sciezka, DZIS)}
+        assert set(wynik) == {"NCN-WEAVE-UNISONO", "NAWA-PST"}, sorted(wynik)
+        weave = wynik["NCN-WEAVE-UNISONO"]
+        assert weave["ciagly"] is True and weave["terminy"] == [] and weave["status"] == "otwarty" and weave["ciagly_do"] is None
+        assert wynik["NAWA-PST"]["ciagly_do"] == "2028-09-30" and wynik["NAWA-PST"]["terminy"] == []
+        dziennik = "\n".join(kal.LOG)
+        assert "po terminie: 1" in dziennik and "najwyżej jedna data" in dziennik, dziennik
+        assert kal.wydarzenia([], list(wynik.values()), DZIS, "2028-12-01") == []          # bez terminu – bez wydarzeń w kalendarzu
+    finally:
+        shutil.rmtree(tmp)
+
+
+def test_nowosci_krajowe():
+    tmp = przygotuj()
+    try:
+        assert kal.main(dzis=DZIS) == 0                                   # pierwsze uruchomienie: stan wyjściowy
+        with open(os.path.join(kal.DANE, "krajowe.csv"), "a", encoding="utf-8") as f:
+            f.write("NAWA-DOPISANY,NAWA,Dopisany przy przeglądzie,x,otwarty,2026-10-01,2027-02-01,,,,https://nawa.gov.pl/,NAWA,2026-12-05\n")
+            f.write("NAWA-SWIEZY,NAWA,Świeżo otwarty,x,otwarty,2026-12-05,2027-03-01,,,,https://nawa.gov.pl/,NAWA,2026-12-05\n")
+        assert kal.main(dzis="2026-12-05") == 0
+        strona = {r["id"]: r for r in json.load(open(os.path.join(kal.STRONA, "nabory.json"), encoding="utf-8"))}
+        assert strona["NAWA-DOPISANY"]["pierwsze"] == "2026-10-01", strona["NAWA-DOPISANY"]["pierwsze"]   # nie „nowość”
+        assert strona["NAWA-SWIEZY"]["pierwsze"] == "2026-12-05"                                         # „nowość”
+    finally:
+        shutil.rmtree(tmp)
+
+
 if __name__ == "__main__":
     test_krajowe_z_csv()
     test_dziedziny()
     test_historia()
     test_wydarzenia_i_ics()
     test_przebieg()
+    test_nabory_ciagle()
+    test_nowosci_krajowe()
     print("testy kalendarza OK")
