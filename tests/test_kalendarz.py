@@ -166,11 +166,13 @@ def test_nabory_ciagle():
         wynik = {r["id"]: r for r in kal.wczytaj_krajowe(sciezka, DZIS)}
         assert set(wynik) == {"NCN-WEAVE-UNISONO", "NAWA-PST"}, sorted(wynik)
         weave = wynik["NCN-WEAVE-UNISONO"]
-        assert weave["ciagly"] is True and weave["terminy"] == [] and weave["status"] == "otwarty" and weave["ciagly_do"] is None
-        assert wynik["NAWA-PST"]["ciagly_do"] == "2028-09-30" and wynik["NAWA-PST"]["terminy"] == []
+        assert weave["ciagly"] is True and weave["terminy"] == [] and weave["status"] == "otwarty"   # wnioski w dowolnym terminie
+        pst = wynik["NAWA-PST"]
+        assert pst["ciagly"] is True and pst["terminy"] == ["2028-09-30"]                         # koniec naboru działa jak termin
         dziennik = "\n".join(kal.LOG)
         assert "po terminie: 1" in dziennik and "najwyżej jedna data" in dziennik, dziennik
-        assert kal.wydarzenia([], list(wynik.values()), DZIS, "2028-12-01") == []          # bez terminu – bez wydarzeń w kalendarzu
+        wyd = kal.wydarzenia([], list(wynik.values()), DZIS, "2028-12-01")
+        assert [w["tytul"] for w in wyd] == ["NAWA: Partnerstwa – koniec naboru"], wyd
     finally:
         shutil.rmtree(tmp)
 

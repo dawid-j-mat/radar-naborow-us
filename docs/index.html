@@ -211,7 +211,7 @@
         <ul>
           <li>Zawęź listę hasłem, dziedziną lub terminem; pozostałe opcje są pod „Więcej filtrów”. Hasła szukamy też w słowach kluczowych konkursu.</li>
           <li>Zaznacz gwiazdką ciekawe konkursy – potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
-          <li>Nabory ciągłe, bez terminu końcowego, są na końcu listy. Same nabory ciągłe pokażesz, wybierając w polu „Termin składania” opcję „tylko nabory ciągłe”.</li>
+          <li>Przy naborach, w których wnioski przyjmuje się na bieżąco, podajemy datę końca naboru, a jeśli nabór dopiero się otworzy – datę otwarcia („od”).</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Najedź na oznaczenie, np. „projekt badawczy” albo „ryczałt”, żeby zobaczyć objaśnienie.</li>
         </ul>
       </div>
@@ -277,7 +277,6 @@
         <option value="6">w ciągu 6 miesięcy</option>
         <option value="12" selected>w ciągu 12 miesięcy</option>
         <option value="">bez ograniczeń</option>
-        <option value="ciagle">tylko nabory ciągłe</option>
       </select>
     </div>
     <div class="akcje">
@@ -452,8 +451,17 @@
   }
   function indeksTerminu(r, dzis) { var t = r.terminy || []; for (var i = 0; i < t.length; i++) if (t[i] >= dzis) return i; return -1; }
   function najblizszy(r, dzis) { var i = indeksTerminu(r, dzis); return i >= 0 ? r.terminy[i] : null; }
-  function ciagly(r, dzis) { return !!(r.ciagly && (!r.ciagly_do || r.ciagly_do >= dzis)); }
-  function aktualny(r, dzis) { return !!(najblizszy(r, dzis) || ciagly(r, dzis)); }
+  // Data, według której pozycja stoi na liście: termin; przy naborze na bieżąco bez końca – otwarcie („od”);
+  // gdy wnioski można składać w każdej chwili – brak daty („w dowolnym terminie”, na końcu listy).
+  function kluczowa(r, dzis) {
+    var t = najblizszy(r, dzis);
+    if (t) return { data: t, rodzaj: "termin" };
+    if (r.ciagly && !(r.terminy || []).length) {
+      return r.otwarcie && r.otwarcie > dzis ? { data: r.otwarcie, rodzaj: "od" } : { data: null, rodzaj: "dowolny" };
+    }
+    return null;
+  }
+  function aktualny(r, dzis) { return !!kluczowa(r, dzis); }
   function nowy(r, dzis) { return !!(r.pierwsze && meta.start_radaru && r.pierwsze > meta.start_radaru && dni(r.pierwsze, dzis) <= 7); }
   function znacznik(tekst, klasa, objasnienie) {
     var s = document.createElement("span");
@@ -586,8 +594,8 @@
     var t = najblizszy(r, dzis);
     if (!aktualny(r, dzis)) return false;
     if (widok === "najwazniejsze" && !najwazniejszy(r)) return false;
-    if (f.granica && t && t > f.granica) return false;
-    if (f.tylkoCiagle && t) return false;
+    var k = kluczowa(r, dzis);
+    if (f.granica && k.data && k.data > f.granica) return false;
     if (f.zrodlo && rodzajZrodla(r) !== f.zrodlo) return false;
     if (f.dziedzina && !(r.dziedziny || ["*"]).some(function (d) { return d === "*" || d === f.dziedzina; })) return false;
     if (f.status && r.status !== f.status) return false;
@@ -607,7 +615,7 @@
     var dzis = dzisISO(), okres = el("f-okres").value;
     var f = {
       tekst: el("f-tekst").value.trim().toLowerCase(), dziedzina: el("f-dziedzina").value, zrodlo: el("f-zrodlo").value,
-      granica: okres && okres !== "ciagle" ? dodajMiesiace(dzis, +okres) : null, tylkoCiagle: okres === "ciagle", status: el("f-status").value, program: el("f-program").value,
+      granica: okres ? dodajMiesiace(dzis, +okres) : null, status: el("f-status").value, program: el("f-program").value,
       rodzaj: el("f-rodzaj").value, nowe: el("f-nowe").checked, ssh: el("f-ssh").checked,
       widening: el("f-widening").checked, kaskadowe: el("f-kaskadowe").checked
     };
@@ -619,7 +627,7 @@
       wynik = dane.filter(function (r) { return pasujeDoFiltrow(r, dzis, f); });
     }
     wynik.sort(function (a, b) {
-      var ta = najblizszy(a, dzis) || "9999-12-31", tb = najblizszy(b, dzis) || "9999-12-31";
+      var ta = kluczowa(a, dzis).data || "9999-12-31", tb = kluczowa(b, dzis).data || "9999-12-31";
       if (ta !== tb) return ta < tb ? -1 : 1;
       if (krajowy(a) !== krajowy(b)) return krajowy(a) ? -1 : 1;
       return a.id < b.id ? -1 : 1;
@@ -655,21 +663,22 @@
       lista.appendChild(p); return;
     }
     var miesiace = {};
-    wynik.forEach(function (r) { var k = (najblizszy(r, dzis) || "ciagle").slice(0, 7); miesiace[k] = (miesiace[k] || 0) + 1; });
+    wynik.forEach(function (r) { var k = (kluczowa(r, dzis).data || "dowolny").slice(0, 7); miesiace[k] = (miesiace[k] || 0) + 1; });
     var biezacy = "";
     wynik.forEach(function (r) {
-      if (!najblizszy(r, dzis)) {
-        if (biezacy !== "ciagle") {
-          biezacy = "ciagle";
-          var hc = document.createElement("h2"); hc.className = "miesiac"; hc.textContent = "Nabory ciągłe";
+      var kl = kluczowa(r, dzis);
+      if (kl.rodzaj === "dowolny") {
+        if (biezacy !== "dowolny") {
+          biezacy = "dowolny";
+          var hc = document.createElement("h2"); hc.className = "miesiac"; hc.textContent = "W dowolnym terminie";
           var ic = document.createElement("span"); ic.className = "ile";
-          ic.textContent = miesiace.ciagle + " " + odmiana(miesiace.ciagle, "nabór", "nabory", "naborów") + " · wnioski można składać na bieżąco";
+          ic.textContent = miesiace.dowolny + " " + odmiana(miesiace.dowolny, "nabór", "nabory", "naborów") + " · wniosek można złożyć w każdej chwili";
           hc.appendChild(ic); lista.appendChild(hc);
         }
-        lista.appendChild(pozycja(r, -1, null, null, dzis));
+        lista.appendChild(pozycja(r, -1, null, null, dzis, "dowolny"));
         return;
       }
-      var i = indeksTerminu(r, dzis), t = r.terminy[i], c = t.split("-").map(Number), klucz = t.slice(0, 7);
+      var i = kl.rodzaj === "termin" ? indeksTerminu(r, dzis) : -1, t = kl.data, c = t.split("-").map(Number), klucz = t.slice(0, 7);
       if (klucz !== biezacy) {
         biezacy = klucz;
         var h = document.createElement("h2"); h.className = "miesiac";
@@ -678,23 +687,27 @@
         ile.textContent = miesiace[klucz] + " " + odmiana(miesiace[klucz], "termin", "terminy", "terminów");
         h.appendChild(ile); lista.appendChild(h);
       }
-      lista.appendChild(pozycja(r, i, t, c, dzis));
+      lista.appendChild(pozycja(r, i, t, c, dzis, kl.rodzaj));
     });
   }
-  function pozycja(r, i, t, c, dzis) {
+  function pozycja(r, i, t, c, dzis, rodzaj) {
     var art = document.createElement("article");
     art.className = "temat" + (krajowy(r) ? " krajowy" : "");
     var kol = document.createElement("div"); kol.className = "termin";
     var dz = document.createElement("div"), mc = document.createElement("div"); mc.className = "mc";
-    if (t) {
+    if (rodzaj === "od") {
+      kol.setAttribute("aria-label", "Otwarcie naboru: " + dataPL(t));
+      dz.className = "dzien ok"; dz.textContent = "od " + c[2];
+      mc.textContent = MIES_K[c[1] - 1] + " " + c[0];
+    } else if (t) {
       kol.setAttribute("aria-label", (r.orientacyjny ? "Termin orientacyjny: " : "Termin: ") + dataPL(t));
       dz.className = "dzien" + (r.orientacyjny ? " ok" : ""); dz.textContent = (r.orientacyjny ? "ok. " : "") + c[2];
       mc.textContent = MIES_K[c[1] - 1] + " " + c[0];
     } else {
-      kol.setAttribute("aria-label", "Nabór ciągły" + (r.ciagly_do ? " do " + dataPL(r.ciagly_do) : ""));
-      dz.className = "dzien slowo"; dz.textContent = "nabór ciągły";
-      mc.textContent = r.ciagly_do ? "do " + dataKrotko(r.ciagly_do) : "bez terminu";
+      kol.setAttribute("aria-label", "Wniosek w dowolnym terminie");
+      dz.className = "dzien slowo"; dz.textContent = "w dowolnym terminie";
     }
+    var termin = rodzaj === "termin";
     kol.appendChild(dz); kol.appendChild(mc);
 
     var tresc = document.createElement("div");
@@ -708,17 +721,18 @@
     if (krajowy(r) && r.opis) { var op = document.createElement("p"); op.className = "opis-naboru"; op.textContent = r.opis; tresc.appendChild(op); }
 
     var z = document.createElement("div"); z.className = "znaczniki";
-    var zostalo = t ? dni(dzis, t) : null;
+    var zostalo = termin ? dni(dzis, t) : null;
     if (nowy(r, dzis)) z.appendChild(znacznik("nowość", "nowy", "Konkurs pojawił się na radarze w ostatnim tygodniu."));
-    if (t && zostalo <= 30 && !r.orientacyjny) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
+    if (termin && zostalo <= 30 && !r.orientacyjny) z.appendChild(znacznik(zostalo === 0 ? "termin dziś" : "za " + zostalo + (zostalo === 1 ? " dzień" : " dni"), "pilne"));
     if (krajowy(r)) z.appendChild(znacznik(skrot(r.program), "instytucja"));
     if (r.orientacyjny) z.appendChild(znacznik("termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."));
     else if (r.status === "otwarty") z.appendChild(znacznik("otwarty", "mocny"));
     else if (r.status === "zapowiedziany") z.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
     if (r.godzina && !r.orientacyjny) z.appendChild(znacznik("do godz. " + r.godzina));
     var etapy = r.etapy || [];
-    if (!t) {
-      // nabór ciągły: bez etapów i terminów
+    if (r.ciagly) z.appendChild(znacznik("wnioski na bieżąco", null, "Wnioski można składać przez cały okres naboru i są rozpatrywane w miarę wpływu – nie trzeba czekać do terminu. Nabór może się skończyć wcześniej, gdy wyczerpią się środki lub miejsca."));
+    if (!termin) {
+      // bez terminu: nie pokazujemy etapów
     } else if (etapy.length) {
       z.appendChild(znacznik("etap: " + etapy[i]));
       if (i < etapy.length - 1) z.appendChild(znacznik("dalej: " + etapy[i + 1] + " – " + dataKrotko(r.terminy[i + 1])));
@@ -737,7 +751,7 @@
     ["Widening", "SSH", "FSTP", "ryczałt"].forEach(function (fl) {
       if ((r.flagi || []).indexOf(fl) >= 0) z.appendChild(znacznik(FLAGI[fl][0], "jasny", FLAGI[fl][1]));
     });
-    if (t) z.appendChild(menuKalendarza(r, i));
+    if (termin) z.appendChild(menuKalendarza(r, i));
     tresc.appendChild(z);
 
     var g = document.createElement("button"); g.type = "button"; g.className = "gwiazdka"; g.innerHTML = GWIAZDKA;

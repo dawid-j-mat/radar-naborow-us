@@ -52,7 +52,7 @@ PROGRAMY_UE = {
 # Instytucje zagraniczne i międzynarodowe (poza programami UE z Portalu F&T) – ich nabory też są w data/krajowe.csv,
 # ale strona oznacza je jako zagraniczne.
 ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG"}
-STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: bez terminu, w „terminy” najwyżej data końca naboru
+STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: wnioski na bieżąco; w „terminy” najwyżej koniec naboru
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
 # I – inżynieryjno-techniczne, M – medyczne i o zdrowiu; „*” – konkurs otwarty dla wszystkich dziedzin.
 DZIEDZINY = {"H", "S", "P", "I", "M"}
@@ -137,7 +137,7 @@ def wczytaj_krajowe(sciezka, dzis):
             except (KeyError, ValueError) as blad:
                 odrzucone.append(f"wiersz {nr}: {blad}")
                 continue
-            pary = [] if ciagly else sorted(zip(terminy, etapy or [""] * len(terminy)))
+            pary = sorted(zip(terminy, etapy or [""] * len(terminy)))
             koniec = max(terminy) if terminy else None
             if koniec and koniec < dzis:
                 po_terminie += 1
@@ -172,7 +172,6 @@ def wczytaj_krajowe(sciezka, dzis):
                 "sprawdzono": sprawdzono,
                 "ogloszono": ogloszono,
                 "ciagly": ciagly,
-                "ciagly_do": koniec if ciagly else None,
             })
     log(f"krajowe: {len(wynik)} aktualnych; po terminie: {po_terminie}; odrzucone: {len(odrzucone)}")
     for wpis in odrzucone:
@@ -318,7 +317,7 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
         for termin, etap in zip(r["terminy"], etapy):
             if not dzis <= termin <= granica:
                 continue
-            dopisek = etap or "termin"
+            dopisek = etap or ("koniec naboru" if r.get("ciagly") else "termin")
             if r.get("orientacyjny"):
                 dopisek += " orientacyjny" if dopisek == "termin" else " (termin orientacyjny)"
             godzina = f" Godzina: {r['godzina']}." if r.get("godzina") else ""

@@ -32,3 +32,6 @@ strażnik: 23 źródeł
   INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
 strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 5)
+krajowe: 28 aktualnych; po terminie: 0; odrzucone: 0
+UE: 432 tematów z automatu
+kalendarz: 460 pozycji na stronie; wydarzenia: 182 (najważniejsze: 40)
