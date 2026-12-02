@@ -1,0 +1,72 @@
+{
+ "id": "VISEGRAD",
+ "adres": "https://www.visegradfund.org/news/",
+ "adres_koncowy": "https://www.visegradfund.org/news/",
+ "status": 200,
+ "sprawdzono": "2026-12-02",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Nov 20, 2026 Your V4 Gen project has a story to tell. Mini Project of the Year Award 2026 is calling! Get your videos ready! The Visegrad Fund invites coordinators of projects supported by the V4 Gen Mini Grants in 2026 toâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/your-v4-gen-project-has-a-story-to-tell-mini-project-of-the-year-award-2026-is-calling"
+  },
+  {
+   "tekst": "Nov 17, 2026 Korea and the Visegrad Fund strengthen their long-standing partnership The Republic of Korea and the International Visegrad Fund reaffirmed their long-standing partnership with the signing ofâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/korea-and-the-visegrad-fund-strengthen-their-long-standing-partnership"
+  },
+  {
+   "tekst": "Nov 10, 2026 Central European cooperation and its contribution to EU enlargement Following the V4 Presidential Summit in TrenÄÃ­n on 4â5 November 2026, Radio Slovakia International (RSI) looked at how câ¦ Read more",
+   "url": "https://www.visegradfund.org/news/central-european-cooperation-and-its-contribution-to-eu-enlargement"
+  },
+  {
+   "tekst": "Nov 5, 2026 The Visegrad Fund took part in the V4 Presidential Summit The International Visegrad Fund was represented at the V4 Presidential Summit in TrenÄÃ­n, Slovakia, on 5 November 2026, by its Executive Director, Linâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/the-visegrad-fund-took-part-in-the-v4-presidential-summit-in-trencin"
+  },
+  {
+   "tekst": "Oct 12, 2026 Discover hidden stories through the Scholarships at OSA The Visegrad Scholarship Program, implemented in collaboration with the Open Society Archives (OSA) at Central European University in Budapest, offersâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/discover-hidden-stories-through-the-visegrad-scholarships-at-osa"
+  },
+  {
+   "tekst": "Oct 1, 2026 The Second Call for V4 GEN Mini Grants this Year is Open We are encouraging Czech, Hungarian, Polish, Slovak and Ukrainian headmasters, teachers and coaches to get the funding for short-term youth mobility wâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/the-second-call-for-v4-gen-mini-grants-this-year-is-open"
+  },
+  {
+   "tekst": "Sep 15, 2026 Take Your Art Across Borders: Artist Residency Calls Are Open Looking for time, space and new connections to take your creative work further? Our Artist Residencies give artists and creative professionals the oppâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/take-your-art-across-borders-artist-residency-calls-are-open"
+  },
+  {
+   "tekst": "Aug 31, 2026 Third call for Visegrad Grants opens on 1 Sep Turn your idea into a project with regional impact. The third call for Visegrad Grants, Visegrad+ Grants and Strategic Grants this year is now open. Aâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/third-call-for-visegrad-grants-applications-opens-on-1-september"
+  },
+  {
+   "tekst": "Aug 24, 2026 Autumn Info week is back! If youâre developing a great idea into a project and planning to bring it to life, youâll need more than a good concept â youâll need the right fundinâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/autumn-info-week-is-back"
+  },
+  {
+   "tekst": "Jul 31, 2026 Welcome Our New Intern Jan This summer, the Visegrad Fund is pleased to welcome JÃ¡n Jakub KolÃ¡r to the team as our summer intern.JÃ¡n is a Slovak student with a strong interest iâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/welcome-our-new-intern-jan"
+  },
+  {
+   "tekst": "Jul 30, 2026 VisegradâTaiwan Scholarships Open for Applications Doctoral researchers, postdoctoral scholars and PhD candidates from the Visegrad countries can apply for the VisegradâTaiwan Scholarships from 1 Augusâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/visegrad-taiwan-scholarships-open-for-applications"
+  },
+  {
+   "tekst": "Jul 25, 2026 Visegrad Fashion Residency 2026 comes to a successful close This year edition of the Visegrad Fashion Residency has successfully concluded in Milan, marking the end of a two-month creative journey for 4 emerginâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/visegrad-fashion-residency-2026-comes-to-a-successful-close"
+  }
+ ],
+ "archiwum": [
+  "https://www.visegradfund.org/news/autumn-info-week-is-back",
+  "https://www.visegradfund.org/news/central-european-cooperation-and-its-contribution-to-eu-enlargement",
+  "https://www.visegradfund.org/news/discover-hidden-stories-through-the-visegrad-scholarships-at-osa",
+  "https://www.visegradfund.org/news/korea-and-the-visegrad-fund-strengthen-their-long-standing-partnership",
+  "https://www.visegradfund.org/news/take-your-art-across-borders-artist-residency-calls-are-open",
+  "https://www.visegradfund.org/news/the-second-call-for-v4-gen-mini-grants-this-year-is-open",
+  "https://www.visegradfund.org/news/the-visegrad-fund-took-part-in-the-v4-presidential-summit-in-trencin",
+  "https://www.visegradfund.org/news/third-call-for-visegrad-grants-applications-opens-on-1-september",
+  "https://www.visegradfund.org/news/visegrad-fashion-residency-2026-comes-to-a-successful-close",
+  "https://www.visegradfund.org/news/visegrad-taiwan-scholarships-open-for-applications",
+  "https://www.visegradfund.org/news/welcome-our-new-intern-jan",
+  "https://www.visegradfund.org/news/your-v4-gen-project-has-a-story-to-tell-mini-project-of-the-year-award-2026-is-calling"
+ ]
+}

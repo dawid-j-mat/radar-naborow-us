@@ -111,6 +111,10 @@
    "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029"
   },
   {
+   "tekst": "Grudniowe webinaria MSCA",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca"
+  },
+  {
    "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
    "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026"
   },
@@ -121,10 +125,6 @@
   {
    "tekst": "Ruszył nabór wniosków do programu Partnerstwa Strategiczne NAWA",
    "url": "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa"
-  },
-  {
-   "tekst": "Wyniki naboru do Programu Ulam NAWA 2026",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026"
   },
   {
    "tekst": "Następny",
@@ -184,6 +184,7 @@
   "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp",
   "https://nawa.gov.pl/nawa",
   "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
+  "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca",
   "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie",
   "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa",
   "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026",

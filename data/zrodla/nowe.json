@@ -19,5 +19,12 @@
   "tekst": "opencall@cost.eu",
   "url": "https://www.cost.eu/cdn-cgi/l/email-protection",
   "wykryto": "2026-12-02"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Grudniowe webinaria MSCA",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca",
+  "wykryto": "2026-12-02"
  }
 ]
