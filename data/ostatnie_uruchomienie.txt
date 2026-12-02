@@ -1,12 +1,12 @@
-start: 2026-12-02T09:31:07+00:00
+start: 2026-12-02T10:18:08+00:00
 wyszukiwarka: totalResults = 1222
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1022; inne wyniki wyszukiwarki: 199
 aktualne tematy: 432; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-02T09:32:11+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 432, "wg_statusu": {"zapowiedziany": 257, "otwarty": 175}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 16, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 63.9}
-krajowe: 17 aktualnych; po terminie: 0; odrzucone: 0
+meta: {"aktualizacja": "2026-12-02T10:19:20+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 432, "wg_statusu": {"zapowiedziany": 257, "otwarty": 175}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 16, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 71.4}
+krajowe: 24 aktualnych; po terminie: 0; odrzucone: 0
 UE: 432 tematów z automatu
-kalendarz: 449 pozycji na stronie; wydarzenia: 174 (najważniejsze: 35)
+kalendarz: 456 pozycji na stronie; wydarzenia: 178 (najważniejsze: 37)
 strażnik: 23 źródeł
   NCN: HTTP 200, linków 24; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 0
@@ -15,15 +15,15 @@ strażnik: 23 źródeł
   NCBR-ZAPOWIEDZI: HTTP 200, linków 11; nowych linków: 0
   NCBR-EOG: HTTP 200, linków 20; nowych linków: 0
   NCBR-SZWAJCARIA: HTTP 200, linków 11; nowych linków: 0
-  NAWA: HTTP 200, linków 37; nowych linków: 1
+  NAWA: HTTP 200, linków 37; nowych linków: 0
   NAWA-NABORY: HTTP 200, linków 34; nowych linków: 0
   FNP: HTTP 200, linków 83; nowych linków: 0
-  MNISW: HTTP 200, linków 15; nowych linków: 0 (przekierowanie: https://www.gov.pl/web/nauka/wiadomosci)
+  MNISW: HTTP 200, linków 15; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
   MNISW-START: HTTP 200, linków 22; nowych linków: 0
   MNISW-NPRH: HTTP 200, linków 4; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
   PNFN: HTTP 200, linków 13; nowych linków: 0
-  VISEGRAD: HTTP 200, linków 12; pierwsze odwiedziny – zapisany stan wyjściowy
+  VISEGRAD: HTTP 200, linków 12; nowych linków: 0
   COST: HTTP 200, linków 19; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
@@ -31,4 +31,4 @@ strażnik: 23 źródeł
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 1 (razem w kolejce: 4)
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 3)
