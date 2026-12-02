@@ -38,5 +38,40 @@
   "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-6-konkursie-w-ramach-programu-innoglobo",
   "wykryto": "2026-12-02",
   "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 12.02.2027; w 5. konkursie INNOGLOBO mogły startować organizacje badawcze z partnerem zagranicznym. Strony 6. konkursu (start, godzina, warunki) nie udało się otworzyć – sprawdzić przed dopisaniem."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Wiedzę należy chronić",
+  "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
+  "wykryto": "2026-12-02"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Uruchomienie naboru wniosków FENG.01.01-IP.01-004/26 Ścieżka SMART - projekty realizowane w konsorcjach",
+  "url": "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach",
+  "wykryto": "2026-12-02"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/zawacka-nawa-ruszyl-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
+  "wykryto": "2026-12-02"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Koniec",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1700",
+  "wykryto": "2026-12-02"
+ },
+ {
+  "zrodlo": "NAWA-NABORY",
+  "instytucja": "NAWA",
+  "tekst": "Zawacka NAWA – nabór na wyjazdy w roku akademickim 2027/2028",
+  "url": "https://nawa.gov.pl/trwajace-2/zawacka-nawa-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
+  "wykryto": "2026-12-02"
  }
 ]

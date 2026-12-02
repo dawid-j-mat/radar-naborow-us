@@ -5,7 +5,7 @@
  "nabor_tytul": "Bridging actions 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
- "obszar": "Horizon Europe (HORIZON)",
+ "obszar": "Research infrastructures",
  "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
  "status": "zapowiedziany",
  "otwarcie": "2027-03-09",
@@ -23,9 +23,9 @@
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-03-07",
  "publikacja": "2026-09-30",
  "obszary": [
-  "Research infrastructures",
+  "Horizon Europe (HORIZON)",
   "Excellent Science",
-  "Horizon Europe (HORIZON)"
+  "Research infrastructures"
  ],
  "dzialania": [
   "HORIZON-CSA HORIZON Coordination and Support Actions"

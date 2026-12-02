@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
+   "tekst": "Wiedzę należy chronić",
+   "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic"
+  },
+  {
+   "tekst": "Uruchomienie naboru wniosków FENG.01.01-IP.01-004/26 Ścieżka SMART - projekty realizowane w konsorcjach",
+   "url": "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach"
+  },
+  {
    "tekst": "Klucz do przyszłości osób studiujących. Kształcenie dostosowane do rynku pracy",
    "url": "https://www.gov.pl/web/ncbr/klucz-do-przyszlosci-osob-studiujacych-ksztalcenie-dostosowane-do-rynku-pracy"
-  },
-  {
-   "tekst": "200 mln zł na innowacje dla polskiego rolnictwa. NCBR ogłasza nowy konkurs w programie AGROSTRATEG",
-   "url": "https://www.gov.pl/web/ncbr/200-mln-zl-na-innowacje-dla-polskiego-rolnictwa-ncbr-oglasza-nowy-konkurs-w-programie-agrostrateg"
-  },
-  {
-   "tekst": "Startujemy z badaniem o wykorzystaniu AI w projektach B+R",
-   "url": "https://www.gov.pl/web/ncbr/stratujemy-z-badaniem-o-wykorzystaniu-ai-w-projektach-br"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -132,7 +132,9 @@
   "https://www.gov.pl/web/ncbr/starter--twoj-program-w-ncbr2",
   "https://www.gov.pl/web/ncbr/strategiczne",
   "https://www.gov.pl/web/ncbr/stratujemy-z-badaniem-o-wykorzystaniu-ai-w-projektach-br",
+  "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach",
   "https://www.gov.pl/web/ncbr/wiedza",
+  "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
   "https://www.gov.pl/web/ncbr/wirtualny-ekspert",
   "https://www.gov.pl/web/ncbr/zobacz-wiecej"
  ]

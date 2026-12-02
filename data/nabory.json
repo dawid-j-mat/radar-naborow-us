@@ -3731,7 +3731,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Partnership for Cooperation in the field of Education and Training - European NGOs",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-02",
   "terminy": [
    "2027-03-09"
@@ -3827,7 +3827,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Partnership for Cooperation in the field of Youth - European NGOs",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-02",
   "terminy": [
    "2027-03-09"
@@ -5851,7 +5851,7 @@
   "nabor_tytul": "Bridging actions 2027",
   "program": "HORIZON",
   "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Food, Bioeconomy Natural Resources, Agriculture and Environment",
+  "obszar": "Horizon Europe (HORIZON)",
   "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
   "status": "zapowiedziany",
   "otwarcie": "2027-03-09",
@@ -5898,7 +5898,7 @@
   "nabor_tytul": "Bridging actions 2027",
   "program": "HORIZON",
   "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Horizon Europe (HORIZON)",
+  "obszar": "Research infrastructures",
   "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
   "status": "zapowiedziany",
   "otwarcie": "2027-03-09",
