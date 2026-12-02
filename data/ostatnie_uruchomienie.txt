@@ -1,12 +1,12 @@
-start: 2026-12-02T10:35:22+00:00
+start: 2026-12-02T10:50:37+00:00
 wyszukiwarka: totalResults = 1222
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1022; inne wyniki wyszukiwarki: 199
 aktualne tematy: 432; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-02T10:36:58+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 432, "wg_statusu": {"zapowiedziany": 257, "otwarty": 175}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 16, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 96.0}
+meta: {"aktualizacja": "2026-12-02T10:51:40+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 432, "wg_statusu": {"zapowiedziany": 257, "otwarty": 175}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 16, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 63.0}
 krajowe: 28 aktualnych; po terminie: 0; odrzucone: 0
 UE: 432 tematów z automatu
-kalendarz: 460 pozycji na stronie; wydarzenia: 179 (najważniejsze: 38)
+kalendarz: 460 pozycji na stronie; wydarzenia: 182 (najważniejsze: 40)
 strażnik: 23 źródeł
   NCN: HTTP 200, linków 24; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 0
@@ -27,11 +27,8 @@ strażnik: 23 źródeł
   COST: HTTP 200, linków 19; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 403 – bez zmian w stanie
+  DAAD: BŁĄD ConnectTimeout: HTTPSConnectionPool(host='www.daad.pl', port=443): Max retries exceeded with url: /pl/category/stypendia/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.daad.pl', port=443) at 0x7654d4231450>, 'Connection to www.daad.pl timed out. (connect timeout=40)'))
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
 strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 5)
-krajowe: 28 aktualnych; po terminie: 0; odrzucone: 0
-UE: 432 tematów z automatu
-kalendarz: 460 pozycji na stronie; wydarzenia: 182 (najważniejsze: 40)
