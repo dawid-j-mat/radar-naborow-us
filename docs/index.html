@@ -202,7 +202,7 @@
         <h2>Skąd są dane</h2>
         <ul>
           <li><strong>Konkursy unijne</strong> – z Portalu Funding &amp; Tenders Komisji Europejskiej. Pobieramy je automatycznie dwa razy dziennie.</li>
-          <li><strong>Konkursy krajowe i zagraniczne spoza UE</strong> – z oficjalnych stron instytucji (m.in. NCN, NCBR, NAWA, FNP, ABM, MNiSW, Fundusze EOG i szwajcarskie, COST). Strony sprawdzamy codziennie, a nowe ogłoszenia dwa razy w tygodniu przegląda i weryfikuje u źródła asystent AI. Terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
+          <li><strong>Konkursy krajowe, zagraniczne i międzynarodowe</strong> – z oficjalnych stron instytucji (m.in. NCN, NCBR, NAWA, FNP, MNiSW, Fundusz Wyszehradzki, Fundacja Humboldta, EMBO). Strony sprawdzamy codziennie, a nowe ogłoszenia dwa razy w tygodniu przegląda i weryfikuje u źródła asystent AI. Terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
           <li id="o-aktualizacja">Ostatnia aktualizacja: –</li>
         </ul>
       </div>
@@ -211,7 +211,7 @@
         <ul>
           <li>Zawęź listę hasłem, dziedziną lub terminem; pozostałe opcje są pod „Więcej filtrów”. Hasła szukamy też w słowach kluczowych konkursu.</li>
           <li>Zaznacz gwiazdką ciekawe konkursy – potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
-          <li>Nabory ciągłe, bez terminu końcowego, są na końcu listy.</li>
+          <li>Nabory ciągłe, bez terminu końcowego, są na końcu listy. Same nabory ciągłe pokażesz, wybierając w polu „Termin składania” opcję „tylko nabory ciągłe”.</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Najedź na oznaczenie, np. „projekt badawczy” albo „ryczałt”, żeby zobaczyć objaśnienie.</li>
         </ul>
       </div>
@@ -263,10 +263,10 @@
     <div>
       <label for="f-zrodlo">Konkursy</label>
       <select id="f-zrodlo">
-        <option value="">krajowe i unijne</option>
+        <option value="">wszystkie</option>
         <option value="krajowe">krajowe</option>
-        <option value="ue">unijne</option>
-        <option value="zagraniczne">zagraniczne spoza UE</option>
+        <option value="ue">unijne (programy UE)</option>
+        <option value="zagraniczne">zagraniczne i międzynarodowe</option>
       </select>
     </div>
     <div>
@@ -277,6 +277,7 @@
         <option value="6">w ciągu 6 miesięcy</option>
         <option value="12" selected>w ciągu 12 miesięcy</option>
         <option value="">bez ograniczeń</option>
+        <option value="ciagle">tylko nabory ciągłe</option>
       </select>
     </div>
     <div class="akcje">
@@ -586,6 +587,7 @@
     if (!aktualny(r, dzis)) return false;
     if (widok === "najwazniejsze" && !najwazniejszy(r)) return false;
     if (f.granica && t && t > f.granica) return false;
+    if (f.tylkoCiagle && t) return false;
     if (f.zrodlo && rodzajZrodla(r) !== f.zrodlo) return false;
     if (f.dziedzina && !(r.dziedziny || ["*"]).some(function (d) { return d === "*" || d === f.dziedzina; })) return false;
     if (f.status && r.status !== f.status) return false;
@@ -605,7 +607,7 @@
     var dzis = dzisISO(), okres = el("f-okres").value;
     var f = {
       tekst: el("f-tekst").value.trim().toLowerCase(), dziedzina: el("f-dziedzina").value, zrodlo: el("f-zrodlo").value,
-      granica: okres ? dodajMiesiace(dzis, +okres) : null, status: el("f-status").value, program: el("f-program").value,
+      granica: okres && okres !== "ciagle" ? dodajMiesiace(dzis, +okres) : null, tylkoCiagle: okres === "ciagle", status: el("f-status").value, program: el("f-program").value,
       rodzaj: el("f-rodzaj").value, nowe: el("f-nowe").checked, ssh: el("f-ssh").checked,
       widening: el("f-widening").checked, kaskadowe: el("f-kaskadowe").checked
     };

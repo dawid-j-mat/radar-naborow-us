@@ -49,7 +49,8 @@ PROGRAMY_UE = {
     "ESC": "Europejski Korpus Solidarności", "JUST": "Sprawiedliwość", "EURATOM": "Euratom",
     "SMP": "Jednolity Rynek", "CEF": "Łącząc Europę", "EMFAF": "EFMRA", "ISF": "Fundusz Bezpieczeństwa Wewnętrznego",
 }
-# Instytucje zagraniczne (spoza UE) – ich nabory też są w data/krajowe.csv, ale strona oznacza je jako zagraniczne.
+# Instytucje zagraniczne i międzynarodowe (poza programami UE z Portalu F&T) – ich nabory też są w data/krajowe.csv,
+# ale strona oznacza je jako zagraniczne.
 ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG"}
 STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: bez terminu, w „terminy” najwyżej data końca naboru
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
