@@ -3,7 +3,7 @@ name: Radar naborów
 on:
   schedule:
     # dwa razy dziennie: GitHub przy dużym obciążeniu potrafi pominąć pojedyncze uruchomienie
-    - cron: "17 4 * * *"    # ok. 5:17 czasu polskiego (zimą)
+    - cron: "17 4 * * *"    # ok. 5:17 czasu polskiego (zimą).
     - cron: "47 15 * * *"   # ok. 16:47 czasu polskiego (zimą)
   workflow_dispatch:        # uruchomienie ręczne: Actions → Radar naborów → Run workflow
   push:
