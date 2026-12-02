@@ -1,58 +1,82 @@
 {
  "id": "DAAD",
- "adres": "https://www.daad.pl/pl/",
- "adres_koncowy": "https://www.daad.pl/pl/",
+ "adres": "https://www.daad.pl/pl/category/stypendia/",
+ "adres_koncowy": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category%5B%5D=stypendia",
  "status": 200,
  "sprawdzono": "2026-12-02",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "Więcej informacji",
-   "url": "https://www.daad.pl/pl/o-nas"
+   "tekst": "Badania naukowe",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=badania-naukowe"
   },
   {
-   "tekst": "Ikona linków zewnętrznych Więcej",
-   "url": "https://www.daad-ukraine.org/en"
+   "tekst": "Stypendia",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=stypendia"
   },
   {
-   "tekst": "Aplikacja na studia medyczne w Niemczech - warsztaty online",
-   "url": "https://www.daad.pl/pl/2026/11/05/aplikacja-na-studia-medyczne-w-niemczech-warsztaty-online-3"
+   "tekst": "Badania naukowe",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=badania-naukowe"
   },
   {
-   "tekst": "Polsko-Niemieckie Spotkania Naukowe",
-   "url": "https://www.daad.pl/pl/2026/11/04/dpwb_2026-11-17"
+   "tekst": "Nabór",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=nabor"
   },
   {
-   "tekst": "DAAD wspiera utworzenie nowego Centrum Studiów o Niemczech i Europie w Polsce",
-   "url": "https://www.daad.pl/pl/2026/10/21/centrum-studiow-o-niemczech-i-europie-w-polsce"
+   "tekst": "oferta stypendialna",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=oferta-stypendialna"
   },
   {
-   "tekst": "Stypendium na letni kurs języka niemieckiego w Niemczech - spotkania informacyjne",
-   "url": "https://www.daad.pl/pl/2026/10/05/stypendium-na-letni-kurs-jezyka-niemieckiego-w-niemczech-spotkania-informacyjne-2"
+   "tekst": "Ogłoszenia o naborze",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=ogloszenia-o-naborze"
   },
   {
-   "tekst": "Pokaż wszystkie artykuły",
-   "url": "https://www.daad.pl/pl/o-nas/aktualnosci"
+   "tekst": "studia master",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=studia-master"
   },
   {
-   "tekst": "Więcej informacji o English-taught Bachelor’s and Master’s programs at Hof University",
-   "url": "https://www.daad.pl/pl/university-ad/hof-hs-io-ma-ba-260801"
+   "tekst": "Studia w Niemczech",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=studia-w-niemczech"
+  },
+  {
+   "tekst": "stypendia",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypendia"
+  },
+  {
+   "tekst": "stypendium",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypendium"
+  },
+  {
+   "tekst": "Unia Europejska",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=unia-europejska"
+  },
+  {
+   "tekst": "Wydarzenia online",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=wydarzenia-online"
+  },
+  {
+   "tekst": "Stypednia",
+   "url": "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypednia"
   },
   {
    "tekst": "Więcej informacji o Study future technologies in Stuttgart - Germany’s innovation hub!",
    "url": "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
   },
   {
-   "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
-   "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
-  },
-  {
    "tekst": "Więcej informacji o Beyond data: MSc Project Management & Data Science - Berlin",
    "url": "https://www.daad.pl/pl/university-ad/berlin-htw-mpmd-261101"
   },
   {
+   "tekst": "Więcej informacji o English-taught Bachelor’s and Master’s programs at Hof University",
+   "url": "https://www.daad.pl/pl/university-ad/hof-hs-io-ma-ba-260801"
+  },
+  {
    "tekst": "Więcej informacji o Advance your career with an MBA from Pforzheim University - one of the leading Business Schools in Germany!",
    "url": "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120"
+  },
+  {
+   "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
+   "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
   },
   {
    "tekst": "Więcej informacji o A Master’s program for geoscientists of the future",
@@ -67,12 +91,24 @@
   "https://www.daad.pl/pl/2026/11/05/aplikacja-na-studia-medyczne-w-niemczech-warsztaty-online-3",
   "https://www.daad.pl/pl/o-nas",
   "https://www.daad.pl/pl/o-nas/aktualnosci",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=badania-naukowe",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=stypendia",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-category[]=wydarzenia-online",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=badania-naukowe",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=nabor",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=oferta-stypendialna",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=ogloszenia-o-naborze",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=studia-master",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=studia-w-niemczech",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypednia",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypendia",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=stypendium",
+  "https://www.daad.pl/pl/o-nas/aktualnosci/?news-tag[]=unia-europejska",
   "https://www.daad.pl/pl/university-ad/berlin-htw-mpmd-261101",
   "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201",
   "https://www.daad.pl/pl/university-ad/erlangen-fau-esde-261201",
   "https://www.daad.pl/pl/university-ad/hof-hs-io-ma-ba-260801",
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
- ],
- "ostatni_blad": "HTTP 403"
+ ]
 }

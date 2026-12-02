@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-02T10:19:20+00:00",
+ "aktualizacja": "2026-12-02T10:29:06+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 432,
  "wg_statusu": {
@@ -33,5 +33,5 @@
  "inne_wyniki": 199,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 71.4
+ "czas_s": 103.0
 }
