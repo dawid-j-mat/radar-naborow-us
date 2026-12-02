@@ -5,7 +5,7 @@
   "tekst": "Rozpoczęcie naboru wniosków w II konkursie „AGROSTRATEG”",
   "url": "https://www.gov.pl/web/ncbr/rozpoczecie-naboru-wnioskow-w-ii-konkursie-agrostrateg",
   "wykryto": "2026-12-02",
-  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR podaje start naboru 14.01.2027, aktualność z 30.11.2026 mówi o 200 mln zł (harmonogram 2026: 100 mln zł, koniec naboru w I kw. 2027). Nie udało się otworzyć strony konkursu z terminem zakończenia i warunkami – sprawdzić przed dopisaniem."
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR podaje start naboru 14.01.2027, aktualność z 30.11.2026 mówi o 200 mln zł (harmonogram 2026: 100 mln zł, koniec naboru w I kw. 2027). Nie udało się otworzyć strony konkursu z terminem zakończenia i warunkami – sprawdzić przed dopisaniem. Ponownie 2.12.2026: strona programu AGROSTRATEG nie wymienia jeszcze II konkursu."
  },
  {
   "zrodlo": "NCBR-ZAPOWIEDZI",
@@ -21,6 +21,22 @@
   "tekst": "Zakończenie naboru wniosków w konkursie THCS Joint Transnational Call 2027",
   "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-konkursie-thcs-joint-transnational-call-2027",
   "wykryto": "2026-12-02",
-  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 21.01.2027; strony konkursu (warunki, etapy, godzina) nie udało się otworzyć – sprawdzić przed dopisaniem."
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 21.01.2027; strony konkursu (warunki, etapy, godzina) nie udało się otworzyć – sprawdzić przed dopisaniem. Ponownie 2.12.2026: strona NCBR „Uruchomienie konkursu pt. Healthcare of the Future” zwróciła błąd serwera."
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: strony nie udało się otworzyć, a strona programu pokazuje tylko daty naboru z 2024 r. (ostatnie wyniki – 5. edycja, 28.03.2025; finansowanie otrzymały uczelnie). Sprawdzić termin i warunki naboru 2026."
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w 6. konkursie w ramach Programu INNOGLOBO",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-6-konkursie-w-ramach-programu-innoglobo",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 12.02.2027; w 5. konkursie INNOGLOBO mogły startować organizacje badawcze z partnerem zagranicznym. Strony 6. konkursu (start, godzina, warunki) nie udało się otworzyć – sprawdzić przed dopisaniem."
  }
 ]
