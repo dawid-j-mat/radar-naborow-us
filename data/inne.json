@@ -97,19 +97,19 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
-  "tytul": "Enhancing working conditions and strengthening the work force through digital and data technologies – the potential of robotics and augmented reality in agriculture",
-  "status": "otwarty",
-  "termin": "2027-01-25T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
- },
- {
-  "typ": "8",
   "id": "HORIZON-HLTH-2024-DISEASE-09-01",
   "tytul": "European Partnership: One Health Anti-Microbial Resistance",
   "status": "otwarty",
   "termin": "2027-02-01T13:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45700455"
+ },
+ {
+  "typ": "8",
+  "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
+  "tytul": "Enhancing working conditions and strengthening the work force through digital and data technologies – the potential of robotics and augmented reality in agriculture",
+  "status": "otwarty",
+  "termin": "2027-01-25T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229"
  },
  {
   "typ": "8",
@@ -209,14 +209,6 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-EIC-2023-TALENTS-01-01",
-  "tytul": "Next Generation Innovation Talents",
-  "status": "otwarty",
-  "termin": "2027-07-31T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
- },
- {
-  "typ": "8",
   "id": "HORIZON-EIT-2025-KIC-IBA-F",
   "tytul": "EITFOOD Business Plan 2026",
   "status": "otwarty",
@@ -238,6 +230,14 @@
   "status": "otwarty",
   "termin": "2026-12-16T12:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719"
+ },
+ {
+  "typ": "8",
+  "id": "HORIZON-EIC-2023-TALENTS-01-01",
+  "tytul": "Next Generation Innovation Talents",
+  "status": "otwarty",
+  "termin": "2027-07-31T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46110887"
  },
  {
   "typ": "8",
@@ -521,14 +521,6 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-EIT-2025-KIC-IBA-UM",
-  "tytul": "EITURBANMOBILITY Business Plan 2026",
-  "status": "otwarty",
-  "termin": "2026-12-01T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939761"
- },
- {
-  "typ": "8",
   "id": "HORIZON-MISS-2024-OCEAN-02-01",
   "tytul": "Community-led actions to restore our ocean, seas and waters",
   "status": "otwarty",
@@ -574,30 +566,6 @@
   "status": "otwarty",
   "termin": "2026-11-30T23:59:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
- },
- {
-  "typ": "8",
-  "id": "DIGITAL-2022-SKILLS-03-SPECIALISED-EDU",
-  "tytul": "Specialised education programmes or modules in key capacity areas",
-  "status": "otwarty",
-  "termin": "2026-12-01T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064"
- },
- {
-  "typ": "8",
-  "id": "HORIZON-EIE-2021-INNOVSMES-01-01",
-  "tytul": "European Partnership on Innovative SMEs",
-  "status": "otwarty",
-  "termin": "2026-12-01T02:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/44087099"
- },
- {
-  "typ": "8",
-  "id": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-  "tytul": "Deploying The Network of National Coordination Centres with Member States",
-  "status": "otwarty",
-  "termin": "2026-12-01T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
  },
  {
   "typ": "8",

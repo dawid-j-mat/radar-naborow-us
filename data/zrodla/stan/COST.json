@@ -3,7 +3,7 @@
  "adres": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
- "sprawdzono": "2026-12-01",
+ "sprawdzono": "2026-12-02",
  "wersja_regul": 2,
  "linki": [
   {
@@ -71,6 +71,10 @@
    "url": "https://www.cost.eu/about/who-is-who"
   },
   {
+   "tekst": "opencall@cost.eu",
+   "url": "https://www.cost.eu/cdn-cgi/l/email-protection"
+  },
+  {
    "tekst": "What’s new in the COST Open Call 2026?",
    "url": "https://www.cost.eu/open-call-2026-whats-new"
   },
@@ -84,6 +88,7 @@
   "https://www.cost.eu/about/members",
   "https://www.cost.eu/about/who-is-who",
   "https://www.cost.eu/about/working-with-us",
+  "https://www.cost.eu/cdn-cgi/l/email-protection",
   "https://www.cost.eu/cost-actions-event/browse-actions",
   "https://www.cost.eu/cost-actions/what-are-cost-actions",
   "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts",
