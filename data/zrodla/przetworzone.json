@@ -1,0 +1,42 @@
+[
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "LIDER Badań i Rozwoju - dr inż. Aleksandra Królicka",
+  "url": "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-aleksandra-krolicka2",
+  "wykryto": "2026-12-01",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wywiad z laureatką programu LIDER (sekcja Multimedia na stronie głównej NCBR), nie ogłoszenie naboru.",
+  "przejrzano": "2026-12-02"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Nagrody Fundacji na rzecz Nauki Polskiej 2026 przyznane",
+  "url": "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2",
+  "wykryto": "2026-12-01",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wyniki – informacja o przyznaniu Nagród FNP 2026, nie nabór (ocena na podstawie tytułu; strona nie otworzyła się w tym przeglądzie).",
+  "przejrzano": "2026-12-02"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "opencall@cost.eu",
+  "url": "https://www.cost.eu/cdn-cgi/l/email-protection",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Zakodowany adres e-mail opencall@cost.eu (ochrona Cloudflare), nie ogłoszenie.",
+  "przejrzano": "2026-12-02"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Grudniowe webinaria MSCA",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wydarzenie – webinaria informacyjne o działaniach MSCA (konkursy MSCA pobiera automat z Portalu F&T); ocena na podstawie tytułu, strona nie otworzyła się w tym przeglądzie.",
+  "przejrzano": "2026-12-02"
+ }
+]

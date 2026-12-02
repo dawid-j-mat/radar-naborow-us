@@ -1,30 +1,26 @@
 [
  {
-  "zrodlo": "NCBR",
+  "zrodlo": "NCBR-ZAPOWIEDZI",
   "instytucja": "NCBR",
-  "tekst": "LIDER Badań i Rozwoju - dr inż. Aleksandra Królicka",
-  "url": "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-aleksandra-krolicka2",
-  "wykryto": "2026-12-01"
+  "tekst": "Rozpoczęcie naboru wniosków w II konkursie „AGROSTRATEG”",
+  "url": "https://www.gov.pl/web/ncbr/rozpoczecie-naboru-wnioskow-w-ii-konkursie-agrostrateg",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR podaje start naboru 14.01.2027, aktualność z 30.11.2026 mówi o 200 mln zł (harmonogram 2026: 100 mln zł, koniec naboru w I kw. 2027). Nie udało się otworzyć strony konkursu z terminem zakończenia i warunkami – sprawdzić przed dopisaniem."
  },
  {
-  "zrodlo": "FNP",
-  "instytucja": "FNP",
-  "tekst": "Nagrody Fundacji na rzecz Nauki Polskiej 2026 przyznane",
-  "url": "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2",
-  "wykryto": "2026-12-01"
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w konkursie NanoDiagNCD (ERA4Health JTC10 2027)",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-konkursie-pt-nano-and-advanced-technologies-for-developing-diagnostic-and-theranostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases--nanodiagncd",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: według strony NCBR nabór trwa od 17.11.2026 do 19.01.2027, 12:00 CET, ale strona nie podaje warunków dla polskich zespołów ani tego, czy to etap wniosków wstępnych – sprawdzić przed dopisaniem."
  },
  {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "opencall@cost.eu",
-  "url": "https://www.cost.eu/cdn-cgi/l/email-protection",
-  "wykryto": "2026-12-02"
- },
- {
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "tekst": "Grudniowe webinaria MSCA",
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca",
-  "wykryto": "2026-12-02"
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w konkursie THCS Joint Transnational Call 2027",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-konkursie-thcs-joint-transnational-call-2027",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 21.01.2027; strony konkursu (warunki, etapy, godzina) nie udało się otworzyć – sprawdzić przed dopisaniem."
  }
 ]

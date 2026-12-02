@@ -9,7 +9,7 @@ NCBR-SZWAJCARIA,NCBR,NCBR – Szwajcarsko-Polski Program Współpracy (aktualno�
 NAWA,NAWA,Narodowa Agencja Wymiany Akademickiej – aktualności,https://nawa.gov.pl/nawa/aktualnosci,krajowy,nabory w programach dla naukowców i uczelni
 NAWA-NABORY,NAWA,NAWA – nabory trwające (BIP),https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace,krajowy,lista wszystkich otwartych naborów NAWA
 FNP,FNP,Fundacja na rzecz Nauki Polskiej – aktualności,https://www.fnp.org.pl/aktualnosci/,krajowy,nabory w programach FNP i FENG prowadzonych przez FNP
-MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – aktualności,https://www.gov.pl/web/nauka/aktualnosci,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Rozwoju Społeczeństwa, Wektory Nauki)"
+MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – wiadomości,https://www.gov.pl/web/nauka/wiadomosci,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Rozwoju Społeczeństwa, Wektory Nauki)"
 MNISW-START,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna,https://www.gov.pl/web/nauka,krajowy,wyróżnione programy i komunikaty
 MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
 ABM,ABM,Agencja Badań Medycznych – aktualne nabory,https://abm.gov.pl/pl/konkursy/aktualne-nabory-1,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
@@ -18,7 +18,7 @@ VISEGRAD,VISEGRAD,Międzynarodowy Fundusz Wyszehradzki – aktualności,https://
 COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
 EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
 FULBRIGHT,Fulbright,Polsko-Amerykańska Komisja Fulbrighta,https://fulbright.edu.pl/,zagraniczny,"nabory na stypendia dla naukowców (Senior Award, Junior Research Award)"
-DAAD,DAAD,DAAD w Polsce,https://www.daad.pl/pl/,zagraniczny,stypendia badawcze w Niemczech
+DAAD,DAAD,DAAD w Polsce – aktualności o stypendiach,https://www.daad.pl/pl/category/stypendia/,zagraniczny,stypendia badawcze dla doktorantów i naukowców (pobyty badawcze w Niemczech)
 HUMBOLDT,Humboldt,Fundacja Alexandra von Humboldta – programy,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes,zagraniczny,stypendia i nagrody dla badaczy
 INTERREG-CZPL,Interreg,Interreg Czechy–Polska,https://www.cz-pl.eu/,unijny,nabory w programie transgranicznym (region śląski)
 INTERREG-CE,Interreg,Interreg Central Europe,https://www.interreg-central.eu/,unijny,nabory projektów ponadnarodowych
