@@ -54,5 +54,47 @@
   "url": "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci",
   "wykryto": "2026-12-03",
   "uwaga": "3.12.2026: strony nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki), a wyszukiwarka jeszcze jej nie zna. Tytuł wskazuje na podsumowanie dofinansowania uczelni z Funduszy Europejskich na dostępność – sprawdzić, czy to wyniki, czy nowy nabór dla uczelni."
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Nabór ekspertek i ekspertów FENG (47. runda)",
+  "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-47-runda",
+  "wykryto": "2026-12-03"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
+  "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
+  "wykryto": "2026-12-03"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
+  "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
+  "wykryto": "2026-12-03"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "CUPID: cancer prevention should include everyone",
+  "url": "https://www.cost.eu/cupid-cancer-prevention-should-include-everyone",
+  "wykryto": "2026-12-03"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
+  "url": "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
+  "wykryto": "2026-12-03"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Záznam ze školení: Nové uživatelské prostředí v systému ISKP 21+",
+  "url": "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "wykryto": "2026-12-03"
  }
 ]

@@ -27,6 +27,14 @@
    "url": "https://www.gov.pl/web/nauka/media"
   },
   {
+   "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
+   "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy"
+  },
+  {
+   "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
+   "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej"
+  },
+  {
    "tekst": "Powołania nowych członków Rady Narodowego Centrum Nauki",
    "url": "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki"
   },
@@ -57,18 +65,11 @@
   {
    "tekst": "Rozpoczynamy Tydzień Walki z Dezinformacją Naukową",
    "url": "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa"
-  },
-  {
-   "tekst": "Nowy potencjał dla polskiej gospodarki, nauki i obronności. Powstaje Łukasiewicz - Małopolski Instytut Technologiczny",
-   "url": "https://www.gov.pl/web/nauka/nowy-potencjal-dla-polskiej-gospodarki-nauki-i-obronnosci-powstaje-lukasiewicz--malopolski-instytut-technologiczny"
-  },
-  {
-   "tekst": "Oxford-Poland Hub wzmacnia współpracę naukową Polski i Oksfordu",
-   "url": "https://www.gov.pl/web/nauka/oxford-poland-hub-wzmacnia-wspolprace-naukowa-polski-i-oksfordu"
   }
  ],
  "archiwum": [
   "https://www.gov.pl/web/nauka/20-lat-polski-w-ue",
+  "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
   "https://www.gov.pl/web/nauka/andrzej-szeptycki2",
   "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego",
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
@@ -87,6 +88,7 @@
   "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki",
   "https://www.gov.pl/web/nauka/nowy-potencjal-dla-polskiej-gospodarki-nauki-i-obronnosci-powstaje-lukasiewicz--malopolski-instytut-technologiczny",
   "https://www.gov.pl/web/nauka/oxford-poland-hub-wzmacnia-wspolprace-naukowa-polski-i-oksfordu",
+  "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",

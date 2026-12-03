@@ -23,6 +23,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej"
   },
   {
+   "tekst": "Nabór ekspertek i ekspertów FENG (47. runda)",
+   "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-47-runda"
+  },
+  {
    "tekst": "Nagrody Fundacji na rzecz Nauki Polskiej 2026 przyznane",
    "url": "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2"
   },
@@ -99,10 +103,6 @@
    "url": "https://www.fnp.org.pl/aktualnosci/p-jak-patent"
   },
   {
-   "tekst": "O jak Ocena gotowości technologicznej (TRL)",
-   "url": "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl"
-  },
-  {
    "tekst": "Aktualności programowe",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44"
   },
@@ -139,12 +139,12 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=22"
   },
   {
-   "tekst": "DLA UKRAINY",
-   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=24"
-  },
-  {
    "tekst": "Eksperci FENG",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=76"
+  },
+  {
+   "tekst": "DLA UKRAINY",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=24"
   },
   {
    "tekst": "TEAM Net FENG",
@@ -348,6 +348,7 @@
   "https://www.fnp.org.pl/aktualnosci/lindau-oczami-stypendystow-programu-start-relacja-dr-radoslawa-rzeplinskiego-ze-spotkania-z-noblistami",
   "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-45-runda",
   "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-46-runda",
+  "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-47-runda",
   "https://www.fnp.org.pl/aktualnosci/nagrody-fundacji-na-rzecz-nauki-polskiej-2026-przyznane-2",
   "https://www.fnp.org.pl/aktualnosci/nauka-made-in-poland-co-wyroznia-krajowe-badania",
   "https://www.fnp.org.pl/aktualnosci/o-jak-ocena-gotowosci-technologicznej-trl",

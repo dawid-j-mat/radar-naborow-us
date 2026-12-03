@@ -1,9 +1,9 @@
-start: 2026-12-03T05:58:06+00:00
+start: 2026-12-03T17:30:06+00:00
 wyszukiwarka: totalResults = 1227
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1027; inne wyniki wyszukiwarki: 199
 aktualne tematy: 437; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-03T05:59:07+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 437, "wg_statusu": {"zapowiedziany": 235, "otwarty": 202}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 21, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 60.9}
+meta: {"aktualizacja": "2026-12-03T17:31:13+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 437, "wg_statusu": {"zapowiedziany": 235, "otwarty": 202}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 21, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 199, "nieaktualne": 589, "bledy": 0, "czas_s": 67.2}
 krajowe: 31 aktualnych; po terminie: 0; odrzucone: 0
 UE: 437 tematów z automatu
 kalendarz: 468 pozycji na stronie; wydarzenia: 192 (najważniejsze: 45)
@@ -17,18 +17,18 @@ strażnik: 23 źródeł
   NCBR-SZWAJCARIA: HTTP 200, linków 11; nowych linków: 0
   NAWA: HTTP 200, linków 37; nowych linków: 0
   NAWA-NABORY: HTTP 200, linków 35; nowych linków: 0
-  FNP: HTTP 200, linków 83; nowych linków: 0
-  MNISW: HTTP 200, linków 15; nowych linków: 0
-  MNISW-START: HTTP 200, linków 22; nowych linków: 0
+  FNP: HTTP 200, linków 83; nowych linków: 1
+  MNISW: HTTP 200, linków 15; nowych linków: 2
+  MNISW-START: HTTP 200, linków 22; nowych linków: 2
   MNISW-NPRH: HTTP 200, linków 4; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
   PNFN: HTTP 200, linków 13; nowych linków: 0
   VISEGRAD: HTTP 200, linków 12; nowych linków: 0
-  COST: HTTP 200, linków 18; nowych linków: 0
+  COST: HTTP 200, linków 18; nowych linków: 1
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 200, linków 14; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  DAAD: HTTP 200, linków 14; nowych linków: 0
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
-  INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 0
+  INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 2
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 7)
+strażnik: nowe pozycje w kolejce do sprawdzenia: 6 (razem w kolejce: 13)

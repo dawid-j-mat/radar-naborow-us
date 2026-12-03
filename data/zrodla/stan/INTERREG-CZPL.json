@@ -27,6 +27,10 @@
    "url": "https://www.cz-pl.eu/vyzvy"
   },
   {
+   "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
+   "url": "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru"
+  },
+  {
    "tekst": "01. 12. 2026 On-line školení: Nové uživatelské prostředí v systému ISKP 21+",
    "url": "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21"
   },
@@ -35,16 +39,12 @@
    "url": "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici"
   },
   {
-   "tekst": "21. 10. 2026 13. zasedání Monitorovacího výboru Programu Interreg Česko-Polsko 2021 - 2027",
+   "tekst": "21. 10. 2026 13. zasedání Monitorovacího výboru",
    "url": "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027"
   },
   {
    "tekst": "22. 08. 2026 Výroční akce Interreg Česko - Polsko",
    "url": "https://www.cz-pl.eu/udalosti/54/vyrocni-akce"
-  },
-  {
-   "tekst": "10. 06. 2026 1. zasedání pracovní skupiny pro přípravu Programu pro období 2028-2034",
-   "url": "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny"
   },
   {
    "tekst": "více",
@@ -53,6 +53,10 @@
   {
    "tekst": "další novinky",
    "url": "https://www.cz-pl.eu/blog"
+  },
+  {
+   "tekst": "Záznam ze školení: Nové uživatelské prostředí v systému ISKP 21+",
+   "url": "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21"
   },
   {
    "tekst": "On-line školení: Nové uživatelské prostředí v systému ISKP 21+",
@@ -69,10 +73,6 @@
   {
    "tekst": "13. zasedání MV",
    "url": "https://www.cz-pl.eu/blog/124/13-zasedani-mv"
-  },
-  {
-   "tekst": "Výroční akce Interreg Česko - Polsko 2021-2027",
-   "url": "https://www.cz-pl.eu/blog/123/vyrocni-akce-interreg-cesko-polsko-2021-2027"
   }
  ],
  "archiwum": [
@@ -86,12 +86,14 @@
   "https://www.cz-pl.eu/blog/125/manual-loga-interreg",
   "https://www.cz-pl.eu/blog/126/video-z-vyrocni-akce-programu-2026",
   "https://www.cz-pl.eu/blog/127/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
   "https://www.cz-pl.eu/udalosti",
   "https://www.cz-pl.eu/udalosti/54/vyrocni-akce",
   "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny",
   "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027",
   "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici",
   "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
   "https://www.cz-pl.eu/vyzvy"
  ]
 }
