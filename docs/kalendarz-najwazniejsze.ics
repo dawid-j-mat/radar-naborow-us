@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:e6290573aeed9fdef4bc@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:NAWA: SPINAKER 2026 – intensywne międzynarodowe programy kształ
@@ -28,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8045657c82c04c437e83@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:NAWA: PRELUDIUM BIS 3 NAWA – zagraniczne staże doktorantów – 
@@ -36,16 +36,15 @@ SUMMARY:NAWA: PRELUDIUM BIS 3 NAWA – zagraniczne staże doktorantów –
 DESCRIPTION:Wyjazdy zagraniczne na 3–6 miesięcy dla doktorantów realizu
  jących projekty finansowane w konkursie NCN PRELUDIUM BIS 3\; NAWA pokryw
  a koszty utrzymania w instytucji przyjmującej i dodatek mobilnościowy. N
- abór ciągły do 10 grudnia 2026 r.\nSzczegóły: https://nawa.gov.pl/naw
- a/aktualnosci/nabor-wnioskow-do-kolejnej-edycji-programu-preludium-bis-naw
- a-otwarty
-URL:https://nawa.gov.pl/nawa/aktualnosci/nabor-wnioskow-do-kolejnej-edycji-
- programu-preludium-bis-nawa-otwarty
+ abór ciągły do 10 grudnia 2026 r. Godzina: 15:00.\nSzczegóły: https:/
+ /nawa.gov.pl/naukowcy/nawa-preludium-bis/nawa-preludium-bis-3/ogloszenie
+URL:https://nawa.gov.pl/naukowcy/nawa-preludium-bis/nawa-preludium-bis-3/og
+ loszenie
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c099d243d5158da64f2@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:NCN: OPUS 32 (także OPUS LAP/Weave) – termin
@@ -58,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3230c2c206d4bd5daf@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:NCN: SONATA 22 – termin
@@ -71,7 +70,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e706a0e23e93ce9bd49@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:NCBR: POLNORIS – projekty B+R z partnerem z Norwegii\, Islandii l
@@ -87,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbd4decceaec5852b332@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:NAWA: Polskie Powroty NAWA 2026 – termin
@@ -101,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1c0eba3d761179cd1b@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MNiSW: Narodowy Program Rozwoju Humanistyki 2026 – termin
@@ -115,7 +114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4bad877d59db5839eaab@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:NCN: Weave-UNISONO – wspólne projekty z zespołami zagranicznymi
@@ -133,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:408cf7e2a96d41bf1885@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -147,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe6a93ea3d9ced52c51@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Horyzont Europa: ERC Consolidator Grant – termin
@@ -160,8 +159,44 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b3d79f1e4704b441537f@radar-naborow-us
+DTSTAMP:20261203T055907Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:NCBR: NanoDiagNCD 2027 – nanotechnologie w diagnostyce chorób ni
+ ezakaźnych (ERA4Health) – wniosek wstępny
+DESCRIPTION:Międzynarodowe projekty rozwijające nano- i zaawansowane tech
+ nologie diagnostyczne\, które poprawią wykrywanie chorób niezakaźnych 
+ i postępowanie kliniczne\; konsorcjum 3–5 partnerów z co najmniej 3 kr
+ ajów (najwyżej 2 z jednego kraju) z co najmniej dwóch kategorii: nauka\
+ , sektor kliniczny lub zdrowia publicznego\, przedsiębiorstwa. Partnerstw
+ o ERA4Health\, polskie zespoły finansuje NCBR\; projekty na 36 miesięcy.
+  Godzina: 12:00.\nSzczegóły: https://era4health.eu/calls/NanoDiagNCD2027
+ .php
+URL:https://era4health.eu/calls/NanoDiagNCD2027.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:810689ce4d22a37ce7a4@radar-naborow-us
+DTSTAMP:20261203T055907Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:NCBR: THCS JTC 2027 – kadry ochrony zdrowia i opieki – wniosek 
+ wstępny
+DESCRIPTION:Piąty międzynarodowy konkurs Partnerstwa Transforming Health 
+ and Care Systems: projekty o przekształcaniu kadr ochrony zdrowia i opiek
+ i na rzecz zrównoważonych i odpornych systemów\; konsorcja muszą być 
+ interdyscyplinarne i międzysektorowe (wytyczne zalecają udział użytkow
+ ników końcowych\, przedsiębiorstw i nauki). Krajowym punktem kontaktowy
+ m jest NCBR\; warunki finansowania polskich partnerów – w załączniku 
+ I do tekstu konkursu. Godzina: 14:00.\nSzczegóły: https://www.thcspartne
+ rship.eu/funding/jtc-2027.kl
+URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e9ae2623478cd6b09a2c@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:NCBR: Ścieżka SMART – projekty w konsorcjach (FENG\, nabór 004
@@ -176,7 +211,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e555bb919f80013c70a@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:FNP: BlueOcean – projekty o przełomowym potencjale – termin
@@ -190,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20e0db628179dfb13a12@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -205,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a3f7ed3499abc3835e@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:NAWA: Partnerstwa strategiczne NAWA – nabór 2026 – termin
@@ -221,7 +256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d032a22e89914f5ff91@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:NCBR: NUTRITECH – III konkurs: żywienie\, dobrostan społeczeńs
@@ -239,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:212f63fac0cb77dc7414@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Horyzont Europa: Excellence Hubs – termin
@@ -253,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:35489e1ec106d06cdc36@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Horyzont Europa: Proof of Concept Grant – termin (etap 1)
@@ -267,7 +302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3222f7e861f97b343c3@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Horyzont Europa: Enhancing the European R&I system – termin (5 te
@@ -289,7 +324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dce9addd3404f02cd629@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:NCN: SONATINA 11 – termin
@@ -302,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d750b283eb9bbeafc50@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:NCN: LANGSPIL – badania interdyscyplinarne z partnerem z Norwegii
@@ -320,7 +355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6e242e786ce8b979a7d@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Horyzont Europa: MSCA COFUND 2027 – termin
@@ -334,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a57b61f2c95283c578@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Horyzont Europa: MSCA Choose Europe for Science 2027 – termin
@@ -349,7 +384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9de0dcdc5e884a9667a0@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Horyzont Europa: MSCA Staff Exchanges 2027 – termin
@@ -363,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e375fe58ea6840fdae9@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Horyzont Europa: MSCA and Citizens 2027 – termin
@@ -376,8 +411,26 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:352e372dd44fca4ef93d@radar-naborow-us
+DTSTAMP:20261203T055907Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:NCBR: NanoDiagNCD 2027 – nanotechnologie w diagnostyce chorób ni
+ ezakaźnych (ERA4Health) – wniosek pełny
+DESCRIPTION:Międzynarodowe projekty rozwijające nano- i zaawansowane tech
+ nologie diagnostyczne\, które poprawią wykrywanie chorób niezakaźnych 
+ i postępowanie kliniczne\; konsorcjum 3–5 partnerów z co najmniej 3 kr
+ ajów (najwyżej 2 z jednego kraju) z co najmniej dwóch kategorii: nauka\
+ , sektor kliniczny lub zdrowia publicznego\, przedsiębiorstwa. Partnerstw
+ o ERA4Health\, polskie zespoły finansuje NCBR\; projekty na 36 miesięcy.
+  Godzina: 12:00.\nSzczegóły: https://era4health.eu/calls/NanoDiagNCD2027
+ .php
+URL:https://era4health.eu/calls/NanoDiagNCD2027.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d162c16b67a3639972bb@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Horyzont Europa: Bridging actions 2027 – termin (3 tematy)
@@ -396,7 +449,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c20b3e95f15b47b76430@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: OPUS 33 – termin orientacyjny
@@ -409,7 +462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2494957c402b6196ba5e@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: PRELUDIUM 26 – termin orientacyjny
@@ -422,7 +475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d90dfc4ebaf24e1e3846@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -436,7 +489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34f506f8f48a1af625e2@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -451,7 +504,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf83e9a287570ac6fec@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -464,8 +517,26 @@ URL:https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:655ab8539917f625186f@radar-naborow-us
+DTSTAMP:20261203T055907Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:NCBR: THCS JTC 2027 – kadry ochrony zdrowia i opieki – wniosek 
+ pełny
+DESCRIPTION:Piąty międzynarodowy konkurs Partnerstwa Transforming Health 
+ and Care Systems: projekty o przekształcaniu kadr ochrony zdrowia i opiek
+ i na rzecz zrównoważonych i odpornych systemów\; konsorcja muszą być 
+ interdyscyplinarne i międzysektorowe (wytyczne zalecają udział użytkow
+ ników końcowych\, przedsiębiorstw i nauki). Krajowym punktem kontaktowy
+ m jest NCBR\; warunki finansowania polskich partnerów – w załączniku 
+ I do tekstu konkursu. Godzina: 14:00.\nSzczegóły: https://www.thcspartne
+ rship.eu/funding/jtc-2027.kl
+URL:https://www.thcspartnership.eu/funding/jtc-2027.kl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f821ca48108009764499@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -480,7 +551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:999d2ad7e87722343bb5@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:NCN: MINIATURA 11 – termin orientacyjny
@@ -493,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc0bb3a3e124faaf861@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Horyzont Europa: ERA Fellowships – termin
@@ -507,7 +578,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:426e8d0fe4df359034d7@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Horyzont Europa: MSCA Postdoctoral Fellowships 2027 – termin
@@ -521,7 +592,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4ea73e8041f45168f@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Horyzont Europa: ERA Chairs and Research Managers – termin (2 tem
@@ -536,7 +607,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5d524e1d8d15d7ac7c4@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: MAESTRO 19 – termin orientacyjny
@@ -549,7 +620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f9fa675514fac31fef0@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: SONATA BIS 17 – termin orientacyjny
@@ -563,7 +634,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56e40c9ee9b444e1538b@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Proof of Concept Grant – termin
@@ -577,7 +648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71f8d5596ee96e253913@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Horyzont Europa: EIC Pre-accelerator - Widening – termin
@@ -591,7 +662,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10d0e1c26d793ae69226@radar-naborow-us
-DTSTAMP:20261203T035539Z
+DTSTAMP:20261203T055907Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Horyzont Europa: MSCA Doctoral Networks 2027 – termin
@@ -601,6 +672,22 @@ DESCRIPTION:Nabór HORIZON-MSCA-2027-DN-01: MSCA Doctoral Networks 2027\n
  ortunities/topic-details/horizon-msca-2027-dn-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-dn-01-01
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba299324b068325092a2@radar-naborow-us
+DTSTAMP:20261203T055907Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:NAWA: PRELUDIUM BIS 4 NAWA – zagraniczne staże doktorantów – 
+ koniec naboru
+DESCRIPTION:Zagraniczne staże dla doktorantów realizujących projekty fin
+ ansowane w konkursie NCN PRELUDIUM BIS 4. Wniosek składa doktorant najpó
+ źniej 3 miesiące przed planowanym wyjazdem\; nabór ciągły do 10 grudn
+ ia 2027 r.\nSzczegóły: https://nawa.gov.pl/nawa/aktualnosci/nabor-wniosk
+ ow-do-czwartej-edycji-programu-preludium-bis-nawa-otwarty
+URL:https://nawa.gov.pl/nawa/aktualnosci/nabor-wnioskow-do-czwartej-edycji-
+ programu-preludium-bis-nawa-otwarty
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

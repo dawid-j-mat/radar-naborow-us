@@ -25,7 +25,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: aktualność „Wrześniowe konkursy NCN” z 15.09.2026",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-09-15",
   "ciagly": false,
   "pierwsze": "2026-09-15"
@@ -56,7 +56,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie SONATA 22",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-09-15",
   "ciagly": false,
   "pierwsze": "2026-09-15"
@@ -87,7 +87,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram konkursów 2026",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -195,7 +195,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie LANGSPIL i aktualność z 17.11.2026",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-11-17",
   "ciagly": false,
   "pierwsze": "2026-11-17"
@@ -226,7 +226,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MINIATURA 10: 2.02–31.07.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -257,7 +257,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (OPUS 31: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -288,7 +288,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (PRELUDIUM 25: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -319,7 +319,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (SONATA BIS 16: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -350,7 +350,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MAESTRO 18: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -382,7 +382,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona konkursu POLNORIS",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-06-17",
   "ciagly": false,
   "pierwsze": "2026-06-17"
@@ -414,7 +414,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona naboru FENG.01.01-IP.01-004/26",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-11-18",
   "ciagly": false,
   "pierwsze": "2026-11-18"
@@ -445,7 +445,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-09-29",
   "ciagly": false,
   "pierwsze": "2026-09-29"
@@ -633,10 +633,83 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona III konkursu NUTRITECH (ogłoszenie z 30.10.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-10-30",
   "ciagly": false,
   "pierwsze": "2026-10-30"
+ },
+ {
+  "id": "NCBR-NANODIAGNCD-2027",
+  "tytul": "NanoDiagNCD 2027 – nanotechnologie w diagnostyce chorób niezakaźnych (ERA4Health)",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-17",
+  "terminy": [
+   "2027-01-19",
+   "2027-06-09"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "12:00",
+  "budzet_tekst": null,
+  "opis": "Międzynarodowe projekty rozwijające nano- i zaawansowane technologie diagnostyczne, które poprawią wykrywanie chorób niezakaźnych i postępowanie kliniczne; konsorcjum 3–5 partnerów z co najmniej 3 krajów (najwyżej 2 z jednego kraju) z co najmniej dwóch kategorii: nauka, sektor kliniczny lub zdrowia publicznego, przedsiębiorstwa. Partnerstwo ERA4Health, polskie zespoły finansuje NCBR; projekty na 36 miesięcy.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M",
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://era4health.eu/calls/NanoDiagNCD2027.php",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "ERA4Health: strona konkursu NanoDiagNCD 2027 (harmonogram, publikacja 17.11.2026); NCBR: aktualność z 16.10.2026",
+  "sprawdzono": "2026-12-03",
+  "ogloszono": "2026-11-17",
+  "ciagly": false,
+  "pierwsze": "2026-11-17"
+ },
+ {
+  "id": "NCBR-THCS-JTC-2027",
+  "tytul": "THCS JTC 2027 – kadry ochrony zdrowia i opieki",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-16",
+  "terminy": [
+   "2027-01-21",
+   "2027-06-24"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "14:00",
+  "budzet_tekst": null,
+  "opis": "Piąty międzynarodowy konkurs Partnerstwa Transforming Health and Care Systems: projekty o przekształcaniu kadr ochrony zdrowia i opieki na rzecz zrównoważonych i odpornych systemów; konsorcja muszą być interdyscyplinarne i międzysektorowe (wytyczne zalecają udział użytkowników końcowych, przedsiębiorstw i nauki). Krajowym punktem kontaktowym jest NCBR; warunki finansowania polskich partnerów – w załączniku I do tekstu konkursu.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "S",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.thcspartnership.eu/funding/jtc-2027.kl",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "THCS: strona konkursu JTC 2027 i wytyczne dla wnioskodawców z 16.11.2026; NCBR: zapowiedź zakończenia naboru (21.01.2027)",
+  "sprawdzono": "2026-12-03",
+  "ogloszono": "2026-11-16",
+  "ciagly": false,
+  "pierwsze": "2026-11-16"
  },
  {
   "id": "EMBO-POSTDOCTORAL-FELLOWSHIPS",
@@ -697,7 +770,7 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "EMBO: strony Installation Grants (runda 2026: nabór od 1.02, termin 15.04)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-12-02"
@@ -788,7 +861,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: aktualność z 23.09.2026",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2026-09-23",
   "ciagly": false,
   "pierwsze": "2026-09-23"
@@ -807,7 +880,7 @@
    "2026-12-10"
   ],
   "etapy": [],
-  "godzina": null,
+  "godzina": "15:00",
   "budzet_tekst": null,
   "opis": "Wyjazdy zagraniczne na 3–6 miesięcy dla doktorantów realizujących projekty finansowane w konkursie NCN PRELUDIUM BIS 3; NAWA pokrywa koszty utrzymania w instytucji przyjmującej i dodatek mobilnościowy. Nabór ciągły do 10 grudnia 2026 r.",
   "orientacyjny": false,
@@ -815,14 +888,45 @@
    "*"
   ],
   "flagi": [],
-  "link": "https://nawa.gov.pl/nawa/aktualnosci/nabor-wnioskow-do-kolejnej-edycji-programu-preludium-bis-nawa-otwarty",
+  "link": "https://nawa.gov.pl/naukowcy/nawa-preludium-bis/nawa-preludium-bis-3/ogloszenie",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "NAWA: aktualność z 5.01.2023 o naborze PRELUDIUM BIS 3 NAWA",
-  "sprawdzono": "2026-12-02",
+  "zrodlo_opis": "NAWA: ogłoszenie o naborze nr 1 z 5.01.2023 (koniec naboru 10.12.2026, 15:00) i aktualność z 5.01.2023",
+  "sprawdzono": "2026-12-03",
   "ogloszono": "2023-01-05",
   "ciagly": true,
   "pierwsze": "2023-01-05"
+ },
+ {
+  "id": "NAWA-PRELUDIUM-BIS-4",
+  "tytul": "PRELUDIUM BIS 4 NAWA – zagraniczne staże doktorantów",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-12-10"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "4 mln zł",
+  "opis": "Zagraniczne staże dla doktorantów realizujących projekty finansowane w konkursie NCN PRELUDIUM BIS 4. Wniosek składa doktorant najpóźniej 3 miesiące przed planowanym wyjazdem; nabór ciągły do 10 grudnia 2027 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/nawa/aktualnosci/nabor-wnioskow-do-czwartej-edycji-programu-preludium-bis-nawa-otwarty",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: aktualność z 21.02.2024 (ogłoszenie nr 11/2024 z 21.02.2024)",
+  "sprawdzono": "2026-12-03",
+  "ogloszono": "2024-02-21",
+  "ciagly": true,
+  "pierwsze": "2024-02-21"
  },
  {
   "id": "NAWA-PRELUDIUM-BIS-5",
