@@ -1654,7 +1654,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Cross-Regional",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1678,7 +1678,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 1 - Western Balkans",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1702,7 +1702,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 10 - Latin America",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1726,7 +1726,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 11 - Caribbean",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1750,7 +1750,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 2 - Neighbourhood East",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1774,7 +1774,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 3 - South-Mediterranean countries",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1798,7 +1798,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 5a - Asia",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1822,7 +1822,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 6 - Central Asia",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1846,7 +1846,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 7a - Middle East",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1870,7 +1870,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 8a - Pacific",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -1894,7 +1894,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Region 9 - Sub-Saharan Africa",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-02-09"
@@ -3229,6 +3229,28 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage"
  },
  {
+  "id": "CREA-CULT-2027-EUPPA",
+  "tytul": "European Union Prize for Performing Arts",
+  "nabor": "CREA-CULT-2027-EUPPA",
+  "nabor_tytul": "European Union Prize for Performing Arts",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": null,
+  "dzialanie": "CREA-PJG CREA Project Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-03",
+  "terminy": [
+   "2027-03-02"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 1000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cult-2027-euppa"
+ },
+ {
   "id": "CREA-MEDIA-2027-AUDFILMEDU",
   "tytul": "Audience Development and Film Education",
   "nabor": "CREA-MEDIA-2027-AUDFILMEDU",
@@ -3869,6 +3891,54 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2027-poc"
  },
  {
+  "id": "CREA-MEDIA-2027-FEST",
+  "tytul": "European Festivals",
+  "nabor": "CREA-MEDIA-2027-FEST",
+  "nabor_tytul": "European Festivals",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": "European Festivals",
+  "dzialanie": "CREA-LS CREA Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-03",
+  "terminy": [
+   "2027-03-11"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 11000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-fest"
+ },
+ {
+  "id": "CREA-MEDIA-2027-TRAINING",
+  "tytul": "Skills and Talent Development",
+  "nabor": "CREA-MEDIA-2027-TRAINING",
+  "nabor_tytul": "Skills and Talent Development",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": "Talents and skills",
+  "dzialanie": "CREA-LS CREA Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-03",
+  "terminy": [
+   "2027-03-11"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 11000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-training"
+ },
+ {
   "id": "HORIZON-WIDERA-2027-05-ERA-01",
   "tytul": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
   "nabor": "HORIZON-WIDERA-2027-05",
@@ -4322,7 +4392,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Storage",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4344,7 +4414,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Storage",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4366,7 +4436,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4390,7 +4460,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-COFUND HORIZON Programme Cofund Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4414,7 +4484,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4438,7 +4508,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4460,7 +4530,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4482,7 +4552,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Systems and Grids",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4504,7 +4574,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4528,7 +4598,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Energy Supply",
   "dzialanie": "HORIZON-CSA HORIZON Coordination and Support Actions",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-03-31"
@@ -4667,7 +4737,7 @@
   "program_nazwa": "Creative Europe Programme (CREA)",
   "obszar": "European Film Distribution",
   "dzialanie": "CREA-PJG CREA Project Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-03",
   "terminy": [
    "2027-04-08"
@@ -6172,6 +6242,28 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-filmsales"
  },
  {
+  "id": "CREA-MEDIA-2027-CINNET",
+  "tytul": "Networks of European Cinemas",
+  "nabor": "CREA-MEDIA-2027-CINNET",
+  "nabor_tytul": "Networks of European Cinemas",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": "Networks of European Cinemas",
+  "dzialanie": "CREA-PJG CREA Project Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-07",
+  "terminy": [
+   "2027-07-08"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 20000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-cinnet"
+ },
+ {
   "id": "HORIZON-CL4-2027-SPACE-03-12",
   "tytul": "Digital solutions for autonomy for space transportation systems, design and simulation tools - Digital enablers and building blocks (Space Partnership)",
   "nabor": "HORIZON-CL4-2027-03",
@@ -6385,6 +6477,30 @@
    "Widening"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-02-widening-02"
+ },
+ {
+  "id": "CREA-MEDIA-2027-DEVMINISLATE",
+  "tytul": "European mini-slate development",
+  "nabor": "CREA-MEDIA-2027-DEVMINISLATE",
+  "nabor_tytul": "European mini-slate development",
+  "program": "CREA2027",
+  "program_nazwa": "Creative Europe Programme (CREA)",
+  "obszar": "European mini-slate development",
+  "dzialanie": "CREA-LS CREA Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-08",
+  "terminy": [
+   "2027-09-15"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 7000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-devminislate"
  },
  {
   "id": "HORIZON-CID-2027-01-01",

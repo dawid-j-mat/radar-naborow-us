@@ -3,7 +3,7 @@
  "adres": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
- "sprawdzono": "2026-12-02",
+ "sprawdzono": "2026-12-03",
  "wersja_regul": 2,
  "linki": [
   {
@@ -69,10 +69,6 @@
   {
    "tekst": "COST National Coordinator",
    "url": "https://www.cost.eu/about/who-is-who"
-  },
-  {
-   "tekst": "opencall@cost.eu",
-   "url": "https://www.cost.eu/cdn-cgi/l/email-protection"
   },
   {
    "tekst": "What’s new in the COST Open Call 2026?",

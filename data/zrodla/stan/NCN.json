@@ -3,16 +3,16 @@
  "adres": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
  "adres_koncowy": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
  "status": 200,
- "sprawdzono": "2026-12-02",
+ "sprawdzono": "2026-12-03",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "OPUS 32 LAP/Weave",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32"
-  },
-  {
    "tekst": "SONATA 22",
    "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22"
+  },
+  {
+   "tekst": "OPUS 32 LAP/Weave",
+   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32"
   },
   {
    "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",

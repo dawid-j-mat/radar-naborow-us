@@ -17,6 +17,14 @@
  },
  {
   "typ": "2",
+  "id": "EUROPEAID/188166/DD/ACT/UG",
+  "tytul": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
+  "status": "otwarty",
+  "termin": "2027-02-09T19:00:36.000+0000",
+  "link": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166"
+ },
+ {
+  "typ": "2",
   "id": "EUROPEAID/185824/DD/ACT/PH",
   "tytul": "2026 Democracy and Human Rights Call for Proposals - Philippines",
   "status": "otwarty",
@@ -593,14 +601,6 @@
  },
  {
   "typ": "8",
-  "id": "HORIZON-CL6-2023-GOVERNANCE-01-13",
-  "tytul": "Open source solutions for edge, cloud and mixed model applications to strengthen production and administrative capacities in agriculture",
-  "status": "otwarty",
-  "termin": "2026-12-02T17:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45657640"
- },
- {
-  "typ": "8",
   "id": "HORIZON-EIT-2025-KIC-IBA-CC",
   "tytul": "EITCULTURE Business Plan 2026",
   "status": "otwarty",
@@ -910,14 +910,6 @@
   "status": "otwarty",
   "termin": "2026-04-03T01:59:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47108154"
- },
- {
-  "typ": "8",
-  "id": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-  "tytul": "Deploying The Network of National Coordination Centres with Member States",
-  "status": "otwarty",
-  "termin": "2026-12-02T04:00:00.000+0000",
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
  },
  {
   "typ": "8",

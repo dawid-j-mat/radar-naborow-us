@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/ncbr",
  "adres_koncowy": "https://www.gov.pl/web/ncbr",
  "status": 200,
- "sprawdzono": "2026-12-02",
+ "sprawdzono": "2026-12-03",
  "wersja_regul": 2,
  "linki": [
   {
@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
+   "tekst": "Ponad 730 mln zł z Funduszy Europejskich dla uczelni na poprawę dostępności",
+   "url": "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci"
+  },
+  {
    "tekst": "Wiedzę należy chronić",
    "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic"
   },
   {
    "tekst": "Uruchomienie naboru wniosków FENG.01.01-IP.01-004/26 Ścieżka SMART - projekty realizowane w konsorcjach",
    "url": "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach"
-  },
-  {
-   "tekst": "Klucz do przyszłości osób studiujących. Kształcenie dostosowane do rynku pracy",
-   "url": "https://www.gov.pl/web/ncbr/klucz-do-przyszlosci-osob-studiujacych-ksztalcenie-dostosowane-do-rynku-pracy"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -125,6 +125,7 @@
   "https://www.gov.pl/web/ncbr/ncbr-solidarne-z-ukraina",
   "https://www.gov.pl/web/ncbr/obronnosc-i-bezpieczenstwo",
   "https://www.gov.pl/web/ncbr/platforma-konkursowa",
+  "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci",
   "https://www.gov.pl/web/ncbr/programy-krajowe",
   "https://www.gov.pl/web/ncbr/punkt-informacyjny",
   "https://www.gov.pl/web/ncbr/pytania-i-odpowiedzi",
