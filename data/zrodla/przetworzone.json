@@ -38,5 +38,57 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Wydarzenie – webinaria informacyjne o działaniach MSCA (konkursy MSCA pobiera automat z Portalu F&T); ocena na podstawie tytułu, strona nie otworzyła się w tym przeglądzie.",
   "przejrzano": "2026-12-02"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w konkursie NanoDiagNCD (ERA4Health JTC10 2027)",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-konkursie-pt-nano-and-advanced-technologies-for-developing-diagnostic-and-theranostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases--nanodiagncd",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: według strony NCBR nabór trwa od 17.11.2026 do 19.01.2027, 12:00 CET, ale strona nie podaje warunków dla polskich zespołów ani tego, czy to etap wniosków wstępnych – sprawdzić przed dopisaniem.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NCBR-NANODIAGNCD-2027: konkurs ERA4Health JTC10, polskie zespoły finansuje NCBR; wnioski wstępne do 19.01.2027, 12:00 CET, pełne do 9.06.2027, 12:00 CEST (strona konkursu i zapowiedź ERA4Health z listą finansujących, aktualność NCBR z 16.10.2026).",
+  "przejrzano": "2026-12-03"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w konkursie THCS Joint Transnational Call 2027",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-konkursie-thcs-joint-transnational-call-2027",
+  "wykryto": "2026-12-02",
+  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 21.01.2027; strony konkursu (warunki, etapy, godzina) nie udało się otworzyć – sprawdzić przed dopisaniem. Ponownie 2.12.2026: strona NCBR „Uruchomienie konkursu pt. Healthcare of the Future” zwróciła błąd serwera.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NCBR-THCS-JTC-2027: piąty konkurs THCS (kadry ochrony zdrowia i opieki), NCBR jest krajowym punktem kontaktowym; wnioski wstępne do 21.01.2027, 14:00 CET, pełne do 24.06.2027, 14:00 CEST (strona konkursu i wytyczne THCS z 16.11.2026).",
+  "przejrzano": "2026-12-03"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Uruchomienie naboru wniosków FENG.01.01-IP.01-004/26 Ścieżka SMART - projekty realizowane w konsorcjach",
+  "url": "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCBR-SMART-KONSORCJA-004-26); 3.12.2026 potwierdzono na stronie naboru NCBR terminy 2.12.2026–29.01.2027, 16:00 i budżet 350 mln zł.",
+  "przejrzano": "2026-12-03"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Koniec",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1700",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Odnośnik do ostatniej strony listy aktualności NAWA (stronicowanie), nie ogłoszenie.",
+  "przejrzano": "2026-12-03"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Więcej informacji o CERES Master: Shape the Future",
+  "url": "https://www.daad.pl/pl/university-ad/nuernberg-ma-ceres-261203",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Reklama studiów magisterskich niemieckiej uczelni (sekcja university-ad), nie nabór dla badaczy ani uczelni.",
+  "przejrzano": "2026-12-03"
  }
 ]

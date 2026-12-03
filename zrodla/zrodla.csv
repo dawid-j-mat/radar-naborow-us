@@ -18,7 +18,7 @@ VISEGRAD,VISEGRAD,Międzynarodowy Fundusz Wyszehradzki – aktualności,https://
 COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
 EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
 FULBRIGHT,Fulbright,Polsko-Amerykańska Komisja Fulbrighta,https://fulbright.edu.pl/,zagraniczny,"nabory na stypendia dla naukowców (Senior Award, Junior Research Award)"
-DAAD,DAAD,DAAD w Polsce – aktualności o stypendiach,https://www.daad.pl/pl/category/stypendia/,zagraniczny,stypendia badawcze dla doktorantów i naukowców (pobyty badawcze w Niemczech)
+DAAD,DAAD,DAAD w Polsce – strona główna (najnowsze aktualności),https://www.daad.pl/pl/,zagraniczny,"nowe aktualności o stypendiach badawczych dla doktorantów i naukowców (pobyty badawcze w Niemczech); reklamy uczelni (university-ad) pomijać. Adres kategorii /pl/category/stypendia/ przekierowuje na filtr aktualności, z którego strażnik nie wyciąga linków do artykułów; HTTP 403 zdarza się pod oboma adresami"
 HUMBOLDT,Humboldt,Fundacja Alexandra von Humboldta – programy,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes,zagraniczny,stypendia i nagrody dla badaczy
 INTERREG-CZPL,Interreg,Interreg Czechy–Polska,https://www.cz-pl.eu/,unijny,nabory w programie transgranicznym (region śląski)
 INTERREG-CE,Interreg,Interreg Central Europe,https://www.interreg-central.eu/,unijny,nabory projektów ponadnarodowych
