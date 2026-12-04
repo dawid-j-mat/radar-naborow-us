@@ -7,6 +7,10 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
+   "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
+  },
+  {
    "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
    "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy"
   },
@@ -29,10 +33,6 @@
   {
    "tekst": "Polska nauka dla innowacyjnej gospodarki",
    "url": "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki"
-  },
-  {
-   "tekst": "Nauka ma kobiecy głos – znamy nazwiska laureatek 26. edycji programu L'Oréal-UNESCO Dla Kobiet i Nauki",
-   "url": "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki"
   },
   {
    "tekst": "Studenci",
@@ -102,6 +102,7 @@
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
+  "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki",
   "https://www.gov.pl/web/nauka/innowacjedlagospodarki",
   "https://www.gov.pl/web/nauka/karolina-ziolo-puzuk",
   "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia",

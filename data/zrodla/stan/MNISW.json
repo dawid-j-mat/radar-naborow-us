@@ -27,6 +27,10 @@
    "url": "https://www.gov.pl/web/nauka/media"
   },
   {
+   "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
+   "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
+  },
+  {
    "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
    "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy"
   },
@@ -61,10 +65,6 @@
   {
    "tekst": "Najpopularniejsze uczelnie i kierunki studiów w roku akademickim 2026/2027",
    "url": "https://www.gov.pl/web/nauka/najpopularniejsze-uczelnie-i-kierunki-studiow-w-roku-akademickim-20262027"
-  },
-  {
-   "tekst": "Rozpoczynamy Tydzień Walki z Dezinformacją Naukową",
-   "url": "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa"
   }
  ],
  "archiwum": [
@@ -75,6 +75,7 @@
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
+  "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki",
   "https://www.gov.pl/web/nauka/innowacjedlagospodarki",
   "https://www.gov.pl/web/nauka/karolina-ziolo-puzuk",
   "https://www.gov.pl/web/nauka/komunikaty-mnisw",
