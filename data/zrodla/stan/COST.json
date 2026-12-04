@@ -3,7 +3,7 @@
  "adres": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
- "sprawdzono": "2026-12-03",
+ "sprawdzono": "2026-12-04",
  "wersja_regul": 2,
  "linki": [
   {
@@ -43,6 +43,10 @@
    "url": "https://www.cost.eu/publications"
   },
   {
+   "tekst": "Smart Radio Communications: Intelligence-Enabling Radio Communications for Seamless Inclusive Intera...",
+   "url": "https://www.cost.eu/publication/interact-smart-radio-communications-2026"
+  },
+  {
    "tekst": "CUPID: cancer prevention should include everyone",
    "url": "https://www.cost.eu/cupid-cancer-prevention-should-include-everyone"
   },
@@ -53,10 +57,6 @@
   {
    "tekst": "CircaFan's scientific conference & workshop on the state-of-the-art and future directions in circula...",
    "url": "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts"
-  },
-  {
-   "tekst": "How EPI-CATCH is teaching plants new tricks",
-   "url": "https://www.cost.eu/how-epi-catch-is-teaching-plants-new-tricks"
   },
   {
    "tekst": "How to apply?",
@@ -98,6 +98,7 @@
   "https://www.cost.eu/multimedia",
   "https://www.cost.eu/news",
   "https://www.cost.eu/open-call-2026-whats-new",
+  "https://www.cost.eu/publication/interact-smart-radio-communications-2026",
   "https://www.cost.eu/publications",
   "https://www.cost.eu/what-do-we-fund"
  ]

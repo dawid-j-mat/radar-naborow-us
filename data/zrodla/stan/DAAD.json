@@ -3,7 +3,7 @@
  "adres": "https://www.daad.pl/pl/",
  "adres_koncowy": "https://www.daad.pl/pl/",
  "status": 200,
- "sprawdzono": "2026-12-03",
+ "sprawdzono": "2026-12-04",
  "wersja_regul": 2,
  "linki": [
   {
@@ -35,16 +35,16 @@
    "url": "https://www.daad.pl/pl/o-nas/aktualnosci"
   },
   {
-   "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
-   "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
+   "tekst": "Więcej informacji o A Master’s program for geoscientists of the future",
+   "url": "https://www.daad.pl/pl/university-ad/erlangen-fau-esde-261201"
   },
   {
    "tekst": "Więcej informacji o Beyond data: MSc Project Management & Data Science - Berlin",
    "url": "https://www.daad.pl/pl/university-ad/berlin-htw-mpmd-261101"
   },
   {
-   "tekst": "Więcej informacji o A Master’s program for geoscientists of the future",
-   "url": "https://www.daad.pl/pl/university-ad/erlangen-fau-esde-261201"
+   "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
+   "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
   },
   {
    "tekst": "Więcej informacji o Study future technologies in Stuttgart - Germany’s innovation hub!",
