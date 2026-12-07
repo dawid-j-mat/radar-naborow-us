@@ -98,7 +98,7 @@
   "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
   "wykryto": "2026-12-02",
   "decyzja": "pominięto",
-  "uzasadnienie": "Na stronie głównej NCBR to aktualność z 2.12.2026, nie zapowiedź ani ogłoszenie naboru (w zapowiedziach NCBR nie ma odpowiadającego naboru); tytuł wskazuje na materiał o ochronie wiedzy. Strony nie udało się otworzyć (brak jej w wynikach wyszukiwarki) – ocena na podstawie tytułu i miejsca publikacji.",
+  "uzasadnienie": "Artykuł NCBR z 2.12.2026 – relacja ze spotkania „Od pomysłu do sukcesu” (NCBR i Polska Izba Rzeczników Patentowych) o ochronie własności intelektualnej w projektach B+R, nie ogłoszenie naboru (strona odczytana 7.12.2026).",
   "przejrzano": "2026-12-07"
  },
  {
@@ -179,6 +179,106 @@
   "wykryto": "2026-12-04",
   "decyzja": "pominięto",
   "uzasadnienie": "Wiadomość MNiSW z 4.12.2026 o inauguracji zespołu doradczego ds. Wirtualnej Biblioteki Nauki (zajawka na liście wiadomości MNiSW), nie nabór.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Rozpoczęcie naboru wniosków w II konkursie „AGROSTRATEG”",
+  "url": "https://www.gov.pl/web/ncbr/rozpoczecie-naboru-wnioskow-w-ii-konkursie-agrostrateg",
+  "wykryto": "2026-12-02",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NCBR-AGROSTRATEG-II: strona II konkursu, zapowiedź, aktualność i regulamin NCBR (ogłoszenie 30.11.2026) – nabór 14.01–28.03.2027, do godz. 16:00 (termin w niedzielę potwierdzony na wszystkich stronach NCBR); 200 mln zł, 1–25 mln zł na projekt; liderem konsorcjum może być organizacja badawcza.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
+  "wykryto": "2026-12-02",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NAWA-GRANTY-INTERWENCYJNE-2026 (nabór ciągły): aktualność NAWA z 1.12.2026 (ogłoszenie nr 34/2026) – do 150 tys. zł na projekt na 1–9 mies., budżet 1,2 mln zł, wnioski do wyczerpania środków, najpóźniej do 30.09.2027, godz. 15:00. Starsza kopia strony programu podaje 3–12 mies. – przyjęto dane z aktualności.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie naboru wniosków w 6. konkursie w ramach Programu INNOGLOBO",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-6-konkursie-w-ramach-programu-innoglobo",
+  "wykryto": "2026-12-02",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NCBR-INNOGLOBO-AI: strona konkursu i zasady udziału polskich wnioskodawców (NCBR) – nabór 5.11.2026–12.02.2027 (godziny nie podano), 25 mln zł, 300 tys.–2 mln zł na projekt; wnioskodawcą może być organizacja badawcza (podmioty z art. 7 ust. 1 ustawy – Prawo o szkolnictwie wyższym i nauce, w tym uczelnie), samodzielnie lub w konsorcjum.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/zawacka-nawa-ruszyl-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
+  "wykryto": "2026-12-02",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako NAWA-ZAWACKA-WYJAZDY-2027-2028: ogłoszenie nr 35/2026 z 2.12.2026 i aktualność NAWA – wnioski w systemie NAWA do 25.01.2027, godz. 15:00 (jeden termin dla wszystkich krajów); 18 krajów partnerskich.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NAWA-NABORY",
+  "instytucja": "NAWA",
+  "tekst": "Zawacka NAWA – nabór na wyjazdy w roku akademickim 2027/2028",
+  "url": "https://nawa.gov.pl/trwajace-2/zawacka-nawa-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Ten sam nabór co aktualność – dopisany jako NAWA-ZAWACKA-WYJAZDY-2027-2028 (lista naborów trwających NAWA: 2.12.2026–25.01.2027).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Ponad 730 mln zł z Funduszy Europejskich dla uczelni na poprawę dostępności",
+  "url": "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Aktualność NCBR z 2.12.2026 o umowach podpisanych ze 117 uczelniami na 120 projektów dostępności (FERS, Priorytet III), nie nowy nabór.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "MNISW",
+  "tekst": "Wsparcie oferty uczelni w zakresie rozwoju kompetencji osób dorosłych za pośrednictwem platformy NAVOICA – nabór II",
+  "url": "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii/",
+  "wykryto": "2026-12-07",
+  "decyzja": "dodano",
+  "uzasadnienie": "Dopisano jako MNISW-NAVOICA-II: zaproszenie ministra do składania ofert z 5.11.2026 (strona gov.pl/web/nauka i PDF zaproszenia) – oferty uczelni do 22.12.2026 (godziny nie podano), budżet 3 369 876 zł.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "SONATA 22",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sonata22",
+  "wykryto": "2026-12-07",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-SONATA-22); strażnik zobaczył ten sam konkurs pod adresem z /index.php/.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/top200-nawa-2025",
+  "wykryto": "2026-12-07",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór ciągły NCN (ogłoszenie z 21.09.2026) tylko dla jednostek, które dostały finansowanie w programie NAWA TOP200 im. Weigla na projekt z komponentem badawczym (komponent realizuje kierownik projektu, do 400 tys. zł) – zamknięta grupa laureatów, bez terminu dla ogółu badaczy.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "LANGSPIL",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/langspil",
+  "wykryto": "2026-12-07",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-LANGSPIL); ten sam konkurs pod adresem z /index.php/ – 7.12.2026 potwierdzono nabór 16.12.2026–16.03.2027, do godz. 14:00.",
   "przejrzano": "2026-12-07"
  }
 ]
