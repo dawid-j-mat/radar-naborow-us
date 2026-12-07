@@ -29,11 +29,12 @@ Kalendarz https://dawid-j-mat.github.io/radar-naborow-us/ ma zawierać aktualne 
 10. Uruchom testy: `python3 tests/test_kalendarz.py && python3 tests/test_straznik.py`, a potem `python3 scripts/kalendarz.py`, żeby sprawdzić, że żaden wiersz nie został odrzucony (dziennik wypisze powód). Napraw błędy przed zapisem.
 11. Zapisz w `data/zrodla/przeglad.json` datę przeglądu i liczby, np. `{"data": "2026-12-03", "dodano": 2, "zaktualizowano": 1, "pominieto": 5}` – strona pokazuje tę datę jako ostatni przegląd ogłoszeń.
 12. Zrób commit (autor: Claude <noreply@anthropic.com>) z komunikatem w rodzaju „Nabory krajowe: dodano X, zaktualizowano Y” i listą zmian w treści, a potem `git pull --rebase` i `git push`. Jeśli rebase zatrzyma się na konflikcie w `data/zrodla/nowe.json` (strażnik dopisał w tym czasie nowe linki), weź wersję z GitHuba i usuń z niej tylko pozycje, które przejrzałeś. Automat na GitHubie sam przebuduje kalendarz.
-13. Na koniec napisz krótkie podsumowanie: co dodano, co zmieniono, czego nie udało się sprawdzić.
+13. **Ogłoszenia, których nie udało się otworzyć.** Narzędzie do czytania stron otwiera bez pytania tylko adresy z wyników wyszukiwarki, więc ogłoszenia najpierw szukaj po tytule. Inne adresy wymagają zgody właściciela zadania, a w przebiegu bez nadzoru nikt jej nie udziela (zgody nie da się zapisać z góry, np. w pamięci). Jeśli przez to nie udało się potwierdzić naboru z kolejki albo wiersza do sprawdzenia, po wypchnięciu zmian wyślij właścicielowi zadania powiadomienie z krótką listą: nazwa naboru, co już wiadomo (np. termin z zapowiedzi) i adres ogłoszenia, a na końcu zapytaj, czy otworzyć te strony teraz. Gdy odpowie w tej sesji (np. „tak”), otwórz te adresy – pojawią się prośby o zgodę, które zatwierdzi – dopisz potwierdzone nabory i powtórz kroki 9–12. Jeśli wszystko udało się sprawdzić, ten krok pomijasz.
+14. Na koniec napisz krótkie podsumowanie: co dodano, co zmieniono, czego nie udało się sprawdzić.
 
 ## Granice
 
 - Wyłącznie dane publiczne z oficjalnych stron instytucji; żadnych danych osobowych.
 - Nie zmieniaj kodu w `scripts/`, `docs/` ani w `.github/` – tylko `data/krajowe.csv`, `data/zrodla/*.json` i `zrodla/zrodla.csv`.
-- Nie wysyłaj e-maili ani wiadomości, nie wypełniaj formularzy i nie loguj się na stronach – tylko czytasz.
+- Nie wysyłaj e-maili ani wiadomości (poza powiadomieniem właściciela zadania z kroku 13), nie wypełniaj formularzy i nie loguj się na stronach – tylko czytasz.
 - Gdy nie masz pewności, czy nabór dotyczy uczelni albo jaki jest termin, nie dopisuj go – zostaw pozycję w kolejce z polem `uwaga` i opisz wątpliwość w podsumowaniu.
