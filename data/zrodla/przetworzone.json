@@ -90,5 +90,95 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Reklama studiów magisterskich niemieckiej uczelni (sekcja university-ad), nie nabór dla badaczy ani uczelni.",
   "przejrzano": "2026-12-03"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Wiedzę należy chronić",
+  "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
+  "wykryto": "2026-12-02",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Na stronie głównej NCBR to aktualność z 2.12.2026, nie zapowiedź ani ogłoszenie naboru (w zapowiedziach NCBR nie ma odpowiadającego naboru); tytuł wskazuje na materiał o ochronie wiedzy. Strony nie udało się otworzyć (brak jej w wynikach wyszukiwarki) – ocena na podstawie tytułu i miejsca publikacji.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Nabór ekspertek i ekspertów FENG (47. runda)",
+  "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-47-runda",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór ekspertów oceniających wnioski w programie FENG, nie nabór wniosków dla badaczy ani uczelni (ocena na podstawie tytułu; strona nie otworzyła się – brak jej w wynikach wyszukiwarki).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
+  "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 3.12.2026 o konferencjach sieciujących i Radzie Koordynacyjnej Akademickich Inkubatorów Przedsiębiorczości (zajawka na liście wiadomości MNiSW), nie nabór.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
+  "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 3.12.2026 o rozmowie wiceministra z ambasadorką Kanady (współpraca badawcza, mobilność, bezpieczeństwo badań; zajawka na liście wiadomości MNiSW), nie nabór.",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "CUPID: cancer prevention should include everyone",
+  "url": "https://www.cost.eu/cupid-cancer-prevention-should-include-everyone",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Artykuł o akcji COST CUPID (profilaktyka nowotworów u osób z niepełnosprawnością intelektualną), nie ogłoszenie naboru; ocena na podstawie tytułu – strona nie otworzyła się (brak jej w wynikach wyszukiwarki).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
+  "url": "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wydarzenie – 14. posiedzenie Komitetu Monitorującego programu Interreg Czechy–Polska 8.12.2026, nie nabór (ocena na podstawie tytułu; strona nie otworzyła się).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Záznam ze školení: Nové uživatelské prostředí v systému ISKP 21+",
+  "url": "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
+  "wykryto": "2026-12-03",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nagranie ze szkolenia o nowym interfejsie systemu ISKP 21+, nie nabór (ocena na podstawie tytułu; strona nie otworzyła się).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "Smart Radio Communications: Intelligence-Enabling Radio Communications for Seamless Inclusive Intera...",
+  "url": "https://www.cost.eu/publication/interact-smart-radio-communications-2026",
+  "wykryto": "2026-12-04",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Publikacja akcji COST INTERACT (dział publikacji serwisu COST), nie nabór (ocena na podstawie tytułu i adresu; strona nie otworzyła się).",
+  "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
+  "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki",
+  "wykryto": "2026-12-04",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 4.12.2026 o inauguracji zespołu doradczego ds. Wirtualnej Biblioteki Nauki (zajawka na liście wiadomości MNiSW), nie nabór.",
+  "przejrzano": "2026-12-07"
  }
 ]

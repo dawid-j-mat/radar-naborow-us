@@ -5,7 +5,7 @@
   "tekst": "Rozpoczęcie naboru wniosków w II konkursie „AGROSTRATEG”",
   "url": "https://www.gov.pl/web/ncbr/rozpoczecie-naboru-wnioskow-w-ii-konkursie-agrostrateg",
   "wykryto": "2026-12-02",
-  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR podaje start naboru 14.01.2027, aktualność z 30.11.2026 mówi o 200 mln zł (harmonogram 2026: 100 mln zł, koniec naboru w I kw. 2027). Nie udało się otworzyć strony konkursu z terminem zakończenia i warunkami – sprawdzić przed dopisaniem. Ponownie 2.12.2026: strona programu AGROSTRATEG nie wymienia jeszcze II konkursu. 3.12.2026: strona programu i harmonogram NCBR 2026 nadal bez dat II konkursu (harmonogram: 100 mln zł, ogłoszenie w IV kw. 2026, nabór w I kw. 2027). Na stronie głównej NCBR jest aktualność z 30.11.2026 „200 mln zł na innowacje dla polskiego rolnictwa. NCBR ogłasza nowy konkurs w programie AGROSTRATEG”, ale jej ani strony konkursu nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki). W I konkursie wnioskowały konsorcja przedsiębiorstw z organizacjami badawczymi (liderem mogła być organizacja badawcza)."
+  "uwaga": "Stan na 7.12.2026: zapowiedź NCBR podaje start naboru 14.01.2027; harmonogram NCBR 2026 – 100 mln zł, ogłoszenie w IV kw. 2026, nabór w I kw. 2027. Aktualność NCBR z 30.11.2026 („200 mln zł na innowacje dla polskiego rolnictwa…”), strona programu i strona konkursu (https://www.gov.pl/web/ncbr/agrostrateg-ii – adres z artykułów) wciąż niedostępne dla narzędzia (nie ma ich w wynikach wyszukiwarki). Serwisy zewnętrzne (Forum Akademickie z 30.11.2026, Politechnika Bydgoska z 2.12.2026, gospodarka.sos.pl) podają: nabór 14.01–28.03.2027 (tylko SOS: do godz. 16:00), budżet 200 mln zł, 1–25 mln zł na projekt, konsorcja do 5 podmiotów, liderem może być przedsiębiorstwo albo organizacja badawcza. 28.03.2027 to niedziela – termin zakończenia potwierdzić u źródła przed dopisaniem."
  },
  {
   "zrodlo": "NAWA",
@@ -13,7 +13,7 @@
   "tekst": "Granty Interwencyjne NAWA – rusza nabór 2026",
   "url": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
   "wykryto": "2026-12-02",
-  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: strony nie udało się otworzyć, a strona programu pokazuje tylko daty naboru z 2024 r. (ostatnie wyniki – 5. edycja, 28.03.2025; finansowanie otrzymały uczelnie). Sprawdzić termin i warunki naboru 2026. 3.12.2026: aktualności nadal nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki), wyszukiwarka jej nie zna, a strona „Granty interwencyjne NAWA – nabory trwające” wymienia tylko nabory zakończone (2022, 2023). W poprzednich edycjach wnioski składały polskie jednostki szkolnictwa wyższego i nauki."
+  "uwaga": "Stan na 7.12.2026: aktualności NAWA nadal nie da się otworzyć (brak jej w wynikach wyszukiwarki), a strona programu (kopia z 24.09.2026) pokazuje tylko nabory zakończone. Portal MNiSW „Fundusze” (harmonogram aktualnych naborów, wpis https://finansowanienauki.nauka.gov.pl/5213-2/) podaje koniec naboru 30.09.2027. Plan działania NAWA na 2026 r.: nabór ciągły, wnioskodawca instytucjonalny (art. 7 ust. 1 ustawy – Prawo o szkolnictwie wyższym i nauce, np. uczelnia), projekty 3–12 mies., alokacja 1,2 mln zł. Dopisać jako nabór ciągły po odczytaniu ogłoszenia NAWA (otwarcie, godzina, kwota na projekt)."
  },
  {
   "zrodlo": "NCBR-ZAPOWIEDZI",
@@ -21,15 +21,7 @@
   "tekst": "Zakończenie naboru wniosków w 6. konkursie w ramach Programu INNOGLOBO",
   "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-wnioskow-w-6-konkursie-w-ramach-programu-innoglobo",
   "wykryto": "2026-12-02",
-  "uwaga": "Przegląd stanu wyjściowego 2.12.2026: zapowiedź NCBR z datą 12.02.2027; w 5. konkursie INNOGLOBO mogły startować organizacje badawcze z partnerem zagranicznym. Strony 6. konkursu (start, godzina, warunki) nie udało się otworzyć – sprawdzić przed dopisaniem. 3.12.2026: harmonogram NCBR 2026 podaje dla „INNOGLOBO/6. Konkurs” 25 mln zł, ogłoszenie i start naboru w IV kw. 2026 i koniec w I/II kw. 2027; strony konkursu nadal nie znaleziono (wyszukiwarka zna tylko konkursy 1–5)."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Wiedzę należy chronić",
-  "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
-  "wykryto": "2026-12-02",
-  "uwaga": "3.12.2026: strony nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki), wyszukiwarka jej nie zna, a na stronie głównej NCBR nie ma jej wśród aktualności. Tytuł wskazuje raczej na materiał o ochronie wiedzy (np. własności intelektualnej) niż na nabór – sprawdzić i prawdopodobnie pominąć."
+  "uwaga": "Stan na 7.12.2026: 6. konkurs to INNOGLOBO AI – międzynarodowe projekty B+R w obszarze sztucznej inteligencji z co najmniej jednym partnerem zagranicznym. Zapowiedź NCBR: koniec naboru 12.02.2027; harmonogram NCBR 2026: 25 mln zł. Strona konkursu (według mdotacje.pl: https://www.gov.pl/web/ncbr/innoglobo-innoglobo-ai) i wpis NCBR na X niedostępne dla narzędzia. Serwisy zewnętrzne: nabór od 5.11.2026, 300 tys.–2 mln zł na projekt, 24–36 mies.; managerplus.pl (z wypowiedziami dyrekcji NCBR) – wnioskodawcy: przedsiębiorstwa, organizacje badawcze lub konsorcja, mdotacje.pl – tylko firmy. Przed dopisaniem sprawdzić u źródła, czy uczelnia może być wnioskodawcą, i godzinę zakończenia naboru."
  },
  {
   "zrodlo": "NAWA",
@@ -37,7 +29,7 @@
   "tekst": "Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028",
   "url": "https://nawa.gov.pl/nawa/aktualnosci/zawacka-nawa-ruszyl-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
   "wykryto": "2026-12-02",
-  "uwaga": "3.12.2026: nowy nabór – oferta wyjazdowa na rok akademicki 2027/2028 (wyjazdy stypendialne studentów, doktorantów, nauczycieli akademickich i naukowców w ramach umów bilateralnych; wniosek indywidualny ze skierowaniem z macierzystej instytucji). Ogłoszenia 2027/2028 nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki), a wyszukiwarka zna tylko ofertę 2026/2027 (ogłoszenie nr 45/2025 z 15.12.2025). Terminy zależą od kraju – dopisać po odczytaniu ogłoszenia."
+  "uwaga": "Stan na 7.12.2026: nabór na wyjazdy w roku akademickim 2027/2028 (oferta wyjazdowa dla studentów, doktorantów, nauczycieli akademickich i naukowców w ramach umów bilateralnych; wniosek indywidualny). Aktualności ani ogłoszenia 2027/2028 nadal nie da się otworzyć (brak w wynikach wyszukiwarki); strona programu (kopia z 27.09.2026) pokazuje tylko ofertę 2026/2027 (ogłoszenie nr 45/2025 z 15.12.2025), a portal MNiSW „Fundusze” nie wymienia tego naboru. Terminy zależą od kraju – dopisać po odczytaniu ogłoszenia."
  },
  {
   "zrodlo": "NAWA-NABORY",
@@ -45,7 +37,7 @@
   "tekst": "Zawacka NAWA – nabór na wyjazdy w roku akademickim 2027/2028",
   "url": "https://nawa.gov.pl/trwajace-2/zawacka-nawa-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
   "wykryto": "2026-12-02",
-  "uwaga": "3.12.2026: ten sam nabór co aktualność „Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028” (lista naborów trwających w BIP NAWA); strony nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki) – dopisać razem z aktualnością po odczytaniu ogłoszenia."
+  "uwaga": "Ten sam nabór co aktualność „Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028” (lista naborów trwających w BIP NAWA); 7.12.2026 strony nadal nie udało się otworzyć – dopisać razem z aktualnością po odczytaniu ogłoszenia."
  },
  {
   "zrodlo": "NCBR",
@@ -53,62 +45,38 @@
   "tekst": "Ponad 730 mln zł z Funduszy Europejskich dla uczelni na poprawę dostępności",
   "url": "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci",
   "wykryto": "2026-12-03",
-  "uwaga": "3.12.2026: strony nie udało się otworzyć (narzędzie otwiera tylko adresy z wyników wyszukiwarki), a wyszukiwarka jeszcze jej nie zna. Tytuł wskazuje na podsumowanie dofinansowania uczelni z Funduszy Europejskich na dostępność – sprawdzić, czy to wyniki, czy nowy nabór dla uczelni."
+  "uwaga": "Stan na 7.12.2026: na stronie głównej NCBR to aktualność z 2.12.2026 (nie zapowiedź naboru); strony nadal nie da się otworzyć (brak jej w wynikach wyszukiwarki). Wcześniejsze aktualności NCBR z tej serii („Uczelnie coraz bardziej dostępne”, „Fundusze Europejskie na uczelniane centra wiedzy o dostępności. Projekty ruszają!”) dotyczą projektów FERS 3.1 „Dostępność szkolnictwa wyższego”. Sprawdzić, czy to podsumowanie dofinansowania, czy nowy nabór dla uczelni (lista naborów działania: https://www.funduszeeuropejskie.gov.pl/nabory/31-dostepnosc-szkolnictwa-wyzszego/)."
  },
  {
-  "zrodlo": "FNP",
-  "instytucja": "FNP",
-  "tekst": "Nabór ekspertek i ekspertów FENG (47. runda)",
-  "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-47-runda",
-  "wykryto": "2026-12-03"
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "NAWA",
+  "tekst": "Strategiczna Czwórka NAWA",
+  "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (lista naborów: wpis z 24.11.2026, koniec naboru 8.03.2027): program NAWA dla uczelni wzmacniający współpracę z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem). Aktualność NAWA z 30.09.2026 (https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa) zapowiadała ogłoszenie naboru na grudzień 2026 r. Ogłoszenia NAWA nie znaleziono – dopisać po odczytaniu (wnioskodawcy, otwarcie, termin, godzina, kwoty)."
  },
  {
-  "zrodlo": "MNISW",
+  "zrodlo": "MNISW-FUNDUSZE",
   "instytucja": "MNISW",
-  "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
-  "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
-  "wykryto": "2026-12-03"
+  "tekst": "Wsparcie oferty uczelni w zakresie rozwoju kompetencji osób dorosłych za pośrednictwem platformy NAVOICA – nabór II",
+  "url": "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (harmonogram aktualnych naborów: koniec naboru 22.12.2026). Nabór dla uczelni; nie ustalono instytucji prowadzącej i nie odczytano ogłoszenia – sprawdzić u źródła (termin już 22.12.2026)."
  },
  {
-  "zrodlo": "MNISW",
+  "zrodlo": "MNISW-FUNDUSZE",
   "instytucja": "MNISW",
-  "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
-  "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
-  "wykryto": "2026-12-03"
+  "tekst": "Akredytacje międzynarodowe dla rozwoju polskich uczelni",
+  "url": "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (harmonogram aktualnych naborów: koniec naboru 30.06.2028). Program dla uczelni; nie odczytano ogłoszenia – sprawdzić u źródła instytucję, warunki i daty."
  },
  {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "CUPID: cancer prevention should include everyone",
-  "url": "https://www.cost.eu/cupid-cancer-prevention-should-include-everyone",
-  "wykryto": "2026-12-03"
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
-  "url": "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
-  "wykryto": "2026-12-03"
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Záznam ze školení: Nové uživatelské prostředí v systému ISKP 21+",
-  "url": "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
-  "wykryto": "2026-12-03"
- },
- {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "Smart Radio Communications: Intelligence-Enabling Radio Communications for Seamless Inclusive Intera...",
-  "url": "https://www.cost.eu/publication/interact-smart-radio-communications-2026",
-  "wykryto": "2026-12-04"
- },
- {
-  "zrodlo": "MNISW",
+  "zrodlo": "MNISW-FUNDUSZE",
   "instytucja": "MNISW",
-  "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
-  "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki",
-  "wykryto": "2026-12-04"
+  "tekst": "TOP200 im. Weigla",
+  "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (harmonogram aktualnych naborów: koniec naboru 1.03.2027). Nie odczytano wpisu ani ogłoszenia – sprawdzić u źródła instytucję, kto może składać wnioski i daty."
  }
 ]

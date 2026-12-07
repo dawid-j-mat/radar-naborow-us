@@ -12,6 +12,7 @@ FNP,FNP,Fundacja na rzecz Nauki Polskiej – aktualności,https://www.fnp.org.pl
 MNISW,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – wiadomości,https://www.gov.pl/web/nauka/wiadomosci,krajowy,"komunikaty o programach ministra i naborach (np. NPRH, Nauka dla Rozwoju Społeczeństwa, Wektory Nauki)"
 MNISW-START,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna,https://www.gov.pl/web/nauka,krajowy,wyróżnione programy i komunikaty
 MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
+MNISW-FUNDUSZE,MNISW,MNiSW – portal Fundusze: harmonogram aktualnych naborów,https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/,krajowy,"zestawienie trwających naborów NAWA, NCN, NCBR i innych z datą zakończenia (wyłapuje nabory, których nie ma w aktualnościach instytucji); nowe pozycje sprawdzać u instytucji prowadzącej nabór"
 ABM,ABM,Agencja Badań Medycznych – aktualne nabory,https://abm.gov.pl/pl/konkursy/aktualne-nabory-1,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
 PNFN,PNFN,Polsko-Niemiecka Fundacja na rzecz Nauki,https://www.pnfn.pl/,zagraniczny,"konkursy na projekty polsko-niemieckie (także nauki humanistyczne i społeczne)"
 VISEGRAD,VISEGRAD,Międzynarodowy Fundusz Wyszehradzki – aktualności,https://www.visegradfund.org/news/,zagraniczny,"otwarcie rund Visegrad Grants, Visegrad+ i Strategic Grants (zwykle 1 lutego, 1 czerwca, 1 października)"
