@@ -957,5 +957,163 @@
   "ogloszono": null,
   "ciagly": true,
   "pierwsze": "2026-12-02"
+ },
+ {
+  "id": "NCBR-AGROSTRATEG-II",
+  "tytul": "AGROSTRATEG – II konkurs: innowacje dla rolnictwa",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-14",
+  "terminy": [
+   "2027-03-28"
+  ],
+  "etapy": [],
+  "godzina": "16:00",
+  "budzet_tekst": "200 mln zł",
+  "opis": "Projekty B+R w sektorze rolnym w czterech obszarach: zrównoważona produkcja roślinna i żyzność gleby, zrównoważona produkcja zwierzęca, rolnictwo cyfrowe oraz innowacyjne techniki rolnicze; każdy projekt musi obejmować eksperymentalne prace rozwojowe (do 48 mies.). Konsorcja do 5 podmiotów z co najmniej jednym przedsiębiorstwem – liderem może być przedsiębiorstwo albo organizacja badawcza, np. uczelnia; od 1 do 25 mln zł na projekt.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/agrostrateg-ii",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: strona II konkursu AGROSTRATEG i regulamin (wersja 1.0 z 30.11.2026)",
+  "sprawdzono": "2026-12-07",
+  "ogloszono": "2026-11-30",
+  "ciagly": false,
+  "pierwsze": "2026-11-30"
+ },
+ {
+  "id": "NCBR-INNOGLOBO-AI",
+  "tytul": "INNOGLOBO AI – międzynarodowe projekty B+R w obszarze sztucznej inteligencji (6. konkurs INNOGLOBO)",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-05",
+  "terminy": [
+   "2027-02-12"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "25 mln zł",
+  "opis": "Badania przemysłowe i prace rozwojowe z co najmniej jednym partnerem zagranicznym (z dowolnego kraju utrzymującego stosunki dyplomatyczne z Polską; partner musi mieć zapewnione finansowanie swojej części) w obszarach: rozwój technologii AI, AI w biotechnologii, medycynie i wobec wyzwań demograficznych, w cyberbezpieczeństwie oraz w przemyśle. Wnioskodawcą może być organizacja badawcza, np. uczelnia – samodzielnie lub w konsorcjum krajowym; od 300 tys. do 2 mln zł na projekt, 24–36 mies.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/innoglobo-innoglobo-ai",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: strona konkursu INNOGLOBO AI i zasady udziału polskich wnioskodawców w 6. konkursie (nabór 5.11.2026–12.02.2027, bez podanej godziny)",
+  "sprawdzono": "2026-12-07",
+  "ogloszono": "2026-11-05",
+  "ciagly": false,
+  "pierwsze": "2026-11-05"
+ },
+ {
+  "id": "NAWA-GRANTY-INTERWENCYJNE-2026",
+  "tytul": "Granty Interwencyjne NAWA 2026",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-09-30"
+  ],
+  "etapy": [],
+  "godzina": "15:00",
+  "budzet_tekst": "1,2 mln zł",
+  "opis": "Współpraca międzynarodowa zespołów badawczych lub wyjazdy naukowców w reakcji na nagłe, nieprzewidziane zjawiska społeczne, cywilizacyjne lub przyrodnicze: projekty na 1–9 mies., do 150 tys. zł. Wniosek (po angielsku, w systemie NAWA) składa uczelnia lub inna instytucja systemu nauki, a kierownik projektu musi być w niej zatrudniony i mieć stopień doktora; wnioski przyjmowane do wyczerpania środków, najpóźniej do 30 września 2027 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: aktualność z 1.12.2026 (ogłoszenie nr 34/2026)",
+  "sprawdzono": "2026-12-07",
+  "ogloszono": "2026-12-01",
+  "ciagly": true,
+  "pierwsze": "2026-12-01"
+ },
+ {
+  "id": "NAWA-ZAWACKA-WYJAZDY-2027-2028",
+  "tytul": "Zawacka NAWA – wyjazdy w roku akademickim 2027/2028",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-02",
+  "terminy": [
+   "2027-01-25"
+  ],
+  "etapy": [],
+  "godzina": "15:00",
+  "budzet_tekst": null,
+  "opis": "Wyjazdy stypendialne studentów, doktorantów, nauczycieli akademickich i naukowców do 18 krajów partnerskich (m.in. Chiny, Czechy, Japonia, Meksyk, Słowacja, Tajwan, Węgry, Wietnam); dostępne formy wyjazdu w poszczególnych krajach opisuje załącznik nr 1 do ogłoszenia. Wniosek składa osoba wyjeżdżająca w systemie NAWA.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/wspolpraca-i-wymiana-miedzynarodowa/zawacka-nawa/wyjazdy/oferta-na-rok-akademicki-2027-2028/ogloszenie-o-naborze",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: ogłoszenie nr 35/2026 z 2.12.2026 i aktualność z 2.12.2026",
+  "sprawdzono": "2026-12-07",
+  "ogloszono": "2026-12-02",
+  "ciagly": false,
+  "pierwsze": "2026-12-02"
+ },
+ {
+  "id": "MNISW-NAVOICA-II",
+  "tytul": "NAVOICA – kursy MOOC dla dorosłych przygotowane przez uczelnie (nabór II)",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2026-12-22"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "3,37 mln zł",
+  "opis": "Uczelnie opracowują kursy e-learningowe typu MOOC rozwijające kompetencje osób dorosłych i udostępniają je na platformie NAVOICA: minister wybierze w tym naborze co najmniej 41 kursów, każdy kurs to osobna oferta (najwyżej 15 sfinansowanych ofert jednej uczelni), finansowanie do 100% wydatków kwalifikowanych, kurs trzeba opracować w 8 mies. od zawarcia umowy. Ofertę podpisaną elektronicznie składa się przez e-Doręczenia albo ePUAP.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-ofert-w-projekcie-wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: zaproszenie ministra do składania ofert z 5.11.2026 (oferty do 22.12.2026; godziny nie podano)",
+  "sprawdzono": "2026-12-07",
+  "ogloszono": "2026-11-05",
+  "ciagly": false,
+  "pierwsze": "2026-11-05"
  }
 ]

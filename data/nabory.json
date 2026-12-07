@@ -2752,6 +2752,116 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued"
  },
  {
+  "id": "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
+  "tytul": "Fixed Premium Auction for RFNBO hydrogen production",
+  "nabor": "INNOVFUND-2026-AUC-H2",
+  "nabor_tytul": "Innovation Fund 2026 Auction - Hydrogen",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "INNOVFUND-1",
+  "dzialanie": "INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 500000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-auc-h2-rfnbo-general"
+ },
+ {
+  "id": "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL",
+  "tytul": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+  "nabor": "INNOVFUND-2026-AUC-H2",
+  "nabor_tytul": "Innovation Fund 2026 Auction - Hydrogen",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "INNOVFUND-1",
+  "dzialanie": "INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 500000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-auc-h2-rfnbolowcarb-general"
+ },
+ {
+  "id": "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
+  "tytul": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+  "nabor": "INNOVFUND-2026-AUC-HEAT",
+  "nabor_tytul": "Innovation Fund 2026 Auction - Heat",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 1000000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-auc-heat-hightemp"
+ },
+ {
+  "id": "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
+  "tytul": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+  "nabor": "INNOVFUND-2026-AUC-HEAT",
+  "nabor_tytul": "Innovation Fund 2026 Auction - Heat",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 1000000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-auc-heat-lowtemp"
+ },
+ {
+  "id": "INNOVFUND-2026-AUC-HEAT-MEDTEMP",
+  "tytul": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+  "nabor": "INNOVFUND-2026-AUC-HEAT",
+  "nabor_tytul": "Innovation Fund 2026 Auction - Heat",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "INNOVFUND-FPAUC-UN INNOVFUND Fixed Premium Auction Unit Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 1000000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-auc-heat-medtemp"
+ },
+ {
   "id": "EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES",
   "tytul": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
   "nabor": "EMFAF-2027-PIA-ScientificAdviceFisheries",
@@ -4384,6 +4494,31 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03"
  },
  {
+  "id": "INNOVFUND-2026-SME",
+  "tytul": "Innovation Fund 2026 – SME",
+  "nabor": "INNOVFUND-2026-SME",
+  "nabor_tytul": "Innovation Fund 2026 – SME",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "INNOVFUND-1",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-03-23",
+   "2027-09-23"
+  ],
+  "model": "multiple cut-off",
+  "budzet_eur": 200000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-sme"
+ },
+ {
   "id": "HORIZON-CL5-2027-02-D2-05",
   "tytul": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
   "nabor": "HORIZON-CL5-2027-02",
@@ -5478,6 +5613,126 @@
   "kwota_max_eur": 0,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/esc-humaid-2027-volun"
+ },
+ {
+  "id": "INNOVFUND-2026-MAR",
+  "tytul": "Innovation Fund 2026 – Maritime",
+  "nabor": "INNOVFUND-2026-MAR",
+  "nabor_tytul": "Innovation Fund 2026 – Maritime",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "INNOVFUND-1",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-04-22"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 200000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-mar"
+ },
+ {
+  "id": "INNOVFUND-2026-NZT-CTM-CRM",
+  "tytul": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+  "nabor": "INNOVFUND-2026-NZT",
+  "nabor_tytul": "Innovation Fund 2026 Net Zero Technologies",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-04-22"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3300000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-nzt-ctm-crm"
+ },
+ {
+  "id": "INNOVFUND-2026-NZT-GENERAL-LSP",
+  "tytul": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+  "nabor": "INNOVFUND-2026-NZT",
+  "nabor_tytul": "Innovation Fund 2026 Net Zero Technologies",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "INNOVFUND-1",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-04-22"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3300000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-nzt-general-lsp"
+ },
+ {
+  "id": "INNOVFUND-2026-NZT-GENERAL-SMSP",
+  "tytul": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+  "nabor": "INNOVFUND-2026-NZT",
+  "nabor_tytul": "Innovation Fund 2026 Net Zero Technologies",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-04-22"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3300000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-nzt-general-smsp"
+ },
+ {
+  "id": "INNOVFUND-2026-NZT-PILOTS",
+  "tytul": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+  "nabor": "INNOVFUND-2026-NZT",
+  "nabor_tytul": "Innovation Fund 2026 Net Zero Technologies",
+  "program": "INNOVFUND",
+  "program_nazwa": "Innovation Fund (INNOVFUND)",
+  "obszar": "Innovation Fund (INNOVFUND)",
+  "dzialanie": "InnovFund-LS INNOVFUND Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-04",
+  "terminy": [
+   "2027-04-22"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3300000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/innovfund-2026-nzt-pilots"
  },
  {
   "id": "HORIZON-CL2-2027-02-DEMOCRACY-09-TWO-STAGE",

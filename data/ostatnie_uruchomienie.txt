@@ -1,15 +1,15 @@
-start: 2026-12-07T07:31:26+00:00
-wyszukiwarka: totalResults = 1226
+start: 2026-12-07T10:47:00+00:00
+wyszukiwarka: totalResults = 1236
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
-tematy do pobrania: 1027; inne wyniki wyszukiwarki: 198
-aktualne tematy: 437; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-07T07:32:04+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 437, "wg_statusu": {"zapowiedziany": 235, "otwarty": 202}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 21, "EU4H": 12, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 198, "nieaktualne": 589, "bledy": 0, "czas_s": 38.2}
-krajowe: 30 aktualnych; po terminie: 1; odrzucone: 0
-UE: 437 tematów z automatu
-kalendarz: 467 pozycji na stronie; wydarzenia: 191 (najważniejsze: 44)
+tematy do pobrania: 1038; inne wyniki wyszukiwarki: 197
+aktualne tematy: 448; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
+meta: {"aktualizacja": "2026-12-07T10:47:45+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 448, "wg_statusu": {"zapowiedziany": 235, "otwarty": 213}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 50, "CREA2027": 21, "EU4H": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 4, "ESC2027": 3, "JUST2027": 3, "ISF": 2, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 197, "nieaktualne": 589, "bledy": 0, "czas_s": 45.4}
+krajowe: 35 aktualnych; po terminie: 1; odrzucone: 0
+UE: 448 tematów z automatu
+kalendarz: 483 pozycji na stronie; wydarzenia: 202 (najważniejsze: 49)
 strażnik: 24 źródeł
-  NCN: HTTP 200, linków 24; nowych linków: 3
-  NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 3
+  NCN: HTTP 200, linków 24; nowych linków: 0
+  NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 0
   NCBR: HTTP 200, linków 25; nowych linków: 0
   NCBR-HARMONOGRAM: HTTP 200, linków 11; nowych linków: 0
   NCBR-ZAPOWIEDZI: HTTP 200, linków 11; nowych linków: 0
@@ -21,15 +21,15 @@ strażnik: 24 źródeł
   MNISW: HTTP 200, linków 15; nowych linków: 0
   MNISW-START: HTTP 200, linków 22; nowych linków: 0
   MNISW-NPRH: HTTP 200, linków 4; nowych linków: 0
-  MNISW-FUNDUSZE: HTTP 200, linków 18; pierwsze odwiedziny – zapisany stan wyjściowy
+  MNISW-FUNDUSZE: HTTP 200, linków 18; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
   PNFN: HTTP 200, linków 13; nowych linków: 0
   VISEGRAD: HTTP 200, linków 12; nowych linków: 0
   COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 403 – bez zmian w stanie
+  DAAD: HTTP 200, linków 14; nowych linków: 0
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 17; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 3 (razem w kolejce: 13)
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 3)

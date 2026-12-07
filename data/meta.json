@@ -1,16 +1,17 @@
 {
- "aktualizacja": "2026-12-07T07:32:04+00:00",
+ "aktualizacja": "2026-12-07T10:47:45+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 437,
+ "liczba_tematow": 448,
  "wg_statusu": {
   "zapowiedziany": 235,
-  "otwarty": 202
+  "otwarty": 213
  },
  "wg_programu": {
   "HORIZON": 306,
   "ERASMUS2027": 50,
   "CREA2027": 21,
   "EU4H": 12,
+  "INNOVFUND": 11,
   "DIGITAL": 10,
   "EDF": 8,
   "CERV": 6,
@@ -30,8 +31,8 @@
   "HUMA2034": 1
  },
  "z_flaga_ssh": 24,
- "inne_wyniki": 198,
+ "inne_wyniki": 197,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 38.2
+ "czas_s": 45.4
 }
