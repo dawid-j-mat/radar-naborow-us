@@ -78,5 +78,26 @@
   "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla/",
   "wykryto": "2026-12-07",
   "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (harmonogram aktualnych naborów: koniec naboru 1.03.2027). Nie odczytano wpisu ani ogłoszenia – sprawdzić u źródła instytucję, kto może składać wnioski i daty."
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "SONATA 22",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sonata22",
+  "wykryto": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/top200-nawa-2025",
+  "wykryto": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "LANGSPIL",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/langspil",
+  "wykryto": "2026-12-07"
  }
 ]

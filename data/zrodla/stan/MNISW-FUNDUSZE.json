@@ -1,0 +1,102 @@
+{
+ "id": "MNISW-FUNDUSZE",
+ "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
+ "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
+ "status": 200,
+ "sprawdzono": "2026-12-07",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "NAWA PRELUDIUM BIS 5",
+   "url": "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-5"
+  },
+  {
+   "tekst": "Akredytacje międzynarodowe dla rozwoju polskich uczelni",
+   "url": "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni"
+  },
+  {
+   "tekst": "NAWA PRELUDIUM BIS 4",
+   "url": "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-2-5-2"
+  },
+  {
+   "tekst": "Granty Interwencyjne NAWA",
+   "url": "https://finansowanienauki.nauka.gov.pl/5213-2"
+  },
+  {
+   "tekst": "LANGSPIL",
+   "url": "https://finansowanienauki.nauka.gov.pl/langspil"
+  },
+  {
+   "tekst": "Strategiczna Czwórka NAWA",
+   "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa"
+  },
+  {
+   "tekst": "TOP200 im. Weigla",
+   "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla"
+  },
+  {
+   "tekst": "Partnerstwa Strategiczne",
+   "url": "https://finansowanienauki.nauka.gov.pl/partnerstwa-strategiczne"
+  },
+  {
+   "tekst": "JTC 2027 – Understand, Model and Stop Antimicrobial Resistance (AMR) Transmission",
+   "url": "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission"
+  },
+  {
+   "tekst": "RCH Call 2027: „Foundations for climate-resilient cultural heritage: Assessing and managing impact and risk, dealing with damage and loss”",
+   "url": "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission-2"
+  },
+  {
+   "tekst": "RCH Call 2027: „Foundations for climate-resilient cultural heritage: Assessing and managing impact and risk, dealing with damage and loss”",
+   "url": "https://finansowanienauki.nauka.gov.pl/rch-call-2027-foundations-for-climate-resilient-cultural-heritage-assessing-and-managing-impact-and-risk-dealing-with-damage-and-loss"
+  },
+  {
+   "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
+   "url": "https://finansowanienauki.nauka.gov.pl/komponenty-badawcze-polskie-powroty-nawa-2025"
+  },
+  {
+   "tekst": "Polskie Powroty NAWA",
+   "url": "https://finansowanienauki.nauka.gov.pl/polskie-powroty-nawa"
+  },
+  {
+   "tekst": "Wsparcie oferty uczelni w zakresie rozwoju kompetencji osób dorosłych za pośrednictwem platformy NAVOICA – nabór II",
+   "url": "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"
+  },
+  {
+   "tekst": "POLNORIS",
+   "url": "https://finansowanienauki.nauka.gov.pl/polnoris"
+  },
+  {
+   "tekst": "OPUS 32 LAP/Weave",
+   "url": "https://finansowanienauki.nauka.gov.pl/opus-32-lap-weave"
+  },
+  {
+   "tekst": "SONATA 22",
+   "url": "https://finansowanienauki.nauka.gov.pl/sonata-22"
+  },
+  {
+   "tekst": "NAWA PRELUDIUM BIS 3",
+   "url": "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-2-5"
+  }
+ ],
+ "archiwum": [
+  "https://finansowanienauki.nauka.gov.pl/5213-2",
+  "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
+  "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission",
+  "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission-2",
+  "https://finansowanienauki.nauka.gov.pl/komponenty-badawcze-polskie-powroty-nawa-2025",
+  "https://finansowanienauki.nauka.gov.pl/langspil",
+  "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-2-5",
+  "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-2-5-2",
+  "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-5",
+  "https://finansowanienauki.nauka.gov.pl/opus-32-lap-weave",
+  "https://finansowanienauki.nauka.gov.pl/partnerstwa-strategiczne",
+  "https://finansowanienauki.nauka.gov.pl/polnoris",
+  "https://finansowanienauki.nauka.gov.pl/polskie-powroty-nawa",
+  "https://finansowanienauki.nauka.gov.pl/rch-call-2027-foundations-for-climate-resilient-cultural-heritage-assessing-and-managing-impact-and-risk-dealing-with-damage-and-loss",
+  "https://finansowanienauki.nauka.gov.pl/sonata-22",
+  "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa",
+  "https://finansowanienauki.nauka.gov.pl/top200-im-weigla",
+  "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"
+ ]
+}
