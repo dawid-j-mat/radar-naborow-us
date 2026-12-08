@@ -1,10 +1,10 @@
 {
- "aktualizacja": "2026-12-07T15:30:37+00:00",
+ "aktualizacja": "2026-12-08T04:38:17+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 448,
  "wg_statusu": {
-  "zapowiedziany": 235,
-  "otwarty": 213
+  "zapowiedziany": 230,
+  "otwarty": 218
  },
  "wg_programu": {
   "HORIZON": 306,
@@ -34,5 +34,5 @@
  "inne_wyniki": 197,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 46.7
+ "czas_s": 34.1
 }

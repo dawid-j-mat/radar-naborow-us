@@ -3,36 +3,40 @@
  "adres": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
  "adres_koncowy": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
  "status": 200,
- "sprawdzono": "2026-12-07",
+ "sprawdzono": "2026-12-08",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "SONATA 22",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22"
+   "tekst": "OPUS 32 LAP/Weave",
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/opus32"
   },
   {
-   "tekst": "OPUS 32 LAP/Weave",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32"
+   "tekst": "SONATA 22",
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sonata22"
   },
   {
    "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025"
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/polskiepowroty-2025"
   },
   {
    "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025"
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/top200-nawa-2025"
   },
   {
    "tekst": "RCH Call 2027",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/rch-call-2027"
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/rch-call-2027"
   },
   {
    "tekst": "OH AMR 2027",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/ohamr2027"
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/ohamr2027"
   },
   {
    "tekst": "LANGSPIL",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil"
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/langspil"
+  },
+  {
+   "tekst": "Weave-UNISONO",
+   "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/weave-unisono"
   },
   {
    "tekst": "Weave-UNISONO",
@@ -105,8 +109,13 @@
  ],
  "archiwum": [
   "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/langspil",
+  "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/ohamr2027",
+  "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/opus32",
+  "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/polskiepowroty-2025",
+  "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/rch-call-2027",
   "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sonata22",
   "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/top200-nawa-2025",
+  "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/weave-unisono",
   "https://www.ncn.gov.pl/ogloszenia/konkursy/impress-u",
   "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil",
   "https://www.ncn.gov.pl/ogloszenia/konkursy/maestro17",
