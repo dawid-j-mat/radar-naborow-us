@@ -3,7 +3,7 @@
  "adres": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
- "sprawdzono": "2026-12-08",
+ "sprawdzono": "2026-12-09",
  "wersja_regul": 2,
  "linki": [
   {
@@ -43,6 +43,10 @@
    "url": "https://www.cost.eu/publications"
   },
   {
+   "tekst": "A new European network for pharmacogenomics-driven cardiovascular care",
+   "url": "https://www.cost.eu/cardiopharmagenet-pharmacogenomics-driven-cardiovascular-care"
+  },
+  {
    "tekst": "Smart Radio Communications: Intelligence-Enabling Radio Communications for Seamless Inclusive Intera...",
    "url": "https://www.cost.eu/publication/interact-smart-radio-communications-2026"
   },
@@ -53,10 +57,6 @@
   {
    "tekst": "COST Newsletter November 2026",
    "url": "https://www.cost.eu/cost-newsletter-november-2026"
-  },
-  {
-   "tekst": "CircaFan's scientific conference & workshop on the state-of-the-art and future directions in circula...",
-   "url": "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts"
   },
   {
    "tekst": "How to apply?",
@@ -84,6 +84,7 @@
   "https://www.cost.eu/about/members",
   "https://www.cost.eu/about/who-is-who",
   "https://www.cost.eu/about/working-with-us",
+  "https://www.cost.eu/cardiopharmagenet-pharmacogenomics-driven-cardiovascular-care",
   "https://www.cost.eu/cdn-cgi/l/email-protection",
   "https://www.cost.eu/cost-actions-event/browse-actions",
   "https://www.cost.eu/cost-actions/what-are-cost-actions",

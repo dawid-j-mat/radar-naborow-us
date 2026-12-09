@@ -5,9 +5,9 @@
  "nabor_tytul": "MSCA COFUND 2027",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
- "obszar": "Horizon Europe (HORIZON)",
+ "obszar": "Improving and Facilitating Synergies",
  "dzialanie": "HORIZON-TMA-MSCA-Cofund-D HORIZON TMA MSCA Cofund Doctoral programme",
- "status": "zapowiedziany",
+ "status": "otwarty",
  "otwarcie": "2026-12-08",
  "terminy": [
   "2027-04-06"
@@ -23,10 +23,10 @@
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-01-01",
  "publikacja": "2025-12-12",
  "obszary": [
-  "Improving and Facilitating Synergies",
   "Marie Skłodowska-Curie Actions (MSCA)",
   "Excellent Science",
-  "Horizon Europe (HORIZON)"
+  "Horizon Europe (HORIZON)",
+  "Improving and Facilitating Synergies"
  ],
  "dzialania": [
   "HORIZON-TMA-MSCA-Cofund-D HORIZON TMA MSCA Cofund Doctoral programme"
