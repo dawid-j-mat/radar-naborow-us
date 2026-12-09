@@ -27,6 +27,14 @@
    "url": "https://www.gov.pl/web/nauka/media"
   },
   {
+   "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
+   "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
+  },
+  {
+   "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
+   "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej"
+  },
+  {
    "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
    "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
   },
@@ -57,14 +65,6 @@
   {
    "tekst": "Nauka ma kobiecy głos – znamy nazwiska laureatek 26. edycji programu L'Oréal-UNESCO Dla Kobiet i Nauki",
    "url": "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki"
-  },
-  {
-   "tekst": "Ministerstwo wzmacnia udział Polski w inicjatywie Uniwersytetów Europejskich",
-   "url": "https://www.gov.pl/web/nauka/ministerstwo-wzmacnia-udzial-polski-w-inicjatywie-uniwersytetow-europejskich"
-  },
-  {
-   "tekst": "Najpopularniejsze uczelnie i kierunki studiów w roku akademickim 2026/2027",
-   "url": "https://www.gov.pl/web/nauka/najpopularniejsze-uczelnie-i-kierunki-studiow-w-roku-akademickim-20262027"
   }
  ],
  "archiwum": [
@@ -72,6 +72,7 @@
   "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
   "https://www.gov.pl/web/nauka/andrzej-szeptycki2",
   "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego",
+  "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej",
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
@@ -96,6 +97,7 @@
   "https://www.gov.pl/web/nauka/pracownicyuczelni",
   "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
   "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa",
+  "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/uczelnia-dla-was",
   "https://www.gov.pl/web/nauka/wiadomosci-archiwalne"
  ]

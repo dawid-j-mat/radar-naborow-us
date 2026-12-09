@@ -7,6 +7,14 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
+   "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
+  },
+  {
+   "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
+   "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej"
+  },
+  {
    "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
    "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
   },
@@ -25,14 +33,6 @@
   {
    "tekst": "KRAUM o przyszłości kształcenia medycznego i badań dla zdrowia",
    "url": "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia"
-  },
-  {
-   "tekst": "Bezpieczny kampus: wzmacniamy współpracę na rzecz bezpieczeństwa środowiska akademickiego",
-   "url": "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego"
-  },
-  {
-   "tekst": "Polska nauka dla innowacyjnej gospodarki",
-   "url": "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki"
   },
   {
    "tekst": "Studenci",
@@ -99,6 +99,7 @@
   "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
   "https://www.gov.pl/web/nauka/andrzej-szeptycki2",
   "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego",
+  "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej",
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
@@ -120,6 +121,7 @@
   "https://www.gov.pl/web/nauka/praca-w-mnisw",
   "https://www.gov.pl/web/nauka/pracownicyuczelni",
   "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
+  "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/studenci"
  ]
 }
