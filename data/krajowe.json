@@ -25,7 +25,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: aktualność „Wrześniowe konkursy NCN” z 15.09.2026",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2026-09-15",
   "ciagly": false,
   "pierwsze": "2026-09-15"
@@ -56,7 +56,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie SONATA 22",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2026-09-15",
   "ciagly": false,
   "pierwsze": "2026-09-15"
@@ -87,7 +87,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram konkursów 2026",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -226,7 +226,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MINIATURA 10: 2.02–31.07.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -257,7 +257,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (OPUS 31: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -288,7 +288,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (PRELUDIUM 25: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -319,7 +319,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (SONATA BIS 16: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -350,7 +350,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MAESTRO 18: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -382,7 +382,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona konkursu POLNORIS",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2026-06-17",
   "ciagly": false,
   "pierwsze": "2026-06-17"
@@ -445,7 +445,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2026-09-29",
   "ciagly": false,
   "pierwsze": "2026-09-29"
@@ -507,7 +507,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "MNiSW: strona NPRH 2026 (komunikat z 25.09.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-02"
@@ -600,7 +600,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie Weave-UNISONO (budżet na wnioski złożone do 31.12.2026)",
-  "sprawdzono": "2026-12-02",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2021-01-04",
   "ciagly": true,
   "pierwsze": "2021-01-04"
@@ -770,7 +770,7 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "EMBO: strony Installation Grants (runda 2026: nabór od 1.02, termin 15.04)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-12-02"
@@ -861,7 +861,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie o naborze nr 1 z 5.01.2023 (koniec naboru 10.12.2026, 15:00) i aktualność z 5.01.2023",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-10",
   "ogloszono": "2023-01-05",
   "ciagly": true,
   "pierwsze": "2023-01-05"
@@ -1115,5 +1115,136 @@
   "ogloszono": "2026-11-05",
   "ciagly": false,
   "pierwsze": "2026-11-05"
+ },
+ {
+  "id": "NCBR-IICS4ALL-2027",
+  "tytul": "IICS4all 2027 – międzynarodowe badania kliniczne inicjowane przez badaczy (ERA4Health)",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-10-27",
+  "terminy": [
+   "2027-01-14",
+   "2027-06-14"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": null,
+  "budzet_tekst": "2,84 mln EUR (część polska)",
+  "opis": "Pragmatyczne, randomizowane badania kliniczne III fazy (porównanie skuteczności terapii lub nowe zastosowanie leków bez ochrony patentowej) w chorobach sercowo-naczyniowych, autoimmunologicznych, metabolicznych i niezakaźnych chorobach układu oddechowego, z uwzględnieniem grup słabo reprezentowanych w badaniach; partnerstwo ERA4Health, polskie zespoły finansuje NCBR. W Polsce wnioskodawcą jest organizacja badawcza (badania przemysłowe i prace rozwojowe, bez badań podstawowych), do 700 tys. EUR na polskiego partnera; wnioski wstępne do 14.01.2027, godz. 12:00 CET (dla wniosków pełnych godziny nie podano).",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/era4health--konkurs-iics4all-jtc9-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: strona konkursu IICS4all (JTC9 2027) z harmonogramem (ogłoszenie 27.10.2026, wersja strony z 3.11.2026) i zapowiedź NCBR z 30.09.2026",
+  "sprawdzono": "2026-12-10",
+  "ogloszono": "2026-10-27",
+  "ciagly": false,
+  "pierwsze": "2026-10-27"
+ },
+ {
+  "id": "NCN-SHENG-5",
+  "tytul": "SHENG 5 – polsko-chińskie projekty badawcze (NCN i NSFC)",
+  "nabor": null,
+  "program": "NCN",
+  "program_nazwa": "Narodowe Centrum Nauki",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-15",
+  "terminy": [
+   "2027-03-15"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 1 mln zł na polską część projektu",
+  "opis": "Wspólne projekty badań podstawowych zespołów z Polski i Chin na 36 miesięcy; chińską część finansuje NSFC, a jednakowy wniosek (Joint Project Description) składa się w NCN (system OSF) i w NSFC. W tej edycji tylko panele ST1, ST2, ST3, ST9 (matematyka, fizyka, astronomia), ST6, ST7 (informatyka, inżynieria systemów), ST10 (nauki o Ziemi) i HS4 (jednostki, instytucje, rynki); kierownik polskiej części ma co najmniej stopień doktora, planowany limit 1 mln zł na polską część projektu.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://ncn.gov.pl/index.php/en/node/8928",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCN: zapowiedź SHENG 5 z 22.09.2026 (ogłoszenie konkursu 15.12.2026, wnioski w NCN i NSFC do 15.03.2027, bez podanej godziny) i harmonogram konkursów 2026",
+  "sprawdzono": "2026-12-10",
+  "ogloszono": "2026-09-22",
+  "ciagly": false,
+  "pierwsze": "2026-09-22"
+ },
+ {
+  "id": "FULBRIGHT-BIOLAB-2027-28",
+  "tytul": "Program BioLAB 2027-28 – roczne staże badawcze w laboratoriach w USA",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-10-05",
+  "terminy": [
+   "2027-02-01"
+  ],
+  "etapy": [],
+  "godzina": "15:00",
+  "budzet_tekst": "36–39 tys. USD rocznie na osobę",
+  "opis": "Dla studentów studiów magisterskich i doktorantów kształcących się w Polsce w naukach o życiu, biofizyce lub naukach medycznych (m.in. średnia ocen powyżej 4,0 i angielski co najmniej na poziomie B2): 12-miesięczny staż badawczy w laboratorium w USA ze stypendium 36–39 tys. USD rocznie i ubezpieczeniem zdrowotnym od instytucji goszczącej; rozmowy kwalifikacyjne planowane w marcu 2027 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/biolab-program/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona Program BioLAB 2027-28 z 5.10.2026 (nabór 5.10.2026–1.02.2027, do 15:00 czasu polskiego)",
+  "sprawdzono": "2026-12-10",
+  "ogloszono": "2026-10-05",
+  "ciagly": false,
+  "pierwsze": "2026-10-05"
+ },
+ {
+  "id": "FULBRIGHT-SPECIALIST-2027-28",
+  "tytul": "Fulbright Specialist Program 2027-28 – amerykański ekspert w polskiej instytucji",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-10-06",
+  "terminy": [
+   "2027-01-08"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Polska instytucja, np. uczelnia, zgłasza projekt krótkiej (2–6 tygodni) wizyty amerykańskiego specjalisty z listy Fulbright Specialist Roster – wskazanego imiennie albo dobranego przez program – z wykładami, warsztatami, konsultacjami lub współpracą badawczą. Zasady udziału i finansowania po stronie instytucji goszczącej podaje polska wersja strony programu.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/fulbright-specialist-program/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona Fulbright Specialist Program 2027-28 z 6.10.2026 (nabór 6.10.2026–8.01.2027, bez podanej godziny)",
+  "sprawdzono": "2026-12-10",
+  "ogloszono": "2026-10-06",
+  "ciagly": false,
+  "pierwsze": "2026-10-06"
  }
 ]
