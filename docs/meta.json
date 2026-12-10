@@ -1,10 +1,10 @@
 {
- "aktualizacja": "2026-12-10T06:02:33+00:00",
+ "aktualizacja": "2026-12-10T19:46:29+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 447,
+ "liczba_tematow": 446,
  "wg_statusu": {
   "zapowiedziany": 226,
-  "otwarty": 221
+  "otwarty": 220
  },
  "wg_programu": {
   "HORIZON": 306,
@@ -15,7 +15,7 @@
   "DIGITAL": 9,
   "EDF": 8,
   "CERV": 6,
-  "EUBA": 4,
+  "EUBA": 3,
   "ESC2027": 3,
   "JUST2027": 3,
   "ISF": 2,
@@ -34,7 +34,7 @@
  "inne_wyniki": 197,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 50.1,
+ "czas_s": 40.0,
  "krajowe": {
   "liczba": 39,
   "zagraniczne": 8,
@@ -59,9 +59,9 @@
   "pominieto": 13
  },
  "kalendarze": {
-  "kalendarz.ics": 206,
+  "kalendarz.ics": 205,
   "kalendarz-najwazniejsze.ics": 52
  },
- "strona_zlozona": "2026-12-10T06:02:33+00:00",
+ "strona_zlozona": "2026-12-10T19:46:29+00:00",
  "start_radaru": "2026-11-30"
 }

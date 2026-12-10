@@ -1,27 +1,5 @@
 [
  {
-  "id": "EUBA-EFSA-2026-BIOHAW-01",
-  "tytul": "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products",
-  "nabor": "EUBA-EFSA-2026-BIOHAW-01",
-  "nabor_tytul": "Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products",
-  "program": "EUBA",
-  "program_nazwa": "EU Bodies and Agencies",
-  "obszar": "EFSA",
-  "dzialanie": "EUBA EUBA Type of Action",
-  "status": "otwarty",
-  "otwarcie": "2026-10-08",
-  "terminy": [
-   "2026-12-10"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 300000,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/euba-efsa-2026-biohaw-01"
- },
- {
   "id": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
   "tytul": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
   "nabor": "EDF-EDIP-P-2026-FNLC-CSA",

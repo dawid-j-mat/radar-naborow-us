@@ -23,6 +23,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej"
   },
   {
+   "tekst": "Spotkanie informacyjne on-line - projekt PRIME, nabór 1/2026",
+   "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-on-line-projekt-prime-nabor-1-2026"
+  },
+  {
    "tekst": "Spotkanie informacyjne online o programie BlueOcean",
    "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-online-o-programie-blueocean"
   },
@@ -99,10 +103,6 @@
    "url": "https://www.fnp.org.pl/aktualnosci/first-team-feng-spotkanie-informacyjne-na-temat-naboru-2-2026-sciezka-dla-projektow-dotyczacych-technologii-podwojnego-zastosowania-dual-use"
   },
   {
-   "tekst": "Nabór ekspertek i ekspertów FENG (45. runda)",
-   "url": "https://www.fnp.org.pl/aktualnosci/nabor-ekspertek-i-ekspertow-feng-45-runda"
-  },
-  {
    "tekst": "Aktualności programowe",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=44"
   },
@@ -123,12 +123,12 @@
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6"
   },
   {
-   "tekst": "Podatek",
-   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=82"
-  },
-  {
    "tekst": "PRIME",
    "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=9"
+  },
+  {
+   "tekst": "Podatek",
+   "url": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=82"
   },
   {
    "tekst": "FNP dla Ukrainy",
@@ -360,6 +360,7 @@
   "https://www.fnp.org.pl/aktualnosci/prof-dr-hab-inz-przemyslaw-biecek-i-prof-dr-hab-agnieszka-szuster-ciesielska-laureatami-wyroznienia-im-prof-macieja-w-grabskiego",
   "https://www.fnp.org.pl/aktualnosci/program-blueocean-program-jakiego-nie-bylo",
   "https://www.fnp.org.pl/aktualnosci/s-jak-spin-off",
+  "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-on-line-projekt-prime-nabor-1-2026",
   "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-online-o-programie-blueocean",
   "https://www.fnp.org.pl/aktualnosci/stypendia-start-2026-wreczone",
   "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii",

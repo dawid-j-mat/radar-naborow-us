@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
+   "tekst": "ZIP 2.0. Studia przyszłości na Uniwersytecie Warszawskim",
+   "url": "https://www.gov.pl/web/ncbr/zip-20-studia-przyszlosci-na-uniwersytecie-warszawskim"
+  },
+  {
    "tekst": "Eksperci NCBR zaprezentowali ofertę dla start-upów",
    "url": "https://www.gov.pl/web/ncbr/eksperci-ncbr-zaprezentowali-oferte-dla-start-upow"
   },
   {
    "tekst": "Ponad 730 mln zł z Funduszy Europejskich dla uczelni na poprawę dostępności",
    "url": "https://www.gov.pl/web/ncbr/ponad-730-mln-zl-z-funduszy-europejskich-dla-uczelni-na-poprawe-dostepnosci"
-  },
-  {
-   "tekst": "Wiedzę należy chronić",
-   "url": "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -139,6 +139,7 @@
   "https://www.gov.pl/web/ncbr/wiedza",
   "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
   "https://www.gov.pl/web/ncbr/wirtualny-ekspert",
+  "https://www.gov.pl/web/ncbr/zip-20-studia-przyszlosci-na-uniwersytecie-warszawskim",
   "https://www.gov.pl/web/ncbr/zobacz-wiecej"
  ]
 }
