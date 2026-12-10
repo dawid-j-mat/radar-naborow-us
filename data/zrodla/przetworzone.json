@@ -280,5 +280,135 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-LANGSPIL); ten sam konkurs pod adresem z /index.php/ – 7.12.2026 potwierdzono nabór 16.12.2026–16.03.2027, do godz. 14:00.",
   "przejrzano": "2026-12-07"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Eksperci NCBR zaprezentowali ofertę dla start-upów",
+  "url": "https://www.gov.pl/web/ncbr/eksperci-ncbr-zaprezentowali-oferte-dla-start-upow",
+  "wykryto": "2026-12-07",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Aktualność NCBR (strona główna) o zaprezentowaniu przez ekspertów NCBR oferty dla start-upów – relacja, nie ogłoszenie naboru (ocena na podstawie tytułu; strony nie ma w wynikach wyszukiwarki).",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "OPUS 32 LAP/Weave",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/opus32",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-OPUS-32); ten sam konkurs pod adresem z /index.php/ – 10.12.2026 potwierdzono termin 15.12.2026, godz. 14:00 i budżet 600 mln zł.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/polskiepowroty-2025",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór ciągły NCN (ogłoszenie z 10.08.2026) tylko dla jednostek, które dostały finansowanie w programie NAWA Polskie Powroty 2025 (komponent badawczy powracającego naukowca, do 200 tys. zł) – zamknięta grupa laureatów, jak w Komponentach Badawczych TOP 200.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "RCH Call 2027",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/rch-call-2027",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-RCH-2027); ten sam konkurs pod adresem z /index.php/.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "OH AMR 2027",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/ohamr2027",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-OHAMR-2027); ten sam konkurs pod adresem z /index.php/.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "Weave-UNISONO",
+  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/weave-unisono",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nabór jest już w krajowe.csv (NCN-WEAVE-UNISONO); ten sam konkurs pod adresem z /index.php/ – 10.12.2026 potwierdzono budżet 50 mln zł na wnioski złożone w 2026 r., bez daty końca naboru.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "tekst": "Więcej wydarzeń",
+  "url": "https://www.pnfn.pl/archiwum-wydarzen",
+  "wykryto": "2026-12-08",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Odnośnik do archiwum wydarzeń PNFN (nawigacja strony głównej), nie ogłoszenie.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "A new European network for pharmacogenomics-driven cardiovascular care",
+  "url": "https://www.cost.eu/cardiopharmagenet-pharmacogenomics-driven-cardiovascular-care",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Artykuł o nowej akcji COST (europejska sieć farmakogenomiki w kardiologii), nie ogłoszenie naboru (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "LIDER Badań i Rozwoju - dr inż. Milena Deptuła-Knioła",
+  "url": "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-milena-deptula-kniola2",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wywiad z laureatką programu LIDER (sekcja Multimedia na stronie głównej NCBR), nie ogłoszenie naboru.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Za nami IX edycja konferencji „Direct to Recognition”",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/za-nami-ix-edycja-konferencji-direct-to-recognition",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Relacja NAWA z IX edycji konferencji „Direct to Recognition” (wydarzenie), nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Konkursy MSCA Choose Europe for Science 2027 i COFUND 2027 otwarte!",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/konkursy-msca-choose-europe-for-science-2027-i-cofund-2027-otwarte",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Konkursy MSCA COFUND 2027 i MSCA Choose Europe for Science 2027 pobiera automat z Portalu F&T (są w data/nabory.json, termin 6.04.2027), więc nie trafiają do krajowe.csv.",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Spotkanie informacyjne online o programie BlueOcean",
+  "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-online-o-programie-blueocean",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Zaproszenie FNP na spotkanie informacyjne o programie BlueOcean (wydarzenie); sam nabór jest już w krajowe.csv (FNP-BLUEOCEAN-2026).",
+  "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
+  "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
+  "wykryto": "2026-12-09",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW o uruchomieniu Centrum Obsługi Studentów w Krakowie, nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-10"
  }
 ]

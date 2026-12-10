@@ -5,7 +5,7 @@
   "tekst": "Strategiczna Czwórka NAWA",
   "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
   "wykryto": "2026-12-07",
-  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się polskie uczelnie…”, program NAWA wzmacniający współpracę z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); zestawienie portalu podaje koniec naboru 8.03.2027, ale bez dat w samym wpisie. Aktualność NAWA z 30.09.2026 (https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa) zapowiadała ogłoszenie naboru na grudzień 2026 r.; harmonogram naborów NAWA 2026 jest grafiką bez tekstu. Ogłoszenia NAWA jeszcze nie znaleziono – dopisać po jego odczytaniu (wnioskodawcy, otwarcie, termin, godzina, kwoty)."
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się polskie uczelnie…”, program NAWA wzmacniający współpracę z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); zestawienie portalu podaje koniec naboru 8.03.2027, ale bez dat w samym wpisie. Aktualność NAWA z 30.09.2026 (https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa) zapowiadała ogłoszenie naboru na grudzień 2026 r.; harmonogram naborów NAWA 2026 jest grafiką bez tekstu. Ogłoszenia NAWA jeszcze nie znaleziono – dopisać po jego odczytaniu (wnioskodawcy, otwarcie, termin, godzina, kwoty). Sprawdzono ponownie 10.12.2026: aktualność NAWA z 30.09.2026 podaje „Ogłoszenie naboru planowane jest na grudzień 2026 r.”; ogłoszenia nie ma jeszcze na liście aktualności NAWA (stan z 9.12.2026); plan działania NAWA na 2026 r. (aktualizacja) przewiduje w programie 9 beneficjentów i 12 mln zł."
  },
  {
   "zrodlo": "MNISW-FUNDUSZE",
@@ -13,7 +13,7 @@
   "tekst": "Akredytacje międzynarodowe dla rozwoju polskich uczelni",
   "url": "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni/",
   "wykryto": "2026-12-07",
-  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (zestawienie podaje koniec naboru 30.06.2028). Wpis odsyła do strony projektu MNiSW (FERS): https://www.gov.pl/web/nauka/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni – opis projektu wsparcia uczelni w uzyskaniu zagranicznych akredytacji (wartość 15,07 mln zł; grupa docelowa: uczelnie spełniające łącznie trzy kryteria; kontakt akredytacje@mnisw.gov.pl), bez ogłoszenia naboru i terminów. Dopisać, jeśli MNiSW poda zasady i termin zgłaszania uczelni."
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (zestawienie podaje koniec naboru 30.06.2028). Wpis odsyła do strony projektu MNiSW (FERS): https://www.gov.pl/web/nauka/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni – opis projektu wsparcia uczelni w uzyskaniu zagranicznych akredytacji (wartość 15,07 mln zł; grupa docelowa: uczelnie spełniające łącznie trzy kryteria; kontakt akredytacje@mnisw.gov.pl), bez ogłoszenia naboru i terminów. Dopisać, jeśli MNiSW poda zasady i termin zgłaszania uczelni. Sprawdzono ponownie 10.12.2026: strona projektu MNiSW (kopia z 20.11.2026) nadal tylko opisuje projekt – wśród zadań jest „przygotowanie procedury naboru”, bez terminów."
  },
  {
   "zrodlo": "MNISW-FUNDUSZE",
@@ -21,104 +21,38 @@
   "tekst": "TOP200 im. Weigla",
   "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla/",
   "wykryto": "2026-12-07",
-  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się wybitni naukowcy z uczelni zajmujących miejsca od 1 do 200…”, kontakt top200@nawa.gov.pl, źródło https://nawa.gov.pl/naukowcy/top200-nawa; zestawienie portalu podaje koniec naboru 1.03.2027. Strona NAWA (kopia z 21.09.2026) pokazuje tylko nabór 2026 (do 27.02.2026; budżet 17 mln zł; zatrudnienie Junior lub Senior Fellow w uczelni lub instytucie na 2–4 lata), a strona ogłoszenia nie zawiera treści. Sprawdzić u źródła, czy NAWA ogłosiła nabór 2027 (kto składa wniosek, otwarcie, termin, godzina)."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Eksperci NCBR zaprezentowali ofertę dla start-upów",
-  "url": "https://www.gov.pl/web/ncbr/eksperci-ncbr-zaprezentowali-oferte-dla-start-upow",
-  "wykryto": "2026-12-07"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "OPUS 32 LAP/Weave",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/opus32",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/polskiepowroty-2025",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "RCH Call 2027",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/rch-call-2027",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "OH AMR 2027",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/ohamr2027",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "Weave-UNISONO",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/weave-unisono",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "PNFN",
-  "instytucja": "PNFN",
-  "tekst": "Więcej wydarzeń",
-  "url": "https://www.pnfn.pl/archiwum-wydarzen",
-  "wykryto": "2026-12-08"
- },
- {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "A new European network for pharmacogenomics-driven cardiovascular care",
-  "url": "https://www.cost.eu/cardiopharmagenet-pharmacogenomics-driven-cardiovascular-care",
-  "wykryto": "2026-12-09"
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "LIDER Badań i Rozwoju - dr inż. Milena Deptuła-Knioła",
-  "url": "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-milena-deptula-kniola2",
-  "wykryto": "2026-12-09"
- },
- {
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "tekst": "Za nami IX edycja konferencji „Direct to Recognition”",
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/za-nami-ix-edycja-konferencji-direct-to-recognition",
-  "wykryto": "2026-12-09"
- },
- {
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "tekst": "Konkursy MSCA Choose Europe for Science 2027 i COFUND 2027 otwarte!",
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/konkursy-msca-choose-europe-for-science-2027-i-cofund-2027-otwarte",
-  "wykryto": "2026-12-09"
- },
- {
-  "zrodlo": "FNP",
-  "instytucja": "FNP",
-  "tekst": "Spotkanie informacyjne online o programie BlueOcean",
-  "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-online-o-programie-blueocean",
-  "wykryto": "2026-12-09"
- },
- {
-  "zrodlo": "MNISW",
-  "instytucja": "MNISW",
-  "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
-  "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
-  "wykryto": "2026-12-09"
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się wybitni naukowcy z uczelni zajmujących miejsca od 1 do 200…”, kontakt top200@nawa.gov.pl, źródło https://nawa.gov.pl/naukowcy/top200-nawa; zestawienie portalu podaje koniec naboru 1.03.2027. Strona NAWA (kopia z 21.09.2026) pokazuje tylko nabór 2026 (do 27.02.2026; budżet 17 mln zł; zatrudnienie Junior lub Senior Fellow w uczelni lub instytucie na 2–4 lata), a strona ogłoszenia nie zawiera treści. Sprawdzić u źródła, czy NAWA ogłosiła nabór 2027 (kto składa wniosek, otwarcie, termin, godzina). Sprawdzono ponownie 10.12.2026: strony NAWA dostępne w wynikach wyszukiwarki pokazują tylko nabór ogłoszony 12.11.2025 (ogłoszenie nr 42/2025, termin 27.02.2026); polskiej strony programu (https://nawa.gov.pl/naukowcy/top200-nawa) nie udało się otworzyć – nie ma jej w wynikach wyszukiwarki."
  },
  {
   "zrodlo": "MNISW",
   "instytucja": "MNISW",
   "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
   "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej",
-  "wykryto": "2026-12-09"
+  "wykryto": "2026-12-09",
+  "uwaga": "Sprawdzono 10.12.2026: wiadomość MNiSW opublikowana między 5 a 9.12.2026 (strażnik wykrył ją 9.12.2026 na liście wiadomości i na stronie głównej MNiSW); strony nie ma w wynikach wyszukiwarki, a dostępna kopia listy wiadomości kończy się na 4.12.2026 – nie wiadomo, czy to nabór. Sprawdzić u źródła."
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "Konkurs EEA SGS 2027",
+  "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
+  "wykryto": "2026-12-10",
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/sgs-2027-call): Fundusze EOG, program Badania stosowane i innowacje – nabór Call 2 na wsparcie kobiet na wczesnym etapie kariery naukowej w naukach inżynieryjno-technicznych; wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet 15 mln EUR, 200–400 tys. EUR na projekt, 24 mies. Daty naboru nie podano („Call launch planned for Q1 2027”) – dopisać, gdy NCBR je ogłosi."
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "Konkurs EEA ValoRISE",
+  "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
+  "wykryto": "2026-12-10",
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/valorise-call): Fundusze EOG – wsparcie waloryzacji wiedzy, umiędzynarodowienia i transferu wyników badań (dla badaczy, administracji badań, działów współpracy międzynarodowej i transferu technologii); wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet ok. 3,09 mln EUR, do 100 tys. EUR na projekt, do 24 mies. Daty naboru nie podano („Call launch planned for 2027”) – dopisać, gdy NCBR je ogłosi."
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie dwunastego naboru w ramach partnerstwa Innovative SMEs (Eurostars-3 Call 12)",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-dwunastego-naboru-w-ramach-partnerstwa-innovative-smes-eurostars-3-call-12",
+  "wykryto": "2026-12-10",
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego. Lista zapowiedzi NCBR: zakończenie naboru Eurostars-3 Call 12 – 4.03.2027 (webinarium NCBR 14.01.2027), Call 13 – planowany 29.06–7.09.2027. Eurostars to partnerstwo Innovative SMEs (dla innowacyjnych MŚP); nie udało się otworzyć stron naboru i sprawdzić, czy NCBR finansuje w nim polskie organizacje badawcze, np. uczelnie – dopisać tylko wtedy, gdy tak."
  }
 ]
