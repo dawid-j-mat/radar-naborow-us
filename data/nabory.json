@@ -4804,7 +4804,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Horizon Europe (HORIZON)",
   "dzialanie": "HORIZON-TMA-MSCA-Cofund-CE-PF HORIZON TMA MSCA Cofund Choose Europe for Science PF",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-08",
   "terminy": [
    "2027-04-06"
@@ -6473,6 +6473,54 @@
   "kwota_max_eur": 0,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-cinnet"
+ },
+ {
+  "id": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
+  "tytul": "European Higher Education Area (EHEA)",
+  "nabor": "ERASMUS-EDU-2026-NARIC-EHEA",
+  "nabor_tytul": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+  "program": "ERASMUS2027",
+  "program_nazwa": "Erasmus+ (ERASMUS+)",
+  "obszar": "Support to the implementation of EHEA reforms",
+  "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-16",
+  "terminy": [
+   "2027-07-15"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 6000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-ehea"
+ },
+ {
+  "id": "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC",
+  "tytul": "National Academic Recognition Information Centres (NARIC)",
+  "nabor": "ERASMUS-EDU-2026-NARIC-EHEA",
+  "nabor_tytul": "Automatic recognition of qualifications and learning periods abroad, and European Higher Education Area (EHEA)",
+  "program": "ERASMUS2027",
+  "program_nazwa": "Erasmus+ (ERASMUS+)",
+  "obszar": "Networks - NARIC (National Academic Recognition Centres)",
+  "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-16",
+  "terminy": [
+   "2027-07-15"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 3000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2026-naric-ehea-topic-naric"
  },
  {
   "id": "HORIZON-CL4-2027-SPACE-03-12",

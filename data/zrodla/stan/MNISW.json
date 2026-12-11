@@ -27,6 +27,14 @@
    "url": "https://www.gov.pl/web/nauka/media"
   },
   {
+   "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
+   "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych"
+  },
+  {
+   "tekst": "Zwiększenie dotacji na stypendia i świadczenia dla studentów na rok 2026",
+   "url": "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
+  },
+  {
    "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
    "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
   },
@@ -57,14 +65,6 @@
   {
    "tekst": "KRAUM o przyszłości kształcenia medycznego i badań dla zdrowia",
    "url": "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia"
-  },
-  {
-   "tekst": "Polska nauka dla innowacyjnej gospodarki",
-   "url": "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki"
-  },
-  {
-   "tekst": "Nauka ma kobiecy głos – znamy nazwiska laureatek 26. edycji programu L'Oréal-UNESCO Dla Kobiet i Nauki",
-   "url": "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki"
   }
  ],
  "archiwum": [
@@ -92,6 +92,7 @@
   "https://www.gov.pl/web/nauka/oxford-poland-hub-wzmacnia-wspolprace-naukowa-polski-i-oksfordu",
   "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
+  "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",
   "https://www.gov.pl/web/nauka/pracownicyuczelni",
@@ -99,6 +100,7 @@
   "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa",
   "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/uczelnia-dla-was",
-  "https://www.gov.pl/web/nauka/wiadomosci-archiwalne"
+  "https://www.gov.pl/web/nauka/wiadomosci-archiwalne",
+  "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
  ]
 }

@@ -7,6 +7,14 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
+   "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych"
+  },
+  {
+   "tekst": "Zwiększenie dotacji na stypendia i świadczenia dla studentów na rok 2026",
+   "url": "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
+  },
+  {
    "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
    "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
   },
@@ -25,14 +33,6 @@
   {
    "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
    "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej"
-  },
-  {
-   "tekst": "Powołania nowych członków Rady Narodowego Centrum Nauki",
-   "url": "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki"
-  },
-  {
-   "tekst": "KRAUM o przyszłości kształcenia medycznego i badań dla zdrowia",
-   "url": "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia"
   },
   {
    "tekst": "Studenci",
@@ -117,11 +117,13 @@
   "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki",
   "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
+  "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",
   "https://www.gov.pl/web/nauka/pracownicyuczelni",
   "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
   "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
-  "https://www.gov.pl/web/nauka/studenci"
+  "https://www.gov.pl/web/nauka/studenci",
+  "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
  ]
 }

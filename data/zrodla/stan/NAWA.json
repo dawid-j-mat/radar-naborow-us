@@ -111,6 +111,14 @@
    "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029"
   },
   {
+   "tekst": "Spotkanie HR Excellence in Research",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/spotkanie-hr-excellence-in-research"
+  },
+  {
+   "tekst": "TOP200 im. Weigla – nowy nabór",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/top200-2026"
+  },
+  {
    "tekst": "Wyniki naboru PHC Polonium - Wspólne projekty badawcze Polska - Francja 2026",
    "url": "https://nawa.gov.pl/nawa/aktualnosci/wyniki-naboru-phc-polonium-wspolne-projekty-badawcze-polska-francja-2026"
   },
@@ -119,20 +127,12 @@
    "url": "https://nawa.gov.pl/nawa/aktualnosci/za-nami-ix-edycja-konferencji-direct-to-recognition"
   },
   {
-   "tekst": "Konkursy MSCA Choose Europe for Science 2027 i COFUND 2027 otwarte!",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci/konkursy-msca-choose-europe-for-science-2027-i-cofund-2027-otwarte"
-  },
-  {
-   "tekst": "Zawacka NAWA – ruszył nabór na wyjazdy w roku akademickim 2027/2028",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci/zawacka-nawa-ruszyl-nabor-na-wyjazdy-w-roku-akademickim-2027-2028"
-  },
-  {
    "tekst": "Następny",
    "url": "https://nawa.gov.pl/nawa/aktualnosci?start=4"
   },
   {
    "tekst": "Koniec",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1700"
+   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1704"
   },
   {
    "tekst": "O NAWA",
@@ -188,12 +188,15 @@
   "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie",
   "https://nawa.gov.pl/nawa/aktualnosci/konkursy-msca-choose-europe-for-science-2027-i-cofund-2027-otwarte",
   "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa",
+  "https://nawa.gov.pl/nawa/aktualnosci/spotkanie-hr-excellence-in-research",
+  "https://nawa.gov.pl/nawa/aktualnosci/top200-2026",
   "https://nawa.gov.pl/nawa/aktualnosci/ulam-nawa-2026",
   "https://nawa.gov.pl/nawa/aktualnosci/wyniki-naboru-phc-polonium-wspolne-projekty-badawcze-polska-francja-2026",
   "https://nawa.gov.pl/nawa/aktualnosci/za-nami-ix-edycja-konferencji-direct-to-recognition",
   "https://nawa.gov.pl/nawa/aktualnosci/zawacka-nawa-ruszyl-nabor-na-wyjazdy-w-roku-akademickim-2027-2028",
   "https://nawa.gov.pl/nawa/aktualnosci?start=1696",
   "https://nawa.gov.pl/nawa/aktualnosci?start=1700",
+  "https://nawa.gov.pl/nawa/aktualnosci?start=1704",
   "https://nawa.gov.pl/nawa/aktualnosci?start=4",
   "https://nawa.gov.pl/nawa/eksperci-nawa/nabor-ekspertow",
   "https://nawa.gov.pl/nawa/projekty-fers",
