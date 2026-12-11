@@ -836,37 +836,6 @@
   "pierwsze": "2026-12-02"
  },
  {
-  "id": "NAWA-PRELUDIUM-BIS-3",
-  "tytul": "PRELUDIUM BIS 3 NAWA – zagraniczne staże doktorantów",
-  "nabor": null,
-  "program": "NAWA",
-  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2023-01-05",
-  "terminy": [
-   "2026-12-10"
-  ],
-  "etapy": [],
-  "godzina": "15:00",
-  "budzet_tekst": null,
-  "opis": "Wyjazdy zagraniczne na 3–6 miesięcy dla doktorantów realizujących projekty finansowane w konkursie NCN PRELUDIUM BIS 3; NAWA pokrywa koszty utrzymania w instytucji przyjmującej i dodatek mobilnościowy. Nabór ciągły do 10 grudnia 2026 r.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://nawa.gov.pl/naukowcy/nawa-preludium-bis/nawa-preludium-bis-3/ogloszenie",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NAWA: ogłoszenie o naborze nr 1 z 5.01.2023 (koniec naboru 10.12.2026, 15:00) i aktualność z 5.01.2023",
-  "sprawdzono": "2026-12-10",
-  "ogloszono": "2023-01-05",
-  "ciagly": true,
-  "pierwsze": "2023-01-05"
- },
- {
   "id": "NAWA-PRELUDIUM-BIS-4",
   "tytul": "PRELUDIUM BIS 4 NAWA – zagraniczne staże doktorantów",
   "nabor": null,

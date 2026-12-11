@@ -3,7 +3,7 @@
  "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "status": 200,
- "sprawdzono": "2026-12-10",
+ "sprawdzono": "2026-12-11",
  "wersja_regul": 2,
  "linki": [
   {
@@ -73,10 +73,6 @@
   {
    "tekst": "SONATA 22",
    "url": "https://finansowanienauki.nauka.gov.pl/sonata-22"
-  },
-  {
-   "tekst": "NAWA PRELUDIUM BIS 3",
-   "url": "https://finansowanienauki.nauka.gov.pl/nawa-preludium-bis-2-5"
   }
  ],
  "archiwum": [
