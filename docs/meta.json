@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14T05:55:03+00:00",
+ "aktualizacja": "2026-12-14T06:03:17+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 448,
  "wg_statusu": {
@@ -34,15 +34,15 @@
  "inne_wyniki": 188,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 45.6,
+ "czas_s": 48.9,
  "krajowe": {
-  "liczba": 38,
+  "liczba": 39,
   "zagraniczne": 8,
   "wg_instytucji": {
    "NCN": 13,
    "NCBR": 8,
    "NAWA": 6,
-   "FNP": 1,
+   "FNP": 2,
    "MNISW": 2,
    "VISEGRAD": 2,
    "EMBO": 3,
@@ -50,18 +50,18 @@
    "FULBRIGHT": 2
   },
   "orientacyjne": 6,
-  "sprawdzono": "2026-12-10"
+  "sprawdzono": "2026-12-14"
  },
  "przeglad": {
-  "data": "2026-12-10",
-  "dodano": 4,
+  "data": "2026-12-14",
+  "dodano": 1,
   "zaktualizowano": 0,
-  "pominieto": 13
+  "pominieto": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 205,
-  "kalendarz-najwazniejsze.ics": 51
+  "kalendarz.ics": 206,
+  "kalendarz-najwazniejsze.ics": 52
  },
- "strona_zlozona": "2026-12-14T05:55:03+00:00",
+ "strona_zlozona": "2026-12-14T06:03:17+00:00",
  "start_radaru": "2026-11-30"
 }
