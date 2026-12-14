@@ -8,11 +8,11 @@
  "linki": [
   {
    "tekst": "Awards",
-   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=9955391b72751cfc987801cb4cb59340"
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=ed641ef1db3d60772b7e62ebf97fd37ad2835ac68a9ec4e30fa34b8715d1face"
   },
   {
    "tekst": "Fellowships",
-   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=5be887c8156f79e61faefccc8290f187"
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=867eab500dc44304f1c0c895eb13905dc350998d6160e1c2a75460c75e6c1e81"
   },
   {
    "tekst": "Programme search",
@@ -31,7 +31,9 @@
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programme-search",
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=9955391b72751cfc987801cb4cb59340",
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=ed641ef1db3d60772b7e62ebf97fd37ad2835ac68a9ec4e30fa34b8715d1face",
   "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=5be887c8156f79e61faefccc8290f187",
+  "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=867eab500dc44304f1c0c895eb13905dc350998d6160e1c2a75460c75e6c1e81",
   "https://www.humboldt-foundation.de/en/privacy-policy"
  ]
 }
