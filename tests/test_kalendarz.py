@@ -41,12 +41,16 @@ UE = [
 ]
 
 
+WYKAZ = os.path.join(KAT, "data", "programy_strategiczne.json")
+
+
 def przygotuj():
     tmp = tempfile.mkdtemp()
     kal.DANE = os.path.join(tmp, "data")
     kal.STRONA = os.path.join(tmp, "docs")
     os.makedirs(kal.DANE)
     os.makedirs(kal.STRONA)
+    shutil.copy(WYKAZ, os.path.join(kal.DANE, "programy_strategiczne.json"))
     with open(os.path.join(kal.DANE, "krajowe.csv"), "w", encoding="utf-8") as f:
         f.write(CSV)
     with open(os.path.join(kal.DANE, "nabory.json"), "w", encoding="utf-8") as f:
@@ -108,7 +112,12 @@ def test_historia():
 def test_wydarzenia_i_ics():
     krajowe = [{"id": "NCN-OPUS-33", "tytul": "OPUS 33", "program": "NCN", "terminy": ["2027-06-15"], "etapy": [],
                 "opis": "Termin orientacyjny.", "godzina": None, "orientacyjny": True, "link": "https://www.ncn.gov.pl/"}]
-    lista = kal.wydarzenia(UE, krajowe, DZIS, "2028-06-01")
+    wykaz = kal.wczytaj_strategiczne(WYKAZ)
+    ue = [dict(r, filary=kal.filary_tematu(r)) for r in UE]      # bez szczegółów – filar według kodu tematu
+    for r in ue + krajowe:
+        if kal.strategiczny(dict(r, zrodlo="krajowe") if r in krajowe else r, wykaz):
+            r["strategiczny"] = True
+    lista = kal.wydarzenia(ue, krajowe, DZIS, "2028-06-01")
     tytuly = [w["tytul"] for w in lista]
     assert len(lista) == 3, tytuly                                       # dwa tematy CL2 razem, bez tematu z 2028 r.
     assert "Horyzont Europa: Culture, Creativity and Inclusive Society - 2027 – termin (2 tematy)" in tytuly, tytuly
@@ -116,8 +125,9 @@ def test_wydarzenia_i_ics():
     zwykle = [w["tytul"] for w in kal.wydarzenia([zwykly, UE[1]], [], DZIS, "2028-06-01")]
     assert zwykle == ["Horyzont Europa: nabór HORIZON-CL2-2027-01 (Call 01 - single stage (2027)) – termin (2 tematy)"], zwykle
     assert "NCN: OPUS 33 – termin orientacyjny" in tytuly, tytuly
-    najw = [w["tytul"] for w in lista if w["najwazniejsze"]]
-    assert najw == ["Horyzont Europa: ERC Consolidator Grant – termin", "NCN: OPUS 33 – termin orientacyjny"], najw
+    strat = [w["tytul"] for w in lista if w["strategiczne"]]
+    assert strat == ["Horyzont Europa: ERC Consolidator Grant – termin",
+                     "Horyzont Europa: Culture, Creativity and Inclusive Society - 2027 – termin (2 tematy)"], strat
     tekst = kal.plik_ics(lista, "Test", "Opis", kal.dt.datetime(2026, 12, 1, 12, tzinfo=kal.dt.timezone.utc))
     assert tekst.startswith("BEGIN:VCALENDAR\r\n") and tekst.endswith("END:VCALENDAR\r\n")
     assert tekst.count("BEGIN:VEVENT") == 3 and "DTSTART;VALUE=DATE:20270210" in tekst
@@ -140,10 +150,57 @@ def test_przebieg():
         assert os.path.exists(os.path.join(kal.DANE, "krajowe.json"))
         assert all("dziedziny" in r and r.get("pierwsze") for r in strona)
         assert meta["start_radaru"] == kal.START_RADARU
-        for plik in ("kalendarz.ics", "kalendarz-najwazniejsze.ics"):
-            tekst = open(os.path.join(kal.STRONA, plik), encoding="utf-8", newline="").read()
-            assert tekst.startswith("BEGIN:VCALENDAR") and "\r\n" in tekst
-        assert meta["kalendarze"]["kalendarz-najwazniejsze.ics"] < meta["kalendarze"]["kalendarz.ics"]
+        teksty = {}
+        for plik in ("kalendarz.ics", "kalendarz-strategiczne.ics", "kalendarz-najwazniejsze.ics"):
+            teksty[plik] = open(os.path.join(kal.STRONA, plik), encoding="utf-8", newline="").read()
+            assert teksty[plik].startswith("BEGIN:VCALENDAR") and "\r\n" in teksty[plik]
+        # dawny adres subskrypcji pokazuje to samo co nowy
+        assert teksty["kalendarz-najwazniejsze.ics"] == teksty["kalendarz-strategiczne.ics"]
+        assert "X-WR-CALNAME:Radar naborów UŚ – programy strategiczne" in teksty["kalendarz-strategiczne.ics"]
+        assert 0 < meta["kalendarze"]["kalendarz-strategiczne.ics"] < meta["kalendarze"]["kalendarz.ics"]
+        assert meta["strategiczne"]["ue"] == 4 and meta["strategiczne"]["krajowe"] == 0, meta["strategiczne"]
+        assert "zarządzenia nr 113" in meta["strategiczne"]["podstawa_krotko"]
+        assert {r["id"] for r in strona if r.get("strategiczny")} == {
+            "HORIZON-CL2-2027-01-DEMO-01", "HORIZON-CL2-2027-01-DEMO-02", "ERC-2027-COG", "HORIZON-EIC-2028-X"}
+    finally:
+        shutil.rmtree(tmp)
+
+
+def test_strategiczne():
+    """Wykaz z zał. nr 11 do zarządzenia nr 113: ERC, II i III filar Horyzontu Europa, FNP: MAB i TEAM-NET."""
+    tmp = przygotuj()
+    try:
+        os.makedirs(os.path.join(kal.DANE, "szczegoly"))
+        obszary = {
+            "HORIZON-MSCA-2027-PF-01": ["Horizon Europe (HORIZON)", "Excellent Science", "Marie Skłodowska-Curie Actions (MSCA)"],
+            "HORIZON-WIDERA-2027-01": ["Widening Participation and Strengthening the European Research Area", "Horizon Europe (HORIZON)"],
+            "HORIZON-INFRA-2027-01": ["Horizon Europe (HORIZON)", "Excellent Science", "Research infrastructures"],
+            "HORIZON-HLTH-2027-01": ["Horizon Europe (HORIZON)", "Global Challenges and European Industrial Competitiveness", "Health"],
+            "HORIZON-BRIDGING-2027-06-02": ["Horizon Europe (HORIZON)", "Excellent Science", "Marie Skłodowska-Curie Actions (MSCA)",
+                                            "Innovative Europe", "European innovation ecosystems"],
+            "HORIZON-EURATOM-2027-01": ["Foster the development of fusion energy"],
+        }
+        for ident, o in obszary.items():
+            json.dump({"id": ident, "obszary": o}, open(os.path.join(kal.DANE, "szczegoly", ident + ".json"), "w", encoding="utf-8"))
+        wykaz = kal.wczytaj_strategiczne(WYKAZ)
+        wynik = {}
+        for ident in obszary:
+            r = {"id": ident, "program": "EURATOM2027" if "EURATOM" in ident else "HORIZON",
+                 "flagi": ["MSCA"] if "MSCA" in ident else []}
+            r["filary"] = kal.filary_tematu(r)
+            wynik[ident] = kal.strategiczny(r, wykaz)
+        assert wynik == {"HORIZON-MSCA-2027-PF-01": False, "HORIZON-WIDERA-2027-01": False, "HORIZON-INFRA-2027-01": False,
+                         "HORIZON-HLTH-2027-01": True, "HORIZON-BRIDGING-2027-06-02": True,   # MSCA razem z III filarem
+                         "HORIZON-EURATOM-2027-01": False}, wynik
+        assert kal.filary_tematu({"id": "HORIZON-MISS-2027-01", "program": "HORIZON"}) == ["II"]   # bez szczegółów – po kodzie
+        assert kal.filary_tematu({"id": "DIGITAL-2027-AI-01", "program": "DIGITAL"}) == []
+        krajowe = {("FNP", "MAB FENG – nabór 1/2027"): True, ("FNP", "Międzynarodowe Agendy Badawcze – nabór Teaming"): True,
+                   ("FNP", "TEAM NET FENG – nabór 1/2027"): True, ("FNP", "TEAM-NET"): True,
+                   ("FNP", "FIRST TEAM – nabór 1/2027"): False, ("FNP", "PRIME – wsparcie komercjalizacji"): False,
+                   ("NCN", "MAB – inny program"): False, ("NAWA", "Partnerstwa strategiczne NAWA"): False}
+        for (instytucja, nazwa), oczekiwane in krajowe.items():
+            r = {"zrodlo": "krajowe", "program": instytucja, "tytul": nazwa}
+            assert kal.strategiczny(r, wykaz) == oczekiwane, (instytucja, nazwa)
     finally:
         shutil.rmtree(tmp)
 
@@ -197,6 +254,7 @@ if __name__ == "__main__":
     test_dziedziny()
     test_historia()
     test_wydarzenia_i_ics()
+    test_strategiczne()
     test_przebieg()
     test_nabory_ciagle()
     test_nowosci_krajowe()

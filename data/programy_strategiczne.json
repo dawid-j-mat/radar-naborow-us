@@ -1,0 +1,26 @@
+{
+ "nazwa": "Programy strategiczne Uczelni",
+ "podstawa": "Załącznik nr 11 do zarządzenia nr 113 Rektora Uniwersytetu Śląskiego w Katowicach z dnia 14 lipca 2025 r. – wykaz projektów wpisujących się w strategię Uczelni",
+ "podstawa_krotko": "zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.",
+ "wykaz": [
+  "Projekty finansowane przez Europejską Radę do Spraw Badań Naukowych (ERC).",
+  "Projekty finansowane w ramach II i III filaru programu ramowego UE w zakresie badań i innowacji (Horyzont Europa).",
+  "Programy Fundacji na rzecz Nauki Polskiej: Międzynarodowe Agendy Badawcze, TEAM-NET."
+ ],
+ "objasnienie": "II filar Horyzontu Europa to klastry tematyczne (zdrowie; kultura, kreatywność i społeczeństwo włączające; bezpieczeństwo cywilne; cyfryzacja, przemysł i przestrzeń kosmiczna; klimat, energia i mobilność; żywność, biogospodarka i środowisko) oraz misje UE i wspólne przedsięwzięcia (JU), a III filar – Europejska Rada ds. Innowacji (EIC) i europejskie ekosystemy innowacji. MSCA, infrastruktury badawcze i działania Widening należą do innych części programu, więc wykaz ich nie obejmuje.",
+ "reguly": {
+  "ue_flagi": [
+   "ERC"
+  ],
+  "ue_filary": [
+   "II",
+   "III"
+  ],
+  "krajowe": [
+   {
+    "instytucja": "FNP",
+    "nazwa": "(?i)\\bMAB\\b|Międzynarodow\\w* Agend\\w* Badawcz\\w*|International Research Agendas|\\bIRAP\\b|\\bTEAM[- ]?NET\\b"
+   }
+  ]
+ }
+}

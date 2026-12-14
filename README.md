@@ -51,7 +51,8 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 - **Nowości.** `data/historia.json` zapamiętuje, kiedy konkurs pojawił się na radarze; przez 7 dni ma znacznik „nowość”.
 - **Wybrane.** Gwiazdka zapisuje konkurs w przeglądarce; wybrane można dodać razem do kalendarza (jeden plik .ics) albo wysłać jako link `?wybrane=KOD1,KOD2`.
 - **Linki do widoków.** Filtry zapisują się w adresie strony (np. `?dziedzina=H&konkursy=krajowe`), więc widok można wysłać.
-- **Subskrypcja.** `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz-najwazniejsze.ics` – nabory krajowe oraz ERC, MSCA i Widening; kalendarz odświeża się sam (Outlook, Google, Apple). Plik `kalendarz.ics` ze wszystkimi terminami powstaje nadal, ale nie jest pokazywany na stronie.
+- **Programy strategiczne.** Zakładka „Strategiczne” pokazuje konkursy z wykazu programów wpisujących się w strategię Uczelni – załącznik nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.: ERC, II i III filar Horyzontu Europa (klastry, misje, wspólne przedsięwzięcia, EIC, ekosystemy innowacji) oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET. Wykaz zapisany jako reguły jest w `data/programy_strategiczne.json` – po zmianie zarządzenia wystarczy poprawić ten plik. Filar tematu UE automat odczytuje z opisu programu w Portalu F&T (`obszary` w `data/szczegoly/`); nabory FNP rozpoznaje po nazwie.
+- **Subskrypcja.** `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz-strategiczne.ics` – konkursy z programów strategicznych; kalendarz odświeża się sam (Outlook, Google, Apple). Dawny adres `kalendarz-najwazniejsze.ics` działa dalej i pokazuje to samo. Plik `kalendarz.ics` ze wszystkimi terminami powstaje nadal, ale nie jest pokazywany na stronie.
 
 ## Pliki z danymi
 
@@ -60,6 +61,7 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/nabory.json` | tematy UE: kod, tytuł, nabór, program, obszar, status, otwarcie, terminy, budżet, liczba grantów, kwota na projekt, flagi (SSH, Widening, MSCA, ERC, FSTP, ryczałt), link do portalu |
 | `data/szczegoly/<KOD>.json` | to samo oraz opis tematu, warunki, słowa kluczowe i tagi |
 | `data/krajowe.csv`, `data/krajowe.json` | nabory krajowe: plik do edycji i jego sprawdzona wersja |
+| `data/programy_strategiczne.json` | wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113 Rektora UŚ) zapisany jako reguły dla zakładki „Strategiczne” |
 | `data/inne.json` | pozostałe wyniki wyszukiwarki, np. nabory finansowania kaskadowego |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |

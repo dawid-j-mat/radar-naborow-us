@@ -7,12 +7,16 @@ Wejście:
   data/nabory.json   – tematy z Portalu F&T (wynik pobierz_nabory.py)
   data/meta.json     – meta automatu UE
   data/krajowe.csv   – nabory krajowe wpisywane ręcznie (NCN, NCBR, NAWA, FNP, MNiSW…)
+  data/programy_strategiczne.json – wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113
+                                    Rektora UŚ z 14 lipca 2025 r.) zapisany jako reguły
 
 Wynik:
   data/krajowe.json                – nabory krajowe po sprawdzeniu (do dopasowań)
   data/historia.json               – kiedy każdy nabór pojawił się na radarze (znacznik „nowość”)
-  docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem (z dziedzinami i słowami kluczowymi)
-  docs/kalendarz-najwazniejsze.ics – subskrypcja: ERC, MSCA, Widening i nabory krajowe
+  docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem (z dziedzinami, słowami kluczowymi i znacznikiem
+                                     „strategiczny”)
+  docs/kalendarz-strategiczne.ics  – subskrypcja: konkursy z programów strategicznych Uczelni
+  docs/kalendarz-najwazniejsze.ics – ten sam kalendarz pod dawnym adresem (dla wcześniejszych subskrypcji)
   docs/kalendarz.ics               – wszystkie terminy (nie pokazujemy go na stronie; zostaje dla dawnych subskrypcji)
 """
 import csv
@@ -57,7 +61,12 @@ STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: 
 # I – inżynieryjno-techniczne, M – medyczne i o zdrowiu; „*” – konkurs otwarty dla wszystkich dziedzin.
 DZIEDZINY = {"H", "S", "P", "I", "M"}
 START_RADARU = "2026-11-30"  # wszystko, co było na radarze w dniu startu, nie jest „nowością”
-NAJWAZNIEJSZE_FLAGI = {"ERC", "MSCA", "Widening"}
+# Filary Horyzontu Europa według opisów z Portalu F&T (programmeDivision); gdy szczegółów brak – według kodu tematu.
+FILARY_OPISY = {"Excellent Science": "I", "Global Challenges and European Industrial Competitiveness": "II",
+                "Innovative Europe": "III", "Widening Participation and Strengthening the European Research Area": "ERA"}
+FILARY_KODY = [(re.compile(r"^HORIZON-(CL\d|HLTH|MISS|JU-|EUSPA|NEB|NATURE|CID)"), "II"),
+               (re.compile(r"^HORIZON-(EIC|EIE|EIT)"), "III"), (re.compile(r"^HORIZON-(MSCA|INFRA)|^ERC-"), "I"),
+               (re.compile(r"^HORIZON-WIDERA"), "ERA")]
 HORYZONT_MIESIECY = 18
 LOG = []
 
@@ -280,6 +289,45 @@ def odmiana(n, jeden, kilka, wiele):
     return kilka if 2 <= d <= 4 and not 12 <= s <= 14 else wiele
 
 
+# ---------- programy strategiczne Uczelni ----------
+
+def nazwa_pliku_szczegolow(ident):
+    return re.sub(r"[^A-Za-z0-9._-]", "_", ident) + ".json"
+
+
+def filary_tematu(r):
+    """Filary Horyzontu Europa tematu UE: I, II, III albo ERA (Widening i Europejska Przestrzeń Badawcza)."""
+    if r.get("program") != "HORIZON" and not r["id"].startswith(("HORIZON-", "ERC-")):
+        return []
+    szcz = wczytaj_json(os.path.join(DANE, "szczegoly", nazwa_pliku_szczegolow(r["id"])), {}) or {}
+    filary = {FILARY_OPISY[o] for o in szcz.get("obszary") or [] if o in FILARY_OPISY}
+    if not filary:
+        filary = {filar for wzor, filar in FILARY_KODY if wzor.search(r["id"])}
+    return sorted(filary, key=["I", "II", "III", "ERA"].index)
+
+
+def wczytaj_strategiczne(sciezka):
+    dane = wczytaj_json(sciezka, None)
+    if not dane:
+        log("strategiczne: brak pliku z wykazem – zakładka „Strategiczne” będzie pusta")
+        return {"reguly": {}}
+    for regula in dane.get("reguly", {}).get("krajowe", []):
+        regula["wzor"] = re.compile(regula["nazwa"])
+    return dane
+
+
+def strategiczny(r, wykaz):
+    """Czy konkurs należy do programów z wykazu Uczelni (ERC, II i III filar HE, wskazane programy FNP)."""
+    reguly = wykaz.get("reguly") or {}
+    if r.get("zrodlo") == "krajowe":
+        return any(r.get("program") == regula["instytucja"] and regula["wzor"].search(r.get("tytul") or "")
+                   for regula in reguly.get("krajowe", []))
+    flagi = set(r.get("flagi") or [])
+    if flagi & set(reguly.get("ue_flagi", [])):
+        return True
+    return bool(set(r.get("filary") or []) & set(reguly.get("ue_filary", [])))
+
+
 def wydarzenia(tematy_ue, krajowe, dzis, granica):
     """Zwraca listę wydarzeń: tematy UE jednego naboru z tym samym terminem razem, nabory krajowe osobno."""
     grupy = {}
@@ -309,9 +357,8 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
         if len(tematy) > 15:
             linie.append(f"… i {len(tematy) - 15} innych")
         linie.append("Szczegóły: " + url)
-        flagi = {f for t in tematy for f in t.get("flagi") or []}
         wynik.append({"klucz": f"{nabor}|{termin}", "data": termin, "tytul": tytul, "opis": "\n".join(linie),
-                      "url": url, "najwazniejsze": bool(flagi & NAJWAZNIEJSZE_FLAGI)})
+                      "url": url, "strategiczne": any(t.get("strategiczny") for t in tematy)})
     for r in krajowe:
         etapy = r.get("etapy") or [""] * len(r["terminy"])
         for termin, etap in zip(r["terminy"], etapy):
@@ -324,7 +371,7 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
             wynik.append({"klucz": f"{r['id']}|{termin}", "data": termin,
                           "tytul": f"{SKROTY.get(r['program'], r['program'])}: {r['tytul']} – {dopisek}",
                           "opis": f"{r.get('opis') or ''}{godzina}\nSzczegóły: {r['link']}",
-                          "url": r["link"], "najwazniejsze": r.get("zasieg") != "zagraniczny"})
+                          "url": r["link"], "strategiczne": bool(r.get("strategiczny"))})
     wynik.sort(key=lambda w: (w["data"], w["tytul"]))
     return wynik
 
@@ -357,7 +404,13 @@ def main(dzis=None):
     tematy_ue = wczytaj_json(os.path.join(DANE, "nabory.json"), [])
     meta = wczytaj_json(os.path.join(DANE, "meta.json"), {}) or {}
     krajowe = wczytaj_krajowe(os.path.join(DANE, "krajowe.csv"), dzis)
+    wykaz = wczytaj_strategiczne(os.path.join(DANE, "programy_strategiczne.json"))
     log(f"UE: {len(tematy_ue)} tematów z automatu")
+    for r in tematy_ue:
+        r["filary"] = filary_tematu(r)
+    for r in tematy_ue + krajowe:
+        if strategiczny(r, wykaz):
+            r["strategiczny"] = True
 
     razem = [dict(r, zrodlo="ue", dziedziny=dziedziny_ue(r), slowa=slowa_kluczowe(r["id"])) for r in tematy_ue] + krajowe
     razem.sort(key=lambda r: (next((t for t in r.get("terminy") or [] if t >= dzis), "9999-12-31"), r["id"]))
@@ -372,12 +425,17 @@ def main(dzis=None):
                 r["pierwsze"] = min(wczesniej)
 
     lista = wydarzenia(tematy_ue, krajowe, dzis, granica)
-    najwazniejsze = [w for w in lista if w["najwazniejsze"]]
+    strategiczne = [w for w in lista if w["strategiczne"]]
+    ics_strategiczne = plik_ics(strategiczne, "Radar naborów UŚ – programy strategiczne",
+                                "Konkursy z wykazu programów strategicznych Uczelni (" + (wykaz.get("podstawa_krotko") or "") +
+                                "): ERC, II i III filar Horyzontu Europa, programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET. "
+                                + ADRES_STRONY, teraz)
     pliki = {
         "kalendarz.ics": plik_ics(lista, "Radar naborów UŚ – wszystkie terminy",
                                   "Terminy naborów UE (tematy jednego naboru razem) i krajowych. " + ADRES_STRONY, teraz),
-        "kalendarz-najwazniejsze.ics": plik_ics(najwazniejsze, "Radar naborów UŚ – najważniejsze",
-                                                "Konkursy ERC, MSCA i Widening oraz nabory krajowe. " + ADRES_STRONY, teraz),
+        "kalendarz-strategiczne.ics": ics_strategiczne,
+        # dawny adres subskrypcji „najważniejsze” – po zmianie zakładki pokazuje to samo co „strategiczne”
+        "kalendarz-najwazniejsze.ics": ics_strategiczne,
     }
     wg_instytucji = {}
     for r in krajowe:
@@ -391,7 +449,10 @@ def main(dzis=None):
         "sprawdzono": max((r["sprawdzono"] for r in krajowe if r["sprawdzono"]), default=None),
     }
     meta["przeglad"] = wczytaj_json(os.path.join(DANE, "zrodla", "przeglad.json"), None)
-    meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-najwazniejsze.ics": len(najwazniejsze)}
+    meta["strategiczne"] = {k: wykaz.get(k) for k in ("nazwa", "podstawa", "podstawa_krotko", "wykaz", "objasnienie")}
+    meta["strategiczne"].update({"ue": sum(1 for r in tematy_ue if r.get("strategiczny")),
+                                 "krajowe": sum(1 for r in krajowe if r.get("strategiczny"))})
+    meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-strategiczne.ics": len(strategiczne)}
     meta["strona_zlozona"] = teraz.isoformat(timespec="seconds")
     meta["start_radaru"] = START_RADARU
 
@@ -402,7 +463,8 @@ def main(dzis=None):
     for nazwa, tresc in pliki.items():
         with open(os.path.join(STRONA, nazwa), "w", encoding="utf-8", newline="") as f:
             f.write(tresc)
-    log(f"kalendarz: {len(razem)} pozycji na stronie; wydarzenia: {len(lista)} (najważniejsze: {len(najwazniejsze)})")
+    log(f"kalendarz: {len(razem)} pozycji na stronie; wydarzenia: {len(lista)} (strategiczne: {len(strategiczne)}); "
+        f"konkursy strategiczne: UE {meta['strategiczne']['ue']}, krajowe {meta['strategiczne']['krajowe']}")
     with open(os.path.join(DANE, "ostatnie_uruchomienie.txt"), "a", encoding="utf-8") as f:
         f.write("\n".join(LOG) + "\n")
     return 0

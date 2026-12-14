@@ -1246,5 +1246,36 @@
   "ogloszono": "2026-12-01",
   "ciagly": false,
   "pierwsze": "2026-12-01"
+ },
+ {
+  "id": "NAWA-TOP200-2026",
+  "tytul": "TOP200 im. Weigla – drugi nabór",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-11",
+  "terminy": [
+   "2027-03-01"
+  ],
+  "etapy": [],
+  "godzina": "15:00",
+  "budzet_tekst": "17 mln zł",
+  "opis": "Zatrudnienie w polskiej uczelni lub instytucie naukowca z doświadczeniem w zagranicznym ośrodku z pierwszej dwusetki rankingu szanghajskiego, QS lub THE: Junior Fellow (24–36 mies., do 1,24 mln zł) albo Senior Fellow (36–48 mies., do 2,38 mln zł), z możliwym komponentem badawczym NCN lub NCBR do 400 tys. zł. Wniosek po angielsku składa instytucja przyjmująca.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/naukowcy/top200-nawa/ogloszenie",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: aktualność „TOP200 im. Weigla – nowy nabór” i strona naboru (ogłoszenie nr 36/2026 z 11.12.2026)",
+  "sprawdzono": "2026-12-14",
+  "ogloszono": "2026-12-11",
+  "ciagly": false,
+  "pierwsze": "2026-12-11"
  }
 ]

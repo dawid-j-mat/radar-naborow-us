@@ -522,5 +522,48 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Wiadomość MNiSW z 11.12.2026 o dodatkowych ponad 19 mln zł dotacji dla 202 uczelni na świadczenia dla studentów – nie nabór.",
   "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "NAWA",
+  "tekst": "TOP200 im. Weigla",
+  "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się wybitni naukowcy z uczelni zajmujących miejsca od 1 do 200…”, kontakt top200@nawa.gov.pl, źródło https://nawa.gov.pl/naukowcy/top200-nawa; zestawienie portalu podaje koniec naboru 1.03.2027. Strona NAWA (kopia z 21.09.2026) pokazuje tylko nabór 2026 (do 27.02.2026; budżet 17 mln zł; zatrudnienie Junior lub Senior Fellow w uczelni lub instytucie na 2–4 lata), a strona ogłoszenia nie zawiera treści. Sprawdzić u źródła, czy NAWA ogłosiła nabór 2027 (kto składa wniosek, otwarcie, termin, godzina). Sprawdzono ponownie 10.12.2026: strony NAWA dostępne w wynikach wyszukiwarki pokazują tylko nabór ogłoszony 12.11.2025 (ogłoszenie nr 42/2025, termin 27.02.2026); polskiej strony programu (https://nawa.gov.pl/naukowcy/top200-nawa) nie udało się otworzyć – nie ma jej w wynikach wyszukiwarki. 14.12.2026: NAWA ogłosiła nowy nabór – angielska strona naboru (https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications) ma nagłówek „Call for applications for participation in the TOP200 NAWA Programme No. 36/2026 of 11 December 2026”; harmonogram portalu MNiSW Fundusze podaje koniec naboru 1.03.2027. Ogłoszenia (PDF) i polskich stron naboru nie ma w wynikach wyszukiwarki, a ich otwarcie wymaga zgody właściciela zadania – nie potwierdzono wnioskodawcy, terminu, godziny ani kwot. Zob. pozycje NAWA „TOP200 im. Weigla – nowy nabór” i „TOP200 im. Weigla – drugi nabór”.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wpis portalu MNiSW „Fundusze” o tym samym naborze co NAWA-TOP200-2026 (koniec naboru 1.03.2027) – dopisany ze strony NAWA.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "TOP200 im. Weigla – nowy nabór",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/top200-2026",
+  "wykryto": "2026-12-11",
+  "uwaga": "Sprawdzono 14.12.2026: nowy (drugi) nabór TOP200 im. Weigla – NAWA, ogłoszenie nr 36/2026 z 11.12.2026 (nagłówek angielskiej strony naboru https://nawa.gov.pl/en/scientists/top200-nawa/call-for-applications; tekst ogłoszenia: https://nawa.gov.pl/images/TOP200/TOP200-2026/0.-TOP200_Weigl_2026_Call_for_applications_EN.pdf). Harmonogram aktualnych naborów portalu MNiSW Fundusze podaje koniec naboru 1.03.2027 – niepotwierdzone u NAWA. Ani ta aktualność, ani PDF ogłoszenia, ani polska strona naboru nie pojawiają się w wynikach wyszukiwarki, a ich otwarcie wymaga zgody właściciela zadania (prośba o zgodę wygasła bez odpowiedzi) – nie potwierdzono, kto składa wniosek, terminu, godziny ani kwot. Dopisać po odczytaniu ogłoszenia.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Aktualność NAWA o tym samym naborze co strona naboru „TOP200 im. Weigla – drugi nabór” (dopisany jako NAWA-TOP200-2026); potwierdza termin 1.03.2027, godz. 15:00, i kwoty.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NAWA-NABORY",
+  "instytucja": "NAWA",
+  "tekst": "TOP200 im. Weigla – drugi nabór",
+  "url": "https://nawa.gov.pl/trwajace-2/top200-im-weigla-drugi-nabor",
+  "wykryto": "2026-12-11",
+  "uwaga": "Sprawdzono 14.12.2026: ten sam nabór co aktualność NAWA „TOP200 im. Weigla – nowy nabór” (ogłoszenie nr 36/2026 z 11.12.2026), widoczny na liście naborów trwających NAWA (stan z 13.12.2026). Strony nie ma w wynikach wyszukiwarki – dopisać razem z tamtą pozycją po odczytaniu ogłoszenia.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Drugi nabór TOP200 im. Weigla (NAWA, ogłoszenie nr 36/2026 z 11.12.2026), odczytany z fiszki strony naboru: wnioski do 1.03.2027, godz. 15:00, budżet 17 mln zł, Junior Fellow do 1 243 200 zł, Senior Fellow do 2 377 600 zł – dopisany jako NAWA-TOP200-2026.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Video z projektu Balneum Glacensis",
+  "url": "https://www.cz-pl.eu/blog/130/video-z-projektu-balneum-glacensis",
+  "wykryto": "2026-12-14",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wpis na blogu Interreg Czechy–Polska z filmem o zrealizowanym projekcie Balneum Glacensis – nie nabór.",
+  "przejrzano": "2026-12-14"
  }
 ]

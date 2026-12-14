@@ -76,6 +76,9 @@
   .widok .ile { display: inline-block; min-width: 22px; margin-left: 6px; padding: 0 6px; background: var(--granat-4); color: var(--granat); font-size: 13px; text-align: center; }
   .widok[aria-pressed="true"] .ile { background: var(--pomaranczowy); }
   .widok .opis-widoku { font-weight: 400; font-size: 13px; }
+  .opis-zakladki { margin: 10px 0 0; font-size: 15px; color: var(--granat-1); max-width: 70em; }
+  .opis-zakladki strong { color: var(--granat); }
+  .opis-zakladki .objasniany { position: relative; }
 
   /* filtry */
   .filtry { background: var(--pole); padding: 16px; display: grid; grid-template-columns: 1.9fr 1.7fr 1.05fr 1.25fr auto; gap: 12px 16px; align-items: end; }
@@ -210,6 +213,7 @@
         <h2>Jak korzystać</h2>
         <ul>
           <li>Zawęź listę hasłem, dziedziną lub terminem; pozostałe opcje są pod „Więcej filtrów”. Hasła szukamy też w słowach kluczowych konkursu.</li>
+          <li>Zakładka „Strategiczne” pokazuje konkursy z programów, które według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r. wpisują się w strategię Uczelni: ERC, II i III filar Horyzontu Europa (m.in. klastry tematyczne, misje UE i EIC) oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET.</li>
           <li>Zaznacz gwiazdką ciekawe konkursy – potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
           <li>Przy naborach, w których wnioski przyjmuje się na bieżąco, podajemy datę końca naboru, a jeśli nabór dopiero się otworzy – datę otwarcia („od”).</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Najedź na oznaczenie, np. „projekt badawczy” albo „ryczałt”, żeby zobaczyć objaśnienie.</li>
@@ -220,7 +224,7 @@
         <ul>
           <li>Przy każdym konkursie „dodaj do kalendarza” otwiera gotowe wydarzenie w Outlooku (konto uczelniane) albo w Google – wystarczy je zapisać.</li>
           <li>Wybrane gwiazdką konkursy pobierzesz razem jako plik .ics. W Outlooku w przeglądarce dodasz go przez Dodaj kalendarz → Przekaż z pliku.</li>
-          <li>Najważniejsze konkursy – ERC, MSCA, Widening i krajowe – możesz też dodać jako kalendarz, który sam się aktualizuje:</li>
+          <li>Konkursy z programów strategicznych Uczelni – ERC, II i III filar Horyzontu Europa oraz programy FNP z wykazu – możesz też dodać jako kalendarz, który sam się aktualizuje:</li>
         </ul>
         <button type="button" class="przycisk" id="kopiuj-subskrypcje">Kopiuj adres kalendarza</button>
         <p class="komunikat" id="komunikat-sub" role="status" aria-live="polite"></p>
@@ -240,9 +244,10 @@
 
   <nav class="widoki" aria-label="Widok listy">
     <button type="button" class="widok" data-widok="wszystkie" aria-pressed="true">Wszystkie konkursy</button>
-    <button type="button" class="widok" data-widok="najwazniejsze" aria-pressed="false" title="Konkursy ERC, MSCA i Widening oraz nabory krajowe">Najważniejsze <span class="opis-widoku">(ERC, MSCA, Widening, krajowe)</span></button>
+    <button type="button" class="widok" data-widok="strategiczne" aria-pressed="false" title="Programy wpisujące się w strategię Uczelni – według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.">Strategiczne <span class="opis-widoku">(ERC, II i III filar Horyzontu Europa, FNP)</span></button>
     <button type="button" class="widok" data-widok="wybrane" aria-pressed="false">Wybrane<span class="ile" id="ile-wybranych">0</span></button>
   </nav>
+  <p class="opis-zakladki" id="opis-zakladki" hidden></p>
 
   <form class="filtry" id="filtry" onsubmit="return false">
     <div class="szukaj">
@@ -383,7 +388,6 @@
     "FSTP": ["granty kaskadowe", "Projekt przekaże część budżetu dalej w otwartych naborach (FSTP). Warto śledzić także jako przyszły odbiorca takich grantów."],
     "ryczałt": ["ryczałt", "Rozliczenie kwotą ryczałtową (lump sum): budżet ustala się z góry dla pakietów prac, a wypłata zależy od ich wykonania, nie od faktur. Budżet wniosku przygotowuje się inaczej niż zwykle."]
   };
-  var NAJWAZNIEJSZE = ["ERC", "MSCA", "Widening"];
   var GWIAZDKA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.9 6.4.7-4.8 4.3 1.4 6.3L12 16.8 6.3 20l1.4-6.3L2.9 9.4l6.4-.7z"/></svg>';
   var KLUCZ_WYBRANYCH = "radar-naborow-wybrane";
 
@@ -429,7 +433,8 @@
     if (r.program_nazwa) return r.program_nazwa.replace(/\s*\([^)]*\)\s*$/, "");
     return r.program || "inny";
   }
-  function najwazniejszy(r) { return (krajowy(r) && !zagraniczny(r)) || (r.flagi || []).some(function (f) { return NAJWAZNIEJSZE.indexOf(f) >= 0; }); }
+  // Programy strategiczne Uczelni – znacznik ustawia automat według data/programy_strategiczne.json.
+  function strategiczny(r) { return !!r.strategiczny; }
   function rodzajKod(r) {
     if (!r.dzialanie) return null;
     var t = r.dzialanie.split(" ")[0].toUpperCase();
@@ -573,8 +578,9 @@
     if (p.get("nabory") && !p.get("konkursy")) p.set("konkursy", p.get("nabory"));
     Object.keys(POLA).forEach(function (k) { if (p.has(k)) el(POLA[k]).value = p.get(k); });
     Object.keys(POLA_WYBORU).forEach(function (k) { if (p.get(k) === "1") el(POLA_WYBORU[k]).checked = true; });
-    if (p.get("najwazniejsze") === "1") widok = "najwazniejsze";
-    if (["najwazniejsze", "wybrane"].indexOf(p.get("widok")) >= 0) widok = p.get("widok");
+    // dawne linki do zakładki „Najważniejsze” otwierają zakładkę „Strategiczne”, która ją zastąpiła
+    if (p.get("najwazniejsze") === "1" || p.get("widok") === "najwazniejsze") widok = "strategiczne";
+    if (["strategiczne", "wybrane"].indexOf(p.get("widok")) >= 0) widok = p.get("widok");
     if (p.get("q") && !p.has("okres")) el("f-okres").value = "";
     if (p.get("wybrane")) {
       zLinku = p.get("wybrane").split(",").filter(function (id) { return poId[id]; });
@@ -593,7 +599,7 @@
   function pasujeDoFiltrow(r, dzis, f) {
     var t = najblizszy(r, dzis);
     if (!aktualny(r, dzis)) return false;
-    if (widok === "najwazniejsze" && !najwazniejszy(r)) return false;
+    if (widok === "strategiczne" && !strategiczny(r)) return false;
     var k = kluczowa(r, dzis);
     if (f.granica && k.data && k.data > f.granica) return false;
     if (f.zrodlo && rodzajZrodla(r) !== f.zrodlo) return false;
@@ -634,7 +640,8 @@
     });
 
     var aktualne = dane.filter(function (r) { return aktualny(r, dzis); });
-    var naWidoku = widok === "najwazniejsze" ? aktualne.filter(najwazniejszy).length : aktualne.length;
+    var naWidoku = widok === "strategiczne" ? aktualne.filter(strategiczny).length : aktualne.length;
+    opisZakladki();
     el("podsumowanie").textContent = widok === "wybrane"
       ? (zLinku ? "Wybór przesłany w linku: " : "Twoje wybrane: ") + wynik.length + " " + odmiana(wynik.length, "konkurs", "konkursy", "konkursów") + "."
       : "Pokazuję " + wynik.length.toLocaleString("pl-PL") + " z " + naWidoku.toLocaleString("pl-PL") + " " + odmiana(naWidoku, "aktualnego konkursu", "aktualnych konkursów", "aktualnych konkursów") + ".";
@@ -794,6 +801,22 @@
     return kal;
   }
 
+  function opisZakladki() {
+    var p = el("opis-zakladki"), s = meta.strategiczne;
+    p.hidden = widok !== "strategiczne" || !s;
+    if (p.hidden || p.childNodes.length) return;
+    var b = document.createElement("strong"); b.textContent = "Programy strategiczne Uczelni";
+    p.appendChild(b);
+    p.appendChild(document.createTextNode(" według " + (s.podstawa_krotko || "wykazu Uczelni") + ": ERC, "));
+    var f = document.createElement("span"); f.textContent = "II i III filar Horyzontu Europa";
+    if (s.objasnienie) {
+      f.className = "objasniany"; f.tabIndex = 0;
+      f.setAttribute("data-objasnienie", s.objasnienie); f.setAttribute("aria-label", "II i III filar Horyzontu Europa: " + s.objasnienie);
+    }
+    p.appendChild(f);
+    p.appendChild(document.createTextNode(" oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET."));
+  }
+
   function legenda() {
     var wpisy = [["projekt badawczy", "", RODZAJE.RIA[1]], ["projekt wdrożeniowy", "", RODZAJE.IA[1]], ["działania wspierające", "", RODZAJE.CSA[1]],
       ["ryczałt", "jasny", FLAGI["ryczałt"][1]], ["udział SSH", "jasny", FLAGI.SSH[1]], ["Widening", "jasny", FLAGI.Widening[1]],
@@ -838,7 +861,7 @@
     document.addEventListener("focusin", ustawDymek);
     wybrane = wczytajWybrane();
     el("kopiuj-subskrypcje").addEventListener("click", function () {
-      kopiuj(new URL("kalendarz-najwazniejsze.ics", location.href).href, "komunikat-sub", "Skopiowano adres – wklej go w swoim kalendarzu.");
+      kopiuj(new URL("kalendarz-strategiczne.ics", location.href).href, "komunikat-sub", "Skopiowano adres – wklej go w swoim kalendarzu.");
     });
     el("wiecej").addEventListener("click", function () {
       var ukryj = !el("wiecej-filtrow").hidden;
