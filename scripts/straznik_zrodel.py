@@ -6,15 +6,24 @@ z poprzednią. Każdy nowy link – np. nowe ogłoszenie o naborze, także pod n
 do kolejki data/zrodla/nowe.json. Kolejkę przegląda asystent AI według agent/INSTRUKCJA.md: sprawdza
 ogłoszenie u źródła i dopisuje konkurs do data/krajowe.csv.
 
-Zapisuje wyłącznie publiczne tytuły i adresy stron. Błąd jednego źródła nie przerywa pozostałych.
+Fiszki: dla każdej pozycji z kolejki i dla wierszy data/krajowe.csv, które asystent ma sprawdzić (przewidywane
+albo z terminem w ciągu 30 dni), strażnik zapisuje w data/zrodla/fiszki/ wyciąg z treści strony – razem
+z dołączonym PDF-em ogłoszenia lub regulaminu. Asystent czyta fiszki z repozytorium i nie musi sam otwierać
+stron, których nie ma jeszcze w wyszukiwarce (w przebiegu bez nadzoru wymagałoby to zgody).
+
+Zapisuje wyłącznie publiczne treści stron instytucji. Błąd jednego źródła nie przerywa pozostałych.
 """
 import csv
 import datetime as dt
+import hashlib
+import io
 import json
 import os
 import re
 import sys
 import time
+import zipfile
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urldefrag
 
@@ -146,7 +155,417 @@ def sprawdz_zrodlo(zrodlo, dzis, pobieranie=pobierz):
     return nowe
 
 
-def main(dzis=None, pobieranie=pobierz):
+# ---------- fiszki: wyciągi z ogłoszeń dla asystenta AI ----------
+#
+# Fiszka to wyciąg z treści strony: początek tekstu, zdania z datami, kwotami i warunkami, to samo z dołączonego
+# PDF-u ogłoszenia lub regulaminu oraz lista odnośników. Automat pobiera tylko strony instytucji: adresy z list
+# zapisanych w data/zrodla/stan/, z zrodla/zrodla.csv i z data/krajowe.csv, a także odnośniki z fiszek tych stron
+# (jeden krok dalej). Nie jest więc pośrednikiem do dowolnych adresów – adres spoza tych list dostaje wpis z uwagą.
+
+DNI_PRZEGLADU = 30           # wiersze krajowe z terminem w ciągu tylu dni dostają fiszkę (krok 6 instrukcji)
+MAKS_HTML = 4_000_000        # bajtów
+MAKS_DOKUMENT = 15_000_000   # bajtów (PDF, DOCX)
+MAKS_STRON_PDF = 25
+MAKS_DOKUMENTOW = 2
+MAKS_ODNOSNIKOW = 40
+POCZATEK = 1500              # znaków początku treści strony (dokumentu: połowa)
+MAKS_ZDAN = 30
+BLOKOWE = {"p", "div", "li", "ul", "ol", "h1", "h2", "h3", "h4", "h5", "h6", "br", "tr", "table", "section", "article",
+           "main", "dd", "dt", "dl", "blockquote", "figcaption", "td", "th", "hr", "summary", "details"}
+POZA_TRESCIA = {"script", "style", "noscript", "template", "nav", "header", "footer", "form", "aside", "svg"}
+TYLKO_SKRYPTY = {"script", "style", "noscript", "template", "svg"}
+MIESIACE = r"stycz|lut|marc|marz|kwie|maj|czerw|lip|sierp|wrze|pa[zź]dz|listop|grud|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec"
+DATA = re.compile(rf"(?i)\b\d{{1,2}}[./]\d{{1,2}}[./]\d{{2,4}}\b|\b\d{{4}}-\d{{2}}-\d{{2}}\b|\b\d{{1,2}}\s+(?:{MIESIACE})\w*\.?\s+\d{{4}}"
+                  rf"|\b(?:{MIESIACE})\w*\s+\d{{1,2}},?\s+\d{{4}}")
+KWOTA = re.compile(r"(?i)\d[\d\s.,]*\s*(?:zł|pln|eur\b|euro|€|chf|usd|nok|mln|mld|tys\.)|(?:€|eur)\s*\d")
+SLOWA = re.compile(r"(?i)termin|nab[oó]r|wnios|og[łl]osz|bud[żz]et|kwot|finansow|uprawnion|kto mo[żz]e|godz|deadline|"
+                   r"eligib|applica|budget|call for|submission|stypendi|warunk|kryteri|wynagrodz|czas trwania")
+DOKUMENT = re.compile(r"(?i)\.(pdf|docx)(\?|$)|/download\b|attachment")
+DOKUMENT_WAZNY = re.compile(r"(?i)og[łl]osz|announcement|call[ _-]?for|regulamin|zasad|warunk|guide|kryteri|wytyczn|terms")
+DOKUMENT_ZBEDNY = re.compile(r"(?i)rodo|klauzul|privacy|cookie|dost[eę]pno|accessib|logo|polityk|wz[oó]r umowy")
+
+
+def norm(adres):
+    return urldefrag((adres or "").strip())[0].rstrip("/")
+
+
+def klucz_fiszki(adres):
+    return hashlib.sha1(norm(adres).encode("utf-8")).hexdigest()[:12]
+
+
+def pobierz_plik(adres, limit=MAKS_DOKUMENT):
+    """Zwraca (status, adres końcowy, Content-Type, bajty); większe pliki przerywa."""
+    ostatni = None
+    for proba in range(2):
+        try:
+            with requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"},
+                              timeout=40, stream=True) as odp:
+                dane = bytearray()
+                for kawalek in odp.iter_content(65536):
+                    dane += kawalek
+                    if len(dane) > limit:
+                        raise ValueError(f"plik większy niż {limit // 1_000_000} MB")
+                return odp.status_code, odp.url, odp.headers.get("Content-Type", ""), bytes(dane)
+        except requests.RequestException as blad:
+            ostatni = blad
+            time.sleep(3 + 3 * proba)
+    raise ostatni
+
+
+class Tresc(HTMLParser):
+    """Tekst strony podzielony na akapity i odnośniki; osobno to, co w <main>/<article>."""
+
+    def __init__(self, adres, pomijane):
+        super().__init__(convert_charrefs=True)
+        self.adres, self.pomijane = adres, pomijane
+        self.pomin = self.glowna = 0
+        self.w_tytule = False
+        self.tytul, self.calosc, self.glowny, self.linki, self.biezacy = [], [], [], [], None
+
+    def _akapit(self):
+        self.calosc.append("\n")
+        if self.glowna:
+            self.glowny.append("\n")
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "title":
+            self.w_tytule = True
+        elif tag in self.pomijane:
+            self.pomin += 1
+        elif not self.pomin:
+            if tag in ("main", "article"):
+                self.glowna += 1
+            if tag in BLOKOWE:
+                self._akapit()
+            if tag == "a":
+                href = dict(attrs).get("href")
+                self.biezacy = [href, []] if href else None
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.w_tytule = False
+        elif tag in self.pomijane:
+            self.pomin = max(0, self.pomin - 1)
+        elif not self.pomin:
+            if tag in BLOKOWE:
+                self._akapit()
+            if tag in ("main", "article") and self.glowna:
+                self.glowna -= 1
+            if tag == "a" and self.biezacy:
+                href, czesci = self.biezacy
+                self.biezacy = None
+                tekst = re.sub(r"\s+", " ", " ".join(czesci)).strip()
+                url = urldefrag(urljoin(self.adres, href))[0]
+                if url.startswith("http") and not POMIJAJ.search(href):
+                    self.linki.append({"tekst": tekst[:200], "url": url, "glowny": self.glowna > 0})
+
+    def handle_data(self, data):
+        if self.w_tytule:
+            self.tytul.append(data)
+        elif not self.pomin:
+            self.calosc.append(data)
+            if self.glowna:
+                self.glowny.append(data)
+            if self.biezacy:
+                self.biezacy[1].append(data)
+
+
+def akapity(tekst):
+    wynik, widziane = [], set()
+    for linia in tekst.split("\n"):
+        linia = re.sub(r"\s+", " ", linia).strip()
+        if len(linia) >= 3 and linia not in widziane:
+            widziane.add(linia)
+            wynik.append(linia)
+    return wynik
+
+
+def czytaj_html(html, adres):
+    """Tytuł, akapity treści i odnośniki. Gdy menu nie da się odciąć (np. niedomknięty <nav>), bierze całą stronę."""
+    wynik = None
+    for pomijane in (POZA_TRESCIA, TYLKO_SKRYPTY):
+        p = Tresc(adres, pomijane)
+        p.feed(html)
+        p.close()
+        glowny, calosc = akapity("".join(p.glowny)), akapity("".join(p.calosc))
+        tylko_glowny = sum(map(len, glowny)) >= 300
+        wynik = {"tytul": re.sub(r"\s+", " ", "".join(p.tytul)).strip(),
+                 "akapity": glowny if tylko_glowny else calosc,
+                 "linki": [l for l in p.linki if l["glowny"]] if tylko_glowny else p.linki,
+                 "wszystkie_linki": p.linki}
+        if sum(map(len, wynik["akapity"])) >= 200:
+            break
+    return wynik
+
+
+def dekoduj(dane, typ):
+    kody = re.findall(r"charset=[\"']?([\w-]+)", typ or "", re.I)
+    kody += [k.decode("ascii", "ignore") for k in re.findall(rb"<meta[^>]+charset=[\"']?([\w-]+)", dane[:5000], re.I)]
+    for kod in kody + ["utf-8"]:
+        try:
+            return dane.decode(kod)
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return dane.decode("cp1250", "replace")
+
+
+def tekst_pdf(dane):
+    from pypdf import PdfReader  # brak biblioteki zgłasza wywołujący
+    czytnik = PdfReader(io.BytesIO(dane))
+    if czytnik.is_encrypted:
+        czytnik.decrypt("")
+    strony = []
+    for strona in czytnik.pages[:MAKS_STRON_PDF]:
+        try:
+            strony.append(strona.extract_text() or "")
+        except Exception:  # noqa: BLE001 – jedna nieczytelna strona nie przekreśla dokumentu
+            strony.append("")
+    return "\n".join(strony), len(czytnik.pages)
+
+
+def tekst_docx(dane):
+    with zipfile.ZipFile(io.BytesIO(dane)) as z:
+        xml = z.read("word/document.xml").decode("utf-8", "replace")
+    return unescape(re.sub(r"<[^>]+>", "", re.sub(r"</w:p>", "\n", xml)))
+
+
+def rodzaj_pliku(adres, typ, dane):
+    typ = (typ or "").lower()
+    if "pdf" in typ or dane[:5] == b"%PDF-":
+        return "pdf"
+    if "wordprocessingml" in typ or (dane[:2] == b"PK" and norm(adres).lower().split("?")[0].endswith(".docx")):
+        return "docx"
+    if "html" in typ or "xml" in typ or dane.lstrip()[:1] == b"<":
+        return "html"
+    return None
+
+
+def zdania(akapity_tekstu):
+    """Długie akapity (i ciągły tekst z PDF-u) dzieli na zdania, żeby wyciąg nie urywał dat w pół akapitu."""
+    wynik = []
+    for a in akapity_tekstu:
+        if len(a) <= 300:
+            wynik.append(a)
+        else:
+            wynik += [z.strip() for z in re.split(r"(?<=[.;!?])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ0-9§„(])", a) if z.strip()]
+    return wynik
+
+
+def waga(zdanie):
+    return 3 * bool(DATA.search(zdanie)) + 2 * bool(KWOTA.search(zdanie)) + min(2, len(set(m.lower() for m in SLOWA.findall(zdanie))))
+
+
+def wyciag(akapity_tekstu, poczatek=POCZATEK, maks_zdan=MAKS_ZDAN):
+    """Początek treści i – z reszty – zdania z datami, kwotami i słowami o naborze."""
+    pocz, dlugosc, i = [], 0, 0
+    while i < len(akapity_tekstu) and dlugosc < poczatek:
+        pocz.append(akapity_tekstu[i])
+        dlugosc += len(akapity_tekstu[i]) + 1
+        i += 1
+    tekst = "\n".join(pocz)
+    if len(tekst) > poczatek + 300:
+        tekst = tekst[:poczatek].rstrip() + " […]"
+    wazne = []
+    for z in zdania(akapity_tekstu[i:]):
+        if waga(z) >= 2:
+            wazne.append(z if len(z) <= 400 else z[:400].rstrip() + " […]")
+            if len(wazne) >= maks_zdan:
+                break
+    return tekst, wazne
+
+
+def wybierz_dokumenty(linki):
+    """PDF/DOCX ogłoszenia lub regulaminu: najpierw te z „ogłoszenie”/„call” w nazwie, potem „regulamin”, „zasady”."""
+    kandydaci, widziane = [], set()
+    for l in linki:
+        opis = f"{l['tekst']} {l['url']}"
+        if not DOKUMENT.search(l["url"]) or DOKUMENT_ZBEDNY.search(opis) or norm(l["url"]) in widziane:
+            continue
+        widziane.add(norm(l["url"]))
+        ocena = 2 if re.search(r"(?i)og[łl]osz|announcement|call[ _-]?for", opis) else 1 if DOKUMENT_WAZNY.search(opis) else 0
+        kandydaci.append((-ocena, len(kandydaci), l))
+    kandydaci.sort(key=lambda k: k[:2])
+    wazne = [k[2] for k in kandydaci if k[0] < 0][:MAKS_DOKUMENTOW]
+    return wazne or [k[2] for k in kandydaci[:1]]
+
+
+def czytaj_dokument(adres, pobieranie_pliku):
+    """Zwraca (opis, akapity) dokumentu PDF/DOCX albo zgłasza wyjątek."""
+    status, koncowy, typ, dane = pobieranie_pliku(adres, MAKS_DOKUMENT)
+    if status != 200 or not dane:
+        raise ValueError(f"HTTP {status}")
+    rodzaj = rodzaj_pliku(koncowy, typ, dane)
+    if rodzaj == "pdf":
+        try:
+            tekst, stron = tekst_pdf(dane)
+        except ImportError:
+            raise ValueError("brak biblioteki pypdf – nie odczytano PDF-u")
+        opis = f"PDF, {stron} {'strona' if stron == 1 else 'strony' if 2 <= stron % 10 <= 4 and not 12 <= stron % 100 <= 14 else 'stron'}"
+        if stron > MAKS_STRON_PDF:
+            opis += f" (odczytano pierwsze {MAKS_STRON_PDF})"
+    elif rodzaj == "docx":
+        tekst, opis = tekst_docx(dane), "DOCX"
+    else:
+        raise ValueError(f"nieobsługiwany rodzaj pliku ({typ or 'brak typu'})")
+    if len(tekst.strip()) < 20:
+        raise ValueError(f"{opis}: brak tekstu – być może skan")
+    # tekst z PDF-u ma łamanie wierszy z układu strony – łączymy go w ciągły tekst i dzielimy na zdania
+    return opis, zdania([re.sub(r"\s+", " ", tekst).strip()])
+
+
+def zbuduj_fiszke(cel, pobieranie_pliku):
+    """Zwraca (treść fiszki bez nagłówka z datą, informacje do spisu)."""
+    status, koncowy, typ, dane = pobieranie_pliku(cel["url"], MAKS_DOKUMENT)
+    if status != 200 or not dane:
+        raise ValueError(f"HTTP {status}")
+    rodzaj = rodzaj_pliku(koncowy, typ, dane)
+    sekcje, info = [], {"status": status, "dokumenty": 0}
+    przekierowanie = f" (przekierowanie: {koncowy})" if norm(koncowy) != norm(cel["url"]) else ""
+    if rodzaj == "html":
+        if len(dane) > MAKS_HTML:
+            raise ValueError(f"strona większa niż {MAKS_HTML // 1_000_000} MB")
+        strona = czytaj_html(dekoduj(dane, typ), koncowy)
+        poczatek, wazne = wyciag(strona["akapity"])
+        sekcje.append(f"- tytuł strony: {strona['tytul'] or '–'}{przekierowanie}")
+        sekcje += ["", "## Początek treści", "", poczatek or "(strona bez tekstu – być może treść ładuje się skryptem)"]
+        if wazne:
+            sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
+        for dok in wybierz_dokumenty(strona["wszystkie_linki"]):
+            sekcje += ["", f"## Dokument: {dok['tekst'] or 'bez nazwy'}", "", f"- adres: {dok['url']}"]
+            try:
+                opis, akapity_dok = czytaj_dokument(dok["url"], pobieranie_pliku)
+                pocz_dok, wazne_dok = wyciag(akapity_dok, POCZATEK // 2, MAKS_ZDAN // 2)
+                sekcje += [f"- rodzaj: {opis}", "", pocz_dok] + ([""] + [f"- {z}" for z in wazne_dok] if wazne_dok else [])
+                info["dokumenty"] += 1
+            except Exception as blad:  # noqa: BLE001 – fiszka strony zostaje i bez dokumentu
+                sekcje.append(f"- nie odczytano: {blad}")
+        odnosniki, widziane = [], {norm(cel["url"]), norm(koncowy)}
+        for l in strona["linki"]:
+            if norm(l["url"]) not in widziane and l["tekst"]:
+                widziane.add(norm(l["url"]))
+                odnosniki.append(f"- {l['tekst']} – {l['url']}")
+        if odnosniki:
+            sekcje += ["", "## Odnośniki na stronie", ""] + odnosniki[:MAKS_ODNOSNIKOW]
+    elif rodzaj in ("pdf", "docx"):
+        opis, akapity_dok = czytaj_dokument(cel["url"], lambda adres, limit: (status, koncowy, typ, dane))
+        poczatek, wazne = wyciag(akapity_dok)
+        sekcje += [f"- rodzaj: {opis}{przekierowanie}", "", "## Początek treści", "", poczatek]
+        if wazne:
+            sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
+    else:
+        raise ValueError(f"nieobsługiwany rodzaj treści ({typ or 'brak typu'})")
+    return "\n".join(sekcje).strip() + "\n", info
+
+
+def cele_fiszek(dzis, kolejka):
+    """Pozycje kolejki i wiersze krajowe do przeglądu (przewidywane albo z terminem w ciągu DNI_PRZEGLADU dni)."""
+    cele, widziane = [], set()
+    for k in kolejka:
+        if norm(k.get("url")).startswith("http") and norm(k["url"]) not in widziane:
+            widziane.add(norm(k["url"]))
+            cele.append({"url": k["url"], "tekst": k.get("tekst") or k["url"], "rodzaj": "kolejka",
+                         "zrodlo": k.get("zrodlo"), "instytucja": k.get("instytucja")})
+    granica = (dt.date.fromisoformat(dzis) + dt.timedelta(days=DNI_PRZEGLADU)).isoformat()
+    sciezka = os.path.join(KATALOG, "data", "krajowe.csv")
+    if os.path.exists(sciezka):
+        with open(sciezka, encoding="utf-8-sig", newline="") as f:
+            for w in csv.DictReader(f):
+                terminy = re.findall(r"\d{4}-\d{2}-\d{2}", w.get("terminy") or "")
+                if not (w.get("status") == "przewidywany" and (not terminy or max(terminy) >= dzis)
+                        or any(dzis <= t <= granica for t in terminy)):
+                    continue
+                if norm(w.get("link")).startswith("http") and norm(w["link"]) not in widziane:
+                    widziane.add(norm(w["link"]))
+                    cele.append({"url": w["link"], "tekst": w.get("nazwa") or w["link"], "rodzaj": "wiersz",
+                                 "id": w.get("id"), "instytucja": w.get("instytucja")})
+    return cele
+
+
+def zaufane_adresy(katalog_fiszek, stary_spis):
+    """Poziom 0: strony instytucji (stan źródeł, rejestr, data/krajowe.csv); poziom 1: odnośniki z ich fiszek."""
+    poziom0 = set()
+    if os.path.isdir(STAN):
+        for plik in os.listdir(STAN):
+            stan = wczytaj(os.path.join(STAN, plik), {}) or {}
+            poziom0 |= {norm(stan.get("adres")), norm(stan.get("adres_koncowy"))}
+            poziom0 |= {norm(l.get("url")) for l in stan.get("linki", [])} | {norm(u) for u in stan.get("archiwum", [])}
+    for sciezka, kolumna in ((REJESTR, "adres"), (os.path.join(KATALOG, "data", "krajowe.csv"), "link")):
+        if os.path.exists(sciezka):
+            with open(sciezka, encoding="utf-8-sig", newline="") as f:
+                poziom0 |= {norm(w.get(kolumna)) for w in csv.DictReader(f)}
+    poziom1 = set()
+    for wpis in stary_spis:
+        if wpis.get("plik") and wpis.get("poziom") == 0:
+            try:
+                with open(os.path.join(KATALOG, wpis["plik"]), encoding="utf-8") as f:
+                    poziom1 |= {norm(u) for u in re.findall(r"(?m)(?:– |adres: )(https?://\S+)$", f.read())}
+            except OSError:
+                pass
+    poziom0.discard("")
+    return poziom0, poziom1 - poziom0
+
+
+def fiszki(dzis, kolejka, pobieranie_pliku=pobierz_plik, odstep=1):
+    katalog = os.path.join(KATALOG, "data", "zrodla", "fiszki")
+    sciezka_spisu = os.path.join(katalog, "spis.json")
+    stary_spis = wczytaj(sciezka_spisu, []) or []
+    stare = {norm(w.get("url")): w for w in stary_spis}
+    poziom0, poziom1 = zaufane_adresy(katalog, stary_spis)
+    nowy_spis, pobrane, bledy = [], 0, 0
+    for cel in cele_fiszek(dzis, kolejka):
+        u = norm(cel["url"])
+        poprzedni = stare.get(u) or {}
+        wpis = {k: v for k, v in cel.items() if v is not None}
+        poziom = 0 if u in poziom0 else 1 if u in poziom1 else None
+        if poziom is None:
+            wpis.update({"plik": None, "sprawdzono": dzis,
+                         "blad": "adres spoza stron instytucji (stan źródeł, zrodla.csv, krajowe.csv) i odnośników "
+                                 "z ich fiszek – automat go nie pobiera"})
+            nowy_spis.append(wpis)
+            continue
+        if poprzedni.get("sprawdzono") == dzis and (poprzedni.get("plik") or poprzedni.get("blad")):
+            nowy_spis.append(dict(poprzedni, **wpis))   # sprawdzone dziś w poprzednim przebiegu
+            continue
+        plik = f"data/zrodla/fiszki/{klucz_fiszki(cel['url'])}.md"
+        try:
+            tresc, info = zbuduj_fiszke(cel, pobieranie_pliku)
+            skrot = hashlib.sha1(tresc.encode("utf-8")).hexdigest()[:16]
+            zmieniono = poprzedni.get("zmieniono") if poprzedni.get("skrot") == skrot and poprzedni.get("plik") else dzis
+            if zmieniono == dzis or not os.path.exists(os.path.join(KATALOG, plik)):
+                naglowek = [f"# {cel['tekst']}", "", f"- adres: {cel['url']}",
+                            f"- dla: {'pozycja kolejki ze źródła ' + str(cel.get('zrodlo')) if cel['rodzaj'] == 'kolejka' else 'wiersz ' + str(cel.get('id')) + ' w data/krajowe.csv'}"
+                            f" ({cel.get('instytucja') or '–'})",
+                            f"- treść pobrana: {zmieniono} przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json",
+                            "- to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty"]
+                os.makedirs(katalog, exist_ok=True)
+                with open(os.path.join(KATALOG, plik), "w", encoding="utf-8") as f:
+                    f.write("\n".join(naglowek) + "\n" + tresc)
+            wpis.update({"plik": plik, "poziom": poziom, "sprawdzono": dzis, "zmieniono": zmieniono, "skrot": skrot,
+                         "status": info["status"], "dokumenty": info["dokumenty"]})
+            pobrane += 1
+        except Exception as blad:  # noqa: BLE001 – stara fiszka (jeśli jest) zostaje, z opisem błędu
+            stary_plik = poprzedni.get("plik") if poprzedni.get("plik") and os.path.exists(os.path.join(KATALOG, poprzedni["plik"])) else None
+            wpis.update({k: poprzedni[k] for k in ("zmieniono", "skrot", "status", "dokumenty") if k in poprzedni})
+            wpis.update({"plik": stary_plik, "poziom": poziom, "sprawdzono": dzis, "blad": f"{type(blad).__name__}: {blad}"[:300]})
+            bledy += 1
+        nowy_spis.append(wpis)
+        time.sleep(odstep)
+    uzywane = {os.path.basename(w["plik"]) for w in nowy_spis if w.get("plik")}
+    if os.path.isdir(katalog):
+        for plik in os.listdir(katalog):
+            if plik.endswith(".md") and plik not in uzywane:
+                os.remove(os.path.join(katalog, plik))
+    if nowy_spis or os.path.exists(sciezka_spisu):
+        zapisz(sciezka_spisu, nowy_spis)
+    log(f"fiszki: {len(nowy_spis)} adresów; pobrano teraz: {pobrane}; błędy: {bledy}; "
+        f"spoza źródeł: {sum(1 for w in nowy_spis if w.get('plik') is None and 'spoza' in (w.get('blad') or ''))}")
+    for w in nowy_spis:
+        if w.get("blad") and w.get("sprawdzono") == dzis:
+            log(f"  fiszka {w['url']}: {w['blad']}")
+    return nowy_spis
+
+
+def main(dzis=None, pobieranie=pobierz, pobieranie_pliku=pobierz_plik):
     dzis = dzis or dt.date.today().isoformat()
     with open(REJESTR, encoding="utf-8", newline="") as f:
         zrodla = [w for w in csv.DictReader(f) if (w.get("adres") or "").startswith("http")]
@@ -168,6 +587,10 @@ def main(dzis=None, pobieranie=pobierz):
     kolejka = kolejka[-MAKS_KOLEJKA:]
     zapisz(KOLEJKA, kolejka)
     log(f"strażnik: nowe pozycje w kolejce do sprawdzenia: {dodane} (razem w kolejce: {len(kolejka)})")
+    try:
+        fiszki(dzis, kolejka, pobieranie_pliku)
+    except Exception as blad:  # noqa: BLE001 – kolejka jest już zapisana; fiszki dorobi następny przebieg
+        log(f"fiszki: BŁĄD {type(blad).__name__}: {blad}")
     with open(os.path.join(KATALOG, "data", "ostatnie_uruchomienie.txt"), "a", encoding="utf-8") as f:
         f.write("\n".join(LOG) + "\n")
     return 0

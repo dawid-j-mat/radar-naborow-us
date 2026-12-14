@@ -1,9 +1,11 @@
-"""Testy bez sieci: strażnik źródeł wykrywa nowe ogłoszenia i nie myli ich z menu strony."""
+"""Testy bez sieci: strażnik źródeł wykrywa nowe ogłoszenia, nie myli ich z menu strony i zapisuje fiszki."""
 import importlib.util
+import io
 import json
 import os
 import shutil
 import tempfile
+import zipfile
 
 KAT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location("st", os.path.join(KAT, "scripts", "straznik_zrodel.py"))
@@ -52,7 +54,14 @@ def test_przebieg():
                 raise OSError("brak połączenia")
             return 200, adres, strony[adres]
 
+        def pobieranie_pliku(adres, limit):
+            return 200, adres, "text/html; charset=utf-8", OGLOSZENIE.encode("utf-8")
+
         st.time.sleep = lambda s: None
+        pobieranie_d = pobieranie
+        pobieranie = lambda adres: pobieranie_d(adres)  # noqa: E731
+        st_main = st.main
+        st.main = lambda dzis, p: st_main(dzis, p, pobieranie_pliku)  # noqa: E731
         assert st.main("2026-12-01", pobieranie) == 0
         assert json.load(open(st.KOLEJKA, encoding="utf-8")) == []          # pierwsze odwiedziny – stan wyjściowy
         strony["https://instytucja.example.org/aktualnosci"] = STRONA_2
@@ -73,6 +82,142 @@ def test_przebieg():
         st.main("2026-12-04", pobieranie)
         assert len(json.load(open(st.KOLEJKA, encoding="utf-8"))) == 1, "po zmianie reguł nic nie trafia do kolejki"
         assert any("nowy stan wyjściowy" in l for l in st.LOG), st.LOG
+        # nowa pozycja kolejki dostała fiszkę z treścią ogłoszenia
+        spis = json.load(open(os.path.join(tmp, "data", "zrodla", "fiszki", "spis.json"), encoding="utf-8"))
+        assert len(spis) == 1 and spis[0]["plik"] and spis[0]["poziom"] == 0, spis
+    finally:
+        st.main = st_main
+        st.REJESTR, st.STAN, st.KOLEJKA, st.KATALOG = stare
+        shutil.rmtree(tmp)
+
+
+# ---------- fiszki ----------
+
+OGLOSZENIE = """<html><head><title>Nabór TOP200 – NAWA</title></head><body>
+<header><a href="/">NAWA</a></header><nav><ul><li><a href="/kontakt">Kontakt z agencją</a></li></ul></nav>
+<main><article><h1>TOP200 im. Weigla – drugi nabór</h1>
+<p>Program wspiera zatrudnianie wybitnych naukowców z najlepszych uczelni świata w polskich uczelniach i instytutach.</p>
+<p>""" + "Wnioski składają uczelnie i instytuty badawcze. " * 30 + """</p>
+<p>Ogłoszenie nr 36/2026 z 11 grudnia 2026 r. Wnioski można składać do 1 marca 2027 r., do godz. 15:00. Budżet naboru wynosi 17 mln zł.</p>
+<p>Akapit bez dat i kwot, który do wyciągu nie trafia.</p>
+<ul>
+<li><a href="/files/ogloszenie-top200.pdf">Ogłoszenie o naborze (PDF)</a></li>
+<li><a href="/files/regulamin.docx">Regulamin programu</a></li>
+<li><a href="/files/klauzula-rodo.pdf">Klauzula informacyjna RODO</a></li>
+<li><a href="/pl/top200/nabor">Polska wersja ogłoszenia</a></li>
+</ul></article></main>
+<footer><a href="/polityka">Polityka prywatności</a></footer></body></html>"""
+
+
+def maly_pdf(tekst):
+    strumien = b"BT /F1 12 Tf 50 800 Td (" + tekst.encode("latin-1") + b") Tj ET"
+    obiekty = [b"<< /Type /Catalog /Pages 2 0 R >>", b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+               b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+               b"<< /Length " + str(len(strumien)).encode() + b" >>\nstream\n" + strumien + b"\nendstream",
+               b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+    wynik, pozycje = b"%PDF-1.4\n", []
+    for i, o in enumerate(obiekty, 1):
+        pozycje.append(len(wynik))
+        wynik += f"{i} 0 obj\n".encode() + o + b"\nendobj\n"
+    xref = len(wynik)
+    wynik += f"xref\n0 {len(obiekty) + 1}\n0000000000 65535 f \n".encode()
+    for p in pozycje:
+        wynik += f"{p:010d} 00000 n \n".encode()
+    return wynik + f"trailer\n<< /Size {len(obiekty) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
+
+
+def maly_docx(tekst):
+    bufor = io.BytesIO()
+    with zipfile.ZipFile(bufor, "w") as z:
+        z.writestr("word/document.xml", "<w:document><w:body><w:p><w:r><w:t>" + tekst + "</w:t></w:r></w:p></w:body></w:document>")
+    return bufor.getvalue()
+
+
+def test_fiszki():
+    tmp = tempfile.mkdtemp()
+    stare = (st.REJESTR, st.STAN, st.KOLEJKA, st.KATALOG)
+    try:
+        st.KATALOG = tmp
+        st.REJESTR = os.path.join(tmp, "zrodla.csv")
+        st.STAN = os.path.join(tmp, "data", "zrodla", "stan")
+        st.KOLEJKA = os.path.join(tmp, "data", "zrodla", "nowe.json")
+        os.makedirs(st.STAN)
+        open(st.REJESTR, "w", encoding="utf-8").write("id,instytucja,nazwa,adres,zakres,co_sledzic\n"
+                                                     "NAWA,NAWA,NAWA,https://nawa.example.org/nabory,krajowy,x\n")
+        json.dump({"id": "NAWA", "adres": "https://nawa.example.org/nabory", "linki": [
+            {"tekst": "TOP200 im. Weigla – drugi nabór", "url": "https://nawa.example.org/top200"}], "archiwum": []},
+            open(os.path.join(st.STAN, "NAWA.json"), "w", encoding="utf-8"))
+        open(os.path.join(tmp, "data", "krajowe.csv"), "w", encoding="utf-8").write(
+            "id,instytucja,nazwa,opis,dziedziny,status,otwarcie,terminy,etapy,godzina,budzet,link,zrodlo,sprawdzono,ogloszono\n"
+            "NCN-OPUS,NCN,OPUS,,*,otwarty,,2026-12-20,,,,https://ncn.example.org/opus,,,\n"
+            "NCN-DALEKO,NCN,MAESTRO,,*,otwarty,,2027-06-15,,,,https://ncn.example.org/maestro,,,\n")
+        pdf = maly_pdf("Termin skladania wnioskow: 1 marca 2027 r., godz. 15:00. Budzet naboru: 17 mln zl.")
+        pliki = {
+            "https://nawa.example.org/top200": ("text/html; charset=utf-8", OGLOSZENIE.encode("utf-8")),
+            "https://nawa.example.org/files/ogloszenie-top200.pdf": ("application/pdf", pdf),
+            "https://nawa.example.org/files/regulamin.docx": ("application/octet-stream", maly_docx("Regulamin: wnioski do 01.03.2027 r.")),
+            "https://nawa.example.org/pl/top200/nabor": ("text/html", ("<html><body><main><p>Polska wersja: nabór trwa do 1 marca 2027 r., budżet 17 mln zł.</p>"
+                                                          + "<p>Opis programu. </p>" * 40 + "</main></body></html>").encode("utf-8")),
+            "https://ncn.example.org/opus": ("text/html", ("<html><body><main><h1>OPUS</h1>" + "<p>Termin naboru: 20 grudnia 2026 r.</p>" * 20
+                                                           + "</main></body></html>").encode("utf-8")),
+        }
+        pobrania = []
+
+        def pobieranie_pliku(adres, limit):
+            pobrania.append(adres)
+            if st.norm(adres) not in pliki:
+                return 404, adres, "text/html", b""
+            typ, dane = pliki[st.norm(adres)]
+            return 200, adres, typ, dane
+
+        st.time.sleep = lambda s: None
+        kolejka = [{"zrodlo": "NAWA", "instytucja": "NAWA", "tekst": "TOP200 im. Weigla – drugi nabór", "url": "https://nawa.example.org/top200/"},
+                   {"zrodlo": "NAWA", "instytucja": "NAWA", "tekst": "Strona spoza źródeł", "url": "https://obca.example.com/strona"}]
+        spis = st.fiszki("2026-12-14", kolejka, pobieranie_pliku)
+        wg = {st.norm(w["url"]): w for w in spis}
+        top = wg["https://nawa.example.org/top200"]
+        assert top["poziom"] == 0 and top["plik"] and top["rodzaj"] == "kolejka" and "blad" not in top, top
+        tekst = open(os.path.join(tmp, top["plik"]), encoding="utf-8").read()
+        assert "# TOP200 im. Weigla – drugi nabór" in tekst and "Nabór TOP200 – NAWA" in tekst, tekst[:300]
+        assert "Program wspiera zatrudnianie" in tekst                          # początek treści
+        assert "do 1 marca 2027 r., do godz. 15:00" in tekst                    # zdanie z datą spoza początku
+        assert "Akapit bez dat i kwot" not in tekst
+        assert "Kontakt z agencją" not in tekst and "Polityka prywatności" not in tekst   # menu i stopka – nie
+        assert "## Dokument: Ogłoszenie o naborze (PDF)" in tekst and "## Dokument: Regulamin programu" in tekst
+        assert "## Dokument: Klauzula" not in tekst                              # zbędne dokumenty nie są pobierane
+        assert "Regulamin: wnioski do 01.03.2027 r." in tekst                   # DOCX bez dodatkowych bibliotek
+        try:
+            import pypdf  # noqa: F401
+            assert "Termin skladania wnioskow: 1 marca 2027" in tekst and top["dokumenty"] == 2, tekst
+        except ImportError:
+            pass
+        assert "- Polska wersja ogłoszenia – https://nawa.example.org/pl/top200/nabor" in tekst
+        obca = wg["https://obca.example.com/strona"]
+        assert obca["plik"] is None and "spoza" in obca["blad"], obca
+        assert "https://obca.example.com/strona" not in pobrania                # adres spoza źródeł – bez pobierania
+        opus = wg["https://ncn.example.org/opus"]                                 # wiersz z terminem w ciągu 30 dni
+        assert opus["rodzaj"] == "wiersz" and opus["id"] == "NCN-OPUS" and opus["plik"], opus
+        assert "https://ncn.example.org/maestro" not in wg                       # termin za pół roku – bez fiszki
+
+        # ten sam dzień: drugi przebieg niczego nie pobiera ponownie
+        pobrania.clear()
+        st.fiszki("2026-12-14", kolejka, pobieranie_pliku)
+        assert pobrania == [], pobrania
+
+        # następny dzień: strona pomocnicza z odnośnika fiszki (poziom 1) dostaje własną fiszkę;
+        # treść bez zmian – plik się nie zmienia
+        kolejka.append({"zrodlo": "NAWA", "instytucja": "NAWA", "tekst": "strona pomocnicza", "url": "https://nawa.example.org/pl/top200/nabor"})
+        spis = st.fiszki("2026-12-15", kolejka, pobieranie_pliku)
+        wg = {st.norm(w["url"]): w for w in spis}
+        pom = wg["https://nawa.example.org/pl/top200/nabor"]
+        assert pom["poziom"] == 1 and pom["plik"], pom
+        assert "nabór trwa do 1 marca 2027" in open(os.path.join(tmp, pom["plik"]), encoding="utf-8").read()
+        assert wg["https://nawa.example.org/top200"]["zmieniono"] == "2026-12-14"
+
+        # pozycja zniknęła z kolejki (przejrzana) – jej fiszka znika
+        plik_top = os.path.join(tmp, top["plik"])
+        st.fiszki("2026-12-16", [k for k in kolejka if "top200/" not in k["url"] and not k["url"].endswith("top200")], pobieranie_pliku)
+        assert not os.path.exists(plik_top)
     finally:
         st.REJESTR, st.STAN, st.KOLEJKA, st.KATALOG = stare
         shutil.rmtree(tmp)
@@ -81,4 +226,5 @@ def test_przebieg():
 if __name__ == "__main__":
     test_wyciaganie_linkow()
     test_przebieg()
+    test_fiszki()
     print("testy strażnika OK")

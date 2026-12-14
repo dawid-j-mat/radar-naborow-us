@@ -12,6 +12,7 @@ on:
       - "scripts/**"
       - "tests/**"
       - "data/krajowe.csv"
+      - "data/zrodla/nowe.json"   # asystent dopisał stronę do kolejki – automat od razu zapisze jej fiszkę
       - "zrodla/**"
       - ".github/workflows/radar.yml"
 
@@ -36,7 +37,7 @@ jobs:
       - name: Przygotuj Pythona
         run: |
           python3 -m venv .venv
-          .venv/bin/pip install --quiet requests==2.32.3
+          .venv/bin/pip install --quiet requests==2.32.3 pypdf==6.17.0
 
       - name: Testy bez sieci
         id: testy
@@ -54,7 +55,8 @@ jobs:
         run: .venv/bin/python scripts/kalendarz.py
 
       # Nowe ogłoszenia na stronach NCN, NCBR, NAWA, FNP, ministerstwa i innych trafiają do kolejki
-      # data/zrodla/nowe.json, którą przegląda asystent AI (agent/INSTRUKCJA.md).
+      # data/zrodla/nowe.json, którą przegląda asystent AI (agent/INSTRUKCJA.md). Dla pozycji kolejki i wierszy
+      # do sprawdzenia strażnik zapisuje fiszki – wyciągi z treści ogłoszeń (data/zrodla/fiszki/).
       - name: Strażnik źródeł krajowych i zagranicznych
         if: always() && steps.testy.outcome == 'success'
         continue-on-error: true

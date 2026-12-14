@@ -22,8 +22,8 @@ Kalendarz: **https://dawid-j-mat.github.io/radar-naborow-us/**
 
 Instytucje krajowe nie mają wspólnego API, więc działa to w trzech krokach:
 
-1. **Strażnik źródeł** (`scripts/straznik_zrodel.py`, codziennie w automacie) odwiedza strony z `zrodla/zrodla.csv` – NCN, NCBR, NAWA, FNP, ministerstwo, Fundusz Wyszehradzki, COST, EMBO i inne – i każdy nowy link (np. ogłoszenie naboru, także pod nową nazwą programu) dopisuje do kolejki `data/zrodla/nowe.json`.
-2. **Asystent AI** (zadanie zaplanowane w Claude, dwa razy w tygodniu, według `agent/INSTRUKCJA.md`) przegląda kolejkę, sprawdza ogłoszenia u źródła, dopisuje lub poprawia nabory w `data/krajowe.csv` i weryfikuje terminy orientacyjne.
+1. **Strażnik źródeł** (`scripts/straznik_zrodel.py`, codziennie w automacie) odwiedza strony z `zrodla/zrodla.csv` – NCN, NCBR, NAWA, FNP, ministerstwo, Fundusz Wyszehradzki, COST, EMBO i inne – i każdy nowy link (np. ogłoszenie naboru, także pod nową nazwą programu) dopisuje do kolejki `data/zrodla/nowe.json`. Dla każdej pozycji kolejki i dla wierszy do sprawdzenia (przewidywanych albo z terminem w ciągu 30 dni) zapisuje też **fiszkę** – wyciąg z treści strony ogłoszenia: początek tekstu, zdania z datami, kwotami i warunkami, to samo z dołączonego PDF-u ogłoszenia lub regulaminu oraz listę odnośników (`data/zrodla/fiszki/`, spis w `spis.json`). Pobiera tylko strony instytucji – adresy z list źródeł, z `data/krajowe.csv` i odnośniki z fiszek tych stron – a fiszki przejrzanych pozycji sam usuwa.
+2. **Asystent AI** (zadanie zaplanowane w Claude, dwa razy w tygodniu, według `agent/INSTRUKCJA.md`) przegląda kolejkę, czyta ogłoszenia z fiszek, dopisuje lub poprawia nabory w `data/krajowe.csv` i weryfikuje terminy orientacyjne. Dzięki fiszkom nie musi sam otwierać stron, których nie ma jeszcze w wyszukiwarce – w przebiegu bez nadzoru wymagałoby to zgody, której nikt nie udzieli.
 3. **Automat** składa z tego kalendarz. Błędny wiersz pomija, a powód zapisuje w dzienniku `data/ostatnie_uruchomienie.txt`.
 
 Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na GitHubie (ikona ołówka) albo w Excelu (zapis jako CSV UTF-8).
@@ -65,6 +65,7 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
 | `zrodla/zrodla.csv` | rejestr oficjalnych źródeł spoza Portalu F&T (adres listy ogłoszeń i co na niej śledzić) |
 | `data/zrodla/stan/*.json`, `data/zrodla/nowe.json`, `data/zrodla/przetworzone.json` | ostatni stan każdej strony, kolejka nowych ogłoszeń do sprawdzenia i decyzje asystenta |
+| `data/zrodla/fiszki/*.md`, `data/zrodla/fiszki/spis.json` | fiszki – wyciągi z ogłoszeń dla asystenta (tworzone i usuwane automatycznie) |
 | `data/historia.json` | data pierwszego pojawienia się każdego konkursu na radarze |
 | `docs/nabory.json`, `docs/meta.json`, `docs/*.ics` | dane strony i kalendarze (tworzone automatycznie – nie edytować ręcznie) |
 | `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
