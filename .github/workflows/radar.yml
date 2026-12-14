@@ -27,7 +27,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      # Zawsze najnowszy stan gałęzi main, a nie commit, który uruchomił automat: przebiegi czekają na siebie
+      # w kolejce (concurrency), więc kolejny musi zacząć od plików zapisanych przez poprzedni.
+      - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Przygotuj Pythona
         run: |
@@ -64,8 +68,18 @@ jobs:
           git add data docs
           if git diff --cached --quiet; then
             echo "Bez zmian w danych."
-          else
-            git commit -m "Aktualizacja naborów $(date -u +%Y-%m-%d)"
-            git pull --rebase origin main
-            git push
+            exit 0
           fi
+          git commit -m "Aktualizacja naborów $(date -u +%Y-%m-%d)"
+          # Jeśli w trakcie przebiegu ktoś zapisał zmiany (np. asystent AI), dołącz się do nich.
+          # Przy sporze o pliki generowane wygrywa ten przebieg (-X theirs), bo jest świeższy;
+          # zmiana w danych źródłowych i tak uruchomi następny przebieg.
+          for proba in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Zapis nie powiódł się (próba $proba z 3) – ponawiam za 15 s."
+            sleep 15
+          done
+          exit 1
