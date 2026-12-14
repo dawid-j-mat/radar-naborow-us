@@ -28,20 +28,6 @@
   "dokumenty": 0
  },
  {
-  "url": "https://finansowanienauki.nauka.gov.pl/top200-im-weigla/",
-  "tekst": "TOP200 im. Weigla",
-  "rodzaj": "kolejka",
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "NAWA",
-  "plik": "data/zrodla/fiszki/648e039afe6d.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-14",
-  "zmieniono": "2026-12-14",
-  "skrot": "5edff63185db9ddd",
-  "status": 200,
-  "dokumenty": 0
- },
- {
   "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
   "tekst": "Konkurs EEA SGS 2027",
   "rodzaj": "kolejka",
@@ -70,46 +56,18 @@
   "dokumenty": 0
  },
  {
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/top200-2026",
-  "tekst": "TOP200 im. Weigla – nowy nabór",
-  "rodzaj": "kolejka",
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "plik": "data/zrodla/fiszki/12ee995ef74d.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-14",
-  "zmieniono": "2026-12-14",
-  "skrot": "fe6330dfd22d33db",
-  "status": 200,
-  "dokumenty": 0
- },
- {
-  "url": "https://nawa.gov.pl/trwajace-2/top200-im-weigla-drugi-nabor",
-  "tekst": "TOP200 im. Weigla – drugi nabór",
+  "url": "https://nawa.gov.pl/naukowcy/top200-nawa/ogloszenie",
+  "tekst": "TOP200 im. Weigla – ogłoszenie o drugim naborze",
   "rodzaj": "kolejka",
   "zrodlo": "NAWA-NABORY",
   "instytucja": "NAWA",
-  "plik": "data/zrodla/fiszki/fc254385e229.md",
+  "plik": "data/zrodla/fiszki/e6c88f073523.md",
   "poziom": 0,
   "sprawdzono": "2026-12-14",
   "zmieniono": "2026-12-14",
-  "skrot": "b26f8e3663e3ecab",
+  "skrot": "e406198cba20f3d3",
   "status": 200,
-  "dokumenty": 0
- },
- {
-  "url": "https://www.cz-pl.eu/blog/130/video-z-projektu-balneum-glacensis",
-  "tekst": "Video z projektu Balneum Glacensis",
-  "rodzaj": "kolejka",
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "plik": "data/zrodla/fiszki/93579d1d7903.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-14",
-  "zmieniono": "2026-12-14",
-  "skrot": "0c261cf5ca705fcf",
-  "status": 200,
-  "dokumenty": 0
+  "dokumenty": 2
  },
  {
   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32",

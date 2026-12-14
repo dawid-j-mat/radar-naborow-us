@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-14T10:16:10+00:00",
+ "aktualizacja": "2026-12-14T10:22:05+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 449,
  "wg_statusu": {
@@ -34,7 +34,7 @@
  "inne_wyniki": 188,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 49.6,
+ "czas_s": 45.5,
  "krajowe": {
   "liczba": 40,
   "zagraniczne": 8,
@@ -54,9 +54,9 @@
  },
  "przeglad": {
   "data": "2026-12-14",
-  "dodano": 1,
+  "dodano": 2,
   "zaktualizowano": 0,
-  "pominieto": 10
+  "pominieto": 13
  },
  "strategiczne": {
   "nazwa": "Programy strategiczne Uczelni",
@@ -75,6 +75,6 @@
   "kalendarz.ics": 208,
   "kalendarz-strategiczne.ics": 69
  },
- "strona_zlozona": "2026-12-14T10:20:08+00:00",
+ "strona_zlozona": "2026-12-14T10:22:05+00:00",
  "start_radaru": "2026-11-30"
 }
