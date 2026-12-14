@@ -410,5 +410,117 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Wiadomość MNiSW o uruchomieniu Centrum Obsługi Studentów w Krakowie, nie nabór (ocena na podstawie tytułu).",
   "przejrzano": "2026-12-10"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
+  "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej",
+  "wykryto": "2026-12-09",
+  "uwaga": "Sprawdzono 10.12.2026: wiadomość MNiSW opublikowana między 5 a 9.12.2026 (strażnik wykrył ją 9.12.2026 na liście wiadomości i na stronie głównej MNiSW); strony nie ma w wynikach wyszukiwarki, a dostępna kopia listy wiadomości kończy się na 4.12.2026 – nie wiadomo, czy to nabór. Sprawdzić u źródła.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 9.12.2026 – relacja z 10. sympozjum naukowo-praktycznego „Polityki publiczne w praktyce: edukacja i nauka na rzecz bezpieczeństwa”, nie nabór (ocena na podstawie zajawki na liście wiadomości MNiSW).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Zakończenie dwunastego naboru w ramach partnerstwa Innovative SMEs (Eurostars-3 Call 12)",
+  "url": "https://www.gov.pl/web/ncbr/zakonczenie-dwunastego-naboru-w-ramach-partnerstwa-innovative-smes-eurostars-3-call-12",
+  "wykryto": "2026-12-10",
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego. Lista zapowiedzi NCBR: zakończenie naboru Eurostars-3 Call 12 – 4.03.2027 (webinarium NCBR 14.01.2027), Call 13 – planowany 29.06–7.09.2027. Eurostars to partnerstwo Innovative SMEs (dla innowacyjnych MŚP); nie udało się otworzyć stron naboru i sprawdzić, czy NCBR finansuje w nim polskie organizacje badawcze, np. uczelnie – dopisać tylko wtedy, gdy tak.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Według strony NCBR 11. konkursu Eurostars-3 (Call 11) wnioskodawcą po stronie polskiej mogą być tylko mikro, małe i średnie przedsiębiorstwa lub ich grupy – uczelnie nie są wnioskodawcami, więc nabór Call 12 (zakończenie 4.03.2027 według listy zapowiedzi NCBR) nie trafia do kalendarza.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "ZIP 2.0. Studia przyszłości na Uniwersytecie Warszawskim",
+  "url": "https://www.gov.pl/web/ncbr/zip-20-studia-przyszlosci-na-uniwersytecie-warszawskim",
+  "wykryto": "2026-12-10",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Artykuł NCBR o projekcie Uniwersytetu Warszawskiego (ZIP 2.0, „Studia przyszłości”) – opis realizowanego projektu, nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Wyniki naboru PHC Polonium - Wspólne projekty badawcze Polska - Francja 2026",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/wyniki-naboru-phc-polonium-wspolne-projekty-badawcze-polska-francja-2026",
+  "wykryto": "2026-12-10",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Ogłoszenie wyników naboru PHC Polonium 2026 (wspólne projekty badawcze Polska–Francja), nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Spotkanie informacyjne on-line - projekt PRIME, nabór 1/2026",
+  "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-on-line-projekt-prime-nabor-1-2026",
+  "wykryto": "2026-12-10",
+  "decyzja": "dodano",
+  "uzasadnienie": "Spotkanie informacyjne FNP (aktualność z 10.12.2026) dotyczy naboru PRIME 1/2026 – dopisano nabór jako FNP-PRIME-1-2026: strona projektu PRIME w serwisie FNP (nabór 4.01–4.02.2027, do 16:00 czasu polskiego; dla polskich organizacji badawczych; budżet 9,5 mln zł, do 313 904 zł na grant w fazach I i II) i ogłoszenie naboru 2.6 PRIME 1/2026 w Portalu Funduszy Europejskich z 1.12.2026.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "14. zasedání MV",
+  "url": "https://www.cz-pl.eu/blog/129/14-zasedani-mv",
+  "wykryto": "2026-12-10",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wpis o 14. posiedzeniu Komitetu Monitorującego programu Interreg Czechy–Polska (ten sam temat co wcześniej pominięta zapowiedź posiedzenia z 8.12.2026), nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Hanplast inwestuje w recykling i energooszczędną produkcję",
+  "url": "https://www.gov.pl/web/ncbr/hanplast-inwestuje-w-recykling-i-energooszczedna-produkcje",
+  "wykryto": "2026-12-11",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Aktualność NCBR o inwestycji firmy Hanplast w recykling i energooszczędną produkcję – relacja o projekcie przedsiębiorstwa, nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Spotkanie HR Excellence in Research",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/spotkanie-hr-excellence-in-research",
+  "wykryto": "2026-12-11",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Zaproszenie NAWA na spotkanie o HR Excellence in Research (wydarzenie), nie nabór (ocena na podstawie tytułu).",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Koniec",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1704",
+  "wykryto": "2026-12-11",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Odnośnik do ostatniej strony listy aktualności NAWA (stronicowanie), nie ogłoszenie.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
+  "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych",
+  "wykryto": "2026-12-11",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 11.12.2026 o otwarciu Centrum Fizyki i Technologii Półprzewodników Azotkowych GaN-Unipress w Instytucie Wysokich Ciśnień PAN (inwestycja 61,2 mln zł, w tym 51,6 mln zł z KPO) – nie nabór.",
+  "przejrzano": "2026-12-14"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Zwiększenie dotacji na stypendia i świadczenia dla studentów na rok 2026",
+  "url": "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026",
+  "wykryto": "2026-12-11",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW z 11.12.2026 o dodatkowych ponad 19 mln zł dotacji dla 202 uczelni na świadczenia dla studentów – nie nabór.",
+  "przejrzano": "2026-12-14"
  }
 ]
