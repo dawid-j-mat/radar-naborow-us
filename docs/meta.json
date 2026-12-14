@@ -1,9 +1,9 @@
 {
- "aktualizacja": "2026-12-14T06:03:17+00:00",
+ "aktualizacja": "2026-12-14T08:45:01+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 448,
+ "liczba_tematow": 449,
  "wg_statusu": {
-  "zapowiedziany": 227,
+  "zapowiedziany": 228,
   "otwarty": 221
  },
  "wg_programu": {
@@ -12,7 +12,7 @@
   "CREA2027": 21,
   "EU4H": 12,
   "INNOVFUND": 11,
-  "DIGITAL": 9,
+  "DIGITAL": 10,
   "EDF": 8,
   "CERV": 6,
   "EUBA": 3,
@@ -34,7 +34,7 @@
  "inne_wyniki": 188,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 48.9,
+ "czas_s": 54.6,
  "krajowe": {
   "liczba": 39,
   "zagraniczne": 8,
@@ -59,9 +59,9 @@
   "pominieto": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 206,
+  "kalendarz.ics": 207,
   "kalendarz-najwazniejsze.ics": 52
  },
- "strona_zlozona": "2026-12-14T06:03:17+00:00",
+ "strona_zlozona": "2026-12-14T08:45:02+00:00",
  "start_radaru": "2026-11-30"
 }
