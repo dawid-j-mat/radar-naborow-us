@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-15T09:55:35+00:00",
+ "aktualizacja": "2026-12-15T12:13:34+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 449,
  "wg_statusu": {
@@ -31,10 +31,10 @@
   "HUMA2034": 1
  },
  "z_flaga_ssh": 24,
- "inne_wyniki": 185,
+ "inne_wyniki": 186,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 49.2,
+ "czas_s": 38.6,
  "krajowe": {
   "liczba": 40,
   "zagraniczne": 8,
@@ -75,6 +75,6 @@
   "kalendarz.ics": 208,
   "kalendarz-strategiczne.ics": 69
  },
- "strona_zlozona": "2026-12-15T09:55:35+00:00",
+ "strona_zlozona": "2026-12-15T12:13:34+00:00",
  "start_radaru": "2026-11-30"
 }
