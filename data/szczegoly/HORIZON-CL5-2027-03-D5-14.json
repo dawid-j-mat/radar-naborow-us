@@ -5,9 +5,9 @@
  "nabor_tytul": "MOBILITY",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
- "obszar": "Horizon Europe (HORIZON)",
+ "obszar": "Smart Mobility",
  "dzialanie": "HORIZON-IA HORIZON Innovation Actions",
- "status": "zapowiedziany",
+ "status": "otwarty",
  "otwarcie": "2026-12-15",
  "terminy": [
   "2027-04-14"
@@ -23,12 +23,12 @@
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-14",
  "publikacja": "2025-12-12",
  "obszary": [
+  "Horizon Europe (HORIZON)",
   "Global Challenges and European Industrial Competitiveness",
   "Climate, Energy and Mobility",
   "Industrial Competitiveness in Transport",
   "Clean, Safe and Accessible Transport and Mobility",
-  "Smart Mobility",
-  "Horizon Europe (HORIZON)"
+  "Smart Mobility"
  ],
  "dzialania": [
   "HORIZON-IA HORIZON Innovation Actions"

@@ -5,9 +5,9 @@
  "nabor_tytul": "BATTERIES and MOBILITY",
  "program": "HORIZON",
  "program_nazwa": "Horizon Europe (HORIZON)",
- "obszar": "Horizon Europe (HORIZON)",
+ "obszar": "Energy Storage",
  "dzialanie": "HORIZON-RIA HORIZON  Research and Innovation Actions",
- "status": "zapowiedziany",
+ "status": "otwarty",
  "otwarcie": "2026-12-15",
  "terminy": [
   "2027-04-14",
@@ -24,11 +24,11 @@
  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-04-two-stage-d2-07",
  "publikacja": "2025-12-12",
  "obszary": [
+  "Horizon Europe (HORIZON)",
   "Global Challenges and European Industrial Competitiveness",
   "Climate, Energy and Mobility",
   "Energy Supply",
-  "Energy Storage",
-  "Horizon Europe (HORIZON)"
+  "Energy Storage"
  ],
  "dzialania": [
   "HORIZON-RIA HORIZON  Research and Innovation Actions"

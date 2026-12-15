@@ -69,26 +69,26 @@
   "program_nazwa": "Narodowe Centrum Nauki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-15",
   "terminy": [
    "2027-03-15"
   ],
   "etapy": [],
-  "godzina": null,
-  "budzet_tekst": null,
-  "opis": "Projekty badawcze osób, które uzyskały stopień doktora w ciągu 3 lat przed rokiem złożenia wniosku, ze stażem w zagranicznym ośrodku.",
+  "godzina": "14:00",
+  "budzet_tekst": "50 mln zł",
+  "opis": "Projekty badawcze z pełnoetatowym zatrudnieniem kierownika – osoby ze stopniem doktora uzyskanym w latach 2024–2026 (albo nadanym do 15 maja 2027 r.) – poza jednostką, w której uzyskała doktorat, ze stażem zagranicznym 3–6 mies. finansowanym przez NAWA.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
   ],
   "flagi": [],
-  "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
+  "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonatina11",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: harmonogram konkursów 2026",
-  "sprawdzono": "2026-12-14",
-  "ogloszono": null,
+  "zrodlo_opis": "NCN: ogłoszenie konkursu SONATINA 11 z 15.12.2026",
+  "sprawdzono": "2026-12-15",
+  "ogloszono": "2026-12-15",
   "ciagly": false,
   "pierwsze": "2026-11-30"
  },
@@ -226,7 +226,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MINIATURA 10: 2.02–31.07.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-15",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -257,7 +257,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (OPUS 31: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-15",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -288,7 +288,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (PRELUDIUM 25: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-15",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -319,7 +319,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (SONATA BIS 16: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-15",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -350,7 +350,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MAESTRO 18: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-15",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -613,7 +613,7 @@
   "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-15",
   "terminy": [
    "2027-02-26"
@@ -1128,7 +1128,7 @@
   "program_nazwa": "Narodowe Centrum Nauki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-15",
   "terminy": [
    "2027-03-15"
