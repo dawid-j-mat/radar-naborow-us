@@ -185,6 +185,11 @@ def test_fiszki():
         assert "Kontakt z agencją" not in tekst and "Polityka prywatności" not in tekst   # menu i stopka – nie
         assert "## Dokument: Ogłoszenie o naborze (PDF)" in tekst and "## Dokument: Regulamin programu" in tekst
         assert "## Dokument: Klauzula" not in tekst                              # zbędne dokumenty nie są pobierane
+        # dokument bez słów o naborze: z tej samej witryny – tak, z innej witryny – nie
+        assert [d["url"] for d in st.wybierz_dokumenty([{"tekst": "lista krajów", "url": "https://ec.example.eu/lista.pdf"}],
+                                                       "https://nawa.example.org/top200")] == []
+        assert [d["url"] for d in st.wybierz_dokumenty([{"tekst": "Top200-2026", "url": "https://nawa.example.org/t.pdf"}],
+                                                       "https://nawa.example.org/top200")] == ["https://nawa.example.org/t.pdf"]
         assert "Regulamin: wnioski do 01.03.2027 r." in tekst                   # DOCX bez dodatkowych bibliotek
         try:
             import pypdf  # noqa: F401

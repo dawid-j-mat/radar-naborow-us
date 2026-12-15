@@ -25,7 +25,7 @@ import time
 import zipfile
 from html import unescape
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urldefrag
+from urllib.parse import urljoin, urldefrag, urlparse
 
 import requests
 
@@ -374,8 +374,10 @@ def wyciag(akapity_tekstu, poczatek=POCZATEK, maks_zdan=MAKS_ZDAN):
     return tekst, wazne
 
 
-def wybierz_dokumenty(linki):
-    """PDF/DOCX ogłoszenia lub regulaminu: najpierw te z „ogłoszenie”/„call” w nazwie, potem „regulamin”, „zasady”."""
+def wybierz_dokumenty(linki, adres_strony=""):
+    """PDF/DOCX ogłoszenia lub regulaminu: najpierw te z „ogłoszenie”/„call” w nazwie, potem „regulamin”, „zasady”.
+    Gdy żaden nie pasuje, bierze pierwszy dokument z tej samej witryny – dokumentów z innych witryn (np. ogólnych
+    list krajów z Portalu F&T) bez takich słów nie pobiera."""
     kandydaci, widziane = [], set()
     for l in linki:
         opis = f"{l['tekst']} {l['url']}"
@@ -386,7 +388,8 @@ def wybierz_dokumenty(linki):
         kandydaci.append((-ocena, len(kandydaci), l))
     kandydaci.sort(key=lambda k: k[:2])
     wazne = [k[2] for k in kandydaci if k[0] < 0][:MAKS_DOKUMENTOW]
-    return wazne or [k[2] for k in kandydaci[:1]]
+    witryna = urlparse(adres_strony).hostname if adres_strony else None
+    return wazne or [k[2] for k in kandydaci if witryna is None or urlparse(k[2]["url"]).hostname == witryna][:1]
 
 
 def czytaj_dokument(adres, pobieranie_pliku):
@@ -430,7 +433,7 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         sekcje += ["", "## Początek treści", "", poczatek or "(strona bez tekstu – być może treść ładuje się skryptem)"]
         if wazne:
             sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
-        for dok in wybierz_dokumenty(strona["wszystkie_linki"]):
+        for dok in wybierz_dokumenty(strona["wszystkie_linki"], koncowy):
             sekcje += ["", f"## Dokument: {dok['tekst'] or 'bez nazwy'}", "", f"- adres: {dok['url']}"]
             try:
                 opis, akapity_dok = czytaj_dokument(dok["url"], pobieranie_pliku)
