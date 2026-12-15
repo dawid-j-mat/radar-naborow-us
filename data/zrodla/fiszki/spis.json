@@ -154,34 +154,6 @@
   "dokumenty": 0
  },
  {
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/msca-staff-exchanges-2027",
-  "tekst": "MSCA Staff Exchanges 2027",
-  "rodzaj": "kolejka",
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "plik": "data/zrodla/fiszki/4fd678b663b6.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-15",
-  "zmieniono": "2026-12-15",
-  "skrot": "84799dc5f65b8116",
-  "status": 200,
-  "dokumenty": 1
- },
- {
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/planowana-przerwa-w-dzialaniu-systemu-syrena",
-  "tekst": "Planowana przerwa w działaniu systemu SYRENA",
-  "rodzaj": "kolejka",
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "plik": "data/zrodla/fiszki/412557de5c2b.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-15",
-  "zmieniono": "2026-12-15",
-  "skrot": "c9cafa8884073b08",
-  "status": 200,
-  "dokumenty": 0
- },
- {
   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32",
   "tekst": "OPUS 32 (także OPUS LAP/Weave)",
   "rodzaj": "wiersz",
