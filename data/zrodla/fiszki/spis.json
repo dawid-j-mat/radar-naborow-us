@@ -238,6 +238,34 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sheng5",
+  "tekst": "SHENG 5",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "plik": "data/zrodla/fiszki/8098cbde2d98.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-16",
+  "zmieniono": "2026-12-16",
+  "skrot": "45db0394edaec7c8",
+  "status": 200,
+  "dokumenty": 2
+ },
+ {
+  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonatina11",
+  "tekst": "SONATINA 11",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "plik": "data/zrodla/fiszki/836cf8e04550.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-16",
+  "zmieniono": "2026-12-16",
+  "skrot": "5bacc76066cc84e9",
+  "status": 200,
+  "dokumenty": 2
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
