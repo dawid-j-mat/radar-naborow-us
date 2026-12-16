@@ -1,73 +1,5 @@
 [
  {
-  "id": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
-  "tytul": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
-  "nabor": "EDF-EDIP-P-2026-FNLC-CSA",
-  "nabor_tytul": "Call for proposals for coordination and support actions for potential future European Defence Projects of Common Interest (EDPCIs) under the Programme",
-  "program": "EDF",
-  "program_nazwa": "European Defence Fund (EDF)",
-  "obszar": "European Defence Fund (EDF)",
-  "dzialanie": "EDF-LS EDF Lump Sum Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-10-15",
-  "terminy": [
-   "2026-12-15"
-  ],
-  "model": "single-stage",
-  "budzet_eur": null,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [
-   "ryczałt"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2026-fnlc-csa-prep"
- },
- {
-  "id": "ISF-2026-TF2-AG-CYBER-DIGITAL",
-  "tytul": "Digital Investigations",
-  "nabor": "ISF-2026-TF2-AG-CYBER",
-  "nabor_tytul": "Digital Investigations and Standardisation",
-  "program": "ISF",
-  "program_nazwa": "Internal Security Fund (ISF)",
-  "obszar": "Forensics",
-  "dzialanie": "ISF-PJG ISF Project Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-09-15",
-  "terminy": [
-   "2026-12-15"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 6200000,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-digital"
- },
- {
-  "id": "ISF-2026-TF2-AG-CYBER-STANDARD",
-  "tytul": "Standardisation",
-  "nabor": "ISF-2026-TF2-AG-CYBER",
-  "nabor_tytul": "Digital Investigations and Standardisation",
-  "program": "ISF",
-  "program_nazwa": "Internal Security Fund (ISF)",
-  "obszar": "Forensics",
-  "dzialanie": "ISF-PJG ISF Project Grants",
-  "status": "otwarty",
-  "otwarcie": "2026-09-15",
-  "terminy": [
-   "2026-12-15"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 6200000,
-  "granty": 0,
-  "kwota_min_eur": 0,
-  "kwota_max_eur": 0,
-  "flagi": [],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-standard"
- },
- {
   "id": "EUBA-EFSA-2026-PLANTS-02",
   "tytul": "Database on alternatives to pesticides (emergency authorisations)",
   "nabor": "EUBA-EFSA-2026-PLANTS-02",
@@ -872,6 +804,30 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-devvgim"
+ },
+ {
+  "id": "EDF-EDIP-P-2026-FNLC-CSA-PREP",
+  "tytul": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
+  "nabor": "EDF-EDIP-P-2026-FNLC-CSA",
+  "nabor_tytul": "Call for proposals for coordination and support actions for potential future European Defence Projects of Common Interest (EDPCIs) under the Programme",
+  "program": "EDF",
+  "program_nazwa": "European Defence Fund (EDF)",
+  "obszar": "European Defence Fund (EDF)",
+  "dzialanie": "EDF-LS EDF Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-10-15",
+  "terminy": [
+   "2027-02-02"
+  ],
+  "model": "single-stage",
+  "budzet_eur": null,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/edf-edip-p-2026-fnlc-csa-prep"
  },
  {
   "id": "HORIZON-CL4-2027-01-MAT-PROD-02",
@@ -5173,7 +5129,7 @@
   "program_nazwa": "Horizon Europe (HORIZON)",
   "obszar": "Horizon Europe (HORIZON)",
   "dzialanie": "HORIZON-TMA-MSCA-SE HORIZON TMA MSCA Staff Exchanges",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-15",
   "terminy": [
    "2027-04-13"
@@ -6505,7 +6461,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Support to the implementation of EHEA reforms",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-16",
   "terminy": [
    "2027-07-15"
@@ -6529,7 +6485,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Networks - NARIC (National Academic Recognition Centres)",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-16",
   "terminy": [
    "2027-07-15"

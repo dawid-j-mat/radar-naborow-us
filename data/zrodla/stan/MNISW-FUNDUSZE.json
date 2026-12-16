@@ -3,7 +3,7 @@
  "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "status": 200,
- "sprawdzono": "2026-12-15",
+ "sprawdzono": "2026-12-16",
  "wersja_regul": 2,
  "linki": [
   {
@@ -65,14 +65,6 @@
   {
    "tekst": "POLNORIS",
    "url": "https://finansowanienauki.nauka.gov.pl/polnoris"
-  },
-  {
-   "tekst": "OPUS 32 LAP/Weave",
-   "url": "https://finansowanienauki.nauka.gov.pl/opus-32-lap-weave"
-  },
-  {
-   "tekst": "SONATA 22",
-   "url": "https://finansowanienauki.nauka.gov.pl/sonata-22"
   }
  ],
  "archiwum": [

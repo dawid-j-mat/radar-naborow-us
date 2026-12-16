@@ -3,7 +3,7 @@
  "adres": "https://www.cz-pl.eu/",
  "adres_koncowy": "https://www.cz-pl.eu/",
  "status": 200,
- "sprawdzono": "2026-12-15",
+ "sprawdzono": "2026-12-16",
  "wersja_regul": 2,
  "linki": [
   {
@@ -21,6 +21,10 @@
   {
    "tekst": "mapa.cz-pl.eu",
    "url": "https://mapa.cz-pl.eu"
+  },
+  {
+   "tekst": "1.2 Životní prostředí_záměr do 16. 03. 2027",
+   "url": "https://www.cz-pl.eu/1-2"
   },
   {
    "tekst": "zobrazit všechny výzvy",
@@ -55,6 +59,10 @@
    "url": "https://www.cz-pl.eu/blog"
   },
   {
+   "tekst": "Nová výzva v rámci specifického cíle 1.2_Koordinovanější přístup k ochraně životního prostředí v česko-polském pohraničí",
+   "url": "https://www.cz-pl.eu/blog/131/nova-vyzva-v-ramci-specifickeho-cile-1-2-koordinovanejsi-pristup-k-ochrane-zivotniho-prostredi-v-cesko-polskem-pohranici"
+  },
+  {
    "tekst": "Video z projektu Balneum Glacensis",
    "url": "https://www.cz-pl.eu/blog/130/video-z-projektu-balneum-glacensis"
   },
@@ -69,16 +77,13 @@
   {
    "tekst": "On-line školení: Nové uživatelské prostředí v systému ISKP 21+",
    "url": "https://www.cz-pl.eu/blog/127/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21"
-  },
-  {
-   "tekst": "Video z Výroční akce programu 2026",
-   "url": "https://www.cz-pl.eu/blog/126/video-z-vyrocni-akce-programu-2026"
   }
  ],
  "archiwum": [
   "http://cz.cz-pl.eu",
   "https://docs.google.com/spreadsheets/d/1tBMmgSeGVjkHQjrffJECjkyUr_mwjy723GykVMEb1Dw/edit",
   "https://mapa.cz-pl.eu",
+  "https://www.cz-pl.eu/1-2",
   "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani",
   "https://www.cz-pl.eu/blog",
   "https://www.cz-pl.eu/blog/123/vyrocni-akce-interreg-cesko-polsko-2021-2027",
@@ -89,6 +94,7 @@
   "https://www.cz-pl.eu/blog/128/zaznam-ze-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
   "https://www.cz-pl.eu/blog/129/14-zasedani-mv",
   "https://www.cz-pl.eu/blog/130/video-z-projektu-balneum-glacensis",
+  "https://www.cz-pl.eu/blog/131/nova-vyzva-v-ramci-specifickeho-cile-1-2-koordinovanejsi-pristup-k-ochrane-zivotniho-prostredi-v-cesko-polskem-pohranici",
   "https://www.cz-pl.eu/udalosti",
   "https://www.cz-pl.eu/udalosti/54/vyrocni-akce",
   "https://www.cz-pl.eu/udalosti/57/1-zasedani-pracovni-skupiny",

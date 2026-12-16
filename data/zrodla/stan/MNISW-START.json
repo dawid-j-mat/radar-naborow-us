@@ -3,9 +3,13 @@
  "adres": "https://www.gov.pl/web/nauka",
  "adres_koncowy": "https://www.gov.pl/web/nauka",
  "status": 200,
- "sprawdzono": "2026-12-15",
+ "sprawdzono": "2026-12-16",
  "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Licencjat daje przewagę na rynku pracy. Potwierdzają to dane ELA",
+   "url": "https://www.gov.pl/web/nauka/licencjat-daje-przewage-na-rynku-pracy-potwierdzaja-to-dane-ela"
+  },
   {
    "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
    "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych"
@@ -29,10 +33,6 @@
   {
    "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
    "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy"
-  },
-  {
-   "tekst": "Polska i Kanada o współpracy naukowej i akademickiej",
-   "url": "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej"
   },
   {
    "tekst": "Studenci",
@@ -107,6 +107,7 @@
   "https://www.gov.pl/web/nauka/innowacjedlagospodarki",
   "https://www.gov.pl/web/nauka/karolina-ziolo-puzuk",
   "https://www.gov.pl/web/nauka/kraum-o-przyszlosci-ksztalcenia-medycznego-i-badan-dla-zdrowia",
+  "https://www.gov.pl/web/nauka/licencjat-daje-przewage-na-rynku-pracy-potwierdzaja-to-dane-ela",
   "https://www.gov.pl/web/nauka/marcin-iskra",
   "https://www.gov.pl/web/nauka/marcin-kulasek",
   "https://www.gov.pl/web/nauka/marek-gzik",

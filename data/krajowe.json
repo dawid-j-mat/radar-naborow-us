@@ -1,67 +1,5 @@
 [
  {
-  "id": "NCN-OPUS-32",
-  "tytul": "OPUS 32 (także OPUS LAP/Weave)",
-  "nabor": null,
-  "program": "NCN",
-  "program_nazwa": "Narodowe Centrum Nauki",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-09-15",
-  "terminy": [
-   "2026-12-15"
-  ],
-  "etapy": [],
-  "godzina": "14:00",
-  "budzet_tekst": "600 mln zł",
-  "opis": "Projekty badawcze dla badaczy na każdym etapie kariery, bez względu na stopień; wersja LAP/Weave – ze współpracą z zespołem zagranicznym.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: aktualność „Wrześniowe konkursy NCN” z 15.09.2026",
-  "sprawdzono": "2026-12-14",
-  "ogloszono": "2026-09-15",
-  "ciagly": false,
-  "pierwsze": "2026-09-15"
- },
- {
-  "id": "NCN-SONATA-22",
-  "tytul": "SONATA 22",
-  "nabor": null,
-  "program": "NCN",
-  "program_nazwa": "Narodowe Centrum Nauki",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-09-15",
-  "terminy": [
-   "2026-12-15"
-  ],
-  "etapy": [],
-  "godzina": "14:00",
-  "budzet_tekst": "200 mln zł",
-  "opis": "Projekty badawcze osób, które uzyskały stopień doktora 2–7 lat przed rokiem złożenia wniosku (w tym naborze: od 1.01.2019 do 31.12.2024).",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: ogłoszenie SONATA 22",
-  "sprawdzono": "2026-12-14",
-  "ogloszono": "2026-09-15",
-  "ciagly": false,
-  "pierwsze": "2026-09-15"
- },
- {
   "id": "NCN-SONATINA-11",
   "tytul": "SONATINA 11",
   "nabor": null,
@@ -177,7 +115,7 @@
   "program_nazwa": "Narodowe Centrum Nauki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-16",
   "terminy": [
    "2027-03-16"
