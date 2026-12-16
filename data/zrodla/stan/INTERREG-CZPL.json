@@ -16,19 +16,23 @@
   },
   {
    "tekst": "Výzva",
-   "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani"
+   "url": "https://www.cz-pl.eu/1-2"
   },
   {
    "tekst": "mapa.cz-pl.eu",
    "url": "https://mapa.cz-pl.eu"
   },
   {
-   "tekst": "1.2 Životní prostředí_záměr do 16. 03. 2027",
-   "url": "https://www.cz-pl.eu/1-2"
+   "tekst": "2.1_Lepší přeshraniční využití potenciálu udržitelného cestovního ruchu pro hospodářský rozvoj česko-polského pohraničí_VZDĚLÁVÁNÍ_záměr do 16. 09. 2026",
+   "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani"
   },
   {
    "tekst": "zobrazit všechny výzvy",
    "url": "https://www.cz-pl.eu/vyzvy"
+  },
+  {
+   "tekst": "28. 01. 2027 Seminář pro žadatele: Interreg CZ-PL a nadnárodní programy",
+   "url": "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy"
   },
   {
    "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
@@ -45,10 +49,6 @@
   {
    "tekst": "21. 10. 2026 13. zasedání Monitorovacího výboru",
    "url": "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027"
-  },
-  {
-   "tekst": "22. 08. 2026 Výroční akce Interreg Česko - Polsko",
-   "url": "https://www.cz-pl.eu/udalosti/54/vyrocni-akce"
   },
   {
    "tekst": "více",
@@ -102,6 +102,7 @@
   "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici",
   "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
   "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
+  "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy",
   "https://www.cz-pl.eu/vyzvy"
  ]
 }

@@ -7,6 +7,10 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Polska nauka w Dolinie Krzemowej. Nowe możliwości współpracy i rozwoju technologii",
+   "url": "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii"
+  },
+  {
    "tekst": "Licencjat daje przewagę na rynku pracy. Potwierdzają to dane ELA",
    "url": "https://www.gov.pl/web/nauka/licencjat-daje-przewage-na-rynku-pracy-potwierdzaja-to-dane-ela"
   },
@@ -29,10 +33,6 @@
   {
    "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
    "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
-  },
-  {
-   "tekst": "Akademickie Inkubatory Przedsiębiorczości budują ogólnopolską sieć współpracy",
-   "url": "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy"
   },
   {
    "tekst": "Studenci",
@@ -118,6 +118,7 @@
   "https://www.gov.pl/web/nauka/nauka-ma-kobiecy-glos--znamy-nazwiska-laureatek-26-edycji-programu-loral-unesco-dla-kobiet-i-nauki",
   "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
+  "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii",
   "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",

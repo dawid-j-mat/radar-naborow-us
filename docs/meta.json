@@ -1,14 +1,14 @@
 {
- "aktualizacja": "2026-12-16T07:29:13+00:00",
+ "aktualizacja": "2026-12-16T15:27:08+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 447,
+ "liczba_tematow": 451,
  "wg_statusu": {
-  "otwarty": 235,
+  "otwarty": 239,
   "zapowiedziany": 212
  },
  "wg_programu": {
   "HORIZON": 306,
-  "ERASMUS2027": 52,
+  "ERASMUS2027": 55,
   "CREA2027": 21,
   "EU4H": 12,
   "INNOVFUND": 11,
@@ -20,6 +20,7 @@
   "JUST2027": 3,
   "EURATOM2027": 2,
   "JTM": 2,
+  "UCPM2027": 1,
   "ED": 1,
   "PPPA2027": 1,
   "IMREG": 1,
@@ -30,10 +31,10 @@
   "HUMA2034": 1
  },
  "z_flaga_ssh": 24,
- "inne_wyniki": 184,
+ "inne_wyniki": 185,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 33.8,
+ "czas_s": 46.6,
  "krajowe": {
   "liczba": 38,
   "zagraniczne": 8,
@@ -71,9 +72,9 @@
   "krajowe": 0
  },
  "kalendarze": {
-  "kalendarz.ics": 205,
+  "kalendarz.ics": 255,
   "kalendarz-strategiczne.ics": 69
  },
- "strona_zlozona": "2026-12-16T07:29:13+00:00",
+ "strona_zlozona": "2026-12-16T15:27:08+00:00",
  "start_radaru": "2026-11-30"
 }

@@ -1,15 +1,15 @@
-start: 2026-12-16T07:28:39+00:00
-wyszukiwarka: totalResults = 1222
+start: 2026-12-16T15:26:21+00:00
+wyszukiwarka: totalResults = 1227
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
-tematy do pobrania: 1037; inne wyniki wyszukiwarki: 184
-aktualne tematy: 447; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
-meta: {"aktualizacja": "2026-12-16T07:29:13+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 447, "wg_statusu": {"otwarty": 235, "zapowiedziany": 212}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 52, "CREA2027": 21, "EU4H": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 184, "nieaktualne": 589, "bledy": 0, "czas_s": 33.8}
+tematy do pobrania: 1041; inne wyniki wyszukiwarki: 185
+aktualne tematy: 451; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
+meta: {"aktualizacja": "2026-12-16T15:27:08+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 451, "wg_statusu": {"otwarty": 239, "zapowiedziany": 212}, "wg_programu": {"HORIZON": 306, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "CERV": 6, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 185, "nieaktualne": 589, "bledy": 0, "czas_s": 46.6}
 krajowe: 38 aktualnych; po terminie: 4; odrzucone: 0
-UE: 447 tematów z automatu
-kalendarz: 485 pozycji na stronie; wydarzenia: 205 (strategiczne: 69); konkursy strategiczne: UE 277, krajowe 0
+UE: 451 tematów z automatu
+kalendarz: 489 pozycji na stronie; wydarzenia: 255 (strategiczne: 69); konkursy strategiczne: UE 277, krajowe 0
 strażnik: 24 źródeł
-  NCN: HTTP 200, linków 24; nowych linków: 2
-  NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 2
+  NCN: HTTP 200, linków 26; nowych linków: 0
+  NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 0
   NCBR: HTTP 200, linków 25; nowych linków: 0
   NCBR-HARMONOGRAM: HTTP 200, linków 11; nowych linków: 0
   NCBR-ZAPOWIEDZI: HTTP 200, linków 11; nowych linków: 0
@@ -18,8 +18,8 @@ strażnik: 24 źródeł
   NAWA: HTTP 200, linków 37; nowych linków: 0
   NAWA-NABORY: HTTP 200, linków 36; nowych linków: 0
   FNP: HTTP 200, linków 83; nowych linków: 0
-  MNISW: HTTP 200, linków 15; nowych linków: 0
-  MNISW-START: HTTP 200, linków 22; nowych linków: 0
+  MNISW: HTTP 200, linków 15; nowych linków: 1
+  MNISW-START: HTTP 200, linków 22; nowych linków: 1
   MNISW-NPRH: HTTP 200, linków 4; nowych linków: 0
   MNISW-FUNDUSZE: HTTP 200, linków 15; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
@@ -30,7 +30,7 @@ strażnik: 24 źródeł
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
   DAAD: HTTP 200, linków 14; nowych linków: 0
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
-  INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
+  INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 1
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 2 (razem w kolejce: 19)
-fiszki: 29 adresów; pobrano teraz: 2; błędy: 0; spoza źródeł: 0
+strażnik: nowe pozycje w kolejce do sprawdzenia: 2 (razem w kolejce: 21)
+fiszki: 31 adresów; pobrano teraz: 2; błędy: 0; spoza źródeł: 0

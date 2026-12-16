@@ -266,6 +266,34 @@
   "dokumenty": 2
  },
  {
+  "url": "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii",
+  "tekst": "Polska nauka w Dolinie Krzemowej. Nowe możliwości współpracy i rozwoju technologii",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "plik": "data/zrodla/fiszki/3094d8cd6471.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-16",
+  "zmieniono": "2026-12-16",
+  "skrot": "97012ec320a64e93",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy",
+  "tekst": "28. 01. 2027 Seminář pro žadatele: Interreg CZ-PL a nadnárodní programy",
+  "rodzaj": "kolejka",
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "plik": "data/zrodla/fiszki/9cdff3ec4c9e.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-16",
+  "zmieniono": "2026-12-16",
+  "skrot": "385319c9833696ce",
+  "status": 200,
+  "dokumenty": 1
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
