@@ -289,17 +289,89 @@
  {
   "zrodlo": "INTERREG-CZPL",
   "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – informacje dla wnioskodawców",
-  "url": "https://www.cz-pl.eu/zadatel",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
   "tekst": "Interreg Czechy–Polska – konsultacje i szkolenia dla wnioskodawców",
   "url": "https://www.cz-pl.eu/konzultace-a-skoleni",
   "wykryto": "2026-12-17",
   "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Nauka dla Rozwoju Społeczeństwa – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Granty na granty – promocja jakości V (Horyzont Europa) – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/granty-na-granty--promocja-jakosci-v-horyzont-europa",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Projekty Międzynarodowe Współfinansowane – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/projekty-miedzynarodowe-wspolfinansowane2",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Społeczna odpowiedzialność nauki III – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/spoleczna-odpowiedzialnosc-nauki-iii",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Organizowanie i animowanie działań na rzecz środowiska akademickiego – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/organizowanie-i-animowanie-dzialan-na-rzecz-srodowiska-akademickiego",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Studenckie koła naukowe tworzą innowacje – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/program-studenckie-kola-naukowe-tworza-innowacje",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Wsparcie udziału polskich zespołów naukowych w międzynarodowych projektach infrastruktury badawczej – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/program-wsparcie-udzialu-polskich-zespolow-naukowych-w-miedzynarodowych-projektach-infrastruktury-badawczej",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Wsparcie udziału polskich podmiotów w inicjatywach EIT – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/wsparcie-udzialu-polskich-podmiotow-w-inicjatywach-eit",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Premia na Horyzoncie 2 – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/premia-na-horyzoncie-2",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Doktorat wdrożeniowy – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
  }
 ]
