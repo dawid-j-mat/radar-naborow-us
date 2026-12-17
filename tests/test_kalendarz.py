@@ -201,6 +201,11 @@ def test_strategiczne():
         for (instytucja, nazwa), oczekiwane in krajowe.items():
             r = {"zrodlo": "krajowe", "program": instytucja, "tytul": nazwa}
             assert kal.strategiczny(r, wykaz) == oczekiwane, (instytucja, nazwa)
+        # nabory partnerstw europejskich II filaru prowadzone przez NCN i NCBR (ustalenie z 17.12.2026)
+        assert kal.strategiczny({"zrodlo": "krajowe", "program": "NCBR", "tytul": "THCS JTC 2027", "partnerstwo": "THCS"}, wykaz)
+        assert not kal.strategiczny({"zrodlo": "krajowe", "program": "NCBR", "tytul": "INNOGLOBO AI", "partnerstwo": None}, wykaz)
+        assert not kal.strategiczny({"zrodlo": "krajowe", "program": "NCBR", "tytul": "THCS JTC 2027", "partnerstwo": "THCS"},
+                                    {"reguly": dict(wykaz["reguly"], krajowe_partnerstwa=False)})
     finally:
         shutil.rmtree(tmp)
 

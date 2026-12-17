@@ -181,6 +181,7 @@ def wczytaj_krajowe(sciezka, dzis):
                 "sprawdzono": sprawdzono,
                 "ogloszono": ogloszono,
                 "ciagly": ciagly,
+                "partnerstwo": (w.get("partnerstwo") or "").strip() or None,
             })
     log(f"krajowe: {len(wynik)} aktualnych; po terminie: {po_terminie}; odrzucone: {len(odrzucone)}")
     for wpis in odrzucone:
@@ -320,6 +321,8 @@ def strategiczny(r, wykaz):
     """Czy konkurs należy do programów z wykazu Uczelni (ERC, II i III filar HE, wskazane programy FNP)."""
     reguly = wykaz.get("reguly") or {}
     if r.get("zrodlo") == "krajowe":
+        if reguly.get("krajowe_partnerstwa") and r.get("partnerstwo"):
+            return True   # nabór partnerstwa europejskiego II filaru HE prowadzony przez NCN lub NCBR (ustalenie z 17.12.2026)
         return any(r.get("program") == regula["instytucja"] and regula["wzor"].search(r.get("tytul") or "")
                    for regula in reguly.get("krajowe", []))
     flagi = set(r.get("flagi") or [])
@@ -449,7 +452,7 @@ def main(dzis=None):
         "sprawdzono": max((r["sprawdzono"] for r in krajowe if r["sprawdzono"]), default=None),
     }
     meta["przeglad"] = wczytaj_json(os.path.join(DANE, "zrodla", "przeglad.json"), None)
-    meta["strategiczne"] = {k: wykaz.get(k) for k in ("nazwa", "podstawa", "podstawa_krotko", "wykaz", "objasnienie")}
+    meta["strategiczne"] = {k: wykaz.get(k) for k in ("nazwa", "podstawa", "podstawa_krotko", "wykaz", "objasnienie", "ustalenia")}
     meta["strategiczne"].update({"ue": sum(1 for r in tematy_ue if r.get("strategiczny")),
                                  "krajowe": sum(1 for r in krajowe if r.get("strategiczny"))})
     meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-strategiczne.ics": len(strategiczne)}

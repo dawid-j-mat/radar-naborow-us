@@ -7,7 +7,7 @@
   "Projekty finansowane w ramach II i III filaru programu ramowego UE w zakresie badań i innowacji (Horyzont Europa).",
   "Programy Fundacji na rzecz Nauki Polskiej: Międzynarodowe Agendy Badawcze, TEAM-NET."
  ],
- "objasnienie": "II filar Horyzontu Europa to klastry tematyczne (zdrowie; kultura, kreatywność i społeczeństwo włączające; bezpieczeństwo cywilne; cyfryzacja, przemysł i przestrzeń kosmiczna; klimat, energia i mobilność; żywność, biogospodarka i środowisko) oraz misje UE i wspólne przedsięwzięcia (JU), a III filar – Europejska Rada ds. Innowacji (EIC) i europejskie ekosystemy innowacji. MSCA, infrastruktury badawcze i działania Widening należą do innych części programu, więc wykaz ich nie obejmuje.",
+ "objasnienie": "II filar Horyzontu Europa to klastry tematyczne (zdrowie; kultura, kreatywność i społeczeństwo włączające; bezpieczeństwo cywilne; cyfryzacja, przemysł i przestrzeń kosmiczna; klimat, energia i mobilność; żywność, biogospodarka i środowisko) oraz misje UE, wspólne przedsięwzięcia (JU) i partnerstwa europejskie – także ich nabory prowadzone w Polsce przez NCN i NCBR; III filar to Europejska Rada ds. Innowacji (EIC) i europejskie ekosystemy innowacji. MSCA, infrastruktury badawcze i działania Widening należą do innych części programu, więc wykaz ich nie obejmuje.",
  "reguly": {
   "ue_flagi": [
    "ERC"
@@ -21,6 +21,13 @@
     "instytucja": "FNP",
     "nazwa": "(?i)\\bMAB\\b|Międzynarodow\\w* Agend\\w* Badawcz\\w*|International Research Agendas|\\bIRAP\\b|\\bTEAM[- ]?NET\\b"
    }
-  ]
- }
+  ],
+  "krajowe_partnerstwa": true
+ },
+ "ustalenia": [
+  {
+   "data": "2026-12-17",
+   "tresc": "Nabory partnerstw europejskich współfinansowanych z II filaru Horyzontu Europa, prowadzone w Polsce przez NCN lub NCBR (kolumna „partnerstwo” w data/krajowe.csv), traktujemy jako strategiczne – umowę podpisuje się z NCN lub NCBR, ale nabór jest częścią II filaru."
+  }
+ ]
 }

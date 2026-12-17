@@ -28,6 +28,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -67,6 +68,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": "Resilient Cultural Heritage",
+  "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
  {
@@ -105,6 +108,8 @@
   "sprawdzono": "2026-12-01",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": "One Health AMR",
+  "strategiczny": true,
   "pierwsze": "2026-11-18"
  },
  {
@@ -136,6 +141,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-17",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-17"
  },
  {
@@ -167,6 +173,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -198,6 +205,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -229,6 +237,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -260,6 +269,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -291,6 +301,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -323,6 +334,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-06-17",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-06-17"
  },
  {
@@ -355,6 +367,7 @@
   "sprawdzono": "2026-12-03",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -386,6 +399,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-09-29",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-09-29"
  },
  {
@@ -417,6 +431,7 @@
   "sprawdzono": "2026-12-01",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-05"
  },
  {
@@ -448,6 +463,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-02"
  },
  {
@@ -479,6 +495,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -510,6 +527,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -541,6 +559,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2021-01-04",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2021-01-04"
  },
  {
@@ -574,6 +593,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-30",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-10-30"
  },
  {
@@ -611,6 +631,8 @@
   "sprawdzono": "2026-12-03",
   "ogloszono": "2026-11-17",
   "ciagly": false,
+  "partnerstwo": "ERA4Health",
+  "strategiczny": true,
   "pierwsze": "2026-11-17"
  },
  {
@@ -647,6 +669,8 @@
   "sprawdzono": "2026-12-03",
   "ogloszono": "2026-11-16",
   "ciagly": false,
+  "partnerstwo": "THCS",
+  "strategiczny": true,
   "pierwsze": "2026-11-16"
  },
  {
@@ -679,6 +703,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -711,6 +736,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -740,6 +766,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -771,6 +798,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -802,6 +830,7 @@
   "sprawdzono": "2026-12-03",
   "ogloszono": "2024-02-21",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2024-02-21"
  },
  {
@@ -833,6 +862,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": "2025-01-07",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2025-01-07"
  },
  {
@@ -863,6 +893,7 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -895,6 +926,7 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-11-30",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -928,6 +960,7 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-11-05",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-05"
  },
  {
@@ -959,6 +992,7 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-12-01",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2026-12-01"
  },
  {
@@ -990,6 +1024,7 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-12-02",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -1021,6 +1056,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-05",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-05"
  },
  {
@@ -1056,6 +1092,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-27",
   "ciagly": false,
+  "partnerstwo": "ERA4Health",
+  "strategiczny": true,
   "pierwsze": "2026-10-27"
  },
  {
@@ -1089,6 +1127,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-10"
  },
  {
@@ -1121,6 +1160,7 @@
   "sprawdzono": "2026-12-10",
   "ogloszono": "2026-10-05",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-10-05"
  },
  {
@@ -1152,6 +1192,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-06",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-10-06"
  },
  {
@@ -1183,6 +1224,7 @@
   "sprawdzono": "2026-12-14",
   "ogloszono": "2026-12-01",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-01"
  },
  {
@@ -1214,6 +1256,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-11",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-11"
  },
  {
@@ -1245,6 +1288,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-04",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-11-04"
  },
  {
@@ -1277,6 +1321,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-09",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-09"
  },
  {
@@ -1309,6 +1354,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-14",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-14"
  },
  {
@@ -1341,6 +1387,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-14",
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-14"
  },
  {
@@ -1378,6 +1425,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-03",
   "ciagly": false,
+  "partnerstwo": "FutureFoodS",
+  "strategiczny": true,
   "pierwsze": "2026-11-03"
  },
  {
@@ -1414,6 +1463,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-04",
   "ciagly": false,
+  "partnerstwo": "EP PerMed",
+  "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
  {
@@ -1450,6 +1501,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-01",
   "ciagly": false,
+  "partnerstwo": "ERDERA",
+  "strategiczny": true,
   "pierwsze": "2026-12-01"
  },
  {
@@ -1487,6 +1540,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-07",
   "ciagly": false,
+  "partnerstwo": "EP BrainHealth",
+  "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
  {
@@ -1524,6 +1579,8 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-07",
   "ciagly": false,
+  "partnerstwo": "EP BrainHealth",
+  "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
  {
@@ -1555,6 +1612,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-01",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2026-10-01"
  },
  {
@@ -1586,6 +1644,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
+  "partnerstwo": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -1617,6 +1676,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2025-05-28",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2025-05-28"
  },
  {
@@ -1646,6 +1706,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2024-11-04",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2024-11-04"
  },
  {
@@ -1675,6 +1736,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2019-07-15",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2019-07-15"
  },
  {
@@ -1704,6 +1766,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2021-07-02",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2021-07-02"
  },
  {
@@ -1733,6 +1796,7 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2021-12-01",
   "ciagly": true,
+  "partnerstwo": null,
   "pierwsze": "2021-12-01"
  }
 ]

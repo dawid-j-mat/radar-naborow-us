@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar naborów grantowych – Uniwersytet Śląski w Katowicach</title>
-<meta name="description" content="Otwarte i zapowiedziane konkursy krajowe i unijne – radar naborów grantowych Działu Nauki Uniwersytetu Śląskiego w Katowicach.">
+<meta name="description" content="Otwarte i zapowiedziane konkursy krajowe i unijne – radar naborów grantowych Uniwersytetu Śląskiego w Katowicach.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@
   .naglowek .logo { display: block; height: 52px; width: auto; }
   .naglowek .dzial { text-align: right; font-size: 15px; color: var(--granat-3); line-height: 1.3; }
   .naglowek .dzial strong { display: block; color: var(--bialy); font-size: 16px; }
-  .wersja { display: inline-block; white-space: nowrap; margin-top: 6px; border: 1px solid var(--granat-3); color: var(--granat-3);
+  .wersja { display: inline-block; white-space: nowrap; border: 1px solid var(--granat-3); color: var(--granat-3);
             font-size: 12px; letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; }
   .naglowek .tytulowy { padding: 40px 0 0; }
   .naglowek .akcent { display: block; width: 56px; height: 5px; background: var(--pomaranczowy); margin-bottom: 18px; }
@@ -181,7 +181,7 @@
       <a href="https://us.edu.pl/" aria-label="Uniwersytet Śląski w Katowicach – strona główna">
         <img class="logo" src="logo-us-poziome-biale.png" alt="Uniwersytet Śląski w Katowicach" width="309" height="52">
       </a>
-      <div class="dzial"><strong>Dział Nauki</strong><span class="wersja">wersja testowa</span></div>
+      <div class="dzial"><span class="wersja">wersja testowa</span></div>
     </div>
     <div class="tytulowy">
       <span class="akcent" aria-hidden="true"></span>
@@ -213,7 +213,7 @@
         <h2>Jak korzystać</h2>
         <ul>
           <li>Zawęź listę hasłem, dziedziną lub terminem; pozostałe opcje są pod „Więcej filtrów”. Hasła szukamy też w słowach kluczowych konkursu.</li>
-          <li>Zakładka „Strategiczne” pokazuje konkursy z programów, które według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r. wpisują się w strategię Uczelni: ERC, II i III filar Horyzontu Europa (m.in. klastry tematyczne, misje UE i EIC) oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET.</li>
+          <li>Zakładka „Strategiczne” pokazuje konkursy z programów, które według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r. wpisują się w strategię Uczelni: ERC, II i III filar Horyzontu Europa (m.in. klastry tematyczne, misje UE i EIC, a także nabory partnerstw europejskich prowadzone przez NCN i NCBR) oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET.</li>
           <li>Zaznacz gwiazdką ciekawe konkursy – potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
           <li>Przy naborach, w których wnioski przyjmuje się na bieżąco, podajemy datę końca naboru, a jeśli nabór dopiero się otworzy – datę otwarcia („od”).</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Najedź na oznaczenie, np. „projekt badawczy” albo „ryczałt”, żeby zobaczyć objaśnienie.</li>
@@ -324,7 +324,7 @@
   <p class="komunikat" id="komunikat-widok" role="status" aria-live="polite"></p>
   <div id="lista"></div>
   <footer class="stopka">
-    <p>Radar naborów grantowych – Dział Nauki Uniwersytetu Śląskiego w Katowicach, wersja testowa. Przed przygotowaniem wniosku sprawdź dokumentację konkursu u źródła. Kod i dane publiczne: <a href="https://github.com/dawid-j-mat/radar-naborow-us">GitHub</a>.</p>
+    <p>Radar naborów grantowych Uniwersytetu Śląskiego w Katowicach – wersja testowa. Przed przygotowaniem wniosku sprawdź dokumentację konkursu u źródła. Kod i dane publiczne: <a href="https://github.com/dawid-j-mat/radar-naborow-us">GitHub</a>.</p>
   </footer>
 </main>
 
@@ -738,6 +738,7 @@
     if (r.godzina && !r.orientacyjny) z.appendChild(znacznik("do godz. " + r.godzina));
     var etapy = r.etapy || [];
     if (r.ciagly) z.appendChild(znacznik("wnioski na bieżąco", null, "Wnioski można składać przez cały okres naboru i są rozpatrywane w miarę wpływu – nie trzeba czekać do terminu. Nabór może się skończyć wcześniej, gdy wyczerpią się środki lub miejsca."));
+    if (r.partnerstwo) z.appendChild(znacznik("partnerstwo europejskie", null, "Nabór partnerstwa europejskiego " + r.partnerstwo + ", współfinansowanego z II filaru Horyzontu Europa. Polskie zespoły finansuje " + (r.program_nazwa || r.program) + " i to z tą instytucją podpisuje się umowę."));
     if (!termin) {
       // bez terminu: nie pokazujemy etapów
     } else if (etapy.length) {
@@ -814,7 +815,7 @@
       f.setAttribute("data-objasnienie", s.objasnienie); f.setAttribute("aria-label", "II i III filar Horyzontu Europa: " + s.objasnienie);
     }
     p.appendChild(f);
-    p.appendChild(document.createTextNode(" oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET."));
+    p.appendChild(document.createTextNode(" – także nabory partnerstw europejskich prowadzone przez NCN i NCBR – oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET."));
   }
 
   function legenda() {

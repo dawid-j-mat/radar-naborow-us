@@ -1,0 +1,17 @@
+[
+ {
+  "id": "2026-12-14-partnerstwa-he",
+  "data": "2026-12-14",
+  "pytanie": "Czy nabory partnerstw europejskich współfinansowanych z II filaru Horyzontu Europa, prowadzone w Polsce przez NCN i NCBR, oznaczać jako strategiczne?",
+  "kontekst": "Zał. nr 11 do zarządzenia nr 113 Rektora UŚ wymienia projekty finansowane w ramach II i III filaru HE; w naborach partnerstw (np. RCH, One Health AMR, THCS, ERA4Health) umowę podpisuje się z NCN albo NCBR.",
+  "opcje": [
+   "tak",
+   "nie"
+  ],
+  "na_razie": "nie oznaczono",
+  "status": "rozstrzygnięte",
+  "odpowiedz": "tak",
+  "rozstrzygnieto": "2026-12-17",
+  "zastosowano": "kolumna „partnerstwo” w data/krajowe.csv (10 naborów) i reguła krajowe_partnerstwa z wpisem w polu „ustalenia” w data/programy_strategiczne.json"
+ }
+]

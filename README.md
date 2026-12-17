@@ -1,6 +1,6 @@
 # Radar naborów UŚ
 
-Automat, który dwa razy dziennie pobiera z Portalu Funding & Tenders Komisji Europejskiej otwarte i zapowiedziane tematy konkursowe, dokłada do nich nabory krajowe (NCN, NCBR, NAWA i inne) i buduje z tego publiczny kalendarz naborów. Z tych danych korzysta też narzędzie grantowe Uniwersytetu Śląskiego w Katowicach (prototyp Działu Nauki).
+Automat, który dwa razy dziennie pobiera z Portalu Funding & Tenders Komisji Europejskiej otwarte i zapowiedziane tematy konkursowe, dokłada do nich nabory krajowe (NCN, NCBR, NAWA i inne) i buduje z tego publiczny kalendarz naborów. Z tych danych korzysta też narzędzie grantowe Uniwersytetu Śląskiego w Katowicach (prototyp).
 
 **W repozytorium są wyłącznie dane publiczne.** Nie umieszczamy tu żadnych danych osobowych pracowników UŚ – te zostają w Claude i w folderze uczelni.
 
@@ -42,6 +42,7 @@ Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na Gi
 | `link` | adres ogłoszenia u źródła (https://) |
 | `zrodlo`, `sprawdzono` | skąd pochodzi informacja i kiedy ją sprawdzono |
 | `ogloszono` | data opublikowania ogłoszenia (opcjonalnie) – dzięki niej nabór dopisany później nie udaje „nowości” |
+| `partnerstwo` | nazwa partnerstwa europejskiego Horyzontu Europa, które prowadzi nabór (np. ERA4Health, THCS); puste dla pozostałych – takie nabory są strategiczne (ustalenie z 17.12.2026) |
 
 Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia się na otwarty w dniu otwarcia.
 
@@ -68,6 +69,7 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `zrodla/zrodla.csv` | rejestr oficjalnych źródeł spoza Portalu F&T (adres listy ogłoszeń i co na niej śledzić) |
 | `data/zrodla/stan/*.json`, `data/zrodla/nowe.json`, `data/zrodla/przetworzone.json` | ostatni stan każdej strony, kolejka nowych ogłoszeń do sprawdzenia i decyzje asystenta |
 | `data/zrodla/fiszki/*.md`, `data/zrodla/fiszki/spis.json` | fiszki – wyciągi z ogłoszeń dla asystenta (tworzone i usuwane automatycznie) |
+| `data/zrodla/pytania.json` | pytania asystenta do właściciela narzędzia (np. czy nabór jest strategiczny) i odpowiedzi, które stosuje w kolejnych przeglądach |
 | `data/historia.json` | data pierwszego pojawienia się każdego konkursu na radarze |
 | `docs/nabory.json`, `docs/meta.json`, `docs/*.ics` | dane strony i kalendarze (tworzone automatycznie – nie edytować ręcznie) |
 | `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
