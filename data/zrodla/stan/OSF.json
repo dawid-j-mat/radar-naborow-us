@@ -7,16 +7,16 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "MCL - Aktualizacja zasad logowania W związku z dostosowaniem naszych systemów do wymogów Krajowego Systemu Cyberbezpieczeństwa (KSC) aktualizujemy zasady logowania.",
+   "url": "https://osf.opi.org.pl/mcl-aktualizacja-zasad-logowania"
+  },
+  {
    "tekst": "Ważne Przerwa serwisowa – 17 grudnia 2026 r. Uprzejmie informujemy, że dnia 17 grudnia 2026 (czwartek) w godz. od 06:15 do 07:45 będą prowadzone prace serwisowe. W tym czasie wystąpią przerwy w dostępie do systemu OSF.",
    "url": "https://osf.opi.org.pl/przerwa-serwisowa-17-grudnia-2026-r"
   },
   {
    "tekst": "Uruchomienie naboru wniosków o stypendium Minis... Uprzejmie informujemy, że od 1 grudnia do 31 grudnia 2026 r. w systemie OSF można składać wnioski o przyznanie stypendium dla wybitnych młodych naukowców wykazujących się znaczącymi osiągni",
    "url": "https://osf.opi.org.pl/uruchomienie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-smn22"
-  },
-  {
-   "tekst": "Informacja dotycząca utworzonych i niewysłanych... 1 stycznia 2027 roku zostanie w systemie OSF uruchomiony nowy nabór raportów dla wniosków złożonych do MNiSW. Raporty końcowe, które są aktualnie utworzone w systemie OSF do wniosków:",
-   "url": "https://osf.opi.org.pl/informacja-dotyczaca-utworzonych-i-niewyslanych-raportow-koncowych-mnisw-3"
   },
   {
    "tekst": "Wcześniejsze wpisy ⟶",
@@ -194,6 +194,7 @@
   "https://osf.opi.org.pl/baza-wiedzy/wymagania-techniczne-osf",
   "https://osf.opi.org.pl/baza-wiedzy/zakladanie-konta-w-mcl-oraz-konfigurowanie-uwierzytelniania-mobilnego",
   "https://osf.opi.org.pl/informacja-dotyczaca-utworzonych-i-niewyslanych-raportow-koncowych-mnisw-3",
+  "https://osf.opi.org.pl/mcl-aktualizacja-zasad-logowania",
   "https://osf.opi.org.pl/polityka-cookies",
   "https://osf.opi.org.pl/przerwa-serwisowa-17-grudnia-2026-r",
   "https://osf.opi.org.pl/uruchomienie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-smn22",

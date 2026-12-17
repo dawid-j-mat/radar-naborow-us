@@ -111,6 +111,14 @@
    "url": "https://nawa.gov.pl/bip/plan-rownosci-plci/2026-2029"
   },
   {
+   "tekst": "Centrum Oxford–Polska otworzyło pierwszy nabór grantowy",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/centrum-oxford-polska-otworzylo-pierwszy-nabor-grantowy"
+  },
+  {
+   "tekst": "Ogłaszamy kalendarz wydarzeń zagranicznych na 2027 rok",
+   "url": "https://nawa.gov.pl/nawa/aktualnosci/oglaszamy-kalendarz-wydarzen-zagranicznych-na-2027-rok"
+  },
+  {
    "tekst": "MSCA Staff Exchanges 2027",
    "url": "https://nawa.gov.pl/nawa/aktualnosci/msca-staff-exchanges-2027"
   },
@@ -119,20 +127,12 @@
    "url": "https://nawa.gov.pl/nawa/aktualnosci/planowana-przerwa-w-dzialaniu-systemu-syrena"
   },
   {
-   "tekst": "Spotkanie HR Excellence in Research",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci/spotkanie-hr-excellence-in-research"
-  },
-  {
-   "tekst": "TOP200 im. Weigla – nowy nabór",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci/top200-2026"
-  },
-  {
    "tekst": "Następny",
    "url": "https://nawa.gov.pl/nawa/aktualnosci?start=4"
   },
   {
    "tekst": "Koniec",
-   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1704"
+   "url": "https://nawa.gov.pl/nawa/aktualnosci?start=1708"
   },
   {
    "tekst": "O NAWA",
@@ -183,11 +183,13 @@
   "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-niepodlegajace-pzp",
   "https://nawa.gov.pl/bip/zamowienia-publiczne/zakonczone-podlegajace-pzp",
   "https://nawa.gov.pl/nawa",
+  "https://nawa.gov.pl/nawa/aktualnosci/centrum-oxford-polska-otworzylo-pierwszy-nabor-grantowy",
   "https://nawa.gov.pl/nawa/aktualnosci/granty-interwencyjne-nawa-rusza-nabor-2026",
   "https://nawa.gov.pl/nawa/aktualnosci/grudniowe-webinaria-msca",
   "https://nawa.gov.pl/nawa/aktualnosci/hr-excellence-in-research-zapraszamy-na-spotkanie",
   "https://nawa.gov.pl/nawa/aktualnosci/konkursy-msca-choose-europe-for-science-2027-i-cofund-2027-otwarte",
   "https://nawa.gov.pl/nawa/aktualnosci/msca-staff-exchanges-2027",
+  "https://nawa.gov.pl/nawa/aktualnosci/oglaszamy-kalendarz-wydarzen-zagranicznych-na-2027-rok",
   "https://nawa.gov.pl/nawa/aktualnosci/planowana-przerwa-w-dzialaniu-systemu-syrena",
   "https://nawa.gov.pl/nawa/aktualnosci/ruszyl-nabor-wnioskow-do-programu-partnerstwa-strategiczne-nawa",
   "https://nawa.gov.pl/nawa/aktualnosci/spotkanie-hr-excellence-in-research",
@@ -199,6 +201,7 @@
   "https://nawa.gov.pl/nawa/aktualnosci?start=1696",
   "https://nawa.gov.pl/nawa/aktualnosci?start=1700",
   "https://nawa.gov.pl/nawa/aktualnosci?start=1704",
+  "https://nawa.gov.pl/nawa/aktualnosci?start=1708",
   "https://nawa.gov.pl/nawa/aktualnosci?start=4",
   "https://nawa.gov.pl/nawa/eksperci-nawa/nabor-ekspertow",
   "https://nawa.gov.pl/nawa/projekty-fers",

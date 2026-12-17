@@ -39,20 +39,32 @@
    "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/weave-unisono"
   },
   {
-   "tekst": "LUKE - Linking Ukraine to the European Research Area",
-   "url": "https://horizon-europe.org.ua/en/luke/joint-call"
+   "tekst": "M-ERA.NET 4",
+   "url": "https://www.m-era.net"
   },
   {
-   "tekst": "Partnerstwo Europejskie European Biodiversity Partnership – Biodiversa+",
-   "url": "https://www.biodiversa.eu"
+   "tekst": "QuantERA (Research Funders in Quantum Technologies)",
+   "url": "https://quantera.eu"
+  },
+  {
+   "tekst": "STAR (Social Transformations and Resilience)",
+   "url": "https://www.ncn.gov.pl/str-partnership"
+  },
+  {
+   "tekst": "RCH (European Partnership Resilient Cultural Heritage)",
+   "url": "https://www.heritageresearch-hub.eu"
   },
   {
    "tekst": "Partnerstwo Europejskie One Health/AMR Antimicrobial Resistance",
    "url": "https://ohamr.eu"
   },
   {
-   "tekst": "M-ERA.NET",
-   "url": "https://www.m-era.net"
+   "tekst": "LUKE - Linking Ukraine to the European Research Area",
+   "url": "https://horizon-europe.org.ua/en/luke/joint-call"
+  },
+  {
+   "tekst": "Partnerstwo Europejskie European Biodiversity Partnership – Biodiversa+",
+   "url": "https://www.biodiversa.eu"
   },
   {
    "tekst": "Transatlantic Platform for Social Sciences and Humanities",
@@ -91,10 +103,6 @@
    "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/wspolpraca-wielostronna/konkurs-mera/ogloszenie2025"
   },
   {
-   "tekst": "QuantERA Cofund in Quantum Technologies",
-   "url": "https://quantera.eu"
-  },
-  {
    "tekst": "QuantERA Call 2025",
    "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025"
   },
@@ -114,6 +122,7 @@
   "https://quantera.eu",
   "https://www.biodiversa.eu",
   "https://www.chistera.eu",
+  "https://www.heritageresearch-hub.eu",
   "https://www.jpiamr.eu/activities/one-health-amr",
   "https://www.leap-re.eu",
   "https://www.m-era.net",
@@ -143,6 +152,7 @@
   "https://www.ncn.gov.pl/ogloszenia/konkursy/sonatina11",
   "https://www.ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025",
   "https://www.ncn.gov.pl/ogloszenia/konkursy/weave-unisono",
+  "https://www.ncn.gov.pl/str-partnership",
   "https://www.ncn.gov.pl/wspolpraca-zagraniczna/wspolpraca-wielostronna/konkurs-mera/ogloszenie2025",
   "https://www.transatlanticplatform.com"
  ]
