@@ -1053,5 +1053,38 @@
   "decyzja": "dodano",
   "uzasadnienie": "Dopisano jako MNISW-DOKTORAT-WDROZENIOWY-2027 z terminem orientacyjnym: „nabór uruchamiany jest w maju każdego roku”, w 2026 r. część I wniosku przyjmowano od 11.05 do 12.06.",
   "przejrzano": "2026-12-17"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "MNISW",
+  "tekst": "Akredytacje międzynarodowe – zaproszenie ministra do składania wniosków",
+  "url": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE – dopisana, żeby sprawdzić w PDF-ie zaproszenia warunki, kwoty i koniec naboru.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Strona pomocnicza: zaproszenie z 28.05.2025 z załącznikami – link wiersza MNISW-AKREDYTACJE-MIEDZYNARODOWE.",
+  "przejrzano": "2026-12-17"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "MNISW",
+  "tekst": "Akredytacje międzynarodowe – tekst zaproszenia (PDF)",
+  "url": "https://www.gov.pl/attachment/92c5435c-cd3e-47c8-86ef-cad3b0097c1a",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE (odnośnik z fiszki zaproszenia) – dopisana, żeby sprawdzić warunki, kwoty i koniec naboru.",
+  "decyzja": "zaktualizowano",
+  "uzasadnienie": "Strona pomocnicza: PDF zaproszenia potwierdza nabór ciągły do 30.06.2028 i alokację 13,35 mln zł – poprawiono opis i budżet wiersza MNISW-AKREDYTACJE-MIEDZYNARODOWE.",
+  "przejrzano": "2026-12-17"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "UW",
+  "tekst": "Nauka Sprawdza, II edycja – zasady konkursu",
+  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz UW-NAUKA-SPRAWDZA-II (odnośnik z fiszki strony konkursu) – dopisana, żeby sprawdzić uczestników, kwoty i godzinę zamknięcia.",
+  "decyzja": "zaktualizowano",
+  "uzasadnienie": "Strona pomocnicza: ogłoszenie i regulamin II edycji potwierdzają nabór od 9.12.2026 do 10.01.2027 (bez godziny) i trzy granty po 20 tys. zł – uzupełniono wiersz UW-NAUKA-SPRAWDZA-II.",
+  "przejrzano": "2026-12-17"
  }
 ]

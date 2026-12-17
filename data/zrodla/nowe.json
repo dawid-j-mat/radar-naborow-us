@@ -48,27 +48,11 @@
   "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW: nabór (ciągły od 2.06.2025; projekty badawcze uczelni i instytutów do 2 mln zł) jest wstrzymany od 1.01.2026 z powodu zmian w formularzu, a „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Dopisać, gdy MNiSW wznowi nabór; zmianę strony pokaże pole „zmieniono” w spis.json."
  },
  {
-  "zrodlo": "MNISW-FUNDUSZE",
+  "zrodlo": "OSF",
   "instytucja": "MNISW",
-  "tekst": "Akredytacje międzynarodowe – zaproszenie ministra do składania wniosków",
-  "url": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
+  "tekst": "OSF – lista otwartych naborów w systemie",
+  "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
   "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE – dopisana, żeby sprawdzić w PDF-ie zaproszenia warunki, kwoty i koniec naboru."
- },
- {
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "MNISW",
-  "tekst": "Akredytacje międzynarodowe – tekst zaproszenia (PDF)",
-  "url": "https://www.gov.pl/attachment/92c5435c-cd3e-47c8-86ef-cad3b0097c1a",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE (odnośnik z fiszki zaproszenia) – dopisana, żeby sprawdzić warunki, kwoty i koniec naboru."
- },
- {
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "UW",
-  "tekst": "Nauka Sprawdza, II edycja – zasady konkursu",
-  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz UW-NAUKA-SPRAWDZA-II (odnośnik z fiszki strony konkursu) – dopisana, żeby sprawdzić uczestników, kwoty i godzinę zamknięcia."
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego nowego źródła OSF – dopisana, żeby sprawdzić, czy w systemie trwają nabory, których nie ma w krajowe.csv."
  }
 ]
