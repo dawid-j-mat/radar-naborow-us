@@ -2,7 +2,7 @@
 
 - adres: https://www.cz-pl.eu/1-2
 - dla: pozycja kolejki ze źródła INTERREG-CZPL (Interreg)
-- treść pobrana: 2026-12-16 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-17 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: 1.2 | Interreg CZPL
 
@@ -26,6 +26,7 @@ Termín pro podání záměrů
 Termín pro podání žádostí
 1. června 2027
 Předpokládaný termín schvalování projektů
+říjen 2027
 Nejzazší datum pro ukončení realizace projektů
 30. listopadu 2029
 Alokace výzvy – EFRR
@@ -74,7 +75,6 @@ Harmonogram výzvy ................................ ............................
 
 - období 2014 - 2020 – http://cz.cz-pl.eu/
 - termíny konzultací – https://docs.google.com/spreadsheets/d/1tBMmgSeGVjkHQjrffJECjkyUr_mwjy723GykVMEb1Dw/edit
-- Výzva – https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani
 - mapa.cz-pl.eu – https://mapa.cz-pl.eu/
 - zde – http://cz-pl.eu/zamery/prihlaseni.html
 - Příručka pro žadatele – https://www.cz-pl.eu/prirucka-pro-zadatele

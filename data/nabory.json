@@ -3868,7 +3868,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Capacity Building Sport",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-17",
   "terminy": [
    "2027-03-09"
@@ -3892,7 +3892,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Collaborative Partnerships",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-17",
   "terminy": [
    "2027-03-09"
@@ -3916,7 +3916,7 @@
   "program_nazwa": "Erasmus+ (ERASMUS+)",
   "obszar": "Small Collaborative Partnerships",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2026-12-17",
   "terminy": [
    "2027-03-09"
@@ -4291,6 +4291,30 @@
   "kwota_max_eur": 0,
   "flagi": [],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-natch"
+ },
+ {
+  "id": "CERV-2027-CITIZENS-TOWN-NT",
+  "tytul": "Networks of Towns",
+  "nabor": "CERV-2027-CITIZENS-TOWN-NT",
+  "nabor_tytul": "NETWORKS OF TOWNS 2027",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Network of Towns",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "otwarty",
+  "otwarcie": "2026-12-17",
+  "terminy": [
+   "2027-03-17"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 13000000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-citizens-town-nt"
  },
  {
   "id": "HORIZON-CL4-2027-04-DATA-03",
@@ -6196,6 +6220,126 @@
    "ryczałt"
   ],
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb"
+ },
+ {
+  "id": "CERV-2027-EQUAL-DISA",
+  "tytul": "Promoting the rights of persons with disabilities.",
+  "nabor": "CERV-2027-EQUAL",
+  "nabor_tytul": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Rights of persons with disabilities",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-22",
+  "terminy": [
+   "2027-05-20"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 18200000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-equal-disa"
+ },
+ {
+  "id": "CERV-2027-EQUAL-DIVERSITYMGT",
+  "tytul": "Promoting diversity management and inclusion in public and private sector workplaces.",
+  "nabor": "CERV-2027-EQUAL",
+  "nabor_tytul": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Combat racism, xenophobia and all forms of intolerance",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-22",
+  "terminy": [
+   "2027-05-20"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 18200000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-equal-diversitymgt"
+ },
+ {
+  "id": "CERV-2027-EQUAL-LGBTIQ",
+  "tytul": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+  "nabor": "CERV-2027-EQUAL",
+  "nabor_tytul": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Combat racism, xenophobia and all forms of intolerance",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-22",
+  "terminy": [
+   "2027-05-20"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 18200000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-equal-lgbtiq"
+ },
+ {
+  "id": "CERV-2027-EQUAL-RACI-DISC",
+  "tytul": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+  "nabor": "CERV-2027-EQUAL",
+  "nabor_tytul": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Combat racism, xenophobia and all forms of intolerance",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-22",
+  "terminy": [
+   "2027-05-20"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 18200000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-equal-raci-disc"
+ },
+ {
+  "id": "CERV-2027-EQUAL-RESTRICTED",
+  "tytul": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+  "nabor": "CERV-2027-EQUAL",
+  "nabor_tytul": "Call for proposals to promote equality and to fight against racism, including  antigypsyism, xenophobia, LGBTIQ-phobia and all other forms of discrimination",
+  "program": "CERV",
+  "program_nazwa": "Citizens, Equality, Rights and Values Programme (CERV)",
+  "obszar": "Combat racism, xenophobia and all forms of intolerance",
+  "dzialanie": "CERV-LS CERV Lump Sum Grants",
+  "status": "zapowiedziany",
+  "otwarcie": "2026-12-22",
+  "terminy": [
+   "2027-05-20"
+  ],
+  "model": "single-stage",
+  "budzet_eur": 18200000,
+  "granty": 0,
+  "kwota_min_eur": 0,
+  "kwota_max_eur": 0,
+  "flagi": [
+   "ryczałt"
+  ],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2027-equal-restricted"
  },
  {
   "id": "HORIZON-EIC-2027-DEFENCE-01",
