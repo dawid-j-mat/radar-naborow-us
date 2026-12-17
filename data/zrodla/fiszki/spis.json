@@ -98,6 +98,34 @@
   "dokumenty": 1
  },
  {
+  "url": "https://www.gov.pl/attachment/92c5435c-cd3e-47c8-86ef-cad3b0097c1a",
+  "tekst": "Akredytacje międzynarodowe – tekst zaproszenia (PDF)",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "MNISW",
+  "plik": "data/zrodla/fiszki/ce5ff53f0025.md",
+  "poziom": 1,
+  "sprawdzono": "2026-12-17",
+  "zmieniono": "2026-12-17",
+  "skrot": "e743bc71e46b4156",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
+  "tekst": "Nauka Sprawdza, II edycja – zasady konkursu",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "UW",
+  "plik": "data/zrodla/fiszki/3fd19a6cdace.md",
+  "poziom": 1,
+  "sprawdzono": "2026-12-17",
+  "zmieniono": "2026-12-17",
+  "skrot": "5c0f7fd133252d70",
+  "status": 200,
+  "dokumenty": 1
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
@@ -297,18 +325,18 @@
   "id": "NCBR-PCP-CIEPLOWNIA-PRZYSZLOSCI-2"
  },
  {
-  "url": "https://www.futurefoodspartnership.eu/funding-opportunities",
+  "url": "https://www.futurefoodspartnership.eu/news/announcement-third-call",
   "tekst": "FutureFoodS 2026 – zrównoważone systemy żywnościowe (trzeci konkurs, GETS)",
   "rodzaj": "wiersz",
   "id": "NCBR-FUTUREFOODS-2026",
   "instytucja": "NCBR",
-  "plik": "data/zrodla/fiszki/6b49c3fbb7bb.md",
+  "plik": "data/zrodla/fiszki/7f736eddb5c4.md",
   "poziom": 0,
   "sprawdzono": "2026-12-17",
   "zmieniono": "2026-12-17",
-  "skrot": "006ecb48c0d8bb93",
+  "skrot": "f79b44e081dc906a",
   "status": 200,
-  "dokumenty": 0
+  "dokumenty": 1
  },
  {
   "url": "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy",

@@ -1,0 +1,202 @@
+{
+ "id": "OSF",
+ "adres": "https://osf.opi.org.pl/",
+ "adres_koncowy": "https://osf.opi.org.pl/",
+ "status": 200,
+ "sprawdzono": "2026-12-17",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Ważne Przerwa serwisowa – 17 grudnia 2026 r. Uprzejmie informujemy, że dnia 17 grudnia 2026 (czwartek) w godz. od 06:15 do 07:45 będą prowadzone prace serwisowe. W tym czasie wystąpią przerwy w dostępie do systemu OSF.",
+   "url": "https://osf.opi.org.pl/przerwa-serwisowa-17-grudnia-2026-r"
+  },
+  {
+   "tekst": "Uruchomienie naboru wniosków o stypendium Minis... Uprzejmie informujemy, że od 1 grudnia do 31 grudnia 2026 r. w systemie OSF można składać wnioski o przyznanie stypendium dla wybitnych młodych naukowców wykazujących się znaczącymi osiągni",
+   "url": "https://osf.opi.org.pl/uruchomienie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-smn22"
+  },
+  {
+   "tekst": "Informacja dotycząca utworzonych i niewysłanych... 1 stycznia 2027 roku zostanie w systemie OSF uruchomiony nowy nabór raportów dla wniosków złożonych do MNiSW. Raporty końcowe, które są aktualnie utworzone w systemie OSF do wniosków:",
+   "url": "https://osf.opi.org.pl/informacja-dotyczaca-utworzonych-i-niewyslanych-raportow-koncowych-mnisw-3"
+  },
+  {
+   "tekst": "Wcześniejsze wpisy ⟶",
+   "url": "https://osf.opi.org.pl/aktualnosci"
+  },
+  {
+   "tekst": "Film instruktażowy",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/film-instruktazowy"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja korzystania z panelu wnioskodawcy w systemie \"OSF Umowy i Aneksy\"",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-panelu-wnioskodawcy-w-systemie-osf-umowy-i-aneksy-3"
+  },
+  {
+   "tekst": "Informacje ogólne",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/informacje-ogolne"
+  },
+  {
+   "tekst": "Inicjatywa doskonałości – uczelnia badawcza (IDUB) konkurs 2: najczęściej zadawane pytania",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/inicjatywa-doskonalosci-uczelnia-badawcza-idub-konkurs-2-najczesciej-zadawane-pytania"
+  },
+  {
+   "tekst": "Utracony dostęp do konta w OSF - wskazówki",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/utracony-dostep-do-konta-w-osf-wskazowki"
+  },
+  {
+   "tekst": "Otwarte nabory",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf"
+  },
+  {
+   "tekst": "Jak mogę wyszukać wniosek na moim koncie w systemie OSF?",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/jak-moge-wyszukac-wniosek-na-moim-koncie-w-systemie-osf"
+  },
+  {
+   "tekst": "Podpis cyfrowy (kwalifikowany podpis elektroniczny) – najczęstsze problemy",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/podpis-cyfrowy-kwalifikowany-podpis-elektroniczny-najczestsze-problemy"
+  },
+  {
+   "tekst": "Rejestracja - założenie konta dla Redaktora wniosku",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/rejestracja-zalozenie-konta-dla-redaktora-wniosku"
+  },
+  {
+   "tekst": "Wymagania techniczne OSF",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wymagania-techniczne-osf"
+  },
+  {
+   "tekst": "Instrukcje",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku o przyznanie środków finansowych w ramach programu INNOSTART-2",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-innostart-2"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku w programie \"Rozwój Instytutów Naukowych\" - projekt B",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-w-programie-rozwoj-instytutow-naukowych-projekt-b"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku w programie \"Rozwój Instytutów Naukowych\" - projekt A",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-w-programie-rozwoj-instytutow-naukowych-projekt-a"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja przygotowania i wysłania II części wniosku o przyznanie środków finansowych w ramach programu \"Doktorat wdrożeniowy 2026\"",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-przygotowania-i-wyslania-ii-czesci-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-doktorat-wdrozeniowy-2026"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku \"Inicjatywna doskonałości - uczelnia badawcza\" (IDUB)",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-inicjatywna-doskonalosci-uczelnia-badawcza-idub"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku o dofinansowanie z projektu SPUB/SPUBI",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-dofinansowanie-z-projektu-spub-spubi-3"
+  },
+  {
+   "tekst": "Metodologia prezentacji danych finansowych uczelni - raport IDUB",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/metodologia-prezentacji-danych-finansowych-uczelni-raport-idub"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja przygotowania i wysłania raportu IDUB",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/instrukcje-raportow-idub"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku o przyznanie środków finansowych w ramach programu INNOSTART-1",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-innostart-1"
+  },
+  {
+   "tekst": "Instrukcje",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-2"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja korzystania z systemu \"OSF Umowy i Aneksy\" - wniosek o aneks i zawarcie aneksu",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-systemu-osf-umowy-i-aneksy-wniosek-o-aneks-i-zawarcie-aneksu"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja korzystania z panelu wnioskodawcy w systemie \"OSF Umowy i Aneksy\"",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-panelu-wnioskodawcy-w-systemie-osf-umowy-i-aneksy-2"
+  },
+  {
+   "tekst": "Instrukcje dla recenzentów",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-dla-recenzentow"
+  },
+  {
+   "tekst": "Instrukcje logowania i wskazówki oceny wniosków w OSF",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/instrukcje-logowania-i-wskazowki-oceny-wnioskow-w-osf"
+  },
+  {
+   "tekst": "Instrukcje ogólne",
+   "url": "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-ogolne"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja przygotowania i wysłania wniosku w sprawie przyznania środków finansowych na realizację inwestycji związanych z działalnością naukową (edycja 8).",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-przygotowania-i-wyslania-wniosku-w-sprawie-przyznania-srodkow-finansowych-na-realizacje-inwestycji-zwiazanych-z-dzialalnoscia-naukowa-edycja-8"
+  },
+  {
+   "tekst": "Wniosek o pozwolenie na utworzenie studiów - najczęściej zadawane pytania",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wniosek-o-pozwolenie-na-utworzenie-studiow-najczesciej-zadawane-pytania"
+  },
+  {
+   "tekst": "Wskazówki oraz instrukcja wypełniania wniosku o rozwiązanie umowy w ramach programu \"Doktorat wdrożeniowy\"",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-rozwiazanie-umowy-w-ramach-programu-doktorat-wdrozeniowy"
+  },
+  {
+   "tekst": "Poziomy gotowości technologicznej we wnioskach NCBR",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/poziomy-gotowosci-technologicznej-wnioski-ncbr"
+  },
+  {
+   "tekst": "Zakładanie konta w MCL oraz konfigurowanie uwierzytelniania mobilnego",
+   "url": "https://osf.opi.org.pl/baza-wiedzy/zakladanie-konta-w-mcl-oraz-konfigurowanie-uwierzytelniania-mobilnego"
+  },
+  {
+   "tekst": "Zobacz ofertę",
+   "url": "https://szkolenia.opi.org.pl"
+  },
+  {
+   "tekst": "Przejdź do Centrum Pomocy",
+   "url": "https://lil-helpdesk.opi.org.pl"
+  },
+  {
+   "tekst": "Polityce cookies",
+   "url": "https://osf.opi.org.pl/polityka-cookies"
+  }
+ ],
+ "archiwum": [
+  "https://lil-helpdesk.opi.org.pl",
+  "https://osf.opi.org.pl/aktualnosci",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/film-instruktazowy",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/informacje-ogolne",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-2",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-dla-recenzentow",
+  "https://osf.opi.org.pl/baza-wiedzy-kategoria/instrukcje-ogolne",
+  "https://osf.opi.org.pl/baza-wiedzy/inicjatywa-doskonalosci-uczelnia-badawcza-idub-konkurs-2-najczesciej-zadawane-pytania",
+  "https://osf.opi.org.pl/baza-wiedzy/instrukcje-logowania-i-wskazowki-oceny-wnioskow-w-osf",
+  "https://osf.opi.org.pl/baza-wiedzy/instrukcje-raportow-idub",
+  "https://osf.opi.org.pl/baza-wiedzy/jak-moge-wyszukac-wniosek-na-moim-koncie-w-systemie-osf",
+  "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
+  "https://osf.opi.org.pl/baza-wiedzy/metodologia-prezentacji-danych-finansowych-uczelni-raport-idub",
+  "https://osf.opi.org.pl/baza-wiedzy/podpis-cyfrowy-kwalifikowany-podpis-elektroniczny-najczestsze-problemy",
+  "https://osf.opi.org.pl/baza-wiedzy/poziomy-gotowosci-technologicznej-wnioski-ncbr",
+  "https://osf.opi.org.pl/baza-wiedzy/rejestracja-zalozenie-konta-dla-redaktora-wniosku",
+  "https://osf.opi.org.pl/baza-wiedzy/utracony-dostep-do-konta-w-osf-wskazowki",
+  "https://osf.opi.org.pl/baza-wiedzy/wniosek-o-pozwolenie-na-utworzenie-studiow-najczesciej-zadawane-pytania",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-panelu-wnioskodawcy-w-systemie-osf-umowy-i-aneksy-2",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-panelu-wnioskodawcy-w-systemie-osf-umowy-i-aneksy-3",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-korzystania-z-systemu-osf-umowy-i-aneksy-wniosek-o-aneks-i-zawarcie-aneksu",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-przygotowania-i-wyslania-ii-czesci-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-doktorat-wdrozeniowy-2026",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-przygotowania-i-wyslania-wniosku-w-sprawie-przyznania-srodkow-finansowych-na-realizacje-inwestycji-zwiazanych-z-dzialalnoscia-naukowa-edycja-8",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-inicjatywna-doskonalosci-uczelnia-badawcza-idub",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-dofinansowanie-z-projektu-spub-spubi-3",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-innostart-1",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-przyznanie-srodkow-finansowych-w-ramach-programu-innostart-2",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-o-rozwiazanie-umowy-w-ramach-programu-doktorat-wdrozeniowy",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-w-programie-rozwoj-instytutow-naukowych-projekt-a",
+  "https://osf.opi.org.pl/baza-wiedzy/wskazowki-oraz-instrukcja-wypelniania-wniosku-w-programie-rozwoj-instytutow-naukowych-projekt-b",
+  "https://osf.opi.org.pl/baza-wiedzy/wymagania-techniczne-osf",
+  "https://osf.opi.org.pl/baza-wiedzy/zakladanie-konta-w-mcl-oraz-konfigurowanie-uwierzytelniania-mobilnego",
+  "https://osf.opi.org.pl/informacja-dotyczaca-utworzonych-i-niewyslanych-raportow-koncowych-mnisw-3",
+  "https://osf.opi.org.pl/polityka-cookies",
+  "https://osf.opi.org.pl/przerwa-serwisowa-17-grudnia-2026-r",
+  "https://osf.opi.org.pl/uruchomienie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-smn22",
+  "https://szkolenia.opi.org.pl"
+ ]
+}

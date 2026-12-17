@@ -1,0 +1,57 @@
+{
+ "id": "MNISW-STYPENDIA",
+ "adres": "https://www.gov.pl/web/nauka/stypendia-dla-mlodych-naukowcow",
+ "adres_koncowy": "https://www.gov.pl/web/nauka/stypendia-dla-mlodych-naukowcow",
+ "status": 200,
+ "sprawdzono": "2026-12-17",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Powrót",
+   "url": "https://www.gov.pl/web/nauka/finansowanie-nauki"
+  },
+  {
+   "tekst": "Rozpoczęcie naboru wniosków o stypendium Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców (konkurs SMN22) + FAQ",
+   "url": "https://www.gov.pl/web/nauka/rozpoczecie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-konkurs-smn22--faq"
+  },
+  {
+   "tekst": "Informacja na temat składania wniosków o stypendia Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2026 r. (konkurs SMN22)",
+   "url": "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22"
+  },
+  {
+   "tekst": "Informacja o zawieraniu umów w sprawie wypłacania stypendium Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2026 r. (konkurs SMN21)",
+   "url": "https://www.gov.pl/web/nauka/informacja-o-zawieraniu-umow-w-sprawie-wyplacania-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn21"
+  },
+  {
+   "tekst": "Ogłoszenie wyników postępowania w sprawie przyznania stypendiów Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2026 r. (edycja 21)",
+   "url": "https://www.gov.pl/web/nauka/ogloszenie-wynikow-postepowania-w-sprawie-przyznania-stypendiow-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-edycja-21"
+  },
+  {
+   "tekst": "Rozpoczęcie naboru wniosków o stypendium Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców (konkurs SMN21) + FAQ",
+   "url": "https://www.gov.pl/web/nauka/rozpoczecie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-konkurs-smn21--faq"
+  },
+  {
+   "tekst": "Informacja na temat składania wniosków o stypendia Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2025 r. (konkurs SMN21)",
+   "url": "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-konkurs-smn21"
+  },
+  {
+   "tekst": "Informacja o zawieraniu umów w sprawie wypłacania stypendium Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2025 r. (konkurs SMN20)",
+   "url": "https://www.gov.pl/web/nauka/informacja-o-zawieraniu-umow-w-sprawie-wyplacania-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-konkurs-smn20"
+  },
+  {
+   "tekst": "Ogłoszenie wyników postępowania w sprawie przyznania stypendiów Ministra Nauki i Szkolnictwa Wyższego dla wybitnych młodych naukowców w 2025 r. (edycja 20)",
+   "url": "https://www.gov.pl/web/nauka/ogloszenie-wynikow-postepowania-w-sprawie-przyznania-stypendiow-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-edycja-20"
+  }
+ ],
+ "archiwum": [
+  "https://www.gov.pl/web/nauka/finansowanie-nauki",
+  "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-konkurs-smn21",
+  "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22",
+  "https://www.gov.pl/web/nauka/informacja-o-zawieraniu-umow-w-sprawie-wyplacania-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-konkurs-smn20",
+  "https://www.gov.pl/web/nauka/informacja-o-zawieraniu-umow-w-sprawie-wyplacania-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn21",
+  "https://www.gov.pl/web/nauka/ogloszenie-wynikow-postepowania-w-sprawie-przyznania-stypendiow-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2025-r-edycja-20",
+  "https://www.gov.pl/web/nauka/ogloszenie-wynikow-postepowania-w-sprawie-przyznania-stypendiow-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-edycja-21",
+  "https://www.gov.pl/web/nauka/rozpoczecie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-konkurs-smn21--faq",
+  "https://www.gov.pl/web/nauka/rozpoczecie-naboru-wnioskow-o-stypendium-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-konkurs-smn22--faq"
+ ]
+}
