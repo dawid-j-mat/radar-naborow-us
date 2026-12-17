@@ -54,5 +54,21 @@
   "url": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
   "wykryto": "2026-12-17",
   "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE – dopisana, żeby sprawdzić w PDF-ie zaproszenia warunki, kwoty i koniec naboru."
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "MNISW",
+  "tekst": "Akredytacje międzynarodowe – tekst zaproszenia (PDF)",
+  "url": "https://www.gov.pl/attachment/92c5435c-cd3e-47c8-86ef-cad3b0097c1a",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE (odnośnik z fiszki zaproszenia) – dopisana, żeby sprawdzić warunki, kwoty i koniec naboru."
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "UW",
+  "tekst": "Nauka Sprawdza, II edycja – zasady konkursu",
+  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz UW-NAUKA-SPRAWDZA-II (odnośnik z fiszki strony konkursu) – dopisana, żeby sprawdzić uczestników, kwoty i godzinę zamknięcia."
  }
 ]
