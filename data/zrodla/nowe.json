@@ -149,5 +149,93 @@
   "tekst": "28. 01. 2027 Seminář pro žadatele: Interreg CZ-PL a nadnárodní programy",
   "url": "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy",
   "wykryto": "2026-12-16"
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – nabór 2.1 Turystyka: kształcenie (strona naboru)",
+  "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani",
+  "wykryto": "2026-12-17",
+  "uwaga": "Dopisano ręcznie 17.12.2026 z przeglądu stanu wyjściowego (strona główna programu Interreg Czechy–Polska) – nabór 2.1 wspierający działania edukacyjne w turystyce; sprawdzić termin i czy wnioskodawcą może być uczelnia z województwa śląskiego."
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – lista wszystkich naborów",
+  "url": "https://www.cz-pl.eu/vyzvy",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: nabory Interreg Czechy–Polska 1.2 i 2.1 (lista naborów programu)."
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – tekst naboru nr 23 (cel 1.2, ochrona środowiska)",
+  "url": "https://www.cz-pl.eu/data/content_files/137/vyzva-c-11-26-023-koordinovanejsi-pristup-k-ochrane-zivotniho-prostredi-v-cesko-polskem-pohranici.pdf",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić uprawnionych wnioskodawców i terminy."
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – podręcznik wnioskodawcy",
+  "url": "https://www.cz-pl.eu/prirucka-pro-zadatele",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: nabory Interreg Czechy–Polska 1.2 i 2.1 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia z siedzibą w Katowicach i wydziałem w Cieszynie."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "PCP „Ciepłownia Przyszłości 2” (20–35 MW) – postępowanie na Platformie Zakupowej NCBR",
+  "url": "https://platformazakupowa.pl/transakcja/1426789",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: NCBR poszukuje wykonawców… „Ciepłowni Przyszłości 2” (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "PCP „Innowacyjne gospodarstwo miejskie” (Brwinów) – postępowanie na Platformie Zakupowej NCBR",
+  "url": "https://platformazakupowa.pl/transakcja/1426750",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: Innowacyjne gospodarstwo miejskie. Rusza nowe przedsięwzięcie PCP (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+ },
+ {
+  "zrodlo": "ABM",
+  "instytucja": "ABM",
+  "tekst": "ABM – nabory w 2027 r.",
+  "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego ABM – dopisana, żeby sprawdzić, czy Agencja podała daty naborów na 2027 r."
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "COST – otwarty nabór akcji (terminy zbierania wniosków)",
+  "url": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego COST – dopisana, żeby sprawdzić, czy podano następny termin zbierania wniosków."
+ },
+ {
+  "zrodlo": "NCN",
+  "instytucja": "NCN",
+  "tekst": "LANGSPIL – ogłoszenie konkursu",
+  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz NCN-LANGSPIL – dopisana, żeby potwierdzić otwarcie naboru 16.12.2026."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "III konkurs NUTRITECH – strona konkursu",
+  "url": "https://www.gov.pl/web/ncbr/iii-konkurs-nutritech--zywienie-w-swietle-wyzwan-poprawy-dobrostanu-spoleczenstwa-oraz-zmian-klimatu",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz NCBR-NUTRITECH-III – dopisana, żeby potwierdzić otwarcie naboru 15.12.2026."
+ },
+ {
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "tekst": "Specialist Program – polska wersja strony (zasady dla instytucji goszczących)",
+  "url": "https://fulbright.edu.pl/specialist",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: wiersz FULBRIGHT-SPECIALIST-2027-28 – dopisana, żeby sprawdzić godzinę zamknięcia naboru i warunki po stronie instytucji."
  }
 ]
