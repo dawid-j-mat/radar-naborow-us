@@ -84,6 +84,20 @@
   "dokumenty": 1
  },
  {
+  "url": "https://www.gov.pl/web/nauka/blisko-62-mln-zl-dodatkowego-wsparcia-dla-uczelni-na-ksztalcenie-i-rozwoj",
+  "tekst": "Blisko 62 mln zł dodatkowego wsparcia dla uczelni na kształcenie i rozwój",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "plik": "data/zrodla/fiszki/03f7c1e0d3b5.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-17",
+  "zmieniono": "2026-12-17",
+  "skrot": "8f1fac8c0fd11bad",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",

@@ -7,6 +7,10 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Blisko 62 mln zł dodatkowego wsparcia dla uczelni na kształcenie i rozwój",
+   "url": "https://www.gov.pl/web/nauka/blisko-62-mln-zl-dodatkowego-wsparcia-dla-uczelni-na-ksztalcenie-i-rozwoj"
+  },
+  {
    "tekst": "Polska nauka w Dolinie Krzemowej. Nowe możliwości współpracy i rozwoju technologii",
    "url": "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii"
   },
@@ -29,10 +33,6 @@
   {
    "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
    "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej"
-  },
-  {
-   "tekst": "Inauguracyjne posiedzenie Zespołu doradczego ds. Wirtualnej Biblioteki Nauki",
-   "url": "https://www.gov.pl/web/nauka/inauguracyjne-posiedzenie-zespolu-doradczego-ds-wirtualnej-biblioteki-nauki"
   },
   {
    "tekst": "Studenci",
@@ -99,6 +99,7 @@
   "https://www.gov.pl/web/nauka/akademickie-inkubatory-przedsiebiorczosci-buduja-ogolnopolska-siec-wspolpracy",
   "https://www.gov.pl/web/nauka/andrzej-szeptycki2",
   "https://www.gov.pl/web/nauka/bezpieczny-kampus-wzmacniamy-wspolprace-na-rzecz-bezpieczenstwa-srodowiska-akademickiego",
+  "https://www.gov.pl/web/nauka/blisko-62-mln-zl-dodatkowego-wsparcia-dla-uczelni-na-ksztalcenie-i-rozwoj",
   "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej",
   "https://www.gov.pl/web/nauka/ekonomiczne-losy-absolwentow",
   "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
