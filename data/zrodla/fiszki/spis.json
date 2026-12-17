@@ -84,20 +84,6 @@
   "dokumenty": 1
  },
  {
-  "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
-  "tekst": "OSF – lista otwartych naborów w systemie",
-  "rodzaj": "kolejka",
-  "zrodlo": "OSF",
-  "instytucja": "MNISW",
-  "plik": "data/zrodla/fiszki/95fdaecaeb2d.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-17",
-  "zmieniono": "2026-12-17",
-  "skrot": "1bfa183534c96833",
-  "status": 200,
-  "dokumenty": 0
- },
- {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
