@@ -25,7 +25,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie konkursu SONATINA 11 z 15.12.2026",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-15",
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -52,7 +52,7 @@
   ],
   "godzina": "14:00",
   "budzet_tekst": null,
-  "opis": "Międzynarodowe projekty (co najmniej 3 zespoły z 3 krajów) o ochronie dziedzictwa kulturowego przed skutkami zmian klimatu; Partnerstwo Europejskie Resilient Cultural Heritage.",
+  "opis": "Międzynarodowe projekty (co najmniej 3 zespoły z 3 krajów) o ochronie dziedzictwa kulturowego przed skutkami zmian klimatu; Partnerstwo Europejskie Resilient Cultural Heritage. Wniosek krajowy w OSF przyjmowany jest do godz. 23:59.",
   "orientacyjny": false,
   "dziedziny": [
    "H",
@@ -64,7 +64,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie RCH Call 2027",
-  "sprawdzono": "2026-12-01",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-04"
@@ -132,8 +132,8 @@
   "link": "https://ncn.gov.pl/ogloszenia/konkursy/langspil",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: ogłoszenie LANGSPIL i aktualność z 17.11.2026",
-  "sprawdzono": "2026-12-07",
+  "zrodlo_opis": "NCN: ogłoszenie LANGSPIL z 17.11.2026 (nabór w OSF od 16.12.2026 do 16.03.2027, 14:00 CET)",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-17",
   "ciagly": false,
   "pierwsze": "2026-11-17"
@@ -164,7 +164,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MINIATURA 10: 2.02–31.07.2026)",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -195,7 +195,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (OPUS 31: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -226,7 +226,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (PRELUDIUM 25: 16.03–16.06.2026)",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -257,7 +257,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (SONATA BIS 16: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -288,7 +288,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: harmonogram 2026 (MAESTRO 18: 15.06–15.09.2026)",
-  "sprawdzono": "2026-12-15",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-30"
@@ -320,7 +320,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona konkursu POLNORIS",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-06-17",
   "ciagly": false,
   "pierwsze": "2026-06-17"
@@ -383,7 +383,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-09-29",
   "ciagly": false,
   "pierwsze": "2026-09-29"
@@ -445,7 +445,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "MNiSW: strona NPRH 2026 (komunikat z 25.09.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-11-02"
@@ -514,7 +514,7 @@
  },
  {
   "id": "NCN-WEAVE-UNISONO",
-  "tytul": "Weave-UNISONO – wspólne projekty z zespołami zagranicznymi",
+  "tytul": "Weave-UNISONO – wspólne projekty z zespołami zagranicznymi (wnioski z 2026 r.)",
   "nabor": null,
   "program": "NCN",
   "program_nazwa": "Narodowe Centrum Nauki",
@@ -527,8 +527,8 @@
   ],
   "etapy": [],
   "godzina": null,
-  "budzet_tekst": "50 mln zł (2026), 40 mln zł (2027)",
-  "opis": "Polska część dwu- lub trójstronnych projektów badań podstawowych z zespołami z Austrii, Czech, Słowenii, Szwajcarii, Niemiec, Luksemburga lub Flandrii. Wniosek wspólny składa się w agencji wiodącej (FWF, GAČR, ARIS, SNSF, DFG, FNR lub FWO) w terminie, który ona ustala (tabela terminów na stronie NCN), a wniosek krajowy w NCN – do 7 dni później. Budżet NCN liczony jest za rok kalendarzowy: na wnioski złożone w 2026 r. – 50 mln zł; kolejny nabór obejmie 2027 r.",
+  "budzet_tekst": "50 mln zł (wnioski z 2026 r.)",
+  "opis": "Polska część dwu- lub trójstronnych projektów badań podstawowych z zespołami z Austrii, Czech, Słowenii, Szwajcarii, Niemiec, Luksemburga lub Flandrii. Wniosek wspólny składa się w agencji wiodącej (FWF, GAČR, ARIS, SNSF, DFG, FNR lub FWO) w terminie, który ona ustala (tabela terminów na stronie NCN), a wniosek krajowy w NCN – do 7 dni później. Budżet NCN liczony jest za rok kalendarzowy: na wnioski złożone w 2026 r. – 50 mln zł; wnioski składane od 1 stycznia 2027 r. obejmuje nowy regulamin i budżet (osobna pozycja).",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -538,7 +538,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCN: ogłoszenie Weave-UNISONO (budżet na wnioski złożone do 31.12.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2021-01-04",
   "ciagly": true,
   "pierwsze": "2021-01-04"
@@ -571,7 +571,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NCBR: strona III konkursu NUTRITECH (ogłoszenie z 30.10.2026)",
-  "sprawdzono": "2026-12-07",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-30",
   "ciagly": false,
   "pierwsze": "2026-10-30"
@@ -708,7 +708,7 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "EMBO: strony Installation Grants (runda 2026: nabór od 1.02, termin 15.04)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": null,
   "ciagly": false,
   "pierwsze": "2026-12-02"
@@ -1018,7 +1018,7 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "MNiSW: zaproszenie ministra do składania ofert z 5.11.2026 (oferty do 22.12.2026; godziny nie podano) i harmonogram aktualnych naborów w portalu MNiSW Fundusze (stan z 14.12.2026)",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-05",
   "ciagly": false,
   "pierwsze": "2026-11-05"
@@ -1041,9 +1041,9 @@
    "wniosek wstępny",
    "wniosek pełny"
   ],
-  "godzina": null,
+  "godzina": "12:00",
   "budzet_tekst": "2,84 mln EUR (część polska)",
-  "opis": "Pragmatyczne, randomizowane badania kliniczne III fazy (porównanie skuteczności terapii lub nowe zastosowanie leków bez ochrony patentowej) w chorobach sercowo-naczyniowych, autoimmunologicznych, metabolicznych i niezakaźnych chorobach układu oddechowego, z uwzględnieniem grup słabo reprezentowanych w badaniach; partnerstwo ERA4Health, polskie zespoły finansuje NCBR. W Polsce wnioskodawcą jest organizacja badawcza (badania przemysłowe i prace rozwojowe, bez badań podstawowych), do 700 tys. EUR na polskiego partnera; wnioski wstępne do 14.01.2027, godz. 12:00 CET (dla wniosków pełnych godziny nie podano).",
+  "opis": "Pragmatyczne, randomizowane badania kliniczne III fazy (porównanie skuteczności terapii lub nowe zastosowanie leków bez ochrony patentowej) w chorobach sercowo-naczyniowych, autoimmunologicznych, metabolicznych i niezakaźnych chorobach układu oddechowego, z uwzględnieniem grup słabo reprezentowanych w badaniach; partnerstwo ERA4Health, polskie zespoły finansuje NCBR. W Polsce wnioskodawcą jest organizacja badawcza (badania przemysłowe i prace rozwojowe, bez badań podstawowych), do 700 tys. EUR na polskiego partnera.",
   "orientacyjny": false,
   "dziedziny": [
    "M"
@@ -1052,8 +1052,8 @@
   "link": "https://www.gov.pl/web/ncbr/era4health--konkurs-iics4all-jtc9-2027",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "NCBR: strona konkursu IICS4all (JTC9 2027) z harmonogramem (ogłoszenie 27.10.2026, wersja strony z 3.11.2026) i zapowiedź NCBR z 30.09.2026",
-  "sprawdzono": "2026-12-10",
+  "zrodlo_opis": "NCBR: strona konkursu IICS4all (JTC9 2027) z harmonogramem i regulamin (Call Text) z 27.10.2026 – oba terminy do godz. 12:00",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-27",
   "ciagly": false,
   "pierwsze": "2026-10-27"
@@ -1072,9 +1072,9 @@
    "2027-03-15"
   ],
   "etapy": [],
-  "godzina": null,
-  "budzet_tekst": "do 1 mln zł na polską część projektu",
-  "opis": "Wspólne projekty badań podstawowych zespołów z Polski i Chin na 36 miesięcy; chińską część finansuje NSFC, a jednakowy wniosek (Joint Project Description) składa się w NCN (system OSF) i w NSFC. W tej edycji tylko panele ST1, ST2, ST3, ST9 (matematyka, fizyka, astronomia), ST6, ST7 (informatyka, inżynieria systemów), ST10 (nauki o Ziemi) i HS4 (jednostki, instytucje, rynki); kierownik polskiej części ma co najmniej stopień doktora, planowany limit 1 mln zł na polską część projektu.",
+  "godzina": "14:00",
+  "budzet_tekst": "38 mln zł (do 1 mln zł na projekt)",
+  "opis": "Wspólne projekty badań podstawowych zespołów z Polski i Chin na 36 miesięcy; chińską część finansuje NSFC, a jednakowy wniosek (Joint Project Description) składa się w NCN (system OSF) i w NSFC. W tej edycji tylko panele ST1, ST2, ST3, ST9 (matematyka, fizyka, astronomia), ST6, ST7 (informatyka, inżynieria systemów), ST10 (nauki o Ziemi) i HS4 (jednostki, instytucje, rynki); kierownik polskiej części ma co najmniej stopień doktora; do 1 mln zł na polską część projektu.",
   "orientacyjny": false,
   "dziedziny": [
    "P",
@@ -1082,14 +1082,14 @@
    "S"
   ],
   "flagi": [],
-  "link": "https://ncn.gov.pl/index.php/en/node/8928",
+  "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/sheng5",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: zapowiedź SHENG 5 z 22.09.2026 (ogłoszenie konkursu 15.12.2026, wnioski w NCN i NSFC do 15.03.2027, bez podanej godziny) i harmonogram konkursów 2026",
-  "sprawdzono": "2026-12-14",
-  "ogloszono": "2026-09-22",
+  "zrodlo_opis": "NCN: ogłoszenie konkursu SHENG 5 z 15.12.2026",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-15",
   "ciagly": false,
-  "pierwsze": "2026-09-22"
+  "pierwsze": "2026-12-10"
  },
  {
   "id": "FULBRIGHT-BIOLAB-2027-28",
@@ -1139,17 +1139,17 @@
   "etapy": [],
   "godzina": null,
   "budzet_tekst": null,
-  "opis": "Polska instytucja, np. uczelnia, zgłasza projekt krótkiej (2–6 tygodni) wizyty amerykańskiego specjalisty z listy Fulbright Specialist Roster – wskazanego imiennie albo dobranego przez program – z wykładami, warsztatami, konsultacjami lub współpracą badawczą. Zasady udziału i finansowania po stronie instytucji goszczącej podaje polska wersja strony programu.",
+  "opis": "Polska instytucja, np. uczelnia, zgłasza projekt krótkiej (2–6 tygodni) wizyty amerykańskiego specjalisty z listy Fulbright Specialist Roster – wskazanego imiennie albo dobranego przez program – z wykładami, warsztatami, konsultacjami lub współpracą badawczą. W tym naborze Komisja przewiduje sfinansowanie 5 wizyt w okresie od 1.09.2027 do 30.09.2028; we wniosku podaje się też wkład finansowy instytucji goszczącej.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
   ],
   "flagi": [],
-  "link": "https://fulbright.edu.pl/fulbright-specialist-program/",
+  "link": "https://fulbright.edu.pl/specialist/",
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
-  "zrodlo_opis": "Komisja Fulbrighta: strona Fulbright Specialist Program 2027-28 z 6.10.2026 (nabór 6.10.2026–8.01.2027, bez podanej godziny)",
-  "sprawdzono": "2026-12-10",
+  "zrodlo_opis": "Komisja Fulbrighta: polska strona Fulbright Specialist Program 2027-28 z 6.10.2026 (nabór 6.10.2026–8.01.2027, bez podanej godziny)",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-06",
   "ciagly": false,
   "pierwsze": "2026-10-06"
@@ -1211,9 +1211,528 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 36/2026 z 11.12.2026 i strona naboru „TOP200 im. Weigla – drugi nabór”",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-11",
   "ciagly": false,
   "pierwsze": "2026-12-11"
+ },
+ {
+  "id": "MNISW-STYPENDIA-MLODZI-SMN22",
+  "tytul": "Stypendia ministra dla wybitnych młodych naukowców 2026 (SMN22)",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-01",
+  "terminy": [
+   "2026-12-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 5390 zł miesięcznie na osobę",
+  "opis": "Stypendium do 5390 zł miesięcznie na okres do 3 lat dla doktorantów, nauczycieli akademickich bez doktoratu i naukowców mniej niż 7 lat po doktoracie zatrudnionych na umowę o pracę; potrzebne są co najmniej 3 publikacje, w których kandydat jest jedynym lub wiodącym autorem (dorobek do 30.11.2026). Najwyżej 230 stypendiów, w tym co najmniej 30 dla doktorantów. Wniosek w systemie OSF składa uczelnia lub inny zatrudniający podmiot, nie sam kandydat.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: informacja o konkursie SMN22 z 4.11.2026 (wnioski od 1 do 31.12.2026, bez podanej godziny) i komunikat OSF z 1.12.2026",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-11-04",
+  "ciagly": false,
+  "pierwsze": "2026-11-04"
+ },
+ {
+  "id": "UW-NAUKA-SPRAWDZA-II",
+  "tytul": "Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja)",
+  "nabor": null,
+  "program": "UW",
+  "program_nazwa": "UW",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-01-10"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "60 tys. zł (3 granty po 20 tys. zł)",
+  "opis": "Ogólnopolski konkurs Centrum Współpracy i Dialogu Uniwersytetu Warszawskiego: trzy granty po 20 tys. zł na projekt i raport badawczy o dezinformacji naukowej i fake newsach. Dla osób ze stopniem co najmniej doktora zatrudnionych na stanowiskach badawczych lub badawczo-dydaktycznych w polskich uczelniach i instytutach oraz dla doktorantów szkół doktorskich.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://naukasprawdza.uw.edu.pl/",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Centrum Współpracy i Dialogu UW: strona konkursu Nauka Sprawdza (zgłoszenia do 10.01.2027, bez podanej godziny) i aktualność Wydziału Nauk Ekonomicznych UW z 10.12.2026",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": null,
+  "ciagly": false,
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "NCBR-PCP-GOSPODARSTWO-MIEJSKIE",
+  "tytul": "PCP: innowacyjne gospodarstwo miejskie w Brwinowie – zamówienie przedkomercyjne NCBR",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-01-12"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": null,
+  "opis": "Zamówienie na prace badawczo-rozwojowe (nie grant): opracowanie, budowa i przetestowanie miejskiego gospodarstwa demonstracyjnego łączącego uprawy hydroponiczne i aeroponiczne, odnawialne źródła energii, sztuczną inteligencję i cyfrowego bliźniaka; partnerem publicznym jest Centrum Doradztwa Rolniczego w Brwinowie. Wykonawcami takich przedsięwzięć mogą być według NCBR firmy, instytuty badawcze, uczelnie i konsorcja; warunki udziału określa regulamin na Platformie Zakupowej NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: aktualność z 14.12.2026, postępowanie 158/26/PU/P46 na Platformie Zakupowej i strona projektu „Innowacyjne zamówienia publiczne”",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-14",
+  "ciagly": false,
+  "pierwsze": "2026-12-14"
+ },
+ {
+  "id": "NCBR-PCP-CIEPLOWNIA-PRZYSZLOSCI-2",
+  "tytul": "PCP: Ciepłownia Przyszłości 2 (systemy 20–35 MW) – zamówienie przedkomercyjne NCBR",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-01-14"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": "blisko 15 mln zł",
+  "opis": "Zamówienie na prace badawczo-rozwojowe (nie grant): koncepcja modernizacji systemów ciepłowniczych o mocy 20–35 MW, w których co najmniej 80% ciepła w skali roku pochodzi z odnawialnych źródeł energii lub ciepła odpadowego, bez spalania biomasy. Wykonawcami takich przedsięwzięć mogą być według NCBR firmy, instytuty badawcze, uczelnie i konsorcja; warunki udziału określa regulamin na Platformie Zakupowej NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: aktualność z 14.12.2026, regulamin postępowania 160/26/PU/P47 z 11.12.2026 i strona projektu „Innowacyjne zamówienia publiczne”",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-14",
+  "ciagly": false,
+  "pierwsze": "2026-12-14"
+ },
+ {
+  "id": "NCBR-FUTUREFOODS-2026",
+  "tytul": "FutureFoodS 2026 – zrównoważone systemy żywnościowe (trzeci konkurs, GETS)",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-03",
+  "terminy": [
+   "2027-01-13",
+   "2027-06-30"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "13:00",
+  "budzet_tekst": "ok. 39 mln EUR (cały konkurs)",
+  "opis": "Międzynarodowe projekty o zrównoważonych systemach żywnościowych: wiarygodne i przejrzyste łańcuchy wartości, świadome wybory konsumentów i otoczenie sprzyjające zdrowej diecie, innowacyjne przetwórstwo żywności. Konsorcjum co najmniej 3 partnerów z 3 krajów; partnerstwo FutureFoodS, polskie zespoły finansuje NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "S",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.futurefoodspartnership.eu/funding-opportunities",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FutureFoodS: tekst konkursu z 3.11.2026 udostępniony przez agencję NWO (terminy, lista agencji z NCBR) i ogłoszenie TÜBİTAK z 27.11.2026",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-11-03",
+  "ciagly": false,
+  "pierwsze": "2026-11-03"
+ },
+ {
+  "id": "NCBR-EPPERMED-JTC-2027",
+  "tytul": "EP PerMed JTC 2027 – terapie komórkowe i genowe w medycynie spersonalizowanej",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-04",
+  "terminy": [
+   "2027-01-20",
+   "2027-05-25"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "14:00",
+  "budzet_tekst": "ok. 38 mln EUR (cały konkurs)",
+  "opis": "Międzynarodowe projekty rozwijające i sprawdzające innowacyjne terapie komórkowe i genowe dla medycyny spersonalizowanej – z obowiązkowym etapem przedklinicznym, bez badań klinicznych, do 3 lat. Konsorcjum co najmniej 3 partnerów z 3 krajów (uczelnie i instytuty, sektor kliniczny, przedsiębiorstwa), a jednym z kierowników zespołów musi być badacz na wczesnym etapie kariery. Partnerstwo EP PerMed, polskie zespoły finansuje NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://www.eppermed.eu/funding-projects/calls/jtc2027/",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "EP PerMed: strona konkursu JTC 2027 z 4.11.2026 (terminy, lista krajów i agencji z NCBR)",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-11-04",
+  "ciagly": false,
+  "pierwsze": "2026-11-04"
+ },
+ {
+  "id": "NCBR-ERDERA-JTC-2027",
+  "tytul": "ERDERA JTC 2027 – niedawno rozpoznane choroby rzadkie",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-01",
+  "terminy": [
+   "2027-02-01",
+   "2027-06-24"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "14:00",
+  "budzet_tekst": null,
+  "opis": "Międzynarodowe projekty do 3 lat o chorobach rzadkich opisanych po raz pierwszy od 1.01.2010 i ujętych (lub zgłoszonych) w Orphanecie: przebieg naturalny i rejestry pacjentów, biomarkery, modele chorób, mechanizmy; bez interwencyjnych badań klinicznych. Polska jest wśród krajów uczestniczących, a w partnerstwie ERDERA polskie zespoły finansuje NCBR; warunki krajowe podaje tekst konkursu.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://erdera.org/call/joint-transnational-call-2027/",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "ERDERA JTC 2027 według stron agencji finansujących: FRRB (publikacja 1.12.2026, terminy) i ANR (lista krajów z Polską); NCBR: strona partnerstwa ERDERA",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-01",
+  "ciagly": false,
+  "pierwsze": "2026-12-01"
+ },
+ {
+  "id": "NCBR-BRAINHEALTH-JTC1-2027",
+  "tytul": "EP BrainHealth JTC 2027, konkurs 1 – łączone interwencje w chorobach mózgu",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-07",
+  "terminy": [
+   "2027-03-09",
+   "2027-06-24"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "14:00",
+  "budzet_tekst": null,
+  "opis": "Międzynarodowe projekty do 3 lat o innowacyjnym łączeniu interwencji zapobiegawczych lub wczesnych, opartych na znanych mechanizmach chorób mózgu – co najmniej dwóch z czterech typów: farmakologiczne, neurotechnologiczne, poznawcze lub behawioralne, społeczne i populacyjne. Konsorcjum 3–6 partnerów z co najmniej 3 krajów; polskie zespoły finansuje NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M",
+   "P",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://www.brainhealth-partnership.eu/calls/jtc2027-call-1-combined-interventions/",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "EP BrainHealth: zapowiedź konkursu 1 JTC 2027 z 7.12.2026 (terminy, lista agencji z NCBR)",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-07",
+  "ciagly": false,
+  "pierwsze": "2026-12-07"
+ },
+ {
+  "id": "NCBR-BRAINHEALTH-JTC2-2027",
+  "tytul": "EP BrainHealth JTC 2027, konkurs 2 – multimodalna stratyfikacja chorób mózgu",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-07",
+  "terminy": [
+   "2027-03-09",
+   "2027-06-24"
+  ],
+  "etapy": [
+   "wniosek wstępny",
+   "wniosek pełny"
+  ],
+  "godzina": "14:00",
+  "budzet_tekst": null,
+  "opis": "Międzynarodowe, interdyscyplinarne projekty do 3 lat, które poprawią rozróżnianie (stratyfikację) chorób mózgu na potrzeby diagnostyki, rokowania i monitorowania: połączenie co najmniej czterech z pięciu rodzajów danych, w co najmniej dwóch chorobach. Konsorcjum 3–6 partnerów z co najmniej 3 krajów; polskie zespoły finansuje NCBR.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M",
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.brainhealth-partnership.eu/calls/jtc2027-call-2-multimodal-stratification/",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "EP BrainHealth: zapowiedź konkursu 2 JTC 2027 z 7.12.2026 (terminy, lista agencji z NCBR)",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-12-07",
+  "ciagly": false,
+  "pierwsze": "2026-12-07"
+ },
+ {
+  "id": "NCN-WEAVE-UNISONO-2027",
+  "tytul": "Weave-UNISONO – wspólne projekty z zespołami zagranicznymi (wnioski z 2027 r.)",
+  "nabor": null,
+  "program": "NCN",
+  "program_nazwa": "Narodowe Centrum Nauki",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-01",
+  "terminy": [
+   "2027-12-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "40 mln zł (wnioski z 2027 r.)",
+  "opis": "Polska część dwu- lub trójstronnych projektów badań podstawowych z zespołami z Austrii, Czech, Słowenii, Szwajcarii, Niemiec, Luksemburga lub Flandrii. Wniosek wspólny składa się w agencji wiodącej (FWF, GAČR, ARIS, SNSF, DFG, FNR lub FWO) w jej terminie, a wniosek krajowy w NCN – do 7 dni później; wnioski składane od 1 stycznia 2027 r. obejmuje nowy regulamin i wykaz paneli NCN.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCN: ogłoszenie Weave-UNISONO, aktualizacja z 1.10.2026 (40 mln zł na wnioski złożone od 1.01 do 31.12.2027)",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2026-10-01",
+  "ciagly": true,
+  "pierwsze": "2026-10-01"
+ },
+ {
+  "id": "MNISW-DOKTORAT-WDROZENIOWY-2027",
+  "tytul": "Doktorat wdrożeniowy 2027",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-05-11",
+  "terminy": [
+   "2027-06-12"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dla podmiotów prowadzących szkoły doktorskie, np. uczelni akademickich: stypendia i koszty badań doktorantów kształconych we współpracy z zatrudniającym ich przedsiębiorcą, u którego wdrażają wyniki. MNiSW uruchamia nabór w maju każdego roku; termin orientacyjny według edycji 2026 (część I wniosku: 11 maja – 12 czerwca).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona programu („nabór uruchamiany jest w maju każdego roku”) i komunikat z 30.04.2026 o programie Doktorat wdrożeniowy 2026",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": null,
+  "ciagly": false,
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "MNISW-AKREDYTACJE-MIEDZYNARODOWE",
+  "tytul": "Akredytacje międzynarodowe dla rozwoju polskich uczelni",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2028-06-30"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "15,07 mln zł (wartość projektu)",
+  "opis": "Wsparcie uczelni w uzyskaniu zagranicznej akredytacji, reakredytacji lub certyfikatu jakości kształcenia z katalogu projektu (program FERS). Uczelnia musi mieć strategię umiędzynarodowienia albo wykazać takie działania, a kierunek nie może mieć negatywnej oceny jakości kształcenia. Wnioski przyjmowane są w trybie ciągłym do wyczerpania środków, najpóźniej do II kwartału 2028 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: zaproszenie do składania wniosków z 28.05.2025, aktualność z 15.09.2025 (nabór ciągły do wyczerpania środków lub do II kwartału 2028 r.) i harmonogram aktualnych naborów w portalu MNiSW Fundusze (30.06.2028)",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2025-05-28",
+  "ciagly": true,
+  "pierwsze": "2025-05-28"
+ },
+ {
+  "id": "MNISW-GRANTY-NA-GRANTY-V",
+  "tytul": "Granty na granty – promocja jakości V (Horyzont Europa)",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2024-11-07",
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dofinansowanie dla uczelni, instytutów i innych jednostek naukowych, które złożyły wniosek projektowy w konkursie Komisji Europejskiej lub ERC (Horyzont Europa, Euratom): m.in. dodatki do wynagrodzeń osób, które wniosek opracowały. Kwota zależy od roli jednostki w projekcie; szczegółowe warunki i terminy określa komunikat ministra z 24.10.2024 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/granty-na-granty--promocja-jakosci-v-horyzont-europa",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona przedsięwzięcia (nabór ciągły od 7.11.2024) i lista naborów ciągłych w portalu MNiSW Fundusze",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2024-11-04",
+  "ciagly": true,
+  "pierwsze": "2024-11-04"
+ },
+ {
+  "id": "MNISW-PMW",
+  "tytul": "Projekty Międzynarodowe Współfinansowane (PMW)",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2019-07-15",
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Pokrycie do 90% krajowego wkładu uczelni lub innej jednostki naukowej w projekt badawczy prowadzony z partnerami zagranicznymi i współfinansowany z zagranicy (programy UE, inne programy międzynarodowe, badania na wielkich urządzeniach za granicą). Warunkiem jest umowa potwierdzająca udział w projekcie; w programach innych niż unijne środki zagraniczne muszą pokrywać co najmniej 30% kosztów jej udziału. Wnioski w systemie OSF.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/projekty-miedzynarodowe-wspolfinansowane2",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona programu (wnioski w trybie ciągłym od 15.07.2019) i lista naborów ciągłych w portalu MNiSW Fundusze",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2019-07-15",
+  "ciagly": true,
+  "pierwsze": "2019-07-15"
+ },
+ {
+  "id": "MNISW-INFRASTRUKTURA-MIEDZYNARODOWA",
+  "tytul": "Wsparcie udziału polskich zespołów naukowych w międzynarodowych projektach infrastruktury badawczej",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2021-07-02",
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dofinansowanie udziału uczelni i instytutów w budowie, modernizacji i użytkowaniu międzynarodowych infrastruktur badawczych o unikatowych właściwościach, zwłaszcza uznanych za kluczowe przez ESFRI i wpisanych na Polską Mapę Infrastruktury Badawczej. Wnioski składa się elektronicznie do ministra.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/program-wsparcie-udzialu-polskich-zespolow-naukowych-w-miedzynarodowych-projektach-infrastruktury-badawczej",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona programu (nabór w trybie ciągłym od 2.07.2021) i lista naborów ciągłych w portalu MNiSW Fundusze",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2021-07-02",
+  "ciagly": true,
+  "pierwsze": "2021-07-02"
+ },
+ {
+  "id": "MNISW-EIT-OPLATY",
+  "tytul": "Wsparcie udziału polskich podmiotów w inicjatywach EIT – opłaty członkowskie",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2021-12-03",
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Sfinansowanie opłaty za przystąpienie (do 50 tys. EUR) i rocznej opłaty członkowskiej (do 100 tys. EUR dla partnera głównego, do 30 tys. EUR dla stowarzyszonego) uczelni i instytutów we Wspólnotach Wiedzy i Innowacji EIT w latach 2021–2027. Zgłoszenie składa się w ciągu 90 dni od wniesienia pierwszej rocznej opłaty.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/wsparcie-udzialu-polskich-podmiotow-w-inicjatywach-eit",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona przedsięwzięcia i komunikat z 1.12.2021; lista naborów ciągłych w portalu MNiSW Fundusze",
+  "sprawdzono": "2026-12-17",
+  "ogloszono": "2021-12-01",
+  "ciagly": true,
+  "pierwsze": "2021-12-01"
  }
 ]

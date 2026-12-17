@@ -1,0 +1,167 @@
+{
+ "id": "MNISW-PROGRAMY",
+ "adres": "https://www.gov.pl/web/nauka/programy-aktywne",
+ "adres_koncowy": "https://www.gov.pl/web/nauka/programy-aktywne",
+ "status": 200,
+ "sprawdzono": "2026-12-17",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Powrót",
+   "url": "https://www.gov.pl/web/nauka/programy-i-przedsiewziecia"
+  },
+  {
+   "tekst": "Wektory Nauki",
+   "url": "https://www.gov.pl/web/nauka/wektory-nauki"
+  },
+  {
+   "tekst": "Nauka dla Rozwoju Społeczeństwa",
+   "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa"
+  },
+  {
+   "tekst": "Legia Akademicka",
+   "url": "https://www.gov.pl/web/nauka/legia-akademicka2"
+  },
+  {
+   "tekst": "Granty na granty - promocja jakości V (Horyzont Europa)",
+   "url": "https://www.gov.pl/web/nauka/granty-na-granty--promocja-jakosci-v-horyzont-europa"
+  },
+  {
+   "tekst": "Fundusze Europejskie dla Nowoczesnej Gospodarki na lata 2021-2027",
+   "url": "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027"
+  },
+  {
+   "tekst": "Program Fundusze Europejskie dla Rozwoju Społecznego 2021-2027",
+   "url": "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027"
+  },
+  {
+   "tekst": "Fundusze Europejskie na Rozwój Cyfrowy 2021-2027",
+   "url": "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027"
+  },
+  {
+   "tekst": "Projekty Międzynarodowe Współfinansowane",
+   "url": "https://www.gov.pl/web/nauka/projekty-miedzynarodowe-wspolfinansowane2"
+  },
+  {
+   "tekst": "Narodowa Reprezentacja Akademicka - IV",
+   "url": "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka---iv"
+  },
+  {
+   "tekst": "Narodowa Reprezentacja Akademicka V",
+   "url": "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-v-uruchomienia"
+  },
+  {
+   "tekst": "Narodowa Reprezentacja Akademicka VI",
+   "url": "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-vi"
+  },
+  {
+   "tekst": "Narodowa Reprezentacja Akademicka VII",
+   "url": "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-vii"
+  },
+  {
+   "tekst": "Regionalna inicjatywa doskonałości",
+   "url": "https://www.gov.pl/web/nauka/regionalna-inicjatywa-doskonalosci"
+  },
+  {
+   "tekst": "Doktorat wdrożeniowy",
+   "url": "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy"
+  },
+  {
+   "tekst": "Narodowy Program Rozwoju Humanistyki",
+   "url": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki"
+  },
+  {
+   "tekst": "Premia na Horyzoncie 2",
+   "url": "https://www.gov.pl/web/nauka/premia-na-horyzoncie-2"
+  },
+  {
+   "tekst": "Wirtualna Biblioteka Nauki",
+   "url": "https://www.gov.pl/web/nauka/wirtualna-bibliotekanauki"
+  },
+  {
+   "tekst": "Społeczna odpowiedzialność nauki III",
+   "url": "https://www.gov.pl/web/nauka/spoleczna-odpowiedzialnosc-nauki-iii"
+  },
+  {
+   "tekst": "Organizowanie i animowanie działań na rzecz środowiska akademickiego",
+   "url": "https://www.gov.pl/web/nauka/organizowanie-i-animowanie-dzialan-na-rzecz-srodowiska-akademickiego"
+  },
+  {
+   "tekst": "Studenckie koła naukowe tworzą innowacje",
+   "url": "https://www.gov.pl/web/nauka/program-studenckie-kola-naukowe-tworza-innowacje"
+  },
+  {
+   "tekst": "Inicjatywa doskonałości - uczelnia badawcza",
+   "url": "https://www.gov.pl/web/nauka/program-inicjatywa-doskonalosci--uczelnia-badawcza"
+  },
+  {
+   "tekst": "Program „Wsparcie udziału polskich zespołów naukowych w międzynarodowych projektach infrastruktury badawczej”",
+   "url": "https://www.gov.pl/web/nauka/program-wsparcie-udzialu-polskich-zespolow-naukowych-w-miedzynarodowych-projektach-infrastruktury-badawczej"
+  },
+  {
+   "tekst": "Nauka dla Społeczeństwa II",
+   "url": "https://www.gov.pl/web/nauka/nauka-dla-spoleczenstwa-ii"
+  },
+  {
+   "tekst": "Polska Metrologia II",
+   "url": "https://www.gov.pl/web/nauka/polska-metrologia-ii"
+  },
+  {
+   "tekst": "Wsparcie udziału polskich podmiotów w inicjatywach EIT",
+   "url": "https://www.gov.pl/web/nauka/wsparcie-udzialu-polskich-podmiotow-w-inicjatywach-eit"
+  },
+  {
+   "tekst": "Perły nauki II",
+   "url": "https://www.gov.pl/web/nauka/perly-nauki-ii"
+  },
+  {
+   "tekst": "Perły nauki III",
+   "url": "https://www.gov.pl/web/nauka/perly-nauki-iii"
+  },
+  {
+   "tekst": "Branżowe punkty kontaktowe dla programu ramowego w zakresie badań naukowych i innowacji Horyzont Europa",
+   "url": "https://www.gov.pl/web/nauka/branzowe-punkty-kontaktowe-dla-programu-ramowego-w-zakresie-badan-naukowych-i-innowacji-horyzont-europa"
+  },
+  {
+   "tekst": "Dydaktyczna inicjatywa doskonałości",
+   "url": "https://www.gov.pl/web/nauka/dydaktyczna-inicjatywa-doskonalosci"
+  },
+  {
+   "tekst": "Rozwój Instytutów Naukowych",
+   "url": "https://www.gov.pl/web/nauka/rozwoj-instytutow-naukowych"
+  }
+ ],
+ "archiwum": [
+  "https://www.gov.pl/web/nauka/branzowe-punkty-kontaktowe-dla-programu-ramowego-w-zakresie-badan-naukowych-i-innowacji-horyzont-europa",
+  "https://www.gov.pl/web/nauka/dydaktyczna-inicjatywa-doskonalosci",
+  "https://www.gov.pl/web/nauka/fundusze-europejskie-dla-nowoczesnej-gospodarki-na-lata-2021-2027",
+  "https://www.gov.pl/web/nauka/fundusze-europejskie-na-rozwoj-cyfrowy-2021-2027",
+  "https://www.gov.pl/web/nauka/granty-na-granty--promocja-jakosci-v-horyzont-europa",
+  "https://www.gov.pl/web/nauka/legia-akademicka2",
+  "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka---iv",
+  "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-v-uruchomienia",
+  "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-vi",
+  "https://www.gov.pl/web/nauka/narodowa-reprezentacja-akademicka-vii",
+  "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki",
+  "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
+  "https://www.gov.pl/web/nauka/nauka-dla-spoleczenstwa-ii",
+  "https://www.gov.pl/web/nauka/organizowanie-i-animowanie-dzialan-na-rzecz-srodowiska-akademickiego",
+  "https://www.gov.pl/web/nauka/perly-nauki-ii",
+  "https://www.gov.pl/web/nauka/perly-nauki-iii",
+  "https://www.gov.pl/web/nauka/polska-metrologia-ii",
+  "https://www.gov.pl/web/nauka/premia-na-horyzoncie-2",
+  "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
+  "https://www.gov.pl/web/nauka/program-inicjatywa-doskonalosci--uczelnia-badawcza",
+  "https://www.gov.pl/web/nauka/program-studenckie-kola-naukowe-tworza-innowacje",
+  "https://www.gov.pl/web/nauka/program-wsparcie-udzialu-polskich-zespolow-naukowych-w-miedzynarodowych-projektach-infrastruktury-badawczej",
+  "https://www.gov.pl/web/nauka/programy-i-przedsiewziecia",
+  "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy",
+  "https://www.gov.pl/web/nauka/projekty-miedzynarodowe-wspolfinansowane2",
+  "https://www.gov.pl/web/nauka/regionalna-inicjatywa-doskonalosci",
+  "https://www.gov.pl/web/nauka/rozwoj-instytutow-naukowych",
+  "https://www.gov.pl/web/nauka/spoleczna-odpowiedzialnosc-nauki-iii",
+  "https://www.gov.pl/web/nauka/wektory-nauki",
+  "https://www.gov.pl/web/nauka/wirtualna-bibliotekanauki",
+  "https://www.gov.pl/web/nauka/wsparcie-udzialu-polskich-podmiotow-w-inicjatywach-eit"
+ ]
+}
