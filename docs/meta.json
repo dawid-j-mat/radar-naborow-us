@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-17T06:16:42+00:00",
+ "aktualizacja": "2026-12-17T06:19:55+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 457,
  "wg_statusu": {
@@ -34,7 +34,7 @@
  "inne_wyniki": 185,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 32.5,
+ "czas_s": 33.6,
  "krajowe": {
   "liczba": 54,
   "zagraniczne": 8,
@@ -76,6 +76,6 @@
   "kalendarz.ics": 273,
   "kalendarz-strategiczne.ics": 69
  },
- "strona_zlozona": "2026-12-17T06:16:42+00:00",
+ "strona_zlozona": "2026-12-17T06:19:55+00:00",
  "start_radaru": "2026-11-30"
 }

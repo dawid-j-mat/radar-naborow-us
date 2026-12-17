@@ -1256,28 +1256,28 @@
   "obszar": null,
   "dzialanie": null,
   "status": "otwarty",
-  "otwarcie": null,
+  "otwarcie": "2026-12-09",
   "terminy": [
    "2027-01-10"
   ],
   "etapy": [],
   "godzina": null,
   "budzet_tekst": "60 tys. zł (3 granty po 20 tys. zł)",
-  "opis": "Ogólnopolski konkurs Centrum Współpracy i Dialogu Uniwersytetu Warszawskiego: trzy granty po 20 tys. zł na projekt i raport badawczy o dezinformacji naukowej i fake newsach. Dla osób ze stopniem co najmniej doktora zatrudnionych na stanowiskach badawczych lub badawczo-dydaktycznych w polskich uczelniach i instytutach oraz dla doktorantów szkół doktorskich.",
+  "opis": "Ogólnopolski konkurs Centrum Współpracy i Dialogu Uniwersytetu Warszawskiego: trzy granty po 20 tys. zł (wynagrodzenie laureata) na projekt i raport badawczy o dezinformacji naukowej, oddawany do 5 maja 2027 r. Dla osób ze stopniem co najmniej doktora zatrudnionych na stanowiskach badawczych lub badawczo-dydaktycznych w polskich uczelniach i instytutach oraz dla doktorantów szkół doktorskich; zgłoszenie składa sam badacz.",
   "orientacyjny": false,
   "dziedziny": [
    "H",
    "S"
   ],
   "flagi": [],
-  "link": "https://naukasprawdza.uw.edu.pl/",
+  "link": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "Centrum Współpracy i Dialogu UW: strona konkursu Nauka Sprawdza (zgłoszenia do 10.01.2027, bez podanej godziny) i aktualność Wydziału Nauk Ekonomicznych UW z 10.12.2026",
+  "zrodlo_opis": "Centrum Współpracy i Dialogu UW: ogłoszenie i regulamin II edycji (nabór 9.12.2026–10.01.2027, bez podanej godziny); Wydział Nauk Ekonomicznych UW: aktualność z 10.12.2026 (uczestnicy)",
   "sprawdzono": "2026-12-17",
-  "ogloszono": null,
+  "ogloszono": "2026-12-09",
   "ciagly": false,
-  "pierwsze": "2026-12-17"
+  "pierwsze": "2026-12-09"
  },
  {
   "id": "NCBR-PCP-GOSPODARSTWO-MIEJSKIE",
@@ -1374,7 +1374,7 @@
   "link": "https://www.futurefoodspartnership.eu/news/announcement-third-call",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "FutureFoodS: tekst konkursu z 3.11.2026 udostępniony przez agencję NWO (terminy, lista agencji z NCBR) i ogłoszenie TÜBİTAK z 27.11.2026",
+  "zrodlo_opis": "FutureFoodS: strona trzeciego konkursu i tekst ogłoszenia (wersja 6 z 26.11.2026 – terminy, uprawnione m.in. uczelnie); lista agencji z NCBR w tekście opublikowanym przez NWO",
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-03",
   "ciagly": false,
@@ -1603,8 +1603,8 @@
   ],
   "etapy": [],
   "godzina": null,
-  "budzet_tekst": "15,07 mln zł (wartość projektu)",
-  "opis": "Wsparcie uczelni w uzyskaniu zagranicznej akredytacji, reakredytacji lub certyfikatu jakości kształcenia z katalogu projektu (program FERS). Uczelnia musi mieć strategię umiędzynarodowienia albo wykazać takie działania, a kierunek nie może mieć negatywnej oceny jakości kształcenia. Wnioski przyjmowane są w trybie ciągłym do wyczerpania środków, najpóźniej do II kwartału 2028 r.",
+  "budzet_tekst": "13,35 mln zł",
+  "opis": "Sfinansowanie do 100% kosztów uzyskania lub odnowienia przez uczelnię zagranicznej akredytacji albo certyfikatu jakości kształcenia z wykazu dołączonego do zaproszenia (program FERS). Uczelnia musi mieć strategię umiędzynarodowienia lub udokumentować takie działania; działania z wniosku trzeba zakończyć do 30 września 2028 r. Nabór ciągły do wyczerpania środków, najpóźniej do 30 czerwca 2028 r.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -1613,7 +1613,7 @@
   "link": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
-  "zrodlo_opis": "MNiSW: zaproszenie do składania wniosków z 28.05.2025, aktualność z 15.09.2025 (nabór ciągły do wyczerpania środków lub do II kwartału 2028 r.) i harmonogram aktualnych naborów w portalu MNiSW Fundusze (30.06.2028)",
+  "zrodlo_opis": "MNiSW: zaproszenie ministra do składania wniosków z 28.05.2025 („ciągły nabór wniosków […] do wyczerpania środków finansowych lub do 30 czerwca 2028 r.”)",
   "sprawdzono": "2026-12-17",
   "ogloszono": "2025-05-28",
   "ciagly": true,

@@ -84,46 +84,18 @@
   "dokumenty": 1
  },
  {
-  "url": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
-  "tekst": "Akredytacje międzynarodowe – zaproszenie ministra do składania wniosków",
+  "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
+  "tekst": "OSF – lista otwartych naborów w systemie",
   "rodzaj": "kolejka",
-  "zrodlo": "MNISW-FUNDUSZE",
+  "zrodlo": "OSF",
   "instytucja": "MNISW",
-  "plik": "data/zrodla/fiszki/a576fc97fa60.md",
+  "plik": "data/zrodla/fiszki/95fdaecaeb2d.md",
   "poziom": 0,
   "sprawdzono": "2026-12-17",
   "zmieniono": "2026-12-17",
-  "skrot": "5b492a0664a2a024",
-  "status": 200,
-  "dokumenty": 1
- },
- {
-  "url": "https://www.gov.pl/attachment/92c5435c-cd3e-47c8-86ef-cad3b0097c1a",
-  "tekst": "Akredytacje międzynarodowe – tekst zaproszenia (PDF)",
-  "rodzaj": "kolejka",
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "MNISW",
-  "plik": "data/zrodla/fiszki/ce5ff53f0025.md",
-  "poziom": 1,
-  "sprawdzono": "2026-12-17",
-  "zmieniono": "2026-12-17",
-  "skrot": "e743bc71e46b4156",
+  "skrot": "1bfa183534c96833",
   "status": 200,
   "dokumenty": 0
- },
- {
-  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
-  "tekst": "Nauka Sprawdza, II edycja – zasady konkursu",
-  "rodzaj": "kolejka",
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "UW",
-  "plik": "data/zrodla/fiszki/3fd19a6cdace.md",
-  "poziom": 1,
-  "sprawdzono": "2026-12-17",
-  "zmieniono": "2026-12-17",
-  "skrot": "5c0f7fd133252d70",
-  "status": 200,
-  "dokumenty": 1
  },
  {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
@@ -281,18 +253,19 @@
   "dokumenty": 1
  },
  {
-  "url": "https://naukasprawdza.uw.edu.pl/",
+  "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
   "tekst": "Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja)",
   "rodzaj": "wiersz",
-  "id": "UW-NAUKA-SPRAWDZA-II",
+  "zrodlo": "MNISW-FUNDUSZE",
   "instytucja": "UW",
-  "plik": "data/zrodla/fiszki/320065c397d8.md",
-  "poziom": 0,
+  "plik": "data/zrodla/fiszki/3fd19a6cdace.md",
+  "poziom": 1,
   "sprawdzono": "2026-12-17",
   "zmieniono": "2026-12-17",
-  "skrot": "a47534f22cd08e56",
+  "skrot": "5c0f7fd133252d70",
   "status": 200,
-  "dokumenty": 0
+  "dokumenty": 1,
+  "id": "UW-NAUKA-SPRAWDZA-II"
  },
  {
   "url": "https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp",
