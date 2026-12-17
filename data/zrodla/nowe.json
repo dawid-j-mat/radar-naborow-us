@@ -46,13 +46,5 @@
   "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
   "wykryto": "2026-12-17",
   "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW: nabór (ciągły od 2.06.2025; projekty badawcze uczelni i instytutów do 2 mln zł) jest wstrzymany od 1.01.2026 z powodu zmian w formularzu, a „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Dopisać, gdy MNiSW wznowi nabór; zmianę strony pokaże pole „zmieniono” w spis.json."
- },
- {
-  "zrodlo": "OSF",
-  "instytucja": "MNISW",
-  "tekst": "OSF – lista otwartych naborów w systemie",
-  "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego nowego źródła OSF – dopisana, żeby sprawdzić, czy w systemie trwają nabory, których nie ma w krajowe.csv."
  }
 ]

@@ -1086,5 +1086,16 @@
   "decyzja": "zaktualizowano",
   "uzasadnienie": "Strona pomocnicza: ogłoszenie i regulamin II edycji potwierdzają nabór od 9.12.2026 do 10.01.2027 (bez godziny) i trzy granty po 20 tys. zł – uzupełniono wiersz UW-NAUKA-SPRAWDZA-II.",
   "przejrzano": "2026-12-17"
+ },
+ {
+  "zrodlo": "OSF",
+  "instytucja": "MNISW",
+  "tekst": "OSF – lista otwartych naborów w systemie",
+  "url": "https://osf.opi.org.pl/baza-wiedzy/jakie-sa-obecnie-nabory-wnioskow-w-systemie-osf",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego nowego źródła OSF – dopisana, żeby sprawdzić, czy w systemie trwają nabory, których nie ma w krajowe.csv.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Strona pomocnicza: lista naborów w OSF jest nieaktualna (stan z 2.03.2026) – nowe nabory pokazują komunikaty na stronie głównej OSF, którą śledzi strażnik.",
+  "przejrzano": "2026-12-17"
  }
 ]
