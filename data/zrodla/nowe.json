@@ -237,5 +237,69 @@
   "url": "https://fulbright.edu.pl/specialist",
   "wykryto": "2026-12-17",
   "uwaga": "strona pomocnicza do: wiersz FULBRIGHT-SPECIALIST-2027-28 – dopisana, żeby sprawdzić godzinę zamknięcia naboru i warunki po stronie instytucji."
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "NCBR – aktualności o konkursach międzynarodowych",
+  "url": "https://www.gov.pl/web/ncbr/aktualnosci-miedzynarodowe",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: konkursy partnerstw europejskich z udziałem NCBR (EP BrainHealth JTC 2027 i inne) – dopisana, żeby sprawdzić zapowiedzi NCBR; kandydat na nowe źródło."
+ },
+ {
+  "zrodlo": "NCBR-HARMONOGRAM",
+  "instytucja": "NCBR",
+  "tekst": "European Partnership for Brain Health – strona konkursu NCBR",
+  "url": "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health2",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: EP BrainHealth JTC 2027 – dopisana, żeby sprawdzić, jakie podmioty finansuje NCBR w konkursach tego partnerstwa."
+ },
+ {
+  "zrodlo": "NCBR-HARMONOGRAM",
+  "instytucja": "NCBR",
+  "tekst": "NCBR – harmonogram konkursów 2026 (tabela)",
+  "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego NCBR – dopisana, żeby sprawdzić nabory kończące się w 2027 r."
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "NCBR – współpraca wielostronna (partnerstwa europejskie)",
+  "url": "https://www.gov.pl/web/ncbr/wspolpraca-wielostronna",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: konkursy partnerstw europejskich z udziałem NCBR – dopisana, żeby sprawdzić listę partnerstw."
+ },
+ {
+  "zrodlo": "NCN-WIELOSTRONNE",
+  "instytucja": "NCN",
+  "tekst": "NCN – harmonogram konkursów wielostronnych (tabela)",
+  "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: konkursy wielostronne NCN – dopisana, żeby sprawdzić nabory planowane na 2027 r."
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "MNiSW – programy aktywne",
+  "url": "https://www.gov.pl/web/nauka/programy-aktywne",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego MNiSW – dopisana, żeby sprawdzić, które programy ministra mają trwający nabór."
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – informacje dla wnioskodawców",
+  "url": "https://www.cz-pl.eu/zadatel",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+ },
+ {
+  "zrodlo": "INTERREG-CZPL",
+  "instytucja": "Interreg",
+  "tekst": "Interreg Czechy–Polska – konsultacje i szkolenia dla wnioskodawców",
+  "url": "https://www.cz-pl.eu/konzultace-a-skoleni",
+  "wykryto": "2026-12-17",
+  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
  }
 ]
