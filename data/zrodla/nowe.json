@@ -5,15 +5,7 @@
   "tekst": "Strategiczna Czwórka NAWA",
   "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
   "wykryto": "2026-12-07",
-  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się polskie uczelnie…”, program NAWA wzmacniający współpracę z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); zestawienie portalu podaje koniec naboru 8.03.2027, ale bez dat w samym wpisie. Aktualność NAWA z 30.09.2026 (https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa) zapowiadała ogłoszenie naboru na grudzień 2026 r.; harmonogram naborów NAWA 2026 jest grafiką bez tekstu. Ogłoszenia NAWA jeszcze nie znaleziono – dopisać po jego odczytaniu (wnioskodawcy, otwarcie, termin, godzina, kwoty). Sprawdzono ponownie 10.12.2026: aktualność NAWA z 30.09.2026 podaje „Ogłoszenie naboru planowane jest na grudzień 2026 r.”; ogłoszenia nie ma jeszcze na liście aktualności NAWA (stan z 9.12.2026); plan działania NAWA na 2026 r. (aktualizacja) przewiduje w programie 9 beneficjentów i 12 mln zł. Sprawdzono ponownie 14.12.2026: ogłoszenia naboru nadal nie ma – nie ma go na liście naborów trwających NAWA (stan z 13.12.2026) ani w wynikach wyszukiwarki; harmonogram aktualnych naborów portalu MNiSW Fundusze nadal podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Sprawdzono 14.12.2026 (fiszka automatu): wpis portalu MNiSW nadal bez dat naboru, odsyła do aktualności NAWA z 30.09.2026; ogłoszenia NAWA jeszcze nie ma – pojawi się jako nowy link w źródłach NAWA lub NAWA-NABORY."
- },
- {
-  "zrodlo": "MNISW-FUNDUSZE",
-  "instytucja": "MNISW",
-  "tekst": "Akredytacje międzynarodowe dla rozwoju polskich uczelni",
-  "url": "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni/",
-  "wykryto": "2026-12-07",
-  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze” (zestawienie podaje koniec naboru 30.06.2028). Wpis odsyła do strony projektu MNiSW (FERS): https://www.gov.pl/web/nauka/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni – opis projektu wsparcia uczelni w uzyskaniu zagranicznych akredytacji (wartość 15,07 mln zł; grupa docelowa: uczelnie spełniające łącznie trzy kryteria; kontakt akredytacje@mnisw.gov.pl), bez ogłoszenia naboru i terminów. Dopisać, jeśli MNiSW poda zasady i termin zgłaszania uczelni. Sprawdzono ponownie 10.12.2026: strona projektu MNiSW (kopia z 20.11.2026) nadal tylko opisuje projekt – wśród zadań jest „przygotowanie procedury naboru”, bez terminów. Sprawdzono ponownie 14.12.2026: bez zmian – strona projektu MNiSW nadal bez procedury naboru i terminów, harmonogram portalu MNiSW Fundusze podaje 30.06.2028. Sprawdzono 14.12.2026 (fiszka automatu): wpis portalu MNiSW bez zmian – opis projektu, wśród zadań „przygotowanie procedury naboru”, bez terminów. Pozycja zostaje w kolejce: fiszka odświeża się codziennie, więc zmiana strony będzie widoczna (pole „zmieniono” w spis.json)."
+  "uwaga": "Dopisano ręcznie 7.12.2026 z portalu MNiSW „Fundusze”: wpis z 24.11.2026 – „O finansowanie mogą ubiegać się polskie uczelnie…”, program NAWA wzmacniający współpracę z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); zestawienie portalu podaje koniec naboru 8.03.2027, ale bez dat w samym wpisie. Aktualność NAWA z 30.09.2026 (https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa) zapowiadała ogłoszenie naboru na grudzień 2026 r.; harmonogram naborów NAWA 2026 jest grafiką bez tekstu. Ogłoszenia NAWA jeszcze nie znaleziono – dopisać po jego odczytaniu (wnioskodawcy, otwarcie, termin, godzina, kwoty). Sprawdzono ponownie 10.12.2026: aktualność NAWA z 30.09.2026 podaje „Ogłoszenie naboru planowane jest na grudzień 2026 r.”; ogłoszenia nie ma jeszcze na liście aktualności NAWA (stan z 9.12.2026); plan działania NAWA na 2026 r. (aktualizacja) przewiduje w programie 9 beneficjentów i 12 mln zł. Sprawdzono ponownie 14.12.2026: ogłoszenia naboru nadal nie ma – nie ma go na liście naborów trwających NAWA (stan z 13.12.2026) ani w wynikach wyszukiwarki; harmonogram aktualnych naborów portalu MNiSW Fundusze nadal podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Sprawdzono 14.12.2026 (fiszka automatu): wpis portalu MNiSW nadal bez dat naboru, odsyła do aktualności NAWA z 30.09.2026; ogłoszenia NAWA jeszcze nie ma – pojawi się jako nowy link w źródłach NAWA lub NAWA-NABORY. Sprawdzono 17.12.2026: ogłoszenia naboru nadal nie ma – ani na listach NAWA (stan z 17.12.2026), ani w wyszukiwarce; wpis portalu MNiSW bez zmian."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -21,7 +13,7 @@
   "tekst": "Konkurs EEA SGS 2027",
   "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
   "wykryto": "2026-12-10",
-  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/sgs-2027-call): Fundusze EOG, program Badania stosowane i innowacje – nabór Call 2 na wsparcie kobiet na wczesnym etapie kariery naukowej w naukach inżynieryjno-technicznych; wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet 15 mln EUR, 200–400 tys. EUR na projekt, 24 mies. Daty naboru nie podano („Call launch planned for Q1 2027”) – dopisać, gdy NCBR je ogłosi. Sprawdzono ponownie 14.12.2026: bez zmian – angielska strona NCBR (kopia z 7.12.2026) nadal podaje „Call launch planned for Q1 2027”, bez dat naboru. Sprawdzono 14.12.2026 (fiszka automatu, polska strona NCBR z 3.07.2026): „nabór planowany w I kwartale 2027 r.”; alokacja 15 mln EUR, 200–400 tys. EUR na projekt, 24 miesiące; dla naukowczyń na wczesnym etapie kariery (młody naukowiec wg ustawy) w naukach inżynieryjno-technicznych; wnioskują organizacje badawcze z Polski. Dopisać, gdy NCBR poda daty."
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/sgs-2027-call): Fundusze EOG, program Badania stosowane i innowacje – nabór Call 2 na wsparcie kobiet na wczesnym etapie kariery naukowej w naukach inżynieryjno-technicznych; wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet 15 mln EUR, 200–400 tys. EUR na projekt, 24 mies. Daty naboru nie podano („Call launch planned for Q1 2027”) – dopisać, gdy NCBR je ogłosi. Sprawdzono ponownie 14.12.2026: bez zmian – angielska strona NCBR (kopia z 7.12.2026) nadal podaje „Call launch planned for Q1 2027”, bez dat naboru. Sprawdzono 14.12.2026 (fiszka automatu, polska strona NCBR z 3.07.2026): „nabór planowany w I kwartale 2027 r.”; alokacja 15 mln EUR, 200–400 tys. EUR na projekt, 24 miesiące; dla naukowczyń na wczesnym etapie kariery (młody naukowiec wg ustawy) w naukach inżynieryjno-technicznych; wnioskują organizacje badawcze z Polski. Dopisać, gdy NCBR poda daty. Sprawdzono 17.12.2026 (fiszka automatu, strona przeredagowana 15.12.2026): nadal „nabór planowany w I kwartale 2027 r.”, bez dat."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -29,270 +21,23 @@
   "tekst": "Konkurs EEA ValoRISE",
   "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
   "wykryto": "2026-12-10",
-  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/valorise-call): Fundusze EOG – wsparcie waloryzacji wiedzy, umiędzynarodowienia i transferu wyników badań (dla badaczy, administracji badań, działów współpracy międzynarodowej i transferu technologii); wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet ok. 3,09 mln EUR, do 100 tys. EUR na projekt, do 24 mies. Daty naboru nie podano („Call launch planned for 2027”) – dopisać, gdy NCBR je ogłosi. Sprawdzono ponownie 14.12.2026: bez zmian – angielska strona NCBR (kopia z 30.11.2026) nadal podaje „Call launch planned for 2027”, bez dat naboru. Sprawdzono 14.12.2026 (fiszka automatu, polska strona NCBR z 3.07.2026): „nabór planowany w 2027 r.”; alokacja ok. 3,09 mln EUR, do 100 tys. EUR na projekt, do 24 miesięcy; wnioskują organizacje badawcze z Polski. Dopisać, gdy NCBR poda daty."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Innowacyjne gospodarstwo miejskie. Rusza nowe przedsięwzięcie PCP",
-  "url": "https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "NCBR poszukuje wykonawców, którzy opracują rozwiązanie dla przedsięwzięcia \"Ciepłowni Przyszłości 2 – systemy ciepłownicze od 20 MW do 35 MW\"",
-  "url": "https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "Four years of FruitCREWS: from the tree to European policy",
-  "url": "https://www.cost.eu/four-years-of-fruitcrews-from-the-tree-to-european-policy",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "10kLepGenomes WG3 Project Psyche Analysis Meeting 2027",
-  "url": "https://www.cost.eu/cost-events/10klepgenomes-wg3-project-psyche-analysis-meeting-2027",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "HUMBOLDT",
-  "instytucja": "Humboldt",
-  "tekst": "Awards",
-  "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=award&cHash=ed641ef1db3d60772b7e62ebf97fd37ad2835ac68a9ec4e30fa34b8715d1face",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "HUMBOLDT",
-  "instytucja": "Humboldt",
-  "tekst": "Fellowships",
-  "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z?tx_rsmavhcontent_programmes%5Bcontroller%5D=Programmes&tx_rsmavhcontent_programmes%5BfilterBy%5D=schollarships&cHash=867eab500dc44304f1c0c895eb13905dc350998d6160e1c2a75460c75e6c1e81",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "INTERREG-CE",
-  "instytucja": "Interreg",
-  "tekst": "Canva Programme NEWS 10.12.2026 Cooperating for a sustainable and resilient Carpathian region At the COP8 of the Carpathian Convention in Vienna, Interreg CENTRAL EUROPE highlighted how transnational cooperation is helping to turn the Carpa",
-  "url": "https://www.interreg-central.eu/news/cop8-of-the-carpathian-convention-our-contribution-to-the-carpathian-vision-2050",
-  "wykryto": "2026-12-14"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "SHENG 5",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sheng5",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "SONATINA 11",
-  "url": "https://www.ncn.gov.pl/index.php/ogloszenia/konkursy/sonatina11",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "NCBR-ZAPOWIEDZI",
-  "instytucja": "NCBR",
-  "tekst": "Zakończenie naboru Top 200 im. Weigla 2026",
-  "url": "https://www.gov.pl/web/ncbr/zakonczenie-naboru-top-200-im-weigla-2026",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "MNISW",
-  "instytucja": "MNISW",
-  "tekst": "Licencjat daje przewagę na rynku pracy. Potwierdzają to dane ELA",
-  "url": "https://www.gov.pl/web/nauka/licencjat-daje-przewage-na-rynku-pracy-potwierdzaja-to-dane-ela",
-  "wykryto": "2026-12-16"
+  "uwaga": "Dopisano ręcznie 10.12.2026 z przeglądu stanu wyjściowego (strona NCBR o IV edycji Funduszy EOG). Angielska strona NCBR (https://www.gov.pl/web/ncbr-en/valorise-call): Fundusze EOG – wsparcie waloryzacji wiedzy, umiędzynarodowienia i transferu wyników badań (dla badaczy, administracji badań, działów współpracy międzynarodowej i transferu technologii); wnioskodawca: organizacja badawcza z siedzibą w Polsce; budżet ok. 3,09 mln EUR, do 100 tys. EUR na projekt, do 24 mies. Daty naboru nie podano („Call launch planned for 2027”) – dopisać, gdy NCBR je ogłosi. Sprawdzono ponownie 14.12.2026: bez zmian – angielska strona NCBR (kopia z 30.11.2026) nadal podaje „Call launch planned for 2027”, bez dat naboru. Sprawdzono 14.12.2026 (fiszka automatu, polska strona NCBR z 3.07.2026): „nabór planowany w 2027 r.”; alokacja ok. 3,09 mln EUR, do 100 tys. EUR na projekt, do 24 miesięcy; wnioskują organizacje badawcze z Polski. Dopisać, gdy NCBR poda daty. Sprawdzono 17.12.2026 (fiszka automatu): bez zmian – „nabór planowany w 2027 r.”."
  },
  {
   "zrodlo": "INTERREG-CZPL",
   "instytucja": "Interreg",
   "tekst": "1.2 Životní prostředí_záměr do 16. 03. 2027",
   "url": "https://www.cz-pl.eu/1-2",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Nová výzva v rámci specifického cíle 1.2_Koordinovanější přístup k ochraně životního prostředí v česko-polském pohraničí",
-  "url": "https://www.cz-pl.eu/blog/131/nova-vyzva-v-ramci-specifickeho-cile-1-2-koordinovanejsi-pristup-k-ochrane-zivotniho-prostredi-v-cesko-polskem-pohranici",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "SHENG 5",
-  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sheng5",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "SONATINA 11",
-  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonatina11",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "MNISW",
-  "instytucja": "MNISW",
-  "tekst": "Polska nauka w Dolinie Krzemowej. Nowe możliwości współpracy i rozwoju technologii",
-  "url": "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "28. 01. 2027 Seminář pro žadatele: Interreg CZ-PL a nadnárodní programy",
-  "url": "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy",
-  "wykryto": "2026-12-16"
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – nabór 2.1 Turystyka: kształcenie (strona naboru)",
-  "url": "https://www.cz-pl.eu/2-1-cestovni-ruch-podpora-doprovodnych-aktivit-souvisejicich-s-rozvojem-cestovniho-ruchu-vzdelavani",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z przeglądu stanu wyjściowego (strona główna programu Interreg Czechy–Polska) – nabór 2.1 wspierający działania edukacyjne w turystyce; sprawdzić termin i czy wnioskodawcą może być uczelnia z województwa śląskiego."
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – lista wszystkich naborów",
-  "url": "https://www.cz-pl.eu/vyzvy",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: nabory Interreg Czechy–Polska 1.2 i 2.1 (lista naborów programu)."
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – tekst naboru nr 23 (cel 1.2, ochrona środowiska)",
-  "url": "https://www.cz-pl.eu/data/content_files/137/vyzva-c-11-26-023-koordinovanejsi-pristup-k-ochrane-zivotniho-prostredi-v-cesko-polskem-pohranici.pdf",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić uprawnionych wnioskodawców i terminy."
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – podręcznik wnioskodawcy",
-  "url": "https://www.cz-pl.eu/prirucka-pro-zadatele",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: nabory Interreg Czechy–Polska 1.2 i 2.1 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia z siedzibą w Katowicach i wydziałem w Cieszynie."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "PCP „Ciepłownia Przyszłości 2” (20–35 MW) – postępowanie na Platformie Zakupowej NCBR",
-  "url": "https://platformazakupowa.pl/transakcja/1426789",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: NCBR poszukuje wykonawców… „Ciepłowni Przyszłości 2” (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "PCP „Innowacyjne gospodarstwo miejskie” (Brwinów) – postępowanie na Platformie Zakupowej NCBR",
-  "url": "https://platformazakupowa.pl/transakcja/1426750",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: Innowacyjne gospodarstwo miejskie. Rusza nowe przedsięwzięcie PCP (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+  "wykryto": "2026-12-16",
+  "uwaga": "Sprawdzono 17.12.2026 (fiszki automatu): ostatni nabór w celu 1.2 (nr 23, ogłoszony 15.12.2026) – propozycje projektowe do 16.03.2027, wnioski do 1.06.2027 (godzin nie podano); 2,66 mln EUR z EFRR, dofinansowanie do 80%, co najmniej 60 tys. EUR na projekt; wymagany partner z Czech i z Polski, a siedziba partnera może leżeć poza obszarem wsparcia (w województwie śląskim: podregiony bielski i rybnicki). Nie potwierdzono, czy wnioskodawcą może być uczelnia: w wyciągu z tekstu naboru są władze publiczne, jednostki przez nie utworzone, organizacje pozarządowe z obszaru ochrony środowiska i europejskie ugrupowania (lista ucięta), a uczelnie wymieniono wprost przy innych celach programu (2.1 i 4.2). Sprawdzić pkt 4.1 tekstu naboru (PDF na stronie naboru) i załącznik nr 3 do Podręcznika wnioskodawcy – dopisać, jeśli uczelnia jest uprawniona."
  },
  {
   "zrodlo": "ABM",
   "instytucja": "ABM",
-  "tekst": "ABM – nabory w 2027 r.",
+  "tekst": "ABM/2027/1 – otwarty konkurs na niekomercyjne badania kliniczne",
   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
   "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego ABM – dopisana, żeby sprawdzić, czy Agencja podała daty naborów na 2027 r."
- },
- {
-  "zrodlo": "COST",
-  "instytucja": "COST",
-  "tekst": "COST – otwarty nabór akcji (terminy zbierania wniosków)",
-  "url": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego COST – dopisana, żeby sprawdzić, czy podano następny termin zbierania wniosków."
- },
- {
-  "zrodlo": "NCN",
-  "instytucja": "NCN",
-  "tekst": "LANGSPIL – ogłoszenie konkursu",
-  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/langspil",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz NCN-LANGSPIL – dopisana, żeby potwierdzić otwarcie naboru 16.12.2026."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "III konkurs NUTRITECH – strona konkursu",
-  "url": "https://www.gov.pl/web/ncbr/iii-konkurs-nutritech--zywienie-w-swietle-wyzwan-poprawy-dobrostanu-spoleczenstwa-oraz-zmian-klimatu",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz NCBR-NUTRITECH-III – dopisana, żeby potwierdzić otwarcie naboru 15.12.2026."
- },
- {
-  "zrodlo": "FULBRIGHT",
-  "instytucja": "Fulbright",
-  "tekst": "Specialist Program – polska wersja strony (zasady dla instytucji goszczących)",
-  "url": "https://fulbright.edu.pl/specialist",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: wiersz FULBRIGHT-SPECIALIST-2027-28 – dopisana, żeby sprawdzić godzinę zamknięcia naboru i warunki po stronie instytucji."
- },
- {
-  "zrodlo": "NCBR-EOG",
-  "instytucja": "NCBR",
-  "tekst": "NCBR – aktualności o konkursach międzynarodowych",
-  "url": "https://www.gov.pl/web/ncbr/aktualnosci-miedzynarodowe",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: konkursy partnerstw europejskich z udziałem NCBR (EP BrainHealth JTC 2027 i inne) – dopisana, żeby sprawdzić zapowiedzi NCBR; kandydat na nowe źródło."
- },
- {
-  "zrodlo": "NCBR-HARMONOGRAM",
-  "instytucja": "NCBR",
-  "tekst": "European Partnership for Brain Health – strona konkursu NCBR",
-  "url": "https://www.gov.pl/web/ncbr/european-partnership-for-brain-health2",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: EP BrainHealth JTC 2027 – dopisana, żeby sprawdzić, jakie podmioty finansuje NCBR w konkursach tego partnerstwa."
- },
- {
-  "zrodlo": "NCBR-HARMONOGRAM",
-  "instytucja": "NCBR",
-  "tekst": "NCBR – harmonogram konkursów 2026 (tabela)",
-  "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego NCBR – dopisana, żeby sprawdzić nabory kończące się w 2027 r."
- },
- {
-  "zrodlo": "NCBR-EOG",
-  "instytucja": "NCBR",
-  "tekst": "NCBR – współpraca wielostronna (partnerstwa europejskie)",
-  "url": "https://www.gov.pl/web/ncbr/wspolpraca-wielostronna",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: konkursy partnerstw europejskich z udziałem NCBR – dopisana, żeby sprawdzić listę partnerstw."
- },
- {
-  "zrodlo": "NCN-WIELOSTRONNE",
-  "instytucja": "NCN",
-  "tekst": "NCN – harmonogram konkursów wielostronnych (tabela)",
-  "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: konkursy wielostronne NCN – dopisana, żeby sprawdzić nabory planowane na 2027 r."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "MNiSW – programy aktywne",
-  "url": "https://www.gov.pl/web/nauka/programy-aktywne",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego MNiSW – dopisana, żeby sprawdzić, które programy ministra mają trwający nabór."
- },
- {
-  "zrodlo": "INTERREG-CZPL",
-  "instytucja": "Interreg",
-  "tekst": "Interreg Czechy–Polska – konsultacje i szkolenia dla wnioskodawców",
-  "url": "https://www.cz-pl.eu/konzultace-a-skoleni",
-  "wykryto": "2026-12-17",
-  "uwaga": "strona pomocnicza do: 1.2 Životní prostředí_záměr do 16. 03. 2027 (odnośnik z fiszki) – dopisana, żeby sprawdzić, czy wnioskodawcą może być uczelnia."
+  "uwaga": "Dopisano ręcznie 17.12.2026 z przeglądu stanu wyjściowego: strona ABM „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”. Plan działalności ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane kolejno od I do IV kwartału 2027 r. Dopisać, gdy ABM poda daty i wnioskodawców; fiszka odświeża się codziennie, więc zmianę strony pokaże pole „zmieniono” w spis.json."
  },
  {
   "zrodlo": "MNISW-NPRH",
@@ -300,78 +45,14 @@
   "tekst": "Nauka dla Rozwoju Społeczeństwa – strona programu MNiSW",
   "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
   "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW: nabór (ciągły od 2.06.2025; projekty badawcze uczelni i instytutów do 2 mln zł) jest wstrzymany od 1.01.2026 z powodu zmian w formularzu, a „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Dopisać, gdy MNiSW wznowi nabór; zmianę strony pokaże pole „zmieniono” w spis.json."
  },
  {
-  "zrodlo": "MNISW-NPRH",
+  "zrodlo": "MNISW-FUNDUSZE",
   "instytucja": "MNISW",
-  "tekst": "Granty na granty – promocja jakości V (Horyzont Europa) – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/granty-na-granty--promocja-jakosci-v-horyzont-europa",
+  "tekst": "Akredytacje międzynarodowe – zaproszenie ministra do składania wniosków",
+  "url": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-wnioskow-w-projekcie-akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
   "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Projekty Międzynarodowe Współfinansowane – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/projekty-miedzynarodowe-wspolfinansowane2",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Społeczna odpowiedzialność nauki III – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/spoleczna-odpowiedzialnosc-nauki-iii",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Organizowanie i animowanie działań na rzecz środowiska akademickiego – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/organizowanie-i-animowanie-dzialan-na-rzecz-srodowiska-akademickiego",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Studenckie koła naukowe tworzą innowacje – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/program-studenckie-kola-naukowe-tworza-innowacje",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Wsparcie udziału polskich zespołów naukowych w międzynarodowych projektach infrastruktury badawczej – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/program-wsparcie-udzialu-polskich-zespolow-naukowych-w-miedzynarodowych-projektach-infrastruktury-badawczej",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Wsparcie udziału polskich podmiotów w inicjatywach EIT – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/wsparcie-udzialu-polskich-podmiotow-w-inicjatywach-eit",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Premia na Horyzoncie 2 – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/premia-na-horyzoncie-2",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
- },
- {
-  "zrodlo": "MNISW-NPRH",
-  "instytucja": "MNISW",
-  "tekst": "Doktorat wdrożeniowy – strona programu MNiSW",
-  "url": "https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy",
-  "wykryto": "2026-12-17",
-  "uwaga": "Dopisano ręcznie 17.12.2026 z listy aktywnych programów MNiSW (odnośnik z fiszki strony „Programy aktywne”) – sprawdzić, czy nabór trwa albo jest zapowiedziany."
+  "uwaga": "strona pomocnicza do: wiersz MNISW-AKREDYTACJE-MIEDZYNARODOWE – dopisana, żeby sprawdzić w PDF-ie zaproszenia warunki, kwoty i koniec naboru."
  }
 ]
