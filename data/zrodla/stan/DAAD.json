@@ -3,7 +3,7 @@
  "adres": "https://www.daad.pl/pl/",
  "adres_koncowy": "https://www.daad.pl/pl/",
  "status": 200,
- "sprawdzono": "2026-12-17",
+ "sprawdzono": "2026-12-18",
  "wersja_regul": 2,
  "linki": [
   {
@@ -35,16 +35,12 @@
    "url": "https://www.daad.pl/pl/o-nas/aktualnosci"
   },
   {
-   "tekst": "Więcej informacji o Advance your career with an MBA from Pforzheim University - one of the leading Business Schools in Germany!",
-   "url": "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120"
+   "tekst": "Więcej informacji o Study future technologies in Stuttgart - Germany’s innovation hub!",
+   "url": "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
   },
   {
    "tekst": "Więcej informacji o CERES Master: Shape the Future",
    "url": "https://www.daad.pl/pl/university-ad/nuernberg-ma-ceres-261203"
-  },
-  {
-   "tekst": "Więcej informacji o Study future technologies in Stuttgart - Germany’s innovation hub!",
-   "url": "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
   },
   {
    "tekst": "Więcej informacji o A Master’s program for geoscientists of the future",
@@ -57,6 +53,10 @@
   {
    "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
    "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
+  },
+  {
+   "tekst": "Więcej informacji o Advance your career with an MBA from Pforzheim University - one of the leading Business Schools in Germany!",
+   "url": "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120"
   },
   {
    "tekst": "Więcej informacji o Beyond data: MSc Project Management & Data Science - Berlin",
@@ -92,6 +92,5 @@
   "https://www.daad.pl/pl/university-ad/nuernberg-ma-ceres-261203",
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
- ],
- "ostatni_blad": "HTTP 403"
+ ]
 }

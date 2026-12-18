@@ -3,7 +3,7 @@
  "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "status": 200,
- "sprawdzono": "2026-12-17",
+ "sprawdzono": "2026-12-18",
  "wersja_regul": 2,
  "linki": [
   {
@@ -25,6 +25,14 @@
   {
    "tekst": "LANGSPIL",
    "url": "https://finansowanienauki.nauka.gov.pl/langspil"
+  },
+  {
+   "tekst": "SHENG 5",
+   "url": "https://finansowanienauki.nauka.gov.pl/5255-2"
+  },
+  {
+   "tekst": "SONATINA 11",
+   "url": "https://finansowanienauki.nauka.gov.pl/sonatina-11"
   },
   {
    "tekst": "Strategiczna Czwórka NAWA",
@@ -61,14 +69,11 @@
   {
    "tekst": "Wsparcie oferty uczelni w zakresie rozwoju kompetencji osób dorosłych za pośrednictwem platformy NAVOICA – nabór II",
    "url": "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"
-  },
-  {
-   "tekst": "POLNORIS",
-   "url": "https://finansowanienauki.nauka.gov.pl/polnoris"
   }
  ],
  "archiwum": [
   "https://finansowanienauki.nauka.gov.pl/5213-2",
+  "https://finansowanienauki.nauka.gov.pl/5255-2",
   "https://finansowanienauki.nauka.gov.pl/akredytacje-miedzynarodowe-dla-rozwoju-polskich-uczelni",
   "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission",
   "https://finansowanienauki.nauka.gov.pl/jtc-2027-understand-model-and-stop-antimicrobial-resistance-amr-transmission-2",
@@ -83,6 +88,7 @@
   "https://finansowanienauki.nauka.gov.pl/polskie-powroty-nawa",
   "https://finansowanienauki.nauka.gov.pl/rch-call-2027-foundations-for-climate-resilient-cultural-heritage-assessing-and-managing-impact-and-risk-dealing-with-damage-and-loss",
   "https://finansowanienauki.nauka.gov.pl/sonata-22",
+  "https://finansowanienauki.nauka.gov.pl/sonatina-11",
   "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa",
   "https://finansowanienauki.nauka.gov.pl/top200-im-weigla",
   "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"

@@ -305,39 +305,6 @@
   "pierwsze": "2026-11-30"
  },
  {
-  "id": "NCBR-POLNORIS",
-  "tytul": "POLNORIS – projekty B+R z partnerem z Norwegii, Islandii lub Liechtensteinu",
-  "nabor": null,
-  "program": "NCBR",
-  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-09-17",
-  "terminy": [
-   "2026-12-17"
-  ],
-  "etapy": [],
-  "godzina": "15:00",
-  "budzet_tekst": "70 mln EUR",
-  "opis": "Fundusze EOG, program Badania stosowane i innowacje: badania przemysłowe i prace rozwojowe w konsorcjach z co najmniej jedną organizacją badawczą z Norwegii, Islandii lub Liechtensteinu; promotorem projektu może być organizacja badawcza z Polski. Od 1 do 1,75 mln EUR na projekt (36 mies.).",
-  "orientacyjny": false,
-  "dziedziny": [
-   "I",
-   "P"
-  ],
-  "flagi": [],
-  "link": "https://www.gov.pl/web/ncbr/konkurs-polnoris",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NCBR: strona konkursu POLNORIS",
-  "sprawdzono": "2026-12-17",
-  "ogloszono": "2026-06-17",
-  "ciagly": false,
-  "partnerstwo": null,
-  "pierwsze": "2026-06-17"
- },
- {
   "id": "NCBR-SMART-KONSORCJA-004-26",
   "tytul": "Ścieżka SMART – projekty w konsorcjach (FENG, nabór 004/26)",
   "nabor": null,
