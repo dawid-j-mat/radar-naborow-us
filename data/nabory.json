@@ -1627,13 +1627,13 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-cross-2027-jourpart-pluralism"
  },
  {
-  "id": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-  "tytul": "Capacity Building in Higher Education: Cross-Regional",
+  "id": "ERASMUS-EDU-2027-CBHE-REGION-1",
+  "tytul": "Capacity Building in Higher Education: Western Balkans",
   "nabor": "ERASMUS-EDU-2027-CBHE",
   "nabor_tytul": "Capacity Building in Higher Education",
   "program": "ERASMUS2027",
   "program_nazwa": "Erasmus+ (ERASMUS+)",
-  "obszar": "Cross-Regional",
+  "obszar": "Region 1 - Western Balkans",
   "dzialanie": "ERASMUS-LS ERASMUS Lump Sum Grants",
   "status": "otwarty",
   "otwarcie": "2026-12-03",
@@ -1648,7 +1648,7 @@
   "flagi": [
    "ryczałt"
   ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional"
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-1"
  },
  {
   "id": "ERASMUS-EDU-2027-CBHE-REGION-10",

@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/ncbr",
  "adres_koncowy": "https://www.gov.pl/web/ncbr",
  "status": 200,
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "wersja_regul": 2,
  "linki": [
   {
@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
+   "tekst": "Jak skutecznie wdrażać strategię B+R w polskim przemyśle?",
+   "url": "https://www.gov.pl/web/ncbr/jak-skutecznie-wdrazac-strategie-br-w-polskim-przemysle"
+  },
+  {
    "tekst": "NCBR poszukuje wykonawców, którzy opracują rozwiązanie dla przedsięwzięcia \"Ciepłowni Przyszłości 2 – systemy ciepłownicze od 20 MW do 35 MW\"",
    "url": "https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw"
   },
   {
    "tekst": "Innowacyjne gospodarstwo miejskie. Rusza nowe przedsięwzięcie PCP",
    "url": "https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp"
-  },
-  {
-   "tekst": "Hanplast inwestuje w recykling i energooszczędną produkcję",
-   "url": "https://www.gov.pl/web/ncbr/hanplast-inwestuje-w-recykling-i-energooszczedna-produkcje"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -119,6 +119,7 @@
   "https://www.gov.pl/web/ncbr/hanplast-inwestuje-w-recykling-i-energooszczedna-produkcje",
   "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
   "https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp",
+  "https://www.gov.pl/web/ncbr/jak-skutecznie-wdrazac-strategie-br-w-polskim-przemysle",
   "https://www.gov.pl/web/ncbr/kariera",
   "https://www.gov.pl/web/ncbr/klucz-do-przyszlosci-osob-studiujacych-ksztalcenie-dostosowane-do-rynku-pracy",
   "https://www.gov.pl/web/ncbr/lider-badan-i-rozwoju---dr-inz-aleksandra-krolicka2",

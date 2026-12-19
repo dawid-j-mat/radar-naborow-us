@@ -3,9 +3,13 @@
  "adres": "https://www.interreg-central.eu/",
  "adres_koncowy": "https://www.interreg-central.eu/",
  "status": 200,
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Year in Review",
+   "url": "https://www.interreg-central.eu/publications"
+  },
   {
    "tekst": "Future programme",
    "url": "https://www.interreg-central.eu/future-programme"
@@ -13,10 +17,6 @@
   {
    "tekst": "Project stories",
    "url": "https://www.interreg-central.eu/stories"
-  },
-  {
-   "tekst": "Strategic call",
-   "url": "https://www.interreg-central.eu/project-gateway/?&call=04"
   },
   {
    "tekst": "Find out who we are",
@@ -83,6 +83,7 @@
   "https://www.interreg-central.eu/newsletter-subscription",
   "https://www.interreg-central.eu/our-programme",
   "https://www.interreg-central.eu/project-gateway/?&call=04",
+  "https://www.interreg-central.eu/publications",
   "https://www.interreg-central.eu/smart",
   "https://www.interreg-central.eu/stories"
  ]

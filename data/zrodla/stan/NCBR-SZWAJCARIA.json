@@ -3,12 +3,16 @@
  "adres": "https://www.gov.pl/web/ncbr/aktualnosci-szwajcaria-polska",
  "adres_koncowy": "https://www.gov.pl/web/ncbr/aktualnosci-szwajcaria-polska",
  "status": 200,
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "wersja_regul": 2,
  "linki": [
   {
    "tekst": "Powrót",
    "url": "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy"
+  },
+  {
+   "tekst": "Intensywny koniec roku w SPPW",
+   "url": "https://www.gov.pl/web/ncbr/intensywny-koniec-roku-w-sppw"
   },
   {
    "tekst": "Polsko-szwajcarskie partnerstwa rozwijają innowacje dla cyrkularnej przyszłości",
@@ -45,10 +49,6 @@
   {
    "tekst": "Wyniki oceny merytorycznej Call 2025",
    "url": "https://www.gov.pl/web/ncbr/wyniki-oceny-merytorycznej-call-2025"
-  },
-  {
-   "tekst": "Dokumenty wymagane na etapie podpisywania umów o dofinansowanie",
-   "url": "https://www.gov.pl/web/ncbr/dokumenty-wymagane-na-etapie-podpisywania-umow-o-dofinansowanie"
   }
  ],
  "archiwum": [
@@ -57,6 +57,7 @@
   "https://www.gov.pl/web/ncbr/ecolabel-nowa-generacja-etykietowania-opon-dla-zrownowazonego-transportu",
   "https://www.gov.pl/web/ncbr/goz-przyspiesza-dzieki-wspolpracy-polsko-szwajcarski-model-budowania-odpornego-przemyslu2",
   "https://www.gov.pl/web/ncbr/ii-edycja-szwajcarsko-polskiego-programu-wspolpracy",
+  "https://www.gov.pl/web/ncbr/intensywny-koniec-roku-w-sppw",
   "https://www.gov.pl/web/ncbr/katalog-innowacji--poznaj-projekty-szwajcarsko-polskiego-programu-wspolpracy2",
   "https://www.gov.pl/web/ncbr/laczenie-potencjalu-nauki-i-biznesu---szwajcarsko-polski-program-wspolpracy2",
   "https://www.gov.pl/web/ncbr/nakarm-mnie-mamo-innowacyjne-technologie-wzbogacania-mleka-kobiecego-dla-wczesniakow2",

@@ -3,7 +3,7 @@
  "adres": "https://www.cz-pl.eu/",
  "adres_koncowy": "https://www.cz-pl.eu/",
  "status": 200,
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "wersja_regul": 2,
  "linki": [
   {
@@ -35,6 +35,10 @@
    "url": "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy"
   },
   {
+   "tekst": "07. 01. 2027 Online školení: aktuální výzva v P2 – Vzdělávání pracovníků v cestovním ruchu",
+   "url": "https://www.cz-pl.eu/udalosti/64/online-skoleni-aktualni-vyzva-v-p2-vzdelavani-pracovniku-v-cestovnim-ruchu"
+  },
+  {
    "tekst": "08. 12. 2026 14. zasedání Monitorovacího výboru",
    "url": "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru"
   },
@@ -45,10 +49,6 @@
   {
    "tekst": "25. 11. 2026 Konference - Spolupráce, která spojuje – Fond malých projektů v Euroregionu Beskydy na česko-polském pohraničí",
    "url": "https://www.cz-pl.eu/udalosti/60/konference-spoluprace-ktera-spojuje-fond-malych-projektu-v-euroregionu-beskydy-na-cesko-polskem-pohranici"
-  },
-  {
-   "tekst": "21. 10. 2026 13. zasedání Monitorovacího výboru",
-   "url": "https://www.cz-pl.eu/udalosti/59/13-zasedani-monitorovaciho-vyboru-programu-interreg-cesko-polsko-2021-2027"
   },
   {
    "tekst": "více",
@@ -103,6 +103,7 @@
   "https://www.cz-pl.eu/udalosti/61/on-line-skoleni-nove-uzivatelske-prostredi-v-systemu-iskp-21",
   "https://www.cz-pl.eu/udalosti/62/14-zasedani-monitorovaciho-vyboru",
   "https://www.cz-pl.eu/udalosti/63/seminar-pro-zadatele-interreg-cz-pl-a-nadnarodni-programy",
+  "https://www.cz-pl.eu/udalosti/64/online-skoleni-aktualni-vyzva-v-p2-vzdelavani-pracovniku-v-cestovnim-ruchu",
   "https://www.cz-pl.eu/vyzvy"
  ]
 }

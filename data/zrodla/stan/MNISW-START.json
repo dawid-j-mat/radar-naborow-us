@@ -3,9 +3,13 @@
  "adres": "https://www.gov.pl/web/nauka",
  "adres_koncowy": "https://www.gov.pl/web/nauka",
  "status": 200,
- "sprawdzono": "2026-12-18",
+ "sprawdzono": "2026-12-19",
  "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Zmiany w nauce i szkolnictwie wyższym",
+   "url": "https://www.gov.pl/web/nauka/zmiany-w-nauce-i-szkolnictwie-wyzszym"
+  },
   {
    "tekst": "Ruszył nabór wniosków o dofinansowanie w ramach Oxford-Poland Hub",
    "url": "https://www.gov.pl/web/nauka/ruszyl-nabor-wnioskow-o-dofinansowanie-w-ramach-oxford-poland-hub"
@@ -29,10 +33,6 @@
   {
    "tekst": "Zwiększenie dotacji na stypendia i świadczenia dla studentów na rok 2026",
    "url": "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
-  },
-  {
-   "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
-   "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
   },
   {
    "tekst": "Studenci",
@@ -128,6 +128,7 @@
   "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/ruszyl-nabor-wnioskow-o-dofinansowanie-w-ramach-oxford-poland-hub",
   "https://www.gov.pl/web/nauka/studenci",
+  "https://www.gov.pl/web/nauka/zmiany-w-nauce-i-szkolnictwie-wyzszym",
   "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
  ]
 }
