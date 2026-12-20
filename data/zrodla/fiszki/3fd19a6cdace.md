@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-19 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-20 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- Niepożądane odczyny poszczepienne. Skąd się biorą? – https://naukasprawdza.uw.edu.pl/niepozadane-odczyny-poszczepienne-skad-sie-biora/
-- Mleko UHT pod lupą. Czy wysoka temperatura pozbawia mleko wartości odżywczych? – https://naukasprawdza.uw.edu.pl/mleko-uht-pod-lupa-czy-wysoka-temperatura-pozbawia-mleko-wartosci-odzywczych/
+- Elektrownie jądrowe są niebezpieczne dla ludzi i środowiska? Sprawdzamy – https://naukasprawdza.uw.edu.pl/elektrownie-jadrowe/
+- Więcej nabiału, mniejsze ryzyko raka? Weryfikujemy – https://naukasprawdza.uw.edu.pl/wiecej-nabialu-mniejsze-ryzyko-raka-weryfikujemy/
 - Ogłaszamy laureatów konkursu grantowego „Nauka Sprawdza” – https://naukasprawdza.uw.edu.pl/oglaszamy-laureatow-konkursu-grantowego-nauka-sprawdza/
+- „Nauka Sprawdza” w Krajowej Izbie Fizjoterapeutów – https://naukasprawdza.uw.edu.pl/fizjoterapia-i-osteopatia-nauka-sprawdza-w-krajowej-izbie-fizjoterapii/
 - Skąd wiemy, że Wielka Lechia nie istniała? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-wielka-lechia-nie-istniala/
-- Mikrofalówka niszczy wartości odżywcze i powoduje raka? Sprawdzamy – https://naukasprawdza.uw.edu.pl/mikrofalowka-niszczy-wartosci-odzywcze-i-powoduje-raka-sprawdzamy/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/
@@ -69,4 +69,3 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 - „Odrobaczanie” organizmu – czy naprawdę działa? – https://naukasprawdza.uw.edu.pl/odrobaczanie-organizmu-czy-naprawde-dziala/
 - Czy mięso to rzeczywiście superfood? Weryfikujemy – https://naukasprawdza.uw.edu.pl/czy-mieso-to-rzeczywiscie-superfood-weryfikujemy/
 - Nanosrebro – czy jest skuteczne i bezpieczne? Sprawdzamy – https://naukasprawdza.uw.edu.pl/nanosrebro-czy-jest-skuteczne-i-bezpieczne-sprawdzamy/
-- Więcej nabiału, mniejsze ryzyko raka? Weryfikujemy – https://naukasprawdza.uw.edu.pl/wiecej-nabialu-mniejsze-ryzyko-raka-weryfikujemy/
