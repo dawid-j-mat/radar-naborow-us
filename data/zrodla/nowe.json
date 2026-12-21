@@ -253,5 +253,21 @@
   "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
   "wykryto": "2026-12-21",
   "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego źródła NCBR-HARMONOGRAM – jaki konkurs ma „nabór prowadzony w trybie ciągłym od 18 sierpnia 2026 r.”"
+ },
+ {
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "tekst": "English Teaching Assistant Program 2027-28 – asystenci z USA w polskich uczelniach",
+  "url": "https://fulbright.edu.pl/eta",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z listy programów z trwającym naborem (https://fulbright.edu.pl/category/trwa-nabor, wpis z 9.12.2026) – sprawdzić termin i warunki dla uczelni goszczących"
+ },
+ {
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "tekst": "PNFN – konkurs uproszczony: instrukcja dla wnioskodawców (PDF)",
+  "url": "https://www.pnfn.pl/site/assets/files/1118/pnfn_instrukcja_konkurs_uproszczony.pdf",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: Polsko-Niemiecka Fundacja na rzecz Nauki – konkurs uproszczony (kto może wnioskować, dziedziny, od kiedy i do której godziny składać wnioski)"
  }
 ]
