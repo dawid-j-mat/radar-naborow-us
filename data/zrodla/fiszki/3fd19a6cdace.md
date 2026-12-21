@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-20 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-21 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- Elektrownie jądrowe są niebezpieczne dla ludzi i środowiska? Sprawdzamy – https://naukasprawdza.uw.edu.pl/elektrownie-jadrowe/
-- Więcej nabiału, mniejsze ryzyko raka? Weryfikujemy – https://naukasprawdza.uw.edu.pl/wiecej-nabialu-mniejsze-ryzyko-raka-weryfikujemy/
-- Ogłaszamy laureatów konkursu grantowego „Nauka Sprawdza” – https://naukasprawdza.uw.edu.pl/oglaszamy-laureatow-konkursu-grantowego-nauka-sprawdza/
-- „Nauka Sprawdza” w Krajowej Izbie Fizjoterapeutów – https://naukasprawdza.uw.edu.pl/fizjoterapia-i-osteopatia-nauka-sprawdza-w-krajowej-izbie-fizjoterapii/
+- Witamina D – ile to za dużo? Granice bezpiecznej suplementacji – https://naukasprawdza.uw.edu.pl/witamina-d-ile-to-za-duzo-granice-bezpiecznej-suplementacji/
+- Granty Nauka Sprawdza – https://naukasprawdza.uw.edu.pl/granty-nauka-sprawdza/
 - Skąd wiemy, że Wielka Lechia nie istniała? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-wielka-lechia-nie-istniala/
+- W jaki sposób dieta wpływa na nasze zdrowie psychiczne? Sprawdzamy, co mówi nauka – https://naukasprawdza.uw.edu.pl/w-jaki-sposob-dieta-wplywa-na-nasze-zdrowie-psychiczne-sprawdzamy-co-mowi-nauka/
+- Skąd wiemy, że ocieplenie klimatu to efekt działań człowieka? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-ocieplenie-klimatu-to-efekt-dzialan-czlowieka/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/
@@ -69,3 +69,4 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 - „Odrobaczanie” organizmu – czy naprawdę działa? – https://naukasprawdza.uw.edu.pl/odrobaczanie-organizmu-czy-naprawde-dziala/
 - Czy mięso to rzeczywiście superfood? Weryfikujemy – https://naukasprawdza.uw.edu.pl/czy-mieso-to-rzeczywiscie-superfood-weryfikujemy/
 - Nanosrebro – czy jest skuteczne i bezpieczne? Sprawdzamy – https://naukasprawdza.uw.edu.pl/nanosrebro-czy-jest-skuteczne-i-bezpieczne-sprawdzamy/
+- Więcej nabiału, mniejsze ryzyko raka? Weryfikujemy – https://naukasprawdza.uw.edu.pl/wiecej-nabialu-mniejsze-ryzyko-raka-weryfikujemy/

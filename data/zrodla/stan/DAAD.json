@@ -3,7 +3,7 @@
  "adres": "https://www.daad.pl/pl/",
  "adres_koncowy": "https://www.daad.pl/pl/",
  "status": 200,
- "sprawdzono": "2026-12-19",
+ "sprawdzono": "2026-12-21",
  "wersja_regul": 2,
  "linki": [
   {
@@ -93,5 +93,5 @@
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
  ],
- "ostatni_blad": "HTTP 403"
+ "ostatni_blad": "HTTP 503"
 }
