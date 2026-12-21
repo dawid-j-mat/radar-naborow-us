@@ -571,6 +571,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.visegradfund.org/grants",
+  "tekst": "Międzynarodowy Fundusz Wyszehradzki – programy grantowe (daty otwarcia rund)",
+  "rodzaj": "kolejka",
+  "zrodlo": "VISEGRAD-GRANTY",
+  "instytucja": "VISEGRAD",
+  "plik": "data/zrodla/fiszki/e90c40205832.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "b3a7e81ac04430cd",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
