@@ -585,6 +585,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.visegradfund.org/strategic-grants-apply",
+  "tekst": "Visegrad Strategic Grants – nabór 2027",
+  "rodzaj": "kolejka",
+  "zrodlo": "VISEGRAD-GRANTY",
+  "instytucja": "VISEGRAD",
+  "plik": "data/zrodla/fiszki/6a5e297ac6c7.md",
+  "poziom": 1,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "fe37c9068768605b",
+  "status": 200,
+  "dokumenty": 2
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
@@ -597,20 +611,6 @@
   "skrot": "be60603293ef29e6",
   "status": 200,
   "dokumenty": 2
- },
- {
-  "url": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram",
-  "tekst": "MINIATURA 11",
-  "rodzaj": "wiersz",
-  "id": "NCN-MINIATURA-11",
-  "instytucja": "NCN",
-  "plik": "data/zrodla/fiszki/b1eb3da3002e.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-21",
-  "zmieniono": "2026-12-18",
-  "skrot": "af8fd3ed83d57ddd",
-  "status": 200,
-  "dokumenty": 0
  },
  {
   "url": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
@@ -819,6 +819,20 @@
   "sprawdzono": "2026-12-21",
   "zmieniono": "2026-12-17",
   "skrot": "3d18c3a03b1eb25a",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.visegradfund.org/research-grants-at-the-historical-archives-of-the-eu-apply",
+  "tekst": "Granty badawcze w Archiwach Historycznych Unii Europejskiej",
+  "rodzaj": "wiersz",
+  "id": "VISEGRAD-ARCHIWA-UE-2027",
+  "instytucja": "VISEGRAD",
+  "plik": "data/zrodla/fiszki/0e87fe7db513.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "13d1831d4e93d711",
   "status": 200,
   "dokumenty": 0
  }

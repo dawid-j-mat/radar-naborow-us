@@ -1,14 +1,14 @@
 {
- "aktualizacja": "2026-12-21T06:07:32+00:00",
+ "aktualizacja": "2026-12-21T06:16:32+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 475,
+ "liczba_tematow": 476,
  "wg_statusu": {
-  "otwarty": 242,
+  "otwarty": 243,
   "zapowiedziany": 233
  },
  "wg_programu": {
   "HORIZON": 325,
-  "ERASMUS2027": 54,
+  "ERASMUS2027": 55,
   "CREA2027": 21,
   "EU4H": 12,
   "CERV": 12,
@@ -34,24 +34,26 @@
  "inne_wyniki": 188,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 32.4,
+ "czas_s": 49.0,
  "krajowe": {
-  "liczba": 53,
-  "zagraniczne": 8,
+  "liczba": 64,
+  "zagraniczne": 15,
   "wg_instytucji": {
-   "NCN": 12,
+   "NCN": 16,
    "NCBR": 14,
    "NAWA": 7,
    "FNP": 2,
    "MNISW": 9,
-   "VISEGRAD": 2,
-   "EMBO": 3,
+   "VISEGRAD": 4,
+   "EMBO": 4,
    "HUMBOLDT": 1,
-   "FULBRIGHT": 2,
-   "UW": 1
+   "FULBRIGHT": 3,
+   "UW": 1,
+   "INTERREG": 1,
+   "PNFN": 2
   },
-  "orientacyjne": 7,
-  "sprawdzono": "2026-12-17"
+  "orientacyjne": 5,
+  "sprawdzono": "2026-12-21"
  },
  "przeglad": {
   "data": "2026-12-17",
@@ -79,9 +81,9 @@
   "krajowe": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 273,
+  "kalendarz.ics": 287,
   "kalendarz-strategiczne.ics": 92
  },
- "strona_zlozona": "2026-12-21T06:07:32+00:00",
+ "strona_zlozona": "2026-12-21T06:16:32+00:00",
  "start_radaru": "2026-11-30"
 }
