@@ -277,5 +277,37 @@
   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025",
   "wykryto": "2026-12-21",
   "uwaga": "strona pomocnicza do: NCN – harmonogram konkursów wielostronnych na 2027 r. (warunki dla polskich zespołów według poprzedniego konkursu – do opisu QuantERA Call 2027)"
+ },
+ {
+  "zrodlo": "MNISW-PROGRAMY",
+  "instytucja": "MNISW",
+  "tekst": "Wektory Nauki – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/wektory-nauki",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z listy programów aktywnych MNiSW (nie było jej w przeglądzie z 17.12.2026) – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "MNISW-PROGRAMY",
+  "instytucja": "MNISW",
+  "tekst": "Perły nauki III – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/perly-nauki-iii",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z listy programów aktywnych MNiSW (nie było jej w przeglądzie z 17.12.2026) – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "MNISW-PROGRAMY",
+  "instytucja": "MNISW",
+  "tekst": "Dydaktyczna inicjatywa doskonałości – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/dydaktyczna-inicjatywa-doskonalosci",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z listy programów aktywnych MNiSW (nie było jej w przeglądzie z 17.12.2026) – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "MNISW-PROGRAMY",
+  "instytucja": "MNISW",
+  "tekst": "Regionalna inicjatywa doskonałości – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/regionalna-inicjatywa-doskonalosci",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z listy programów aktywnych MNiSW (nie było jej w przeglądzie z 17.12.2026) – sprawdzić, czy trwa albo jest zapowiedziany nabór"
  }
 ]
