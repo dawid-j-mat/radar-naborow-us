@@ -165,5 +165,93 @@
   "tekst": "Year in Review",
   "url": "https://www.interreg-central.eu/publications",
   "wykryto": "2026-12-19"
+ },
+ {
+  "zrodlo": "NCN-WIELOSTRONNE",
+  "instytucja": "NCN",
+  "tekst": "NCN – harmonogram konkursów wielostronnych na 2027 r. (tabela)",
+  "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: STAR (Social Transformations and Resilience), RCH, M-ERA.NET 4 i QuantERA – strona zmieniona 17.12.2026, po poprzednim przeglądzie"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Oxford–Poland Hub – ogłoszenie naboru TORCH (Hilary Term 2027)",
+  "url": "https://www.torch.ox.ac.uk/articles/oxford-poland-hub-grants-hilary-term-2027",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: Centrum Oxford–Polska otworzyło pierwszy nabór grantowy – kto składa wniosek i na jakich zasadach uczestniczą badacze z Polski"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "FIRST TEAM FENG – nabór 2/2026, ścieżka technologii podwójnego zastosowania (dual-use)",
+  "url": "https://www.fnp.org.pl/aktualnosci/first-team-feng-spotkanie-informacyjne-na-temat-naboru-2-2026-sciezka-dla-projektow-dotyczacych-technologii-podwojnego-zastosowania-dual-use",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego (lista aktualności FNP) – sprawdzić, czy nabór 2/2026 jeszcze trwa"
+ },
+ {
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "tekst": "Polsko-Niemiecka Fundacja na rzecz Nauki – konkurs główny",
+  "url": "https://www.pnfn.pl/dotacje/glowny-konkurs",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "tekst": "Polsko-Niemiecka Fundacja na rzecz Nauki – konkurs uproszczony",
+  "url": "https://www.pnfn.pl/dotacje/uproszczony-konkurs",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "tekst": "Polsko-Niemiecka Fundacja na rzecz Nauki – aktualny konkurs specjalny",
+  "url": "https://www.pnfn.pl/dotacje/sonderausschreibung/aktualny-konkurs-specjalny",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "tekst": "Komisja Fulbrighta – programy z trwającym naborem",
+  "url": "https://fulbright.edu.pl/category/trwa-nabor",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego źródła FULBRIGHT – czy trwają nabory, których nie ma w krajowe.csv"
+ },
+ {
+  "zrodlo": "EMBO",
+  "instytucja": "EMBO",
+  "tekst": "EMBO Young Investigator Programme – nabór 2027",
+  "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/young-investigator-programme",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego – sprawdzić terminy i warunki dla liderów grup z Polski"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "NCBR – platforma konkursowa (trwające nabory)",
+  "url": "https://www.gov.pl/web/ncbr/platforma-konkursowa",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego źródła NCBR – czy trwają nabory dla uczelni, których nie ma w krajowe.csv"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "STARTER – program NCBR (strona programu)",
+  "url": "https://www.gov.pl/web/ncbr/starter--twoj-program-w-ncbr",
+  "wykryto": "2026-12-21",
+  "uwaga": "dopisano z przeglądu stanu wyjściowego (kafelek na stronie głównej NCBR) – sprawdzić, dla kogo jest program i czy trwa nabór"
+ },
+ {
+  "zrodlo": "NCBR-HARMONOGRAM",
+  "instytucja": "NCBR",
+  "tekst": "NCBR – harmonogram konkursów 2026 (nabory ciągłe i planowane na I kwartał 2027 r.)",
+  "url": "https://www.gov.pl/web/ncbr/harmonogram-konkursow-2026",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: przegląd stanu wyjściowego źródła NCBR-HARMONOGRAM – jaki konkurs ma „nabór prowadzony w trybie ciągłym od 18 sierpnia 2026 r.”"
  }
 ]
