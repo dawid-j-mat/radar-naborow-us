@@ -269,5 +269,13 @@
   "url": "https://www.pnfn.pl/site/assets/files/1118/pnfn_instrukcja_konkurs_uproszczony.pdf",
   "wykryto": "2026-12-21",
   "uwaga": "strona pomocnicza do: Polsko-Niemiecka Fundacja na rzecz Nauki – konkurs uproszczony (kto może wnioskować, dziedziny, od kiedy i do której godziny składać wnioski)"
+ },
+ {
+  "zrodlo": "NCN-WIELOSTRONNE",
+  "instytucja": "NCN",
+  "tekst": "QuantERA Call 2025 – ogłoszenie poprzedniego konkursu na stronie NCN",
+  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: NCN – harmonogram konkursów wielostronnych na 2027 r. (warunki dla polskich zespołów według poprzedniego konkursu – do opisu QuantERA Call 2027)"
  }
 ]
