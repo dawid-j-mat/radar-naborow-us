@@ -1883,7 +1883,7 @@
   ],
   "godzina": null,
   "budzet_tekst": null,
-  "opis": "Międzynarodowe projekty o nowych materiałach (w 2026 r. m.in. magazynowanie i konwersja energii, powierzchnie i powłoki, materiały dla elektroniki): co najmniej 3 zespoły z 3 krajów, polskie zespoły finansują NCN (badania podstawowe) i NCBR. NCN podał tylko miesiące – ogłoszenie w marcu, wnioski wstępne w maju, pełne w listopadzie 2027 r. – więc dni są orientacyjne, według konkursu z 2026 r.",
+  "opis": "Międzynarodowe projekty o nowych materiałach (w 2026 r. m.in. magazynowanie i konwersja energii, powierzchnie i powłoki, materiały dla elektroniki). W 2026 r. wymagano co najmniej 3 zespołów z 3 krajów i stopnia doktora kierownika polskiego zespołu, a polskie zespoły finansowały NCN (badania podstawowe) i NCBR. NCN podał na 2027 r. tylko miesiące – ogłoszenie w marcu, wnioski wstępne w maju, pełne w listopadzie – więc dni są orientacyjne, według konkursu z 2026 r.",
   "orientacyjny": true,
   "dziedziny": [
    "P",
@@ -1920,7 +1920,7 @@
   ],
   "godzina": null,
   "budzet_tekst": "2,66 mln EUR",
-  "opis": "Wspólne projekty partnerów z Czech i z Polski (co najmniej po jednym) o ochronie środowiska na pograniczu: współpraca, wymiana doświadczeń i monitoring oraz działania w terenie – ochrona lasów i zatrzymywanie wody. Dofinansowanie do 80%, od 60 tys. EUR na projekt, średnio do 200 tys. EUR na partnera; efekty muszą dotyczyć obszaru wsparcia (w województwie śląskim: podregiony bielski i rybnicki), ale siedziba partnera może być poza nim. Najpierw obowiązkowa propozycja projektowa, potem wniosek.",
+  "opis": "Wspólne projekty partnerów z Czech i z Polski (co najmniej po jednym) o ochronie środowiska na pograniczu: współpraca, wymiana doświadczeń i monitoring oraz działania w terenie – ochrona lasów i zatrzymywanie wody. Dofinansowanie do 80%, od 60 tys. EUR na projekt; efekty muszą dotyczyć obszaru wsparcia (w województwie śląskim: podregiony bielski i rybnicki), siedziba partnera może być poza nim. Najpierw obowiązkowa propozycja projektowa, potem wniosek. Uczelnie były uprawnione w poprzednim naborze tego celu – listę dla obecnego podaje pkt 4.1 tekstu naboru.",
   "orientacyjny": false,
   "dziedziny": [
    "P",
@@ -1930,7 +1930,7 @@
   "link": "https://www.cz-pl.eu/1-2",
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
-  "zrodlo_opis": "Interreg Czechy–Polska: strona i tekst naboru nr 23 z 15.12.2026 (terminy bez podanej godziny); uczelnie na liście uprawnionych dla celu 1.2 – materiał szkoleniowy programu z 9.10.2025 (Urząd Marszałkowski Województwa Śląskiego)",
+  "zrodlo_opis": "Interreg Czechy–Polska: strona i tekst naboru nr 23 z 15.12.2026 (terminy bez podanej godziny); lista uprawnionych z poprzedniego naboru celu 1.2 – materiał szkoleniowy z 9.10.2025 (ewt.slaskie.pl)",
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-15",
   "ciagly": false,
@@ -2088,7 +2088,7 @@
   "etapy": [],
   "godzina": "12:00",
   "budzet_tekst": null,
-  "opis": "Projekty z partnerami z Bałkanów Zachodnich lub krajów Partnerstwa Wschodniego (np. Ukrainy, Mołdawii, Gruzji): organizacje z co najmniej trzech krajów V4 i jednego z tych regionów, a z partnerem z Ukrainy – z dwóch krajów V4. Siedem obszarów, m.in. badania i innowacje, edukacja, kultura, środowisko; do 18 mies., do 100% kosztów, w tym 15% kosztów pośrednich (średni budżet do 30 tys. EUR). Kolejne rundy: do 1 czerwca i 1 października.",
+  "opis": "Projekty z partnerami z Bałkanów Zachodnich lub krajów Partnerstwa Wschodniego (np. Ukrainy, Mołdawii, Gruzji): organizacje z co najmniej trzech krajów V4 i jednego z tych regionów, a z partnerem z Ukrainy – z dwóch krajów V4. Wnioskodawcą może być m.in. uczelnia (najwyżej jeden wniosek w rundzie); siedem obszarów, m.in. badania i innowacje, edukacja, kultura, środowisko. Do 18 mies., do 100% kosztów, w tym 15% kosztów pośrednich (średni budżet do 30 tys. EUR). Kolejne rundy: do 1 czerwca i 1 października.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -2097,7 +2097,39 @@
   "link": "https://www.visegradfund.org/visegrad-plus-grants-apply",
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
-  "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona Visegrad+ Grants (nabór 1.01–1.02.2027, 12:00) i FAQ (czas CET, średni budżet)",
+  "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona Visegrad+ Grants (nabór 1.01–1.02.2027, 12:00), wytyczne Grant Guidelines (wnioskodawcy) i FAQ (czas CET, średni budżet)",
+  "sprawdzono": "2026-12-21",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "pierwsze": "2026-12-21"
+ },
+ {
+  "id": "VISEGRAD-STRATEGIC-GRANTS-2027",
+  "tytul": "Visegrad Strategic Grants 2027",
+  "nabor": null,
+  "program": "VISEGRAD",
+  "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-01",
+  "terminy": [
+   "2027-02-01"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": null,
+  "opis": "Duże projekty na 12–36 miesięcy, które odpowiadają na jeden z rocznych priorytetów strategicznych Grupy Wyszehradzkiej, ogłaszanych przez kraj prezydencji (do czerwca 2027 r. – Słowacja); potrzebne są organizacje ze wszystkich czterech krajów V4. Wnioskodawcą może być m.in. uczelnia lub instytut badawczy (najwyżej jeden wniosek w rundzie); do 100% kosztów, w tym 15% kosztów pośrednich.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.visegradfund.org/strategic-grants-apply",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona Strategic Grants (nabór 1.01–1.02.2027, 12:00) i wytyczne Grant Guidelines (wnioskodawcy)",
   "sprawdzono": "2026-12-21",
   "ogloszono": null,
   "ciagly": false,
