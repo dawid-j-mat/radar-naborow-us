@@ -9,6 +9,22 @@
  },
  {
   "typ": "2",
+  "id": "EUROPEAID/187386/DD/ACT/MX",
+  "tytul": "Convocatoria de Propuestas México - 2026",
+  "status": "otwarty",
+  "termin": "2027-02-25T22:00:04.000+0000",
+  "link": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187386"
+ },
+ {
+  "typ": "2",
+  "id": "EUROPEAID/188325/ID/ACT/MK",
+  "tytul": "MK 24 IPA TR 02 26  Alignment of rail policies and their alignment with the EU requirements together with capacity building of national authorities",
+  "status": "otwarty",
+  "termin": "2027-03-02T11:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188325PROSPECTSEN"
+ },
+ {
+  "typ": "2",
   "id": "EUROPEAID/188333/DD/ACT/ET",
   "tytul": "Supporting Peacebuilding, Transitional Justice, Gender Equality and Inclusive Political Leadership initiatives in Ethiopia",
   "status": "otwarty",
@@ -86,6 +102,14 @@
   "status": "otwarty",
   "termin": "2027-01-26T16:00:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/188187PROSPECTSEN"
+ },
+ {
+  "typ": "8",
+  "id": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
+  "tytul": "Deploying The Network of National Coordination Centres with Member States",
+  "status": "otwarty",
+  "termin": "2027-02-01T16:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
  },
  {
   "typ": "2",
@@ -516,8 +540,8 @@
   "id": "EUROPEAID/187670/DD/ACT/MULTI",
   "tytul": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
   "status": "otwarty",
-  "termin": "2027-01-15T11:00:11.000+0000",
-  "link": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187670"
+  "termin": "2027-01-15T11:00:16.000+0000",
+  "link": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=187670"
  },
  {
   "typ": "8",
@@ -534,6 +558,14 @@
   "status": "otwarty",
   "termin": "2027-01-29T23:59:00.000+0000",
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46695847"
+ },
+ {
+  "typ": "8",
+  "id": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
+  "tytul": "Specialised Education Programmes in Key Capacity Areas",
+  "status": "otwarty",
+  "termin": "2027-01-11T23:59:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
  },
  {
   "typ": "8",

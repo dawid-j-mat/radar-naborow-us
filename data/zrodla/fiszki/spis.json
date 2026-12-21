@@ -112,6 +112,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.fnp.org.pl/aktualnosci/wygraj-nagrody-z-okazji-35-lecia-fundacji-na-rzecz-nauki-polskiej-konkurs",
+  "tekst": "Wygraj nagrody z okazji 35-lecia Fundacji na rzecz Nauki Polskiej [KONKURS]",
+  "rodzaj": "kolejka",
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "plik": "data/zrodla/fiszki/5bbe5f87d6d7.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "572707c4781f721d",
+  "status": 200,
+  "dokumenty": 1
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",

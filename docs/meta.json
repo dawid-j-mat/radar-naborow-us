@@ -1,13 +1,13 @@
 {
- "aktualizacja": "2026-12-21T06:29:05+00:00",
+ "aktualizacja": "2026-12-21T11:54:32+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
- "liczba_tematow": 476,
+ "liczba_tematow": 475,
  "wg_statusu": {
   "otwarty": 243,
-  "zapowiedziany": 233
+  "zapowiedziany": 232
  },
  "wg_programu": {
-  "HORIZON": 325,
+  "HORIZON": 324,
   "ERASMUS2027": 55,
   "CREA2027": 21,
   "EU4H": 12,
@@ -31,10 +31,10 @@
   "HUMA2034": 1
  },
  "z_flaga_ssh": 24,
- "inne_wyniki": 188,
+ "inne_wyniki": 192,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 47.9,
+ "czas_s": 33.6,
  "krajowe": {
   "liczba": 65,
   "zagraniczne": 16,
@@ -77,13 +77,13 @@
     "tresc": "Nabory partnerstw europejskich współfinansowanych z II filaru Horyzontu Europa, prowadzone w Polsce przez NCN lub NCBR (kolumna „partnerstwo” w data/krajowe.csv), traktujemy jako strategiczne – umowę podpisuje się z NCN lub NCBR, ale nabór jest częścią II filaru."
    }
   ],
-  "ue": 296,
+  "ue": 295,
   "krajowe": 10
  },
  "kalendarze": {
   "kalendarz.ics": 288,
   "kalendarz-strategiczne.ics": 92
  },
- "strona_zlozona": "2026-12-21T06:29:05+00:00",
+ "strona_zlozona": "2026-12-21T11:54:32+00:00",
  "start_radaru": "2026-11-30"
 }

@@ -10089,30 +10089,6 @@
   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-03"
  },
  {
-  "id": "HORIZON-MISS-2027-04-CIT-05",
-  "tytul": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-  "nabor": "HORIZON-MISS-2027-04",
-  "nabor_tytul": "Supporting the implementation of the Climate-Neutral and Smart Cities Mission",
-  "program": "HORIZON",
-  "program_nazwa": "Horizon Europe (HORIZON)",
-  "obszar": "Climate, Energy and Mobility",
-  "dzialanie": "HORIZON-PCP HORIZON Pre-commercial Procurement",
-  "status": "zapowiedziany",
-  "otwarcie": "2027-02-09",
-  "terminy": [
-   "2027-10-07"
-  ],
-  "model": "single-stage",
-  "budzet_eur": 26823812,
-  "granty": 3,
-  "kwota_min_eur": 7000000,
-  "kwota_max_eur": 12000000,
-  "flagi": [
-   "FSTP"
-  ],
-  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-05"
- },
- {
   "id": "HORIZON-MISS-2027-04-CIT-CCRI-04",
   "tytul": "Advancing circular logistics solutions in cities",
   "nabor": "HORIZON-MISS-2027-04",

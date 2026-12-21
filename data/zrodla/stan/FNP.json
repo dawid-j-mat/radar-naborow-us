@@ -23,6 +23,10 @@
    "url": "https://www.fnp.org.pl/aktualnosci/polsko-niemiecka-nagroda-naukowa-copernicus-2026-przyznana-za-badania-w-dziedzinie-analizy-matematycznej"
   },
   {
+   "tekst": "Wygraj nagrody z okazji 35-lecia Fundacji na rzecz Nauki Polskiej [KONKURS]",
+   "url": "https://www.fnp.org.pl/aktualnosci/wygraj-nagrody-z-okazji-35-lecia-fundacji-na-rzecz-nauki-polskiej-konkurs"
+  },
+  {
    "tekst": "Spotkanie informacyjne on-line - projekt PRIME, nabór 1/2026",
    "url": "https://www.fnp.org.pl/aktualnosci/spotkanie-informacyjne-on-line-projekt-prime-nabor-1-2026"
   },
@@ -97,10 +101,6 @@
   {
    "tekst": "S jak Spin-off",
    "url": "https://www.fnp.org.pl/aktualnosci/s-jak-spin-off"
-  },
-  {
-   "tekst": "FIRST TEAM FENG– spotkanie informacyjne na temat naboru 2/2026 „Ścieżka dla projektów dotyczących technologii podwójnego zastosowania („Dual-Use”)",
-   "url": "https://www.fnp.org.pl/aktualnosci/first-team-feng-spotkanie-informacyjne-na-temat-naboru-2-2026-sciezka-dla-projektow-dotyczacych-technologii-podwojnego-zastosowania-dual-use"
   },
   {
    "tekst": "Aktualności programowe",
@@ -366,6 +366,7 @@
   "https://www.fnp.org.pl/aktualnosci/t-jak-transfer-wiedzy-i-technologii",
   "https://www.fnp.org.pl/aktualnosci/u-jak-uvp",
   "https://www.fnp.org.pl/aktualnosci/w-jak-wlasnosc-intelektualna",
+  "https://www.fnp.org.pl/aktualnosci/wygraj-nagrody-z-okazji-35-lecia-fundacji-na-rzecz-nauki-polskiej-konkurs",
   "https://www.fnp.org.pl/aktualnosci/z-jak-zespol",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=10",
   "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=101",
