@@ -112,20 +112,6 @@
   "dokumenty": 0
  },
  {
-  "url": "https://www.m-era.net",
-  "tekst": "M-ERA.NET – strona główna sieci",
-  "rodzaj": "kolejka",
-  "zrodlo": "NCN-WIELOSTRONNE",
-  "instytucja": "NCN",
-  "plik": "data/zrodla/fiszki/b07719d3c27b.md",
-  "poziom": 0,
-  "sprawdzono": "2026-12-21",
-  "zmieniono": "2026-12-21",
-  "skrot": "c1596f2b2f616eae",
-  "status": 200,
-  "dokumenty": 0
- },
- {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
