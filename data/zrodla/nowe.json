@@ -62,13 +62,5 @@
   "url": "https://fulbright.edu.pl/category/trwa-nabor",
   "wykryto": "2026-12-21",
   "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 21.12.2026: ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28 – wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
- },
- {
-  "zrodlo": "NCN-WIELOSTRONNE",
-  "instytucja": "NCN",
-  "tekst": "M-ERA.NET – strona główna sieci",
-  "url": "https://www.m-era.net",
-  "wykryto": "2026-12-21",
-  "uwaga": "strona pomocnicza do: NCN-MERANET4-2027 – odnośnik do strony konkursu „Joint Call 2027” z dokładnymi datami"
  }
 ]

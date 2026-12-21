@@ -1466,5 +1466,16 @@
   "decyzja": "dodano",
   "uzasadnienie": "Dopisano jako VISEGRAD-STRATEGIC-GRANTS-2027: nabór 1.01–1.02.2027, 12:00, organizacje ze wszystkich krajów V4, 12–36 miesięcy; wytyczne Funduszu wymieniają uczelnie i instytucje badawcze wśród wnioskodawców.",
   "przejrzano": "2026-12-21"
+ },
+ {
+  "zrodlo": "NCN-WIELOSTRONNE",
+  "instytucja": "NCN",
+  "tekst": "M-ERA.NET – strona główna sieci",
+  "url": "https://www.m-era.net",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: NCN-MERANET4-2027 – odnośnik do strony konkursu „Joint Call 2027” z dokładnymi datami",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Strona pomocnicza: strona główna sieci nie prowadzi jeszcze do konkursu 2027 – w wierszu NCN-MERANET4-2027 zostają terminy orientacyjne (miesiące według NCN, dni według konkursu z 2026 r.) do ogłoszenia konkursu.",
+  "przejrzano": "2026-12-21"
  }
 ]
