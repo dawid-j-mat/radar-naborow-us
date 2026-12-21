@@ -309,5 +309,13 @@
   "url": "https://www.gov.pl/web/nauka/regionalna-inicjatywa-doskonalosci",
   "wykryto": "2026-12-21",
   "uwaga": "dopisano z listy programów aktywnych MNiSW (nie było jej w przeglądzie z 17.12.2026) – sprawdzić, czy trwa albo jest zapowiedziany nabór"
+ },
+ {
+  "zrodlo": "VISEGRAD-GRANTY",
+  "instytucja": "VISEGRAD",
+  "tekst": "Międzynarodowy Fundusz Wyszehradzki – programy grantowe (daty otwarcia rund)",
+  "url": "https://www.visegradfund.org/grants",
+  "wykryto": "2026-12-21",
+  "uwaga": "strona pomocnicza do: Visegrad+ Grants i Strategic Grants – runda od 1.01.2027 (adresy stron programów i daty)"
  }
 ]
