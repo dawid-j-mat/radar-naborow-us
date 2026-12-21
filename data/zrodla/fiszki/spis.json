@@ -473,6 +473,34 @@
   "dokumenty": 0
  },
  {
+  "url": "https://fulbright.edu.pl/eta",
+  "tekst": "English Teaching Assistant Program 2027-28 – asystenci z USA w polskich uczelniach",
+  "rodzaj": "kolejka",
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "plik": "data/zrodla/fiszki/617f2df53c9a.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "1210e3bbb06a14c7",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.pnfn.pl/site/assets/files/1118/pnfn_instrukcja_konkurs_uproszczony.pdf",
+  "tekst": "PNFN – konkurs uproszczony: instrukcja dla wnioskodawców (PDF)",
+  "rodzaj": "kolejka",
+  "zrodlo": "PNFN",
+  "instytucja": "PNFN",
+  "plik": "data/zrodla/fiszki/a0fedad820fa.md",
+  "poziom": 1,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "cfedee07a579ef61",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
