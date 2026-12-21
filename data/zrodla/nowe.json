@@ -69,5 +69,33 @@
   "tekst": "Wygraj nagrody z okazji 35-lecia Fundacji na rzecz Nauki Polskiej [KONKURS]",
   "url": "https://www.fnp.org.pl/aktualnosci/wygraj-nagrody-z-okazji-35-lecia-fundacji-na-rzecz-nauki-polskiej-konkurs",
   "wykryto": "2026-12-21"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Spotkanie informacyjne poświęcone naborowi wniosków w konkursie NUTRITECH III",
+  "url": "https://www.gov.pl/web/ncbr/spotkanie-informacyjne-poswiecone-naborowi-wnioskow-w-konkursie-nutritech-iii",
+  "wykryto": "2026-12-21"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Spotkanie informacyjne poświęcone naborowi wniosków w konkursie NUTRITECH III",
+  "url": "https://www.gov.pl/web/ncbr/spotkanie-informacyjne-poswiecone-naborowi-wnioskow-w-konkursie-nutritech-iii2",
+  "wykryto": "2026-12-21"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Ogłoszenie informacji o naborze wniosków 2/2026 w działaniu Proof of Concept FENG",
+  "url": "https://www.fnp.org.pl/aktualnosci/ogloszenie-informacji-o-naborze-wnioskow-w-dzialaniu-proof-of-concept-feng-2",
+  "wykryto": "2026-12-21"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "COST in review 2026",
+  "url": "https://www.cost.eu/cost-in-review-2026",
+  "wykryto": "2026-12-21"
  }
 ]
