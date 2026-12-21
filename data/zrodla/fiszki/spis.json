@@ -501,6 +501,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/quantera2025",
+  "tekst": "QuantERA Call 2025 – ogłoszenie poprzedniego konkursu na stronie NCN",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCN-WIELOSTRONNE",
+  "instytucja": "NCN",
+  "plik": "data/zrodla/fiszki/a7f378ab786c.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-21",
+  "zmieniono": "2026-12-21",
+  "skrot": "8e7ba4af00ce3ddc",
+  "status": 200,
+  "dokumenty": 2
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
