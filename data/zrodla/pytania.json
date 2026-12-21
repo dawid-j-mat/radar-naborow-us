@@ -13,5 +13,29 @@
   "odpowiedz": "tak",
   "rozstrzygnieto": "2026-12-17",
   "zastosowano": "kolumna „partnerstwo” w data/krajowe.csv (10 naborów) i reguła krajowe_partnerstwa z wpisem w polu „ustalenia” w data/programy_strategiczne.json"
+ },
+ {
+  "id": "2026-12-21-oxford-poland-hub",
+  "data": "2026-12-21",
+  "pytanie": "Czy pokazywać na radarze nabory, w których wniosek składa partner zagraniczny, a badacz z UŚ może być tylko wskazanym w nim partnerem?",
+  "kontekst": "Oxford–Poland Hub (TORCH i NAWA, https://nawa.gov.pl/nawa/aktualnosci/centrum-oxford-polska-otworzylo-pierwszy-nabor-grantowy): wnioskować może tylko badacz z Uniwersytetu Oksfordzkiego, ale każdy wniosek musi wskazać głównego partnera z polskiej instytucji. Do 5 tys. GBP na wspólny projekt albo wizytę i do 10 tys. GBP na warsztat, nauki humanistyczne i społeczne; termin 8.02.2027, 18:00 czasu polskiego.",
+  "opcje": [
+   "tak, z uwagą w opisie, kto składa wniosek",
+   "nie"
+  ],
+  "na_razie": "nie dopisano; pozycja czeka w kolejce",
+  "status": "otwarte"
+ },
+ {
+  "id": "2026-12-21-sieci-he-quantera-m-era-net",
+  "data": "2026-12-21",
+  "pytanie": "Czy konkursy sieci finansowanych z Horyzontu Europa, które formalnie nie są partnerstwami europejskimi (QuantERA III, M-ERA.NET 4), oznaczać jako strategiczne?",
+  "kontekst": "Ustalenie z 17.12.2026 obejmuje tylko partnerstwa europejskie. QuantERA III to projekt z klastra 4, czyli z II filaru (umowa 101212998, https://cordis.europa.eu/project/id/101212998), koordynowany przez NCN; M-ERA.NET 4 też ma finansowanie z Horyzontu Europa (umowa 101286330, https://www.m-era.net/about – strona nie podaje filaru). Dotyczy QuantERA Call 2027 (do 24.09.2027) i M-ERA.NET 4 Call 2027 z harmonogramu NCN.",
+  "opcje": [
+   "tak",
+   "nie"
+  ],
+  "na_razie": "oba konkursy dopisano bez oznaczenia (kolumna „partnerstwo” pusta)",
+  "status": "otwarte"
  }
 ]
