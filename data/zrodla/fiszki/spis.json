@@ -266,6 +266,34 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.gov.pl/web/nauka/nowi-czlonkowie-rady-narodowego-centrum-nauki",
+  "tekst": "Nowi członkowie Rady Narodowego Centrum Nauki",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "plik": "data/zrodla/fiszki/8072495e7580.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "ac64a8d6af1009d4",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.daad-interim.de/de/monitoringtool-de",
+  "tekst": "Alternativ finden sie hier weitere Informationen",
+  "rodzaj": "kolejka",
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "plik": "data/zrodla/fiszki/7d43aeee58da.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "2e7be5a9fa2ab575",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
