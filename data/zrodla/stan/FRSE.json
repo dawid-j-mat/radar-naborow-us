@@ -7,6 +7,10 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Konkursy 40 lat Erasmus+ 22.12.2026 r. 40 lat Erasmus+. 4 konkursy, miliony historii!",
+   "url": "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii"
+  },
+  {
    "tekst": "Komunikaty 18.12.2026 r. Wsparcie dla dzieci w trudnej sytuacji – nabór do nowej inicjatywy KE",
    "url": "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke"
   },
@@ -49,13 +53,10 @@
   {
    "tekst": "Bieżące Wydarzenia 09.12.2026 r. Rozmowy o przyszłości umiędzynarodowienia polskich uczelni",
    "url": "https://www.frse.org.pl/aktualnosci/rozmowy-o-przyszlosci-umiedzynarodowienia-polskich-uczelni"
-  },
-  {
-   "tekst": "Porady Wydarzenia 08.12.2026 r. PLFWM 2027: webinaria dla wnioskodawców",
-   "url": "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow"
   }
  ],
  "archiwum": [
+  "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
   "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
   "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow",
   "https://www.frse.org.pl/aktualnosci/przerwa-w-dzialaniu-systemow-erasmus-i-eks-od-23-grudnia-do-4-stycznia",

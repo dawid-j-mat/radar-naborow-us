@@ -294,6 +294,48 @@
   "dokumenty": 0
  },
  {
+  "url": "https://fulbright.edu.pl/biuro-zamkniete",
+  "tekst": "Dni wolne i święta w 2027",
+  "rodzaj": "kolejka",
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "plik": "data/zrodla/fiszki/83ec67f4ead3.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "fb3047523ca2ed38",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
+  "tekst": "Konkursy 40 lat Erasmus+ 22.12.2026 r. 40 lat Erasmus+. 4 konkursy, miliony historii!",
+  "rodzaj": "kolejka",
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "plik": "data/zrodla/fiszki/1e0b49a6a1ee.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "c9ec319ba7965886",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://metropoliagzm.pl/deklaracja-dostepnosci-audyt-2025",
+  "tekst": "Deklaracja dostępności",
+  "rodzaj": "kolejka",
+  "zrodlo": "GZM",
+  "instytucja": "GZM",
+  "plik": "data/zrodla/fiszki/95d6c8a2d82a.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "aebfc95620ef0b38",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
