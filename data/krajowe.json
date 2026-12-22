@@ -29,6 +29,9 @@
   "ogloszono": "2026-12-15",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -58,7 +61,8 @@
   "dziedziny": [
    "H",
    "P",
-   "I"
+   "I",
+   "A"
   ],
   "flagi": [],
   "link": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
@@ -69,6 +73,9 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": "Resilient Cultural Heritage",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
@@ -109,6 +116,9 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": "One Health AMR",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-18"
  },
@@ -142,6 +152,9 @@
   "ogloszono": "2026-11-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-11-17"
  },
  {
@@ -174,6 +187,10 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -206,6 +223,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -238,6 +258,10 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -270,6 +294,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "B"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -303,6 +330,9 @@
   "ogloszono": "2026-11-18",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-11-18"
  },
  {
@@ -335,6 +365,9 @@
   "ogloszono": "2026-09-29",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2026-09-29"
  },
  {
@@ -367,6 +400,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-11-05"
  },
  {
@@ -399,6 +436,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-11-02"
  },
  {
@@ -431,6 +472,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -463,6 +508,10 @@
   "ogloszono": "2026-11-18",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
   "pierwsze": "2026-11-18"
  },
  {
@@ -495,6 +544,10 @@
   "ogloszono": "2021-01-04",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "K"
+  ],
   "pierwsze": "2021-01-04"
  },
  {
@@ -529,6 +582,9 @@
   "ogloszono": "2026-10-30",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-10-30"
  },
  {
@@ -567,6 +623,9 @@
   "ogloszono": "2026-11-17",
   "ciagly": false,
   "partnerstwo": "ERA4Health",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-17"
  },
@@ -605,6 +664,9 @@
   "ogloszono": "2026-11-16",
   "ciagly": false,
   "partnerstwo": "THCS",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-16"
  },
@@ -639,6 +701,9 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -672,6 +737,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -702,6 +771,10 @@
   "ogloszono": null,
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -734,6 +807,10 @@
   "ogloszono": null,
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -766,6 +843,9 @@
   "ogloszono": "2024-02-21",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
   "pierwsze": "2024-02-21"
  },
  {
@@ -798,6 +878,9 @@
   "ogloszono": "2025-01-07",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
   "pierwsze": "2025-01-07"
  },
  {
@@ -829,6 +912,11 @@
   "ogloszono": null,
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -862,6 +950,9 @@
   "ogloszono": "2026-11-30",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-11-30"
  },
  {
@@ -896,6 +987,9 @@
   "ogloszono": "2026-11-05",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-11-05"
  },
  {
@@ -928,6 +1022,10 @@
   "ogloszono": "2026-12-01",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "U"
+  ],
   "pierwsze": "2026-12-01"
  },
  {
@@ -960,6 +1058,11 @@
   "ogloszono": "2026-12-02",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-02"
  },
  {
@@ -992,6 +1095,9 @@
   "ogloszono": "2026-11-05",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2026-11-05"
  },
  {
@@ -1028,6 +1134,9 @@
   "ogloszono": "2026-10-27",
   "ciagly": false,
   "partnerstwo": "ERA4Health",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-10-27"
  },
@@ -1063,6 +1172,9 @@
   "ogloszono": "2026-12-15",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "B"
+  ],
   "pierwsze": "2026-12-10"
  },
  {
@@ -1096,6 +1208,9 @@
   "ogloszono": "2026-10-05",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
   "pierwsze": "2026-10-05"
  },
  {
@@ -1128,6 +1243,9 @@
   "ogloszono": "2026-10-06",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2026-10-06"
  },
  {
@@ -1160,6 +1278,11 @@
   "ogloszono": "2026-12-01",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
   "pierwsze": "2026-12-01"
  },
  {
@@ -1192,6 +1315,9 @@
   "ogloszono": "2026-12-11",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2026-12-11"
  },
  {
@@ -1224,6 +1350,10 @@
   "ogloszono": "2026-11-04",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M"
+  ],
   "pierwsze": "2026-11-04"
  },
  {
@@ -1231,7 +1361,7 @@
   "tytul": "Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja)",
   "nabor": null,
   "program": "UW",
-  "program_nazwa": "UW",
+  "program_nazwa": "Uniwersytet Warszawski",
   "obszar": null,
   "dzialanie": null,
   "status": "otwarty",
@@ -1257,6 +1387,10 @@
   "ogloszono": "2026-12-09",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-09"
  },
  {
@@ -1290,6 +1424,9 @@
   "ogloszono": "2026-12-14",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-12-14"
  },
  {
@@ -1323,6 +1460,9 @@
   "ogloszono": "2026-12-14",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-12-14"
  },
  {
@@ -1361,6 +1501,9 @@
   "ogloszono": "2026-11-03",
   "ciagly": false,
   "partnerstwo": "FutureFoodS",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-03"
  },
@@ -1399,6 +1542,9 @@
   "ogloszono": "2026-11-04",
   "ciagly": false,
   "partnerstwo": "EP PerMed",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
@@ -1437,6 +1583,9 @@
   "ogloszono": "2026-12-01",
   "ciagly": false,
   "partnerstwo": "ERDERA",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-12-01"
  },
@@ -1476,6 +1625,9 @@
   "ogloszono": "2026-12-07",
   "ciagly": false,
   "partnerstwo": "EP BrainHealth",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
@@ -1515,6 +1667,9 @@
   "ogloszono": "2026-12-07",
   "ciagly": false,
   "partnerstwo": "EP BrainHealth",
+  "dla_kogo": [
+   "K"
+  ],
   "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
@@ -1548,6 +1703,10 @@
   "ogloszono": "2026-10-01",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "K"
+  ],
   "pierwsze": "2026-10-01"
  },
  {
@@ -1580,6 +1739,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "U"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1612,6 +1775,9 @@
   "ogloszono": "2025-05-28",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2025-05-28"
  },
  {
@@ -1642,6 +1808,9 @@
   "ogloszono": "2024-11-04",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2024-11-04"
  },
  {
@@ -1672,6 +1841,9 @@
   "ogloszono": "2019-07-15",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2019-07-15"
  },
  {
@@ -1702,6 +1874,9 @@
   "ogloszono": "2021-07-02",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2021-07-02"
  },
  {
@@ -1732,6 +1907,9 @@
   "ogloszono": "2021-12-01",
   "ciagly": true,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2021-12-01"
  },
  {
@@ -1764,6 +1942,10 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1796,6 +1978,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1828,6 +2013,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1861,6 +2049,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1898,6 +2089,9 @@
   "ogloszono": "2026-12-17",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
   "pierwsze": "2026-12-17"
  },
  {
@@ -1905,7 +2099,7 @@
   "tytul": "Interreg Czechy–Polska: ochrona środowiska na pograniczu (cel 1.2, nabór 23)",
   "nabor": null,
   "program": "INTERREG",
-  "program_nazwa": "INTERREG",
+  "program_nazwa": "Interreg – europejska współpraca terytorialna",
   "obszar": null,
   "dzialanie": null,
   "status": "otwarty",
@@ -1935,6 +2129,10 @@
   "ogloszono": "2026-12-15",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
   "pierwsze": "2026-12-15"
  },
  {
@@ -1968,6 +2166,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-21"
  },
  {
@@ -2001,6 +2203,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-21"
  },
  {
@@ -2033,6 +2239,9 @@
   "ogloszono": "2026-12-09",
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
   "pierwsze": "2026-12-09"
  },
  {
@@ -2070,6 +2279,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
   "pierwsze": "2026-12-21"
  },
  {
@@ -2102,6 +2315,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
   "pierwsze": "2026-12-21"
  },
  {
@@ -2134,6 +2351,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
   "pierwsze": "2026-12-21"
  },
  {
@@ -2167,6 +2388,10 @@
   "ogloszono": null,
   "ciagly": false,
   "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M"
+  ],
   "pierwsze": "2026-12-21"
  }
 ]

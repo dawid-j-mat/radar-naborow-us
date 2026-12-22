@@ -1,81 +1,73 @@
 {
  "id": "HENKEL",
- "adres": "https://www.gerda-henkel-stiftung.de/en/",
- "adres_koncowy": "https://www.gerda-henkel-stiftung.de/en/",
+ "adres": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
+ "adres_koncowy": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
  "status": 200,
  "sprawdzono": "2026-12-22",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "Feierliche Amtseinführung der JLU-Präsidentin Prof. Dr. Katharina Lorenz und Übergabe der Ämter der JLU-Vizepräsidenten für Studium und Lehre (Prof. Dr. Alexander Goesmann) und für Wissenschaftliche Infrastruktur (Prof. Dr. Karsten Krüger) ",
-   "url": "https://www.gerda-henkel-stiftung.de/en/interview-with-katharina-lorenz?page_id=128301"
+   "tekst": "eligibility criteria",
+   "url": "https://www.gerda-henkel-stiftung.de/en/kriterien?page_id=99703"
   },
   {
-   "tekst": "2015 Knowledge for Protection In conversation with Hans-Joachim Gehrke and Martin Kobler",
-   "url": "https://www.gerda-henkel-stiftung.de/en/knowledge-for-protection?page_id=128303"
+   "tekst": "“Guidelines for Preparing the Budget”",
+   "url": "https://www.gerda-henkel-stiftung.de/binaries/content/131803/budget_research_projects_guidelines_de.pdf"
   },
   {
-   "tekst": "2026 The Fascination of Sport: From Antiquity to the FIFA World Cup Live Podcast with Christian Mann",
-   "url": "https://www.gerda-henkel-stiftung.de/en/live_podcast_sport_christian_mann_en"
+   "tekst": "fixed monthly rates",
+   "url": "https://www.gerda-henkel-stiftung.de/en/en/general-research-grants-projects?page_id=32"
   },
   {
-   "tekst": "2026 How Do We Speak in Public? A Discussion with Astrid Séville and Jens Südekum",
-   "url": "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_seville_suedekum_en"
+   "tekst": "online recommendation form",
+   "url": "https://www.gerda-henkel-stiftung.de/en/recommendation"
   },
   {
-   "tekst": "2021 On Utopia and Democracy Interview with Iva Dimovska and Zsolt Czigányik",
-   "url": "https://www.gerda-henkel-stiftung.de/en/on-utopia-and-democracy?page_id=128296"
+   "tekst": "Gerda Henkel Foundation’s table of habilitation equivalents",
+   "url": "https://www.gerda-henkel-stiftung.de/binaries/content/131846/habilitation_equivalents_worldwide_de.pdf"
   },
   {
-   "tekst": "2026 Diversity with distinction In conversation with Birgit Emich and Andreas Beyer",
-   "url": "https://www.gerda-henkel-stiftung.de/en/diversity-with-distinction?page_id=128797"
+   "tekst": "the stated criteria for the award of research scholarships",
+   "url": "https://www.gerda-henkel-stiftung.de/en/general-research-grants-scholarships?page_id=99686"
   },
   {
-   "tekst": "1984 Between Anuradhapura and Aleppo Kay Kohlmeyer in conversation about research and responsibility",
-   "url": "https://www.gerda-henkel-stiftung.de/en/between-anuradhapura-and-aleppo?page_id=128306"
+   "tekst": "form for General Research Grants: Scholarships",
+   "url": "https://www.gerda-henkel-stiftung.de/en/en/researchscholarships"
   },
   {
-   "tekst": "2015 The Rescue of Mentsun Lhakhang Susanne von der Heide on Cultural Preservation between Tradition, Tourism, and Climate Change",
-   "url": "https://www.gerda-henkel-stiftung.de/en/the-rescue-of-mentsun-lhakhang?page_id=128295"
+   "tekst": "criteria for the awarding of Research Scholarships",
+   "url": "https://www.gerda-henkel-stiftung.de/en/en/general-research-grants-scholarships?page_id=99686"
   },
   {
-   "tekst": "1976 A Glimpse Inside Malkastenstraße 15",
-   "url": "https://www.gerda-henkel-stiftung.de/en/a-glimpse-inside-malkastenstrasse-15?page_id=128302"
+   "tekst": "Application form",
+   "url": "https://forms.gerda-henkel-stiftung.de/ghs?kind=forp2&lang=en"
   },
   {
-   "tekst": "4 March, 2011 Formal Portrait of CAHS Fellow, Jacob Eder 2010 Interview with Jacob Eder Director of Academic Operations, Barenboim-Said Akademie",
-   "url": "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_interview_jacob_eder_en"
+   "tekst": "please use the form made available by the Foundation",
+   "url": "http://www.gerda-henkel-stiftung.de/binaries/content/99712/file_22_de_ghs_druckkosten_de_de.pdf"
   },
   {
-   "tekst": "2009 Interview with Kristin Platt on the special programme ‘Islam, the Modern Nation State and Transnational Movements’",
-   "url": "https://www.gerda-henkel-stiftung.de/en/interview-with-kristin-platt?page_id=128300"
+   "tekst": "General References",
+   "url": "https://www.gerda-henkel-stiftung.de/en/en/general-references?page_id=31"
   },
   {
-   "tekst": "4 March, 2011 Formal Portrait of CAHS Fellow, Jacob Eder 2016 Research with, not on, refugees Ulrike Krause on refugee research, agency, and humanitarian protection",
-   "url": "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_interview_ulrike_krause_en"
+   "tekst": "general references",
+   "url": "https://www.gerda-henkel-stiftung.de/en/faq_eng?page_id=74858"
   },
   {
-   "tekst": "Learn more about the anniversary",
-   "url": "https://www.gerda-henkel-stiftung.de/en/en/50_years"
+   "tekst": "Calculation of Travel and Material Expenses",
+   "url": "https://www.gerda-henkel-stiftung.de/en/grants"
   },
   {
-   "tekst": "Press Release",
-   "url": "https://www.gerda-henkel-stiftung.de/en/utopias-2026"
-  },
-  {
-   "tekst": "About the Recipient",
-   "url": "https://www.gerda-henkel-stiftung.de/en/en/gerda_henkel_prize_2026_jane_mcadam"
-  },
-  {
-   "tekst": "List of supported projects",
-   "url": "https://www.gerda-henkel-stiftung.de/en/projects"
-  },
-  {
-   "tekst": "To the Annual Report",
-   "url": "https://www.gerda-henkel-stiftung.de/en/annual_report"
+   "tekst": "http://www.gerda-henkel-stiftung.de/calculation_travel-material-expenses",
+   "url": "https://www.gerda-henkel-stiftung.de/en/en/grants"
   }
  ],
  "archiwum": [
+  "http://www.gerda-henkel-stiftung.de/binaries/content/99712/file_22_de_ghs_druckkosten_de_de.pdf",
+  "https://forms.gerda-henkel-stiftung.de/ghs?kind=forp2&lang=en",
+  "https://www.gerda-henkel-stiftung.de/binaries/content/131803/budget_research_projects_guidelines_de.pdf",
+  "https://www.gerda-henkel-stiftung.de/binaries/content/131846/habilitation_equivalents_worldwide_de.pdf",
   "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_interview_jacob_eder_en",
   "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_interview_ulrike_krause_en",
   "https://www.gerda-henkel-stiftung.de/en/50jahre_ghs_seville_suedekum_en",
@@ -84,13 +76,23 @@
   "https://www.gerda-henkel-stiftung.de/en/between-anuradhapura-and-aleppo?page_id=128306",
   "https://www.gerda-henkel-stiftung.de/en/diversity-with-distinction?page_id=128797",
   "https://www.gerda-henkel-stiftung.de/en/en/50_years",
+  "https://www.gerda-henkel-stiftung.de/en/en/general-references?page_id=31",
+  "https://www.gerda-henkel-stiftung.de/en/en/general-research-grants-projects?page_id=32",
+  "https://www.gerda-henkel-stiftung.de/en/en/general-research-grants-scholarships?page_id=99686",
   "https://www.gerda-henkel-stiftung.de/en/en/gerda_henkel_prize_2026_jane_mcadam",
+  "https://www.gerda-henkel-stiftung.de/en/en/grants",
+  "https://www.gerda-henkel-stiftung.de/en/en/researchscholarships",
+  "https://www.gerda-henkel-stiftung.de/en/faq_eng?page_id=74858",
+  "https://www.gerda-henkel-stiftung.de/en/general-research-grants-scholarships?page_id=99686",
+  "https://www.gerda-henkel-stiftung.de/en/grants",
   "https://www.gerda-henkel-stiftung.de/en/interview-with-katharina-lorenz?page_id=128301",
   "https://www.gerda-henkel-stiftung.de/en/interview-with-kristin-platt?page_id=128300",
   "https://www.gerda-henkel-stiftung.de/en/knowledge-for-protection?page_id=128303",
+  "https://www.gerda-henkel-stiftung.de/en/kriterien?page_id=99703",
   "https://www.gerda-henkel-stiftung.de/en/live_podcast_sport_christian_mann_en",
   "https://www.gerda-henkel-stiftung.de/en/on-utopia-and-democracy?page_id=128296",
   "https://www.gerda-henkel-stiftung.de/en/projects",
+  "https://www.gerda-henkel-stiftung.de/en/recommendation",
   "https://www.gerda-henkel-stiftung.de/en/the-rescue-of-mentsun-lhakhang?page_id=128295",
   "https://www.gerda-henkel-stiftung.de/en/utopias-2026"
  ]
