@@ -2393,5 +2393,1073 @@
    "M"
   ],
   "pierwsze": "2026-12-21"
+ },
+ {
+  "id": "FNP-POC-FENG-2-2026",
+  "tytul": "Proof of Concept FENG (nabór 2/2026)",
+  "nabor": null,
+  "program": "FNP",
+  "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-05",
+  "terminy": [
+   "2027-02-02"
+  ],
+  "etapy": [],
+  "godzina": "16:00",
+  "budzet_tekst": "25 mln zł, 670 170 zł na projekt",
+  "opis": "Sprawdzenie, czy wyniki wcześniejszych badań mają potencjał rynkowy: 18 miesięcy prac badawczo-rozwojowych, które zaczynają się od wyników na poziomie TRL I–II z projektu finansowanego ze źródeł zewnętrznych. Temat musi się mieścić w Krajowych Inteligentnych Specjalizacjach. Wnioskuje uczelnia, wskazując autora wyników jako głównego wykonawcę – może być na dowolnym etapie kariery, także przed doktoratem.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.fnp.org.pl/component/fnp_programs/program/proof-of-concept-feng/2-2026",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FNP: strona działania i ogłoszenie o naborze 2/2026 (PDF)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-21",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-21"
+ },
+ {
+  "id": "FRSE-KA220-HED-2027",
+  "tytul": "Erasmus+: partnerstwa współpracy w szkolnictwie wyższym (KA220-HED) 2027",
+  "nabor": null,
+  "program": "FRSE",
+  "program_nazwa": "Fundacja Rozwoju Systemu Edukacji (Erasmus+ w Polsce)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-18",
+  "terminy": [
+   "2027-03-09"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": "120, 250 albo 400 tys. EUR na projekt",
+  "opis": "Międzynarodowe projekty uczelni i ich partnerów: nowe programy i metody kształcenia, narzędzia, współpraca z otoczeniem. Dotacja w jednej z trzech kwot ryczałtowych. Wniosek składa się do polskiej agencji programu (FRSE), a systemy Erasmus+ nie działają od 23 grudnia do 4 stycznia.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://erasmusplus.org.pl/sektory/szkolnictwo-wyzsze/akcja-2-wspolpraca-organizacji-i-instytucji",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Przewodnik po programie Erasmus+ 2027 (wersja polska z 18.11.2026): terminy i kwoty ryczałtowe partnerstw współpracy",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-18",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
+  "pierwsze": "2026-11-18"
+ },
+ {
+  "id": "FRSE-KA131-KA171-2027",
+  "tytul": "Erasmus+: wyjazdy studentów i pracowników uczelni (KA131 i KA171) 2027",
+  "nabor": null,
+  "program": "FRSE",
+  "program_nazwa": "Fundacja Rozwoju Systemu Edukacji (Erasmus+ w Polsce)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-18",
+  "terminy": [
+   "2027-02-18"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": null,
+  "opis": "Mobilność w szkolnictwie wyższym: KA131 – kraje programu, KA171 – współpraca z krajami partnerskimi. Wniosek składa uczelnia jako instytucja, a nie pojedynczy badacz.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://erasmusplus.org.pl/sektory/szkolnictwo-wyzsze/akcja-1-mobilnosc-edukacyjna",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Przewodnik po programie Erasmus+ 2027 (wersja polska z 18.11.2026): terminy mobilności w szkolnictwie wyższym",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-18",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-11-18"
+ },
+ {
+  "id": "MIEROSZEWSKI-KONKURS-2027",
+  "tytul": "Konkurs otwarty Centrum Mieroszewskiego – dialog z narodami Europy Wschodniej (V edycja)",
+  "nabor": null,
+  "program": "MIEROSZEWSKI",
+  "program_nazwa": "Centrum Dialogu im. Juliusza Mieroszewskiego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-11",
+  "terminy": [
+   "2027-01-29"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "do 80% kosztów projektu",
+  "opis": "Warsztaty, kampanie, podcasty, wystawy, filmy i inne projekty, które popularyzują wiedzę i służą dialogowi. Dwa tematy: przeciwdziałanie dezinformacji o wojnie w Ukrainie i relacjach polsko-ukraińskich oraz wiedza o Białorusi. Mogą startować uczelnie, instytucje kultury, organizacje i osoby prywatne; nie ma limitu kwoty.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://mieroszewski.pl/en/open-competition",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Centrum Mieroszewskiego: strona konkursu (harmonogram V edycji)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "THYSSEN-PROJEKTY-2027-02",
+  "tytul": "Projekty badawcze powiązane z nauką niemiecką – Fundacja Fritza Thyssena",
+  "nabor": null,
+  "program": "THYSSEN",
+  "program_nazwa": "Fundacja Fritza Thyssena",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-02-01"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Historia, język i kultura; państwo, gospodarka i społeczeństwo; medycyna i nauki przyrodnicze, także interdyscyplinarnie. Potrzebny jest wyraźny związek z niemieckim systemem badań: niemieccy badacze w zespole, afiliacja w niemieckiej jednostce albo temat. Wnioskodawca z doktoratem, z uczelni lub instytutu non profit; projekt do 3 lat, finansowanie zwykle najpierw na 2 lata.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S",
+   "P",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Fritz Thyssen Stiftung: strona główna (najbliższy termin wniosków o projekty) i zasady wspierania projektów",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "THYSSEN-KONFERENCJE-2027-02",
+  "tytul": "Konferencje naukowe – Fundacja Fritza Thyssena",
+  "nabor": null,
+  "program": "THYSSEN",
+  "program_nazwa": "Fundacja Fritza Thyssena",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-02-28"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dofinansowanie konferencji w obszarach fundacji (humanistyka, nauki społeczne, medycyna i nauki przyrodnicze), powiązanych z niemieckim systemem badań.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S",
+   "P",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.fritz-thyssen-stiftung.de/en/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Fritz Thyssen Stiftung: strona główna (najbliższy termin wniosków o konferencje)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "HENKEL-PROJEKTY-2027-05",
+  "tytul": "Projekty badawcze z humanistyki historycznej – Fundacja Gerdy Henkel",
+  "nabor": null,
+  "program": "HENKEL",
+  "program_nazwa": "Fundacja Gerdy Henkel",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [
+   "2027-05-25"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Archeologia, historia, historia sztuki, prawa i nauki, historyczne studia nad islamem; dziedziny pokrewne, jeśli główne pytanie jest historyczne. Grant pokrywa stypendia dla zespołu, podróże i materiały; wnioskodawca musi mieć doktorat. Decyzje w grudniu 2027 r., start najwcześniej w styczniu 2028 r. Następny termin wypadnie w listopadzie 2027 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Gerda Henkel Stiftung: strona General Research Grants – Projects (termin na jesienne posiedzenie w 2027 r.)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "HENKEL-MALE-GRANTY",
+  "tytul": "Małe granty z humanistyki historycznej (do 30 tys. EUR) – Fundacja Gerdy Henkel",
+  "nabor": null,
+  "program": "HENKEL",
+  "program_nazwa": "Fundacja Gerdy Henkel",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 30 tys. EUR",
+  "opis": "Uproszczona ścieżka bez stałego terminu dla mniejszych projektów i stypendiów po doktoracie w tych samych dziedzinach co główny program fundacji. Uwaga: wniosku odrzuconego w głównym programie nie można tu złożyć ponownie.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Gerda Henkel Stiftung: strona General Research Grants – Projects (zasady mniejszych kwot)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "WENNER-GREN-POSTPHD-2027",
+  "tytul": "Post-Ph.D. Research Grant – antropologia (Fundacja Wenner-Gren)",
+  "nabor": null,
+  "program": "WENNER-GREN",
+  "program_nazwa": "Fundacja Wenner-Gren",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-03-01",
+  "terminy": [
+   "2027-05-01"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 25 tys. USD",
+  "opis": "Indywidualne projekty badawcze antropologów z doktoratem, a także osób z doktoratem z pokrewnej dziedziny zatrudnionych w jednostce antropologicznej. Bez kosztów pośrednich. Termin jest stały – 1 maja, a system wniosków otwiera się 2 miesiące wcześniej; decyzja po ok. 6 miesiącach.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://wennergren.org/program/post-phd-research-grant/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Wenner-Gren Foundation: strona programu (termin 1 maja)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "LOREAL-DLA-KOBIET-I-NAUKI-2027",
+  "tytul": "Stypendia L’Oréal-UNESCO Dla Kobiet i Nauki 2027",
+  "nabor": null,
+  "program": "LOREAL",
+  "program_nazwa": "L’Oréal-UNESCO Dla Kobiet i Nauki",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-12",
+  "terminy": [
+   "2027-03-12"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "25, 35 lub 40 tys. zł",
+  "opis": "Dla badaczek z nauk medycznych, ścisłych i przyrodniczych, inżynieryjno-technicznych i rolniczych, na dowolny cel: stypendium magistranckie, doktoranckie lub habilitacyjne. W 2028 r. kandydatka nie może mieć ukończonych odpowiednio 26, 32 lub 40 lat. Zgłoszenia od stycznia do marca 2027 r.; dni są orientacyjne, według edycji 2026 (12 stycznia – 12 marca).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "P",
+   "I",
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://www.lorealdlakobietinauki.pl/dla-kandydatek",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "L’Oréal Polska: strona dla kandydatek (edycja 2027) i regulamin edycji 2026",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "PAU-LANCKORONSCY-2028",
+  "tytul": "Stypendia Fundacji Lanckorońskich na 2028 rok – badania w Rzymie, Londynie i Wiedniu",
+  "nabor": null,
+  "program": "PAU",
+  "program_nazwa": "Polska Akademia Umiejętności",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [
+   "2027-05-15"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Stypendia na badania humanistów za granicą, głównie miesięczne pobyty w Rzymie, Londynie lub Wiedniu; przyznaje je co roku Polska Akademia Umiejętności. Termin jest orientacyjny: wnioski o stypendia na 2026 rok przyjmowano do 15 maja 2025 r.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Wydział Historii UW: informacja o naborze na 2026 r.; Rocznik PAU 2024 (rozdział stypendiów)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "CLARIN-MOBILNOSC",
+  "tytul": "CLARIN Mobility Grants – krótkie wizyty badawcze",
+  "nabor": null,
+  "program": "CLARIN",
+  "program_nazwa": "CLARIN ERIC – infrastruktura językowa",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 1200 EUR",
+  "opis": "Wizyty (zwykle do tygodnia) w zagranicznym ośrodku CLARIN, europejskiej infrastruktury zasobów i narzędzi językowych, albo wspólna praca ośrodka CLARIN z humanistami i badaczami społecznymi. Pokrywa podróż i pobyt.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://www.clarin.eu/content/clarin-mobility-grants",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "CLARIN ERIC: strona programu (nabór ciągły)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "ESA-OSIP-KANAL",
+  "tytul": "ESA OSIP – stały nabór pomysłów na badania i technologie kosmiczne",
+  "nabor": null,
+  "program": "ESA",
+  "program_nazwa": "Europejska Agencja Kosmiczna",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Program Discovery prowadzi stale otwarty kanał na pomysły, które nie pasują do bieżących kampanii tematycznych. Zgłosić się może każdy, także zespół z uczelni; w grę wchodzi finansowanie lub inne wsparcie ESA. Na tej samej stronie są aktualne kampanie z krótszym terminem.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "ESA: opis platformy OSIP (Discovery: „continuously open general Channel”)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "FWPN-DOTACJE",
+  "tytul": "Dotacje na projekty polsko-niemieckie – Fundacja Współpracy Polsko-Niemieckiej",
+  "nabor": null,
+  "program": "FWPN",
+  "program_nazwa": "Fundacja Współpracy Polsko-Niemieckiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "do 100 tys. zł",
+  "opis": "Projekty prowadzone wspólnie przez polską i niemiecką instytucję, ważne dla relacji obu krajów. Fundacja pokrywa do 80% kosztów, gdy projekt kosztuje najwyżej 30 tys. zł, a powyżej tej kwoty – do 50%. Projekt musi się zakończyć do 31 grudnia roku, na który przyznano dotację. Z jakim wyprzedzeniem złożyć wniosek, podają zasady na stronie fundacji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://fwpn.org.pl/dotacje/jak-uzyskac-dotacje",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "FWPN: strony „General information” i „Jak uzyskać dotację?”",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "WFOSIGW-LABORATORIA-2027",
+  "tytul": "Doposażenie laboratoriów uczelnianych: ochrona środowiska i gospodarka wodna",
+  "nabor": null,
+  "program": "WFOSIGW",
+  "program_nazwa": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [
+   "2027-06-30"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Nabór tylko dla uczelni: wyposażenie laboratoriów na kierunkach i specjalnościach związanych z ochroną środowiska i gospodarką wodną. Harmonogram podaje II kwartał 2027 r.; daty, kwoty i warunki poda ogłoszenie.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "WFOŚiGW w Katowicach: harmonogram naborów 2027",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "WFOSIGW-EKSPERTYZY-2027",
+  "tytul": "Opracowania i ekspertyzy z zakresu zarządzania środowiskiem",
+  "nabor": null,
+  "program": "WFOSIGW",
+  "program_nazwa": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [
+   "2027-03-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dofinansowanie opracowań i ekspertyz; wśród wnioskodawców są uczelnie, samorządy, podmioty publiczne i stowarzyszenia. Harmonogram podaje I kwartał 2027 r. albo do wyczerpania środków; daty i warunki poda ogłoszenie.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "P",
+   "I",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "WFOŚiGW w Katowicach: harmonogram naborów 2027",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "WFOSIGW-PRACE-2027",
+  "tytul": "Nauka na rzecz zielonej transformacji regionu – konkurs na prace magisterskie i doktorskie",
+  "nabor": null,
+  "program": "WFOSIGW",
+  "program_nazwa": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [
+   "2027-03-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Nagrody za najlepsze prace magisterskie i rozprawy doktorskie; zgłaszają się autorzy. Harmonogram podaje I kwartał 2027 r.; daty i regulamin poda ogłoszenie.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "P",
+   "I",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "WFOŚiGW w Katowicach: harmonogram naborów 2027",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": null,
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
+  "pierwsze": "2026-12-22"
+ },
+ {
+  "id": "FESL-17-04-2027",
+  "tytul": "FE SL 17.4: szkolenia i studia podyplomowe dla samorządów – odporność społeczna",
+  "nabor": null,
+  "program": "FESL",
+  "program_nazwa": "Fundusze Europejskie dla Śląskiego 2021–2027",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-26",
+  "terminy": [
+   "2027-04-30"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "24,03 mln zł",
+  "opis": "Szkolenia, kursy i studia podyplomowe dla pracowników gmin, powiatów i Metropolii: odporność społeczna, ochrona ludności, obrona cywilna, zarządzanie kryzysowe. Harmonogram wymienia wśród wnioskodawców instytucje nauki i edukacji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "S",
+   "H",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FE SL: harmonogram naborów, wersja 18 z 17.12.2026 (załącznik nr 1 do uchwały nr 2777/207/VII/2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "FESL-17-03-2027",
+  "tytul": "FE SL 17.3: szkolenia podwójnego zastosowania",
+  "nabor": null,
+  "program": "FESL",
+  "program_nazwa": "Fundusze Europejskie dla Śląskiego 2021–2027",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-26",
+  "terminy": [
+   "2027-04-30"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "47,58 mln zł",
+  "opis": "Szkolenia i kursy dla dorosłych, którzy chcą zdobyć kompetencje przydatne zarówno w sytuacjach zagrożenia, jak i w pracy zawodowej. Harmonogram wymienia wśród wnioskodawców instytucje nauki i edukacji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FE SL: harmonogram naborów, wersja 18 z 17.12.2026 (załącznik nr 1 do uchwały nr 2777/207/VII/2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "FESL-10-23-2027",
+  "tytul": "FE SL 10.23: edukacja zawodowa w transformacji regionu",
+  "nabor": null,
+  "program": "FESL",
+  "program_nazwa": "Fundusze Europejskie dla Śląskiego 2021–2027",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-03-26",
+  "terminy": [
+   "2027-05-11"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "2,49 mln zł",
+  "opis": "Rozwój kształcenia zawodowego zgodnie z potrzebami sprawiedliwej transformacji, w tym współpraca szkół zawodowych z uczelniami i pracodawcami. Harmonogram wymienia wśród wnioskodawców instytucje nauki i edukacji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "S",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FE SL: harmonogram naborów, wersja 18 z 17.12.2026 (załącznik nr 1 do uchwały nr 2777/207/VII/2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "FESL-06-02-2027",
+  "tytul": "FE SL 6.2: edukacja włączająca w kształceniu ogólnym",
+  "nabor": null,
+  "program": "FESL",
+  "program_nazwa": "Fundusze Europejskie dla Śląskiego 2021–2027",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-09-30",
+  "terminy": [
+   "2027-12-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "20,39 mln zł",
+  "opis": "Projekty na rzecz edukacji włączającej w szkołach ogólnokształcących. Harmonogram wymienia wśród wnioskodawców instytucje nauki i edukacji i podaje tylko kwartały: start w III, koniec w IV kwartale 2027 r.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "S",
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FE SL: harmonogram naborów, wersja 18 z 17.12.2026 (załącznik nr 1 do uchwały nr 2777/207/VII/2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "EIT-HEI-2026",
+  "tytul": "EIT Higher Education Initiative 2026 – uczelnie i innowacje",
+  "nabor": null,
+  "program": "EIT",
+  "program_nazwa": "Europejski Instytut Innowacji i Technologii (EIT)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-10-20",
+  "terminy": [
+   "2027-01-13"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "40 mln EUR",
+  "opis": "Projekty, które wzmacniają uczelnie w kształceniu przedsiębiorczych talentów i we wdrażaniu wyników badań, przede wszystkim z zaawansowanych technologii dla przemysłu. Projekt trwa 18 miesięcy; wniosek składa się w portalu EIT HEI.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939733",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „Higher Education Initiative – Call for Proposals 2026” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-10-20",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
+  "pierwsze": "2026-10-20"
+ },
+ {
+  "id": "EIT-FACTORYX-2026",
+  "tytul": "FactoryX – sztuczna inteligencja i robotyka dla przemysłu",
+  "nabor": null,
+  "program": "EIT",
+  "program_nazwa": "Europejski Instytut Innowacji i Technologii (EIT)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-24",
+  "terminy": [
+   "2027-01-18"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "1,8 mln EUR",
+  "opis": "Projekty kilku partnerów (firmy, uczelnie, centra AI), które łączą badania z potrzebami rynku: dojrzałość technologii TRL 6–8, jasna droga na rynek i możliwość rozwoju skali. Do wniosku trzeba dołączyć 90-sekundowy film.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939740",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „FACTORYX” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-24",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
+  "pierwsze": "2026-11-24"
+ },
+ {
+  "id": "EIT-URBAN-MOBILITY-2026",
+  "tytul": "Strategic Innovation Open Call – mobilność w miastach (EIT Urban Mobility)",
+  "nabor": null,
+  "program": "EIT",
+  "program_nazwa": "Europejski Instytut Innowacji i Technologii (EIT)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-09-22",
+  "terminy": [
+   "2027-01-28",
+   "2027-06-03"
+  ],
+  "etapy": [
+   "pierwszy termin",
+   "drugi termin"
+  ],
+  "godzina": "17:00",
+  "budzet_tekst": "18 mln EUR",
+  "opis": "Wdrażanie na dużą skalę sprawdzonych rozwiązań dla transportu miejskiego, z udziałem miast i przewoźników. Wnioski zbierane są w dwóch terminach.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939761",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „Strategic Innovation Open Call” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-09-22",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K"
+  ],
+  "pierwsze": "2026-09-22"
+ },
+ {
+  "id": "KASKADOWE-COLOURS-2027",
+  "tytul": "COLOURS – cyfrowe narzędzia w konserwacji obiektów wrażliwych na kolor",
+  "nabor": null,
+  "program": "KASKADOWE",
+  "program_nazwa": "Granty z projektów UE (finansowanie kaskadowe)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-17",
+  "terminy": [
+   "2027-01-27"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "do 60 tys. EUR dla jednej instytucji, do 100 tys. EUR dla konsorcjum",
+  "opis": "Do 10 pilotaży, które przetestują zaawansowane narzędzia cyfrowe w restauracji zabytków; do 9 miesięcy, ze wsparciem mentorów. Dla instytucji dziedzictwa kulturowego, które pracują z konserwatorami.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H",
+   "A",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46906387",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „COLOURS External Pilots Open Call” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-17",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
+  "pierwsze": "2026-11-17"
+ },
+ {
+  "id": "KASKADOWE-NLNET-RESTACK",
+  "tytul": "NLnet Restack – otwarte technologie internetowe",
+  "nabor": null,
+  "program": "KASKADOWE",
+  "program_nazwa": "Granty z projektów UE (finansowanie kaskadowe)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-03",
+  "terminy": [
+   "2027-01-03"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": "5–50 tys. EUR na projekt",
+  "opis": "Małe projekty (1–12 miesięcy) nad otwartą infrastrukturą internetu: od układów scalonych po oprogramowanie dla użytkowników. Może startować każdy, także osoba prywatna; wyniki muszą być dostępne na wolnej licencji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „Restack Open Call (2027-01R)” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-03",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-11-03"
+ },
+ {
+  "id": "KASKADOWE-NLNET-CODESUPPLY",
+  "tytul": "NLnet CodeSupply – otwarte narzędzia do analizy oprogramowania",
+  "nabor": null,
+  "program": "KASKADOWE",
+  "program_nazwa": "Granty z projektów UE (finansowanie kaskadowe)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-10-29",
+  "terminy": [
+   "2027-02-03"
+  ],
+  "etapy": [],
+  "godzina": "12:00",
+  "budzet_tekst": "5–50 tys. EUR na projekt",
+  "opis": "Małe projekty (1–12 miesięcy) nad wolnym oprogramowaniem, które zbiera i porządkuje dane o pochodzeniu, licencjach i bezpieczeństwie kodu. Może startować każdy, także osoba prywatna; wyniki muszą być dostępne na wolnej licencji.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „CodeSupply open call (2027-01Y)” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-10-29",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-10-29"
+ },
+ {
+  "id": "KASKADOWE-STANDICT-4",
+  "tytul": "StandICT.eu – udział ekspertów w normalizacji technologii cyfrowych (nabór 4)",
+  "nabor": null,
+  "program": "KASKADOWE",
+  "program_nazwa": "Granty z projektów UE (finansowanie kaskadowe)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-09",
+  "terminy": [
+   "2027-01-08"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "650 tys. EUR",
+  "opis": "Krótko- i długoterminowe finansowanie pracy ekspertów w międzynarodowych organizacjach normalizacyjnych. Temat wiodący tego naboru: gospodarka danych, chmura i interoperacyjność danych.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46950864",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „StandICT.eu Open Call 4” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-09",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "pierwsze": "2026-11-09"
+ },
+ {
+  "id": "KASKADOWE-AGROBOOST-1",
+  "tytul": "AGROBOOST – robotyka i rozszerzona rzeczywistość w rolnictwie (nabór 1)",
+  "nabor": null,
+  "program": "KASKADOWE",
+  "program_nazwa": "Granty z projektów UE (finansowanie kaskadowe)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-18",
+  "terminy": [
+   "2027-01-25"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": "do 60 tys. EUR na projekt",
+  "opis": "Cztery półroczne projekty (kwiecień–wrzesień 2027 r.), m.in. o pracy robotów w różnych warunkach glebowych, interfejsach rozszerzonej rzeczywistości i wpływie robotów na dobrostan zwierząt. Mogą startować uczelnie.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45658229",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "Portal Funding & Tenders: ogłoszenie „AGROBOOST Open Call 1” w wykazie naborów kaskadowych (data/kaskadowe.json, 22.12.2026)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-11-18",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "U"
+  ],
+  "pierwsze": "2026-11-18"
  }
 ]

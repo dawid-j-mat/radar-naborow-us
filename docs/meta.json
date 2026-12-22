@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-22T09:54:00+00:00",
+ "aktualizacja": "2026-12-22T10:03:59+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 475,
  "wg_statusu": {
@@ -34,15 +34,15 @@
  "inne_wyniki": 194,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 33.6,
+ "czas_s": 49.9,
  "krajowe": {
-  "liczba": 65,
-  "zagraniczne": 16,
+  "liczba": 94,
+  "zagraniczne": 24,
   "wg_instytucji": {
    "NCN": 16,
    "NCBR": 14,
    "NAWA": 7,
-   "FNP": 2,
+   "FNP": 3,
    "MNISW": 9,
    "VISEGRAD": 5,
    "EMBO": 4,
@@ -50,10 +50,24 @@
    "FULBRIGHT": 3,
    "UW": 1,
    "INTERREG": 1,
-   "PNFN": 2
+   "PNFN": 2,
+   "FRSE": 2,
+   "MIEROSZEWSKI": 1,
+   "THYSSEN": 2,
+   "HENKEL": 2,
+   "WENNER-GREN": 1,
+   "LOREAL": 1,
+   "PAU": 1,
+   "CLARIN": 1,
+   "ESA": 1,
+   "FWPN": 1,
+   "WFOSIGW": 3,
+   "FESL": 4,
+   "EIT": 3,
+   "KASKADOWE": 5
   },
-  "orientacyjne": 5,
-  "sprawdzono": "2026-12-21"
+  "orientacyjne": 11,
+  "sprawdzono": "2026-12-22"
  },
  "przeglad": {
   "data": "2026-12-21",
@@ -81,9 +95,9 @@
   "krajowe": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 288,
+  "kalendarz.ics": 314,
   "kalendarz-strategiczne.ics": 92
  },
- "strona_zlozona": "2026-12-22T09:54:00+00:00",
+ "strona_zlozona": "2026-12-22T10:03:59+00:00",
  "start_radaru": "2026-11-30"
 }
