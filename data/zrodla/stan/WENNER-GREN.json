@@ -1,0 +1,17 @@
+{
+ "id": "WENNER-GREN",
+ "adres": "https://wennergren.org/programs/",
+ "adres_koncowy": "https://wennergren.org/grants-fellowships/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Open Questionnaire",
+   "url": "https://wennergren.org/help-to-find-my-grant"
+  }
+ ],
+ "archiwum": [
+  "https://wennergren.org/help-to-find-my-grant"
+ ]
+}

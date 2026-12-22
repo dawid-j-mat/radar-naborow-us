@@ -1,0 +1,82 @@
+{
+ "id": "MKIDN",
+ "adres": "https://www.gov.pl/web/kultura/programy-mkidn",
+ "adres_koncowy": "https://www.gov.pl/web/kultura/programy-mkidn",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Powrót",
+   "url": "https://www.gov.pl/web/kultura/bip"
+  },
+  {
+   "tekst": "Szczegółowe informacje o poszczególnych Programach Ministra",
+   "url": "https://www.gov.pl/web/kultura/programy-i-projekty"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie naboru do Programów rządowych z zakresu kultury i ochrony dziedzictwa narodowego na rok 2027",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie naborów do Programu rządowego Ochrona zabytków na rok 2027",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naborow-do-programu-rzadowego-ochrona-zabytkow-na-rok-2027"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie zasad procedowania poza Systemem Obsługi Programów umów i rozliczeń za rok 2026 realizowanych w ramach Programów rządowych z zakresu kultury i dziedzictwa narodowego",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-zasad-procedowania-poza-systemem-obslugi-programow-umow-i-rozliczen-za-rok-2026-realizowanych-w-ramach-programow-rzadowych-z-zakresu-kultury-i-dziedzictwa-narodowego"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie zmian instytucji zarządzających programami rządowymi na rok 2026",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-zmian-instytucji-zarzadzajacych-programami-rzadowymi-na-rok-2026"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie naboru do programu rządowego Bliska Kultura na rok 2026",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-rzadowego-bliska-kultura-na-rok-2026"
+  },
+  {
+   "tekst": "Wykaz zadań (działań) które otrzymały w 2025 r. dotacje w ramach programów Ministra na podstawie rozporządzenia Ministra Kultury i Dziedzictwa Narodowego z dnia 18 grudnia 2018 r. w sprawie zakresu zadań objętych mecenatem państwa, udzielan",
+   "url": "https://www.gov.pl/web/kultura/wykaz-zadan-dzialan-ktore-otrzymaly-w-2025-r-dotacje-w-ramach-programow-ministra-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-18-grudnia-2018-r-w-sprawie-zakresu-zadan-objetych-mecenatem-panstwa-udzielania-dotacji-celowej-na-zadania-nim-objete-oraz-udzielania-dofinansowan-podmiotom-prowadzacym-dzialalnosc-w-dziedzinie-kultury-i-ochrony-dziedzictwa-narodowego"
+  },
+  {
+   "tekst": "Wykaz zadań (działań) dofinansowanych w 2025 r. na podstawie rozporządzenia Ministra Kultury i Dziedzictwa Narodowego z dnia 27 września 2017 r. w sprawie szczegółowych warunków uzyskiwania dofinansowania realizacji zadań z zakresu kultury,",
+   "url": "https://www.gov.pl/web/kultura/wykaz-zadan-dzialan-dofinansowanych-w-2025-r-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-27-wrzesnia-2017-r-w-sprawie-szczegolowych-warunkow-uzyskiwania-dofinansowania-realizacji-zadan-z-zakresu-kultury-trybu-skladania-wnioskow-oraz-przekazywania-srodkow-z-funduszu-promocji-kultury"
+  },
+  {
+   "tekst": "Wykaz zadań dofinansowanych w 2025 r. na podstawie rozporządzenia Ministra Kultury i Dziedzictwa Narodowego z dnia 3 października 2024 r. w sprawie zasad oceny i realizacji wniosków w programach ogłaszanych przez ministra właściwego do spra",
+   "url": "https://www.gov.pl/web/kultura/wykaz-zadan-dofinansowanych-w-2025-r-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-3-pazdziernika-2024-r-w-sprawie-zasad-oceny-i-realizacji-wnioskow-w-programach-oglaszanych-przez-ministra-wlasciwego-do-spraw-kultury-i-ochrony-dziedzictwa-narodowego"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie naboru do programu rządowego Kolekcje sztuki współczesnej na rok 2026",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-rzadowego-kolekcje-sztuki-wspolczesnej-na-rok-2026"
+  },
+  {
+   "tekst": "Ogłoszenie Ministra Kultury i Dziedzictwa Narodowego w sprawie naboru do programu Wspieranie Archiwów, Bibliotek i Muzeów poza Krajem na rok 2026",
+   "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-wspieranie-archiwow-bibliotek-i-muzeow-poza-krajem-na-rok-2026"
+  },
+  {
+   "tekst": "BIP MKiDN",
+   "url": "https://bip.mkidn.gov.pl/pages/programy-mkidn.php"
+  },
+  {
+   "tekst": "Programy 2026",
+   "url": "https://www.gov.pl/web/kultura/programy-2026"
+  }
+ ],
+ "archiwum": [
+  "https://bip.mkidn.gov.pl/pages/programy-mkidn.php",
+  "https://www.gov.pl/web/kultura/bip",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naborow-do-programu-rzadowego-ochrona-zabytkow-na-rok-2027",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-rzadowego-bliska-kultura-na-rok-2026",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-rzadowego-kolekcje-sztuki-wspolczesnej-na-rok-2026",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programu-wspieranie-archiwow-bibliotek-i-muzeow-poza-krajem-na-rok-2026",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-zasad-procedowania-poza-systemem-obslugi-programow-umow-i-rozliczen-za-rok-2026-realizowanych-w-ramach-programow-rzadowych-z-zakresu-kultury-i-dziedzictwa-narodowego",
+  "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-zmian-instytucji-zarzadzajacych-programami-rzadowymi-na-rok-2026",
+  "https://www.gov.pl/web/kultura/programy-2026",
+  "https://www.gov.pl/web/kultura/programy-i-projekty",
+  "https://www.gov.pl/web/kultura/wykaz-zadan-dofinansowanych-w-2025-r-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-3-pazdziernika-2024-r-w-sprawie-zasad-oceny-i-realizacji-wnioskow-w-programach-oglaszanych-przez-ministra-wlasciwego-do-spraw-kultury-i-ochrony-dziedzictwa-narodowego",
+  "https://www.gov.pl/web/kultura/wykaz-zadan-dzialan-dofinansowanych-w-2025-r-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-27-wrzesnia-2017-r-w-sprawie-szczegolowych-warunkow-uzyskiwania-dofinansowania-realizacji-zadan-z-zakresu-kultury-trybu-skladania-wnioskow-oraz-przekazywania-srodkow-z-funduszu-promocji-kultury",
+  "https://www.gov.pl/web/kultura/wykaz-zadan-dzialan-ktore-otrzymaly-w-2025-r-dotacje-w-ramach-programow-ministra-na-podstawie-rozporzadzenia-ministra-kultury-i-dziedzictwa-narodowego-z-dnia-18-grudnia-2018-r-w-sprawie-zakresu-zadan-objetych-mecenatem-panstwa-udzielania-dotacji-celowej-na-zadania-nim-objete-oraz-udzielania-dofinansowan-podmiotom-prowadzacym-dzialalnosc-w-dziedzinie-kultury-i-ochrony-dziedzictwa-narodowego"
+ ]
+}

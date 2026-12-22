@@ -1,0 +1,492 @@
+{
+ "id": "ESA-OSIP",
+ "adres": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
+ "adres_koncowy": "https://www.esa.int/articles/the-open-space-innovation-platform-osip",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "[ Discovery and Preparation ]",
+   "url": "https://www.esa.int/search?subjects=158648"
+  },
+  {
+   "tekst": "[ Technology ]",
+   "url": "https://www.esa.int/search?subjects=2425"
+  },
+  {
+   "tekst": "OSIP",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=MenuItem&documentId=84ccafc5b6956ecb712c483724c3e2a0"
+  },
+  {
+   "tekst": "Campaigns",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=BrowseCurrentUser&rkId=cde6bdbc1a2a04e546f90b5846f3aa25&templateName=MenuItem"
+  },
+  {
+   "tekst": "Channels",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=BrowseCurrentUser&rkId=c096eff33d58bdba9bf505c4d060c916&templateName=MenuItem"
+  },
+  {
+   "tekst": "Space Technology Strategy",
+   "url": "http://esamultimedia.esa.int/docs/technology/ESA_Technology_Strategy_Version_1_0.pdf"
+  },
+  {
+   "tekst": "ideas.esa.int",
+   "url": "https://ideas.esa.int"
+  },
+  {
+   "tekst": "Discovery & Preparation",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation"
+  },
+  {
+   "tekst": "general Channel",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087661364156417&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622"
+  },
+  {
+   "tekst": "Channel",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087661364044776&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/your-ideas-for-space"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=e1062b6c249447edb6a750aadd1777be"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/ecodesigning-satellites-for-the-future"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087183951841163&userAction=Browse&templateName=&documentId=65f0186683d67d1bab3428878960c1d2"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/towards-zero-debris-cubesats"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087169434533396&userAction=Browse&searchTerm=Y2lyY3VsYXI&templateName=&documentId=af198c0890000efe17c07f5d097644f7&searchContextId=e7f17c627a33283656f5fd20965beca8"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/help-esa-pave-the-way-for-a-space-circular-economy"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087169431444972&userAction=Browse&templateName=&documentId=f9affcc5f68b6ac6526b058ead17e456"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/sustainable-living-in-space-searching-for-new-solutions"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=2212da6460e22d8313e7915b9fa0396d"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/esa-seeks-space-applications-ideas-in-very-low-earth-orbit"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentId=9904aa3d71cbae0c8d3d86503095f607&userAction=Browse&templateName="
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/esa-moves-ahead-with-in-orbit-servicing-missions"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentId=07ab8ee1283f322118a955afbfc3c2bc&userAction=Browse&templateName="
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/help-esa-research-key-space-based-solar-power-challenges"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087150965736746&userAction=Browse&templateName=&documentId=2f6b1701891446045afd2d973ef811e4"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/esa-supports-the-commercialisation-of-european-micro-and-mini-launchers"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087148184486535&userAction=Browse&templateName=&documentId=f60fc5471b650c6a47fabf5592dd2e8f"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/join-the-hive-send-your-ideas-for-cubesat-swarms"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/seven-ways-to-use-a-cubesat-swarm"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087669065261329&userAction=Browse&templateName=&documentId=3178df264eaed08b1513ab7dfb61c316"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/esa-seeks-software-ideas-to-bring-smart-satellites-to-life"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/space-hardware-seeks-and-finds-game-changing-software"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087658252035165&userAction=Browse&templateName=&documentId=0ba983533c642e7e1eb99df16b878de0"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/transform-our-inventions-into-commercial-applications"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/discovery-funding-transforms-esa-patents-into-commercial-success"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087669058972933&userAction=Browse&templateName=&documentId=7f238b42cad1ff72084f38e6db72e28d"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/smarter-satellites-esa-discovery-accelerates-ai-in-space"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/esa-extends-ai-and-cloud-computing-to-space"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648409565164&userAction=Browse&templateName=&documentId=24ea54cc9f205a0874ff45212b4d57dd"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/from-ideas-to-action-how-to-tackle-climate-change-with-space"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/space-for-the-future-green-steel-sweet-air-happy-plants"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648408047193&userAction=Browse&templateName=&documentId=795640202077ab51ee09751826ee4e06"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/help-us-boost-human-machine-interfaces-to-make-science-fiction-a-reality"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/esa-brings-sci-fi-inspired-extended-reality-to-space"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648405515623&userAction=Browse&templateName=&documentId=f1c97200854a3a58b9be0274261698b0"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/wanted-your-ideas-for-missions-to-monitor-space-weather"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087607028685609&userAction=Browse&templateName=&documentId=a18bdbc37fa5b741016ca9fa7cd74a9e"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/recreating-photosynthesis-for-unlimited-hydrogen-energy"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/esa-stimulates-sustainable-energy-research"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640624899999&userAction=Browse&templateName=&documentId=29d6fbbb60e3796fbc06ed6e12878e73"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/get-involved-in-esa-s-quest-for-quantum"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/quantum-computing-for-moon-mission-materials-and-much-more"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640619862314&userAction=Browse&templateName=&documentId=a0a37b52f3aa0330612a45ff28072b91"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/hunting-technology-development-ideas-that-would-benefit-from-startiger"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640619667590&userAction=Browse&templateName=&documentId=44b778b1fd71bbce5e75cee6bde9da8b"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/fly-your-software-in-space"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/innovation-by-the-dozen-esa-funds-12-ops-sat-experiments"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/seed-funding-sends-european-software-into-orbit"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087607028688020&userAction=Browse&templateName=&documentId=514a8db636ea637f6e27069183966350"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/space-based-solar-power-seeking-ideas-to-make-it-a-reality"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/esa-reignites-space-based-solar-power-research"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087622659011254&userAction=Browse&templateName=&documentId=3817af91809ba52ab7cd2323267d5582"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/wanted-your-ideas-for-esa-s-future-space-missions"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/esa-moves-forward-with-your-ideas-for-11-pioneering-missions"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/esa-explores-bold-new-approach-to-mars-orbit"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=d80426e6a32eaf96db88453f04f9ee27"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/from-custom-made-to-commercial-how-esa-is-changing-the-way-that-spacecraft-are-built"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087658248911065&userAction=Browse&templateName=&documentId=bcd7173309edfd71be87339ce9b70802"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/innovative-ideas-to-mould-our-future-in-space"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/off-earth-manufacturing-symposium-how-to-build-a-new-home-in-space"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087592960617636&userAction=Browse&templateName=&documentId=a1fecb3f3789ea0eabe29e23c846fbfd"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/the-discovery-campaign-on-model-based-system-engineering"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087583371818598&userAction=Browse&templateName=&documentId=d5e1d96887b7644587a60ba84f549af3"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/seeking-innovative-ideas-for-exploring-lunar-caves"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/en-route-to-exploring-lunar-caves"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/lunar-scientists-and-engineers-design-moon-cave-explorer"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=84da924fb04407e15317a964e4379732"
+  },
+  {
+   "tekst": "Launch article",
+   "url": "https://www.esa.int/articles/seeking-innovative-ideas-space-for-the-oceans"
+  },
+  {
+   "tekst": "Campaign",
+   "url": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087581261191788&userAction=Browse&templateName=&documentId=ae460bb2ce3f682ea452f15f8bc3753f"
+  },
+  {
+   "tekst": "Selected ideas",
+   "url": "https://www.esa.int/articles/a-step-forward-in-detecting-plastic-marine-litter-from-space"
+  },
+  {
+   "tekst": "Outcomes",
+   "url": "https://www.esa.int/articles/innovations-in-detecting-plastic-marine-litter-from-space"
+  },
+  {
+   "tekst": "Click here",
+   "url": "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP_idea_timeline.pdf"
+  },
+  {
+   "tekst": "here",
+   "url": "https://www.esa.int/articles/ideas-implemented-through-the-open-space-innovation-platform"
+  },
+  {
+   "tekst": "January−June 2023",
+   "url": "https://www.esa.int/articles/new-technologies-for-the-future-of-european-space"
+  },
+  {
+   "tekst": "July–December 2022",
+   "url": "https://www.esa.int/articles/funding-the-future-of-european-space-through-osip-3"
+  },
+  {
+   "tekst": "January–June 2022",
+   "url": "https://www.esa.int/articles/funding-the-future-of-european-space-through-osip-4"
+  },
+  {
+   "tekst": "May–December 2021",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Funding_the_future_of_European_space_through_OSIP_May_December_2021"
+  },
+  {
+   "tekst": "November 2020–April 2021",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Funding_the_future_of_European_space_through_OSIP_in_2021"
+  },
+  {
+   "tekst": "ESA Procurement Regulations",
+   "url": "https://download.esa.int/docs/LEX-L/Contracts/ESA-REG-001_rev5_EN.pdf"
+  },
+  {
+   "tekst": "Discovery & Preparation",
+   "url": "https://www.esa.int/Our_Activities/Preparing_for_the_Future/Discovery_and_Preparation"
+  },
+  {
+   "tekst": "Explore",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Ideas_implemented_through_the_Open_Space_Innovation_Platform"
+  },
+  {
+   "tekst": "Explore",
+   "url": "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP-General_Conditions_of_Participation_v3.pdf"
+  },
+  {
+   "tekst": "Explore",
+   "url": "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP-Terms-and-Conditions_v5.pdf"
+  },
+  {
+   "tekst": "Join our newsletter (Opens in a new window)",
+   "url": "https://assets-eur.mkt.dynamics.com/846bcca8-9413-4d04-822b-7282239af232/digitalassets/standaloneforms/387471f3-0e10-f011-9989-7c1e527684c6"
+  },
+  {
+   "tekst": "See our cookie notice",
+   "url": "https://www.esa.int/Services/Cookies_notice"
+  }
+ ],
+ "archiwum": [
+  "http://esamultimedia.esa.int/docs/technology/ESA_Technology_Strategy_Version_1_0.pdf",
+  "https://assets-eur.mkt.dynamics.com/846bcca8-9413-4d04-822b-7282239af232/digitalassets/standaloneforms/387471f3-0e10-f011-9989-7c1e527684c6",
+  "https://download.esa.int/docs/LEX-L/Contracts/ESA-REG-001_rev5_EN.pdf",
+  "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP-General_Conditions_of_Participation_v3.pdf",
+  "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP-Terms-and-Conditions_v5.pdf",
+  "https://esamultimedia.esa.int/docs/preparing_for_the_future/OSIP_idea_timeline.pdf",
+  "https://ideas.esa.int",
+  "https://ideas.esa.int/servlet/hype/IMT?documentId=07ab8ee1283f322118a955afbfc3c2bc&userAction=Browse&templateName=",
+  "https://ideas.esa.int/servlet/hype/IMT?documentId=9904aa3d71cbae0c8d3d86503095f607&userAction=Browse&templateName=",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087148184486535&userAction=Browse&templateName=&documentId=f60fc5471b650c6a47fabf5592dd2e8f",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087150965736746&userAction=Browse&templateName=&documentId=2f6b1701891446045afd2d973ef811e4",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087169431444972&userAction=Browse&templateName=&documentId=f9affcc5f68b6ac6526b058ead17e456",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087169434533396&userAction=Browse&searchTerm=Y2lyY3VsYXI&templateName=&documentId=af198c0890000efe17c07f5d097644f7&searchContextId=e7f17c627a33283656f5fd20965beca8",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087183951841163&userAction=Browse&templateName=&documentId=65f0186683d67d1bab3428878960c1d2",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087581261191788&userAction=Browse&templateName=&documentId=ae460bb2ce3f682ea452f15f8bc3753f",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087583371818598&userAction=Browse&templateName=&documentId=d5e1d96887b7644587a60ba84f549af3",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087592960617636&userAction=Browse&templateName=&documentId=a1fecb3f3789ea0eabe29e23c846fbfd",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087607028685609&userAction=Browse&templateName=&documentId=a18bdbc37fa5b741016ca9fa7cd74a9e",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087607028688020&userAction=Browse&templateName=&documentId=514a8db636ea637f6e27069183966350",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087622659011254&userAction=Browse&templateName=&documentId=3817af91809ba52ab7cd2323267d5582",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640619667590&userAction=Browse&templateName=&documentId=44b778b1fd71bbce5e75cee6bde9da8b",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640619862314&userAction=Browse&templateName=&documentId=a0a37b52f3aa0330612a45ff28072b91",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087640624899999&userAction=Browse&templateName=&documentId=29d6fbbb60e3796fbc06ed6e12878e73",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648405515623&userAction=Browse&templateName=&documentId=f1c97200854a3a58b9be0274261698b0",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648408047193&userAction=Browse&templateName=&documentId=795640202077ab51ee09751826ee4e06",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087648409565164&userAction=Browse&templateName=&documentId=24ea54cc9f205a0874ff45212b4d57dd",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087658248911065&userAction=Browse&templateName=&documentId=bcd7173309edfd71be87339ce9b70802",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087658252035165&userAction=Browse&templateName=&documentId=0ba983533c642e7e1eb99df16b878de0",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087661364044776&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087661364156417&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087669058972933&userAction=Browse&templateName=&documentId=7f238b42cad1ff72084f38e6db72e28d",
+  "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087669065261329&userAction=Browse&templateName=&documentId=3178df264eaed08b1513ab7dfb61c316",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=2212da6460e22d8313e7915b9fa0396d",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=84da924fb04407e15317a964e4379732",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=d80426e6a32eaf96db88453f04f9ee27",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=&documentId=e1062b6c249447edb6a750aadd1777be",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=Browse&templateName=MenuItem&documentId=84ccafc5b6956ecb712c483724c3e2a0",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=BrowseCurrentUser&rkId=c096eff33d58bdba9bf505c4d060c916&templateName=MenuItem",
+  "https://ideas.esa.int/servlet/hype/IMT?userAction=BrowseCurrentUser&rkId=cde6bdbc1a2a04e546f90b5846f3aa25&templateName=MenuItem",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Funding_the_future_of_European_space_through_OSIP_May_December_2021",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Funding_the_future_of_European_space_through_OSIP_in_2021",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Ideas_implemented_through_the_Open_Space_Innovation_Platform",
+  "https://www.esa.int/Our_Activities/Preparing_for_the_Future/Discovery_and_Preparation",
+  "https://www.esa.int/Services/Cookies_notice",
+  "https://www.esa.int/articles/a-step-forward-in-detecting-plastic-marine-litter-from-space",
+  "https://www.esa.int/articles/discovery-funding-transforms-esa-patents-into-commercial-success",
+  "https://www.esa.int/articles/ecodesigning-satellites-for-the-future",
+  "https://www.esa.int/articles/en-route-to-exploring-lunar-caves",
+  "https://www.esa.int/articles/esa-brings-sci-fi-inspired-extended-reality-to-space",
+  "https://www.esa.int/articles/esa-explores-bold-new-approach-to-mars-orbit",
+  "https://www.esa.int/articles/esa-extends-ai-and-cloud-computing-to-space",
+  "https://www.esa.int/articles/esa-moves-ahead-with-in-orbit-servicing-missions",
+  "https://www.esa.int/articles/esa-moves-forward-with-your-ideas-for-11-pioneering-missions",
+  "https://www.esa.int/articles/esa-reignites-space-based-solar-power-research",
+  "https://www.esa.int/articles/esa-seeks-software-ideas-to-bring-smart-satellites-to-life",
+  "https://www.esa.int/articles/esa-seeks-space-applications-ideas-in-very-low-earth-orbit",
+  "https://www.esa.int/articles/esa-stimulates-sustainable-energy-research",
+  "https://www.esa.int/articles/esa-supports-the-commercialisation-of-european-micro-and-mini-launchers",
+  "https://www.esa.int/articles/fly-your-software-in-space",
+  "https://www.esa.int/articles/from-custom-made-to-commercial-how-esa-is-changing-the-way-that-spacecraft-are-built",
+  "https://www.esa.int/articles/from-ideas-to-action-how-to-tackle-climate-change-with-space",
+  "https://www.esa.int/articles/funding-the-future-of-european-space-through-osip-3",
+  "https://www.esa.int/articles/funding-the-future-of-european-space-through-osip-4",
+  "https://www.esa.int/articles/get-involved-in-esa-s-quest-for-quantum",
+  "https://www.esa.int/articles/help-esa-pave-the-way-for-a-space-circular-economy",
+  "https://www.esa.int/articles/help-esa-research-key-space-based-solar-power-challenges",
+  "https://www.esa.int/articles/help-us-boost-human-machine-interfaces-to-make-science-fiction-a-reality",
+  "https://www.esa.int/articles/hunting-technology-development-ideas-that-would-benefit-from-startiger",
+  "https://www.esa.int/articles/ideas-implemented-through-the-open-space-innovation-platform",
+  "https://www.esa.int/articles/innovation-by-the-dozen-esa-funds-12-ops-sat-experiments",
+  "https://www.esa.int/articles/innovations-in-detecting-plastic-marine-litter-from-space",
+  "https://www.esa.int/articles/innovative-ideas-to-mould-our-future-in-space",
+  "https://www.esa.int/articles/join-the-hive-send-your-ideas-for-cubesat-swarms",
+  "https://www.esa.int/articles/lunar-scientists-and-engineers-design-moon-cave-explorer",
+  "https://www.esa.int/articles/new-technologies-for-the-future-of-european-space",
+  "https://www.esa.int/articles/off-earth-manufacturing-symposium-how-to-build-a-new-home-in-space",
+  "https://www.esa.int/articles/quantum-computing-for-moon-mission-materials-and-much-more",
+  "https://www.esa.int/articles/recreating-photosynthesis-for-unlimited-hydrogen-energy",
+  "https://www.esa.int/articles/seed-funding-sends-european-software-into-orbit",
+  "https://www.esa.int/articles/seeking-innovative-ideas-for-exploring-lunar-caves",
+  "https://www.esa.int/articles/seeking-innovative-ideas-space-for-the-oceans",
+  "https://www.esa.int/articles/seven-ways-to-use-a-cubesat-swarm",
+  "https://www.esa.int/articles/smarter-satellites-esa-discovery-accelerates-ai-in-space",
+  "https://www.esa.int/articles/space-based-solar-power-seeking-ideas-to-make-it-a-reality",
+  "https://www.esa.int/articles/space-for-the-future-green-steel-sweet-air-happy-plants",
+  "https://www.esa.int/articles/space-hardware-seeks-and-finds-game-changing-software",
+  "https://www.esa.int/articles/sustainable-living-in-space-searching-for-new-solutions",
+  "https://www.esa.int/articles/the-discovery-campaign-on-model-based-system-engineering",
+  "https://www.esa.int/articles/towards-zero-debris-cubesats",
+  "https://www.esa.int/articles/transform-our-inventions-into-commercial-applications",
+  "https://www.esa.int/articles/wanted-your-ideas-for-esa-s-future-space-missions",
+  "https://www.esa.int/articles/wanted-your-ideas-for-missions-to-monitor-space-weather",
+  "https://www.esa.int/articles/your-ideas-for-space",
+  "https://www.esa.int/search?subjects=158648",
+  "https://www.esa.int/search?subjects=2425"
+ ]
+}

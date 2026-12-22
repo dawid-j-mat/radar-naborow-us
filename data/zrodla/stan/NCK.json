@@ -1,0 +1,72 @@
+{
+ "id": "NCK",
+ "adres": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck",
+ "adres_koncowy": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Narodowe Centrum Kultury",
+   "url": "https://nck.pl"
+  },
+  {
+   "tekst": "Bardzo Młoda Kultura Bardzo Młoda Kultura zakłada wykorzystywanie metod edukacji kulturowej do animowania zmian społecznych przyczyniając się do kreatywnego, sprawczego i innowacyjnego działania młodzieży, a także...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/bardzo-mloda-kultura"
+  },
+  {
+   "tekst": "Dom Kultury+ Program Dom Kultury+, którego organizatorem jest Narodowe Centrum Kultury, realizowany jest zgodnie z założeniami Paktu dla Kultury.",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/dom-kultury"
+  },
+  {
+   "tekst": "EtnoPolska Program umożliwia wsparcie zadań, których celem jest uzupełnienie i renowacja strojów ludowych oraz rekwizytów obrzędowych dla zespołów regionalnych prezentujących tradycje muzyczne, taneczne i...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/etnopolska"
+  },
+  {
+   "tekst": "Kultura – Interwencje Najważniejszym celem programu Kultura – Interwencje jest wspieranie projektów wymagających interwencji, skupionych na: inicjatywach opartych na partnerstwach wspólnie realizujących przedsięwzięcia...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/kultura-interwencje"
+  },
+  {
+   "tekst": "Polsko-ukraińska wymiana młodzieży Program skierowany jest do dzieci i młodzieży z Polski i Ukrainy.",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/pl-ua-wymiana-mlodziezy"
+  },
+  {
+   "tekst": "SYNERGIE Celem programu jest wsparcie projektów, które budują poczucie przynależności lokalnych społeczności do europejskiej wspólnoty narodów.",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/synergie"
+  },
+  {
+   "tekst": "Chrzest966 archiwum",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/chrzest966"
+  },
+  {
+   "tekst": "Kultura w sieci archiwum Celem programu było finansowe wsparcie realizacji projektów upowszechniających dorobek kultury i zwiększających obecność kultury w życiu społecznym, których odbiór następuje...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/kultura-w-sieci"
+  },
+  {
+   "tekst": "Ojczysty – dodaj do ulubionych archiwum Celem strategicznym programu dotacyjnego jest kształtowanie twórczych, odpowiedzialnych i świadomych postaw wobec języka polskiego, budowanie kompetencji językowych, doskonalenie umiejętności...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/ojczysty-dodaj-do-ulubionych"
+  },
+  {
+   "tekst": "Reymont. Interwencje archiwum Ideą programu jest upamiętnienie twórczości Władysława Reymonta, jednego z najwybitniejszych pisarzy polskich. W roku 2024 przypada setna rocznica otrzymania przez pisarza Nagrody Nobla za powieść...",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/reymont-interwencje"
+  },
+  {
+   "tekst": "Śpiewająca Polska archiwum",
+   "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/spiewajaca-polska"
+  }
+ ],
+ "archiwum": [
+  "https://nck.pl",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/bardzo-mloda-kultura",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/chrzest966",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/dom-kultury",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/etnopolska",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/kultura-interwencje",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/kultura-w-sieci",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/ojczysty-dodaj-do-ulubionych",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/pl-ua-wymiana-mlodziezy",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/reymont-interwencje",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/spiewajaca-polska",
+  "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/synergie"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "THYSSEN",
+ "adres": "https://www.fritz-thyssen-stiftung.de/en/",
+ "adres_koncowy": "https://www.fritz-thyssen-stiftung.de/en/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Deutsch de",
+   "url": "https://www.fritz-thyssen-stiftung.de"
+  },
+  {
+   "tekst": "research projects which are limited in time",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects"
+  },
+  {
+   "tekst": "small research conferences",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/conferences"
+  },
+  {
+   "tekst": "to a limited extent the publication of the results of research work produced with funding from the Foundation",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/druckbeihilfen"
+  },
+  {
+   "tekst": "Unsere Datenschutzhinweise",
+   "url": "https://www.fritz-thyssen-stiftung.de/datenschutzerklaerung"
+  }
+ ],
+ "archiwum": [
+  "https://www.fritz-thyssen-stiftung.de",
+  "https://www.fritz-thyssen-stiftung.de/datenschutzerklaerung",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/conferences",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/druckbeihilfen",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects"
+ ]
+}

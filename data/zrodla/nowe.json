@@ -313,5 +313,40 @@
   "url": "https://lorealdlakobietinauki.pl/",
   "wykryto": "2026-12-22",
   "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 21, 2026 Updated Grant Guidelines: Whatâs new in 2027? The Visegrad Fund has updated its Grant Guidelines, which will apply to all grant applications submitted after January 1â¦ Read more",
+  "url": "https://www.visegradfund.org/news/updated-grant-guidelines-whats-new-in-2027",
+  "wykryto": "2026-12-22"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "COST Newsletter December 2026",
+  "url": "https://www.cost.eu/cost-newsletter-december-2026",
+  "wykryto": "2026-12-22"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Opfer eines Cyberangriffs",
+  "url": "https://www.presseportal.de/pm/59097/6414769",
+  "wykryto": "2026-12-22"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "hier weitere Informationen.",
+  "url": "https://www.daad-interim.de/de/moodle-de",
+  "wykryto": "2026-12-22"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "https://www.bsi.bund.de",
+  "url": "https://www.bsi.bund.de",
+  "wykryto": "2026-12-22"
  }
 ]

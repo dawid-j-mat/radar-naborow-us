@@ -1,0 +1,122 @@
+{
+ "id": "FRSE-ERASMUS",
+ "adres": "https://erasmusplus.org.pl/",
+ "adres_koncowy": "https://erasmusplus.org.pl/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Erasmus+ to program Unii Europejskiej na rzecz edukacji, szkoleń, młodzieży i sportu. Otwiera umysły, zmienia życie!",
+   "url": "https://erasmusplus.org.pl/o-programie"
+  },
+  {
+   "tekst": "O dofinansowanie mogą starać się instytucje, organizacje, placówki edukacyjne i firmy. Jak zacząć? Tu znajdziesz informacje na start.",
+   "url": "https://erasmusplus.org.pl/jak-zlozyc-wniosek"
+  },
+  {
+   "tekst": "Zastanawiasz się, czy warto? Poznaj najciekawsze zrealizowane projekty, nagradzane w międzynarodowych konkursach.",
+   "url": "https://erasmusplus.org.pl/zainspiruj-sie"
+  },
+  {
+   "tekst": "Erasmus+ InnHUB 18.12.2026 r. Zapraszamy na konferencję w Krakowie poświęconą możliwościom, jakie otwiera konkurs wniosków Erasmus+ na rok 2027. To nie tylko wiedza o konkursie, ale również inspiracje płynące z doświadczeń beneficjentów i k",
+   "url": "https://erasmusplus.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027"
+  },
+  {
+   "tekst": "Erasmus+ 17.12.2026 r. Ruszyła rejestracja na kolejną edycję Forum Programu Erasmus+ i Europejskiego Korpusu Solidarności, które odbędzie się 27 stycznia 2027 r. w Warszawie. W agendzie m.in. sesje tematyczne z praktycznymi wskazówkami oraz",
+   "url": "https://erasmusplus.org.pl/aktualnosci/zapraszamy-na-forum-programu-erasmus-i-eks"
+  },
+  {
+   "tekst": "Erasmus+ 17.12.2026 r. 19 stycznia 2027 r. w godz. 15:00-17:30 odbędzie się webinarium informacyjne na temat Europejskich partnerstw na rzecz rozwoju szkół – Akcja 2 (KA240) w sektorze Edukacja szkolna. Do udziału w nim serdecznie zapraszam",
+   "url": "https://erasmusplus.org.pl/aktualnosci/webinarium-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka240-konk"
+  },
+  {
+   "tekst": "Erasmus+ 16.12.2026 r. W dwóch terminach – 14 stycznia lub 3 lutego 2027 r. w godz. 15:00-17:30 – odbędą się webinaria informacyjne na temat Partnerstw współpracy (KA220) oraz Partnerstw na małą skalę (KA210). Serdecznie zapraszamy przedsta",
+   "url": "https://erasmusplus.org.pl/aktualnosci/webinaria-dla-wnioskodawcow-edukacja-szkolna-akcja-2-konkurs-2027"
+  },
+  {
+   "tekst": "W tym sektorze Erasmus+ wspiera nauczycieli, pracowników szkół i innych organizacji działających w dziedzinie edukacji formalnej, by mogli korzystać z kursów i szkoleń, prowadzić zajęcia i uczestniczyć w obserwacji pracy za granicą. Uczniow",
+   "url": "https://erasmusplus.org.pl/sektory?sector=1"
+  },
+  {
+   "tekst": "W tym sektorze Erasmus+ wspiera współpracę międzynarodową, której celem jest podnoszenie jakości kształcenia w wymiarze indywidualnym, dzięki realizacji mobilności, oraz w wymiarze instytucjonalnym lub systemowym, dzięki wdrażaniu innowacyj",
+   "url": "https://erasmusplus.org.pl/sektory?sector=2"
+  },
+  {
+   "tekst": "W tym sektorze Erasmus+ umożliwia studentom wyjazdy na studia i praktyki zagraniczne, ułatwia pracownikom szkół wyższych udział w mobilnościach, a także stwarza uczelniom możliwość udziału w projektach międzynarodowych.",
+   "url": "https://erasmusplus.org.pl/sektory?sector=3"
+  },
+  {
+   "tekst": "W tym sektorze Erasmus+ wspiera organizacje aktywne w dziedzinie niezawodowej edukacji dorosłych, zamierzające realizować zagraniczne mobilności edukacyjne dla swoich dorosłych słuchaczy i kadry oraz projekty partnerskie w ramach współpracy",
+   "url": "https://erasmusplus.org.pl/sektory?sector=4"
+  },
+  {
+   "tekst": "W tym sektorze Erasmus+ wspiera działania w ramach edukacji pozaformalnej i nieformalnej, dzięki którym młodzież i osoby z nią pracujące mają możliwość wszechstronnego rozwoju i zdobycia kluczowych kompetencji przydatnych w życiu społeczno-",
+   "url": "https://erasmusplus.org.pl/sektory?sector=5"
+  },
+  {
+   "tekst": "Wsparcie współpracy partnerskiej organizacji i instytucji działających w obszarze sportu wyczynowego i amatorskiego, w dziedzinie aktywizacji fizycznej, organizacji niekomercyjnych imprez sportowych, edukacji w sporcie i poprzez sport, włąc",
+   "url": "https://erasmusplus.org.pl/sektory?sector=6"
+  },
+  {
+   "tekst": "Projekty wspierane w tym sektorze dotyczą edukacji i badań nad problematyką Unii Europejskiej. Akcje Jean Monnet są zarządzane bezpośrednio przez Komisję Europejską lub Europejską Agencję Wykonawczą ds. Edukacji i Kultury (EACEA) w Brukseli",
+   "url": "https://erasmusplus.org.pl/sektory?sector=7"
+  },
+  {
+   "tekst": "14.01 2027 Erasmus+ 14.01 2027 online W dwóch terminach – 14 stycznia lub 3 lutego 2027 r. w godz. 15:00-17:30 – odbędą się webinaria informacyjne na temat Partnerstw współpracy (KA220) oraz Partnerstw na małą skalę (KA210). Serdecznie zapr",
+   "url": "https://erasmusplus.org.pl/kalendarz-wydarzen/webinarium-dla-wnioskodawcow-edukacja-szkolna-akcja-2-konkurs-2027"
+  },
+  {
+   "tekst": "18.01 2027 Erasmus+ 18.01 2027 Warszawa 18 stycznia 2027 r. w Warszawie odbędzie się szkolenie „Od potrzeby do koncepcji projektu. Kluczowe aspekty jakościowe przygotowania projektu w Akcji 2, Edukacja szkolna, programu Erasmus+”. Do udział",
+   "url": "https://erasmusplus.org.pl/kalendarz-wydarzen/edukacja-szkolna-akcja-2-warsztaty-dla-nowych-wnioskodawcow-konkurs-2027"
+  },
+  {
+   "tekst": "19.01 2027 Erasmus+ 19.01 2027 online 19 stycznia 2027 r. w godz. 15:00-17:30 odbędzie się webinarium informacyjne na temat Europejskich partnerstw na rzecz rozwoju szkół – Akcja 2 (KA240) w sektorze Edukacja szkolna. Do udziału w nim serde",
+   "url": "https://erasmusplus.org.pl/kalendarz-wydarzen/webinarium-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka240-konk"
+  },
+  {
+   "tekst": "20.01 2027 Erasmus+ InnHUB 20.01 2027 Kraków Zapraszamy na konferencję w Krakowie poświęconą możliwościom, jakie otwiera konkurs wniosków Erasmus+ na rok 2027. To nie tylko wiedza o konkursie, ale również inspiracje płynące z doświadczeń be",
+   "url": "https://erasmusplus.org.pl/kalendarz-wydarzen/konferencja-tu-wykuwa-sie-erasmus-2027"
+  },
+  {
+   "tekst": "Zobacz wszystkie",
+   "url": "https://erasmusplus.org.pl/kalendarz-wydarzen"
+  },
+  {
+   "tekst": "Czytelni",
+   "url": "https://www.frse.org.pl/czytelnia"
+  },
+  {
+   "tekst": "Więcej o magazynie",
+   "url": "https://www.frse.org.pl/europadlaaktywnych"
+  },
+  {
+   "tekst": "O BADANIU",
+   "url": "https://www.frse.org.pl/aktualnosci/rozwoj-kompetencji-cyfrowych-dzieki-programowi-erasmus"
+  }
+ ],
+ "archiwum": [
+  "https://erasmusplus.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
+  "https://erasmusplus.org.pl/aktualnosci/webinaria-dla-wnioskodawcow-edukacja-szkolna-akcja-2-konkurs-2027",
+  "https://erasmusplus.org.pl/aktualnosci/webinarium-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka240-konk",
+  "https://erasmusplus.org.pl/aktualnosci/zapraszamy-na-forum-programu-erasmus-i-eks",
+  "https://erasmusplus.org.pl/jak-zlozyc-wniosek",
+  "https://erasmusplus.org.pl/kalendarz-wydarzen",
+  "https://erasmusplus.org.pl/kalendarz-wydarzen/edukacja-szkolna-akcja-2-warsztaty-dla-nowych-wnioskodawcow-konkurs-2027",
+  "https://erasmusplus.org.pl/kalendarz-wydarzen/konferencja-tu-wykuwa-sie-erasmus-2027",
+  "https://erasmusplus.org.pl/kalendarz-wydarzen/webinarium-dla-wnioskodawcow-edukacja-szkolna-akcja-2-konkurs-2027",
+  "https://erasmusplus.org.pl/kalendarz-wydarzen/webinarium-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka240-konk",
+  "https://erasmusplus.org.pl/o-programie",
+  "https://erasmusplus.org.pl/sektory?sector=1",
+  "https://erasmusplus.org.pl/sektory?sector=2",
+  "https://erasmusplus.org.pl/sektory?sector=3",
+  "https://erasmusplus.org.pl/sektory?sector=4",
+  "https://erasmusplus.org.pl/sektory?sector=5",
+  "https://erasmusplus.org.pl/sektory?sector=6",
+  "https://erasmusplus.org.pl/sektory?sector=7",
+  "https://erasmusplus.org.pl/zainspiruj-sie",
+  "https://www.frse.org.pl/aktualnosci/rozwoj-kompetencji-cyfrowych-dzieki-programowi-erasmus",
+  "https://www.frse.org.pl/czytelnia",
+  "https://www.frse.org.pl/europadlaaktywnych"
+ ]
+}

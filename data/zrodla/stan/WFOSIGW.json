@@ -1,0 +1,212 @@
+{
+ "id": "WFOSIGW",
+ "adres": "https://www.wfosigw.katowice.pl/",
+ "adres_koncowy": "https://wfosigw.katowice.pl/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "O Funduszu",
+   "url": "https://wfosigw.katowice.pl/o-funduszu"
+  },
+  {
+   "tekst": "Doradztwo Energetyczne 2.0",
+   "url": "https://wfosigw.katowice.pl/doradztwo-energetyczne-2-0"
+  },
+  {
+   "tekst": "Oferty pracy",
+   "url": "https://wfosigw.katowice.pl/oferty-pracy-2"
+  },
+  {
+   "tekst": "Oferta dla pracowników – ZDROWY FUNDUSZ",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/zdrowy-pracownik"
+  },
+  {
+   "tekst": "Aktualności",
+   "url": "https://wfosigw.katowice.pl/category/aktualnosci"
+  },
+  {
+   "tekst": "Oferta",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie"
+  },
+  {
+   "tekst": "Wyszukiwarka dofinansowania",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania"
+  },
+  {
+   "tekst": "Harmonogram naborów 2027",
+   "url": "https://wfosigw.katowice.pl/harmonogram-naborow-2027"
+  },
+  {
+   "tekst": "Harmonogram naborów 2026",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/harmonogram-naborow-2026"
+  },
+  {
+   "tekst": "Nabór ciągły wniosków",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/typ_naboru-ciagly"
+  },
+  {
+   "tekst": "Podstawowe dokumenty",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/podstawowe-dokumenty"
+  },
+  {
+   "tekst": "Wzory dokumentów rozliczeniowych",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wzory-dokumentow-rozliczeniowych"
+  },
+  {
+   "tekst": "Umorzenia pożyczek",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wniosek-o-umorzenie"
+  },
+  {
+   "tekst": "Zasady oznakowania przedsięwzięć",
+   "url": "https://wfosigw.katowice.pl/zasady-oznakowania-przedsiewziec-dofinansowanych-ze-srodkow-wfosigw-w-katowicach"
+  },
+  {
+   "tekst": "Fundusze Europejskie (POIiŚ)",
+   "url": "https://stara.wfosigw.katowice.pl/fundusze-europejskie.html"
+  },
+  {
+   "tekst": "Linia kredytowa LKD_2024",
+   "url": "https://wfosigw.katowice.pl/linia-kredytowa-lkd_2024"
+  },
+  {
+   "tekst": "Informacje dla PJB",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/informacje-dla-pjb"
+  },
+  {
+   "tekst": "Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/program-priorytetowy-czyste-powietrze"
+  },
+  {
+   "tekst": "Nabór wniosków o dofinansowanie od 20.07.2026",
+   "url": "https://wfosigw.katowice.pl/ogloszenie-o-zmianie-programu-priorytetowego-czyste-powietrze-20-07-2026"
+  },
+  {
+   "tekst": "Sprawdź status wniosku o dofinansowanie",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/sprawdz_status_wniosku"
+  },
+  {
+   "tekst": "Sprawdź status wniosku o płatność",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/status-platnosci"
+  },
+  {
+   "tekst": "Gminni operatorzy programu Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/gminni-operatorzy-programu-czyste-powietrze"
+  },
+  {
+   "tekst": "Punkty przyjmowania wniosków w ramach Programu Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/punkty-przyjmowania-wnioskow-w-ramach-programu-czyste-powietrze"
+  },
+  {
+   "tekst": "Nieodpłatne porady prawne",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/nieodplatne-porady-prawne"
+  },
+  {
+   "tekst": "Mikroretencja",
+   "url": "https://wfosigw.katowice.pl/mikroretencja"
+  },
+  {
+   "tekst": "Informacje dla Grantobiorców",
+   "url": "https://wfosigw.katowice.pl/mikroretencja/informacje-dla-grantobiorcow"
+  },
+  {
+   "tekst": "FEnIKS",
+   "url": "https://wfosigw.katowice.pl/mikroretencja/feniks"
+  },
+  {
+   "tekst": "Nowy Portal Beneficjenta",
+   "url": "https://wfosigw.katowice.pl/nowy-portal-beneficjenta"
+  },
+  {
+   "tekst": "Portal Beneficjenta",
+   "url": "https://portal.wfosigw.katowice.pl"
+  },
+  {
+   "tekst": "Kontakt – Program Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/kontakt-czyste-powietrze"
+  },
+  {
+   "tekst": "Dla mediów",
+   "url": "https://wfosigw.katowice.pl/dla-mediow"
+  },
+  {
+   "tekst": "RODO",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/klauzule-informacyjne"
+  },
+  {
+   "tekst": "Spotify",
+   "url": "https://open.spotify.com/show/0WkztEifkkvNgtrUEmLy7R?si=lEiZFLAISbegQCNjMYR1Dg"
+  },
+  {
+   "tekst": "Formularze kontaktowe dla Programu \"CZYSTE POWIETRZE\"",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/formularze-kontaktowe-czyste-powietrze"
+  },
+  {
+   "tekst": "Wsparcie dla poszkodowanych przez nierzetelnych wykonawców",
+   "url": "https://wfosigw.katowice.pl/wsparcie-dla-poszkodowanych-przez-nierzetelnych-wykonawcow"
+  },
+  {
+   "tekst": "Wesołych Świąt i szczęśliwego Nowego Roku!",
+   "url": "https://wfosigw.katowice.pl/wesolych-swiat-i-szczesliwego-nowego-roku"
+  },
+  {
+   "tekst": "Wyjaśniamy, jak skorzystać ze wsparcia",
+   "url": "https://wfosigw.katowice.pl/wyjasniamy-jak-skorzystac-ze-wsparcia"
+  },
+  {
+   "tekst": "Od dziś poszkodowani mogą ubiegać się o pomoc w programie Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/od-dzis-poszkodowani-moga-ubiegac-sie-o-pomoc-w-programie-czyste-powietrze"
+  },
+  {
+   "tekst": "Z węgla na biomasę – ekologiczny prezent pod choinkę dla chorzowskich franciszkanów!",
+   "url": "https://wfosigw.katowice.pl/z-wegla-na-biomase-ekologiczny-prezent-pod-choinke-dla-chorzowskich-franciszkanow"
+  },
+  {
+   "tekst": "Zmiana godzin pracy Funduszu 18 grudnia 2026 roku",
+   "url": "https://wfosigw.katowice.pl/zmiana-godzin-pracy-funduszu-18-grudnia-2026-roku"
+  }
+ ],
+ "archiwum": [
+  "https://open.spotify.com/show/0WkztEifkkvNgtrUEmLy7R?si=lEiZFLAISbegQCNjMYR1Dg",
+  "https://portal.wfosigw.katowice.pl",
+  "https://stara.wfosigw.katowice.pl/fundusze-europejskie.html",
+  "https://wfosigw.katowice.pl/category/aktualnosci",
+  "https://wfosigw.katowice.pl/dla-mediow",
+  "https://wfosigw.katowice.pl/dofinansowanie",
+  "https://wfosigw.katowice.pl/dofinansowanie/harmonogram-naborow-2026",
+  "https://wfosigw.katowice.pl/dofinansowanie/informacje-dla-pjb",
+  "https://wfosigw.katowice.pl/dofinansowanie/program-priorytetowy-czyste-powietrze",
+  "https://wfosigw.katowice.pl/dofinansowanie/wniosek-o-umorzenie",
+  "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania",
+  "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/typ_naboru-ciagly",
+  "https://wfosigw.katowice.pl/dofinansowanie/wzory-dokumentow-rozliczeniowych",
+  "https://wfosigw.katowice.pl/doradztwo-energetyczne-2-0",
+  "https://wfosigw.katowice.pl/gminni-operatorzy-programu-czyste-powietrze",
+  "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "https://wfosigw.katowice.pl/linia-kredytowa-lkd_2024",
+  "https://wfosigw.katowice.pl/mikroretencja",
+  "https://wfosigw.katowice.pl/mikroretencja/feniks",
+  "https://wfosigw.katowice.pl/mikroretencja/informacje-dla-grantobiorcow",
+  "https://wfosigw.katowice.pl/nowy-portal-beneficjenta",
+  "https://wfosigw.katowice.pl/o-funduszu",
+  "https://wfosigw.katowice.pl/o-funduszu/klauzule-informacyjne",
+  "https://wfosigw.katowice.pl/o-funduszu/podstawowe-dokumenty",
+  "https://wfosigw.katowice.pl/o-funduszu/zdrowy-pracownik",
+  "https://wfosigw.katowice.pl/od-dzis-poszkodowani-moga-ubiegac-sie-o-pomoc-w-programie-czyste-powietrze",
+  "https://wfosigw.katowice.pl/oferty-pracy-2",
+  "https://wfosigw.katowice.pl/ogloszenie-o-zmianie-programu-priorytetowego-czyste-powietrze-20-07-2026",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/formularze-kontaktowe-czyste-powietrze",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/kontakt-czyste-powietrze",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/nieodplatne-porady-prawne",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/punkty-przyjmowania-wnioskow-w-ramach-programu-czyste-powietrze",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/sprawdz_status_wniosku",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/status-platnosci",
+  "https://wfosigw.katowice.pl/wesolych-swiat-i-szczesliwego-nowego-roku",
+  "https://wfosigw.katowice.pl/wsparcie-dla-poszkodowanych-przez-nierzetelnych-wykonawcow",
+  "https://wfosigw.katowice.pl/wyjasniamy-jak-skorzystac-ze-wsparcia",
+  "https://wfosigw.katowice.pl/z-wegla-na-biomase-ekologiczny-prezent-pod-choinke-dla-chorzowskich-franciszkanow",
+  "https://wfosigw.katowice.pl/zasady-oznakowania-przedsiewziec-dofinansowanych-ze-srodkow-wfosigw-w-katowicach",
+  "https://wfosigw.katowice.pl/zmiana-godzin-pracy-funduszu-18-grudnia-2026-roku"
+ ]
+}

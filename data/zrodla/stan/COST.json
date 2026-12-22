@@ -3,7 +3,7 @@
  "adres": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "adres_koncowy": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
  "status": 200,
- "sprawdzono": "2026-12-21",
+ "sprawdzono": "2026-12-22",
  "wersja_regul": 2,
  "linki": [
   {
@@ -43,6 +43,10 @@
    "url": "https://www.cost.eu/publications"
   },
   {
+   "tekst": "COST Newsletter December 2026",
+   "url": "https://www.cost.eu/cost-newsletter-december-2026"
+  },
+  {
    "tekst": "COST in review 2026",
    "url": "https://www.cost.eu/cost-in-review-2026"
   },
@@ -53,10 +57,6 @@
   {
    "tekst": "10kLepGenomes WG3 Project Psyche Analysis Meeting 2027",
    "url": "https://www.cost.eu/cost-events/10klepgenomes-wg3-project-psyche-analysis-meeting-2027"
-  },
-  {
-   "tekst": "A new European network for pharmacogenomics-driven cardiovascular care",
-   "url": "https://www.cost.eu/cardiopharmagenet-pharmacogenomics-driven-cardiovascular-care"
   },
   {
    "tekst": "How to apply?",
@@ -92,6 +92,7 @@
   "https://www.cost.eu/cost-events/circafan-conference-february-2027-call-abstracts",
   "https://www.cost.eu/cost-events/women-in-engineering-workshop-online-faber-2026",
   "https://www.cost.eu/cost-in-review-2026",
+  "https://www.cost.eu/cost-newsletter-december-2026",
   "https://www.cost.eu/cost-newsletter-november-2026",
   "https://www.cost.eu/cupid-cancer-prevention-should-include-everyone",
   "https://www.cost.eu/events",

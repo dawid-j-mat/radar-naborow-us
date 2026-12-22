@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-21 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-22 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- Witamina D – ile to za dużo? Granice bezpiecznej suplementacji – https://naukasprawdza.uw.edu.pl/witamina-d-ile-to-za-duzo-granice-bezpiecznej-suplementacji/
-- Granty Nauka Sprawdza – https://naukasprawdza.uw.edu.pl/granty-nauka-sprawdza/
-- Skąd wiemy, że Wielka Lechia nie istniała? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-wielka-lechia-nie-istniala/
 - W jaki sposób dieta wpływa na nasze zdrowie psychiczne? Sprawdzamy, co mówi nauka – https://naukasprawdza.uw.edu.pl/w-jaki-sposob-dieta-wplywa-na-nasze-zdrowie-psychiczne-sprawdzamy-co-mowi-nauka/
-- Skąd wiemy, że ocieplenie klimatu to efekt działań człowieka? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-ocieplenie-klimatu-to-efekt-dzialan-czlowieka/
+- Smartwatche, słuchawki bezprzewodowe i Bluetooth. Czy jest się czego bać? – https://naukasprawdza.uw.edu.pl/smartwatche-sluchawki-bezprzewodowe-i-bluetooth-czy-jest-sie-czego-bac/
+- Jak nie dać się nabrać na dezinformację w nauce? Rozmowa z prof. Andrzejem Szeptyckim w „Rzeczpospolitej” – https://naukasprawdza.uw.edu.pl/jak-nie-dac-sie-nabrac-na-dezinformacje-w-nauce-rozmowa-z-prof-andrzejem-szeptyckim-w-rzeczpospolitej/
+- Mikrofalówka niszczy wartości odżywcze i powoduje raka? Sprawdzamy – https://naukasprawdza.uw.edu.pl/mikrofalowka-niszczy-wartosci-odzywcze-i-powoduje-raka-sprawdzamy/
+- Raporty kwartalne. Problematyczne informacje o nauce w Polsce – https://naukasprawdza.uw.edu.pl/raporty-kwartalne-problematyczne-informacje-o-nauce-w-polsce/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/

@@ -1,0 +1,42 @@
+{
+ "id": "MIEROSZEWSKI-KONKURS",
+ "adres": "https://mieroszewski.pl/en/open-competition",
+ "adres_koncowy": "https://mieroszewski.pl/en/open-competition",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Documents",
+   "url": "https://mieroszewski.pl/en/open-competition/documents"
+  },
+  {
+   "tekst": "Summaries",
+   "url": "https://mieroszewski.pl/en/open-competition/summaries"
+  },
+  {
+   "tekst": "otwartykonkurs.mieroszewski.pl",
+   "url": "https://otwartykonkurs.mieroszewski.pl?utm_source=chatgpt.com"
+  },
+  {
+   "tekst": "otwartykonkurs.mieroszewski.pl",
+   "url": "https://otwartykonkurs.mieroszewski.pl/users/login"
+  },
+  {
+   "tekst": "FAQ section",
+   "url": "https://mieroszewski.pl/en/open-competition/faq"
+  },
+  {
+   "tekst": "Find out more.",
+   "url": "https://mieroszewski.pl/en/ochrona-danych-osobowych"
+  }
+ ],
+ "archiwum": [
+  "https://mieroszewski.pl/en/ochrona-danych-osobowych",
+  "https://mieroszewski.pl/en/open-competition/documents",
+  "https://mieroszewski.pl/en/open-competition/faq",
+  "https://mieroszewski.pl/en/open-competition/summaries",
+  "https://otwartykonkurs.mieroszewski.pl/users/login",
+  "https://otwartykonkurs.mieroszewski.pl?utm_source=chatgpt.com"
+ ]
+}

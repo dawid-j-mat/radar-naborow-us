@@ -1,0 +1,697 @@
+{
+ "id": "PARP",
+ "adres": "https://www.parp.gov.pl/harmonogram-naborow",
+ "adres_koncowy": "https://www.parp.gov.pl/harmonogram-naborow",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "warunkami usług",
+   "url": "https://www.parp.gov.pl/open-tooltip"
+  },
+  {
+   "tekst": "Zamknij okno informacyjne",
+   "url": "https://www.parp.gov.pl/close-tooltip"
+  },
+  {
+   "tekst": "regulaminie ochrony danych osobowych",
+   "url": "https://www.parp.gov.pl/regulamin-ochrony-danych-osobowych?_ga=2.189418664.2089000167.1539244160-38521217.1534588793"
+  },
+  {
+   "tekst": "Sprawdź godziny i terminy dyżurów. Otwiera się w nowym oknie.",
+   "url": "http://www.parp.gov.pl/kontakt"
+  },
+  {
+   "tekst": "« Powrót",
+   "url": "https://www.parp.gov.pl/back"
+  },
+  {
+   "tekst": "Realizujesz projekt",
+   "url": "https://www.parp.gov.pl/component/grants/resources"
+  },
+  {
+   "tekst": "Szukasz dofinansowania",
+   "url": "https://www.parp.gov.pl/component/grants/grantss?sort=default&term%5B%5D=1&term%5B%5D=2&text_search="
+  },
+  {
+   "tekst": "finansowanie firmy",
+   "url": "https://www.parp.gov.pl/component/grants/grantss"
+  },
+  {
+   "tekst": "pomoc de minimis",
+   "url": "https://www.parp.gov.pl/component/site/site/pomoc-de-minimis"
+  },
+  {
+   "tekst": "szkolenia PARP",
+   "url": "https://www.parp.gov.pl/component/site/site/szkolenia-stacjonarne"
+  },
+  {
+   "tekst": "definicja MSP",
+   "url": "https://www.parp.gov.pl/component/site/site/definicja-msp"
+  },
+  {
+   "tekst": "Akademia PARP Darmowe kursy online dla Ciebie i Twojego biznesu.",
+   "url": "https://www.parp.gov.pl/component/site/site/kursy-online"
+  },
+  {
+   "tekst": "Akademia Transformacji Cyrkularnej dla Biznesu",
+   "url": "https://www.parp.gov.pl/component/site/site/akademia-transformacji"
+  },
+  {
+   "tekst": "Projekt Start-ups Are Us",
+   "url": "https://www.parp.gov.pl/component/site/site/start-ups-are-us"
+  },
+  {
+   "tekst": "Przemysł bez barier",
+   "url": "https://www.parp.gov.pl/component/site/site/przemysl-bez-barier"
+  },
+  {
+   "tekst": "Projekt MASTT2040",
+   "url": "https://www.parp.gov.pl/component/site/site/projekt-mastt2040"
+  },
+  {
+   "tekst": "Kompetencje przyszłości",
+   "url": "https://www.parp.gov.pl/component/site/site/kompetencje-przyszlosci"
+  },
+  {
+   "tekst": "Cyfryzacja firm Odkryj, jak dzięki cyfryzacji zwiększyć zyski i wydajność Twojej firmy. Skorzystaj z szkoleń i programów wsparcia finansowego, by zrealizować cyfrową transformację i otworzyć przed Twoim przedsiębiorstwem nowe możliwości roz",
+   "url": "https://www.parp.gov.pl/component/site/site/4digital"
+  },
+  {
+   "tekst": "Pilotaż Indywidualnych Kont Rozwojowych",
+   "url": "https://www.parp.gov.pl/component/site/site/probny--ikr"
+  },
+  {
+   "tekst": "Ścieżka SMART – nabór projektów B+R Celem działania jest rozwijanie i wzmacnianie zdolności badawczych i innowacyjnych przedsiębiorstw, ukierunkowane na wdrażanie innowacji produktowych lub procesowych oraz cyfryzację i transformację przeds",
+   "url": "https://www.parp.gov.pl/component/grants/grants/sciezka-smart"
+  },
+  {
+   "tekst": "Krajowe Centrum Bezpiecznej Transformacji Cyfrowej 01.07.2023 data rozpoczęcia rundy 31.12.2026 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/cybersec-krajowe-centrum-bezpiecznej-transformacji-cyfrowej"
+  },
+  {
+   "tekst": "Przedsiębiorcy kompetentni w GOZ 01.03.2024 data rozpoczęcia rundy 31.12.2026 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://goz.wgpr.pl"
+  },
+  {
+   "tekst": "Akademia GOZ 06.05.2024 data rozpoczęcia rundy 31.12.2026 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.akademiagoz.com.pl"
+  },
+  {
+   "tekst": "Przepis na rozwój - czas na niskoemisyjną GOZpodarkę 05.2024 data rozpoczęcia rundy 12.2026 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://hrp.com.pl/projekty/przepis-na-rozwoj-czas-na-niskoemisyjna-gozpodarke"
+  },
+  {
+   "tekst": "Start-ups Are Us – branża IT/ICT 12.11.2026 data rozpoczęcia rundy 05.01.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/start-ups-are-us---branza-it-ict"
+  },
+  {
+   "tekst": "Granty na Eurogranty 19.11.2026 data rozpoczęcia rundy 07.01.2027 data zakończenia rundy Nabór ma kilka rund. Koniec naboru: 31.03.2027",
+   "url": "https://www.parp.gov.pl/component/grants/grants/granty-na-eurogranty-1"
+  },
+  {
+   "tekst": "Platformy startowe dla nowych pomysłów – komponent IIb – Wsparcie rozwoju działalności gospodarczej startupu 06.10.2026 data rozpoczęcia rundy 14.01.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-dla-nowych-pomyslow-1-1-komponent-IIb"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://startsmartcee.org/ "
+  },
+  {
+   "tekst": "Konkurs Polski Produkt Przyszłości Celem konkursu Polski Produkt Przyszłości jest rozwój, promocja i umiędzynarodowienie najbardziej innowacyjnych produktów i technologii wytworzonych w Polsce. Maksymalne dofinansowanie: 200 000 zł 10.11.20",
+   "url": "https://www.parp.gov.pl/component/site/site/polski-produkt-przyszlosci"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://startupspark.sse.lodz.pl/spark-4-0"
+  },
+  {
+   "tekst": "Erasmus dla młodych przedsiębiorców Celem konkursu Erasmus dla młodych przedsiębiorców jest sfinansowanie przyszłym i początkującym przedsiębiorcom możliwości uczenia się od doświadczonych ludzi biznesu, prowadzących firmy w innych państwac",
+   "url": "https://www.parp.gov.pl/component/grants/grants/erasmus-dla-mlodych-przedsiebiorcow"
+  },
+  {
+   "tekst": "Platformy Startowe Start in… 18.03.2024 data rozpoczęcia rundy 31.01.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-start-in"
+  },
+  {
+   "tekst": "Program wsparcia mikro, małych i średnich firm w okresowych trudnościach 15.07.2024 data rozpoczęcia rundy 31.01.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.swo2.pl"
+  },
+  {
+   "tekst": "planowany nabór Platformy startowe dla nowych pomysłów, Komponent IIa – Wsparcie rozwoju działalności gospodarczej startupu 11.2026 data rozpoczęcia naboru 01.2027 data zakończenia naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/2023-platformy-startowe-dla-nowych-pomyslow-komponent-iia---wsparcie-rozwoju-dzialalnosci-gospodarczej-startupu"
+  },
+  {
+   "tekst": "Konkurs na powierzenie organizacji i prowadzenia sektorowych rad ds. kompetencji 10.12.2026 data rozpoczęcia rundy 01.02.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/konkurs-na-powierzenie-organizacji-i-prowadzenia-sektorowych-rad-ds-kompetencji"
+  },
+  {
+   "tekst": "Rozwój oferty Ośrodków Innowacji dla firm – oferta indywidualna 15.12.2026 data rozpoczęcia rundy 16.02.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/rozwoj-oferty-osrodkow-innowacji-dla-firm---oferta-indywidualna"
+  },
+  {
+   "tekst": "Konkurs AI w Praktyce: Od Wizji do Wdrożenia 26.11.2026 data rozpoczęcia rundy 05.03.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/site/site/konkurs-ai-w-praktyce-od-wizji-do-wdrozenia"
+  },
+  {
+   "tekst": "Horizon Bridge Maksymalne dofinansowanie: 66 000 zł 15.10.2026 data rozpoczęcia rundy 16.03.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/program-horizon-bridge"
+  },
+  {
+   "tekst": "Ścieżka SMART – nabór projektów dotyczących wdrożenia wyników prac B+R 21.01.2027 data rozpoczęcia rundy 16.03.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/sciezka-smart---nabor-projektow-dotyczacych-wdrozenia-wynikow-prac-b-r"
+  },
+  {
+   "tekst": "Wzrost konkurencyjności przedsiębiorstw poprzez zielone innowacje – w kierunku gospodarki cyrkularnej 30.12.2026 data rozpoczęcia rundy 31.03.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-towards-circular-economy"
+  },
+  {
+   "tekst": "Wzrost konkurencyjności przedsiębiorstw poprzez zielone innowacje – wzmocnienie rozwoju przedsiębiorstw prowadzonych przez kobiety 30.12.2026 data rozpoczęcia rundy 31.03.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://www.industrylab.pl "
+  },
+  {
+   "tekst": "Promocja marki innowacyjnych MŚP 19.01.2027 data rozpoczęcia rundy 29.04.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/promocja-marki-innowacyjnych-msp"
+  },
+  {
+   "tekst": "Centrum wsparcia MŚP w okresowych trudnościach 26.08.2024 data rozpoczęcia rundy 30.04.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.centrumwsparciamsp.com.pl"
+  },
+  {
+   "tekst": "Kompleksowy program wsparcia firm w okresowych trudnościach 26.08.2024 data rozpoczęcia rundy 30.04.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.programwsparciafirm.com.pl"
+  },
+  {
+   "tekst": "Kompleksowe wsparcie firm w okresowych trudnościach 27.08.2024 data rozpoczęcia rundy 30.04.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.kompleksowewsparciefirm.com.pl"
+  },
+  {
+   "tekst": "Wsparcie firm w okresowych trudnościach – oferta dla przedsiębiorców 24.06.2024 data rozpoczęcia rundy 30.04.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/wsparcie-firm-w-okresowych-trudnosciach---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Platformy startowe dla nowych pomysłów 18.03.2024 data rozpoczęcia rundy 10.05.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-dla-nowych-pomyslow-1"
+  },
+  {
+   "tekst": "Platforma Startowa Unicorn Hub – edycja II 18.03.2024 data rozpoczęcia rundy 10.05.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/platforma-startowa-unicorn-hub---edycja-ii"
+  },
+  {
+   "tekst": "Dyrektywa EAA - Nowe możliwości dla biznesu 17.02.2025 data rozpoczęcia rundy 31.05.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://dyrektywaeaa.certes.pl"
+  },
+  {
+   "tekst": "Gospodarka Obiegu Zamkniętego - Nowe Możliwości Dla Biznesu 15.04.2024 data rozpoczęcia rundy 30.06.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://gozdlabiznesu.pl"
+  },
+  {
+   "tekst": "GOZ – to się opłaca – oferta dla przedsiębiorców 31.03.2024 data rozpoczęcia rundy 30.06.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/goz---to-sie-oplaca---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Przepis na Rozwój - Dostępność Dyrektywa EAA 17.02.2025 data rozpoczęcia rundy 30.06.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://hrpgrants.com.pl/projekty/przepis-na-rozwoj-dostepnosc-dyrektywa-eaa"
+  },
+  {
+   "tekst": "I-D-EAA Academy. Dyrektywa EAA w praktyce 17.02.2025 data rozpoczęcia rundy 31.07.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://dyrektywaeaa.pl"
+  },
+  {
+   "tekst": "Startup Booster Poland – Scale Up Green (oferta dla startupów) Maksymalne dofinansowanie: 400 000 PLN 30.01.2026 data rozpoczęcia rundy 30.09.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/startup-booster-poland---Scale-Up-Green"
+  },
+  {
+   "tekst": "Dyrektywa EAA - przystępnie o dostępności cyfrowej 17.02.2025 data rozpoczęcia rundy 30.09.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "http://cyfrowadostepnosc.eu"
+  },
+  {
+   "tekst": "Dyrektywa EAA - szkolenia i doradztwo dla przedsiębiorstw 17.02.2025 data rozpoczęcia rundy 31.10.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://dyrektywaeaa.adninstytut.pl"
+  },
+  {
+   "tekst": "Dyrektywa EAA bez tajemnic - wsparcie szkoleniowo-doradcze dla firm 17.02.2025 data rozpoczęcia rundy 31.10.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://dyrektywaeaa.kdkinfo.pl"
+  },
+  {
+   "tekst": "Podniesienie kompetencji kadr Podmiotów BUR – oferta dla dostawców usług i trenerów BUR 17.03.2025 data rozpoczęcia rundy 30.11.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/podniesienie-kompetencji-kadr-podmiotow-bur---oferta-dla-dostawcow-uslug-i-trenerow-bur"
+  },
+  {
+   "tekst": "Akademia dostępności - Dyrektywa EAA 17.02.2025 data rozpoczęcia rundy 30.11.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "http://akademiadostepnoscieaa.wgpr.pl"
+  },
+  {
+   "tekst": "Dostępność Dyrektywa EAA – oferta dla przedsiębiorców 17.02.2025 data rozpoczęcia rundy 31.12.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/dostepnosc-dyrektywa-eaa---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Dostępna Firma - Dyrektywa EAA 17.02.2025 data rozpoczęcia rundy 31.12.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "http://www.dyrektywa-eaa.pl"
+  },
+  {
+   "tekst": "Zielone rekomendacje – oferta dla przedsiębiorców 18.06.2025 data rozpoczęcia rundy 31.12.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/zielone-rekomendacje---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Dostępność szansą na rozwój 3 – oferta dla przedsiębiorców 01.2025 data rozpoczęcia rundy 12.2027 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/dostepnosc-szansa-na-rozwoj-3---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Startup Booster Poland – Startups Exchange (oferta dla startupów) Maksymalne dofinansowanie: 100 000 PLN 23.09.2026 data rozpoczęcia rundy 07.01.2028 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/startup-booster-poland---Startups-Exchange-oferta-dla-startupow"
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://sektorlotniczy.marr.com.pl/ "
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://certes-kompetencjefinansowe.pl/ "
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://certes-solidnefundamenty.pl"
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://certes-rozwojecommerce.pl/ "
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://wpm.akademiaslaska.pl"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://www.inkubator.kalisz.pl/ "
+  },
+  {
+   "tekst": "Kompetencje z automatyzacji dla transformacji cyfrowej - oferta dla przedsiębiorców To ogólnopolski program o wartości 78 mln zł, realizowany za pośrednictwem operatorów działających w sześciu makroregionach. 09.2026 data rozpoczęcia rundy ",
+   "url": "https://www.parp.gov.pl/component/grants/grants/kompetencje-z-automatyzacji-dla-transformacji-cyfrowej-oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Pożyczki na cyfrową i zieloną transformację przedsiębiorstw 02.11.2026 data rozpoczęcia rundy 31.03.2029 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/pozyczki-na-cyfrowa-i-zielona-transformacje-przedsiebiorstw"
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://www.parp.gov.pl/www.opiekunjutra.pl"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://www.parp.gov.pl/www.oditk.pl "
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://www.parp.gov.pl/www.ochrona.fundacjainicjatyw.eu "
+  },
+  {
+   "tekst": "Kluczowe Kompetencje - Sektor Architektura i Urbanistyka 01.01.2026 data rozpoczęcia rundy 31.12.2029 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://kompetencjeaiu.fundacjainicjatyw.eu/ "
+  },
+  {
+   "tekst": "Kluczowe Kompetencje - Sektor Energetyka OZE 01.01.2026 data rozpoczęcia rundy 31.12.2029 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://oze.fundacjainicjatyw.eu"
+  },
+  {
+   "tekst": "Przejdź na stronę Akceleratora",
+   "url": "https://www.parp.gov.pl/www.itc.darr.pl"
+  },
+  {
+   "tekst": "Przejdź na stronę Operatora",
+   "url": "https://www.parp.gov.pl/www.turystyka.darr.pl"
+  },
+  {
+   "tekst": "Kluczowe kompetencje dla sektorów – oferta dla przedsiębiorców 01.2026 data rozpoczęcia rundy 12.2029 data zakończenia rundy To już ostatnia runda naboru",
+   "url": "https://www.parp.gov.pl/component/grants/grants/kluczowe-kompetencje-dla-sektorow---oferta-dla-przedsiebiorcow"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje 17 grudnia 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/21122026Harmonogram-naborow-FERS-IVQ2026-podpisany.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 9 listopada 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/XXI_aktualizacja_harmonogramu_naborow_FENG.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 25 września 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_-FEPW-wrzesien-2026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2022 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/POPW_Harmonogram-naborw_wersja_III_20052022.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POIR na 2021 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborw_POIR_0723072021.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POWER na 2021 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM-NABORW-POWER_ost.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2021 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Za_1_Aktualizacja-harmonogramu-naboru_112POPW_20211026.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POWER na 2020 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_POWER_30042020.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POIR na 2020 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-POIR-na-rok-2020_20201202.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2020 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/harmonogram-naborw-POPW-na-rok-2020_200814.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje 30 września 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FERS_od-30.09.2026-r.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 03 lipca 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_Naborow-FEPW_3.07.2026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 1 lipca 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/XIX_aktualizacja_harmonogramu_naborow_FENG-01_07_2026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 24 czerwca 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FERS---aktualizacja-z-dnia-24-czerwca-2026-r.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 2 kwietnia 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FENG_2.04.2026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 31 marca 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_FERS_aktualizacja_I_kw_2026_final_31032026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 25 marca 2026",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_Naborow-FEPW_25.03.2026.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 22 grudnia 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Aktualizacja_harmonogramu_FERS_grudzien23122025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 15 grudnia 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/15.12XVII_aktualizacja_harmonogramu_naborow_FENG_17122025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 5 grudnia 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/harmonogram_fepw_grudzien2025_09122025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 3 października 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/0XVI_aktualizacja_harmonogram_FENG_03112025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 29 września 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/30092025Aktualizacja_harmonogramu_FERS_III_kwartal_2025_30092025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 23 września 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_23092025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 7 lipca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_7072025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 1 lipca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_1.07.2025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 30 czerwca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FERS_czerwiec2025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 25 czerwca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_25062025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 29 maja 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_29052025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 28 marca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_280325.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 28 marca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_marzec_2025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 24 marca 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od-24.03.2025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 17 lutego 2025",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow_FEPW_17022025.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 23 grudnia 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskow-FENG_obowiazuje-od-23.12.2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 24 grudnia 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_dla_FERS_aktualizacja_IVkw.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 19 grudnia 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od-19.12.2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 30 września 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskow_FENG_obowiazuje-od-30.09.24_07_10_2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 30 września 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od30.09.2024_07_10_2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS obowiązuje od 30 września 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_dla_FERS_aktualizacja_IIIkw-30_09_2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 27 marca 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FENG_harmonogram-naborow_od-27.03.2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 22 marca 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_od_22.03.2024_25032024.xlsx"
+  },
+  {
+   "tekst": "Harmonogramu naboru wniosków FEPW",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_22122023.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG obowiązuje od 28 grudnia 2023",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_29.12.2023.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW obowiązuje od 31 stycznia 2024",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_od_31.01.2024.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FENG_harmonogram_naborow_17.10.23-r.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FERS",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FERS_27062024-3.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FEPW",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FEPW_harmonogram_naboru_30.09.23.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG na 2023 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FENG-harmonogram-naborow-30.09.2023.xlsx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG na 2023 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FENG-Harmonogram-naborw-23.05.23.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków FENG na 2023 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/FENG-Harmonogram-naborw-31.03.23.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2022 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-POPW-2022-jednol.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POIR na 2019 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-PARP_POIR_2019_20191031.docx"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2019 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-wnioskow-POPW-2019-271118.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POWER na 2019 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskw_29.10.2019_FINAL_191029.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POIR na 2018 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogramu-PARP-POIR-2018--zmiana-nr-2-w-2-3-3-20180926.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POPW na 2018 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-wnioskow-POPW-2018.pdf"
+  },
+  {
+   "tekst": "Harmonogram naboru wniosków POWER na 2018 rok",
+   "url": "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naboru-wniosk--w-POWER-na-2018-rok-v20180830.pdf"
+  }
+ ],
+ "archiwum": [
+  "http://akademiadostepnoscieaa.wgpr.pl",
+  "http://cyfrowadostepnosc.eu",
+  "http://www.dyrektywa-eaa.pl",
+  "http://www.parp.gov.pl/kontakt",
+  "https://certes-kompetencjefinansowe.pl/ ",
+  "https://certes-rozwojecommerce.pl/ ",
+  "https://certes-solidnefundamenty.pl",
+  "https://dyrektywaeaa.adninstytut.pl",
+  "https://dyrektywaeaa.certes.pl",
+  "https://dyrektywaeaa.kdkinfo.pl",
+  "https://dyrektywaeaa.pl",
+  "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses",
+  "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-towards-circular-economy",
+  "https://goz.wgpr.pl",
+  "https://gozdlabiznesu.pl",
+  "https://hrp.com.pl/projekty/przepis-na-rozwoj-czas-na-niskoemisyjna-gozpodarke",
+  "https://hrpgrants.com.pl/projekty/przepis-na-rozwoj-dostepnosc-dyrektywa-eaa",
+  "https://kompetencjeaiu.fundacjainicjatyw.eu/ ",
+  "https://oze.fundacjainicjatyw.eu",
+  "https://sektorlotniczy.marr.com.pl/ ",
+  "https://startsmartcee.org/ ",
+  "https://startupspark.sse.lodz.pl/spark-4-0",
+  "https://wpm.akademiaslaska.pl",
+  "https://www.akademiagoz.com.pl",
+  "https://www.centrumwsparciamsp.com.pl",
+  "https://www.industrylab.pl ",
+  "https://www.inkubator.kalisz.pl/ ",
+  "https://www.kompleksowewsparciefirm.com.pl",
+  "https://www.parp.gov.pl//storage/grants/schedule/0XVI_aktualizacja_harmonogram_FENG_03112025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/15.12XVII_aktualizacja_harmonogramu_naborow_FENG_17122025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/21122026Harmonogram-naborow-FERS-IVQ2026-podpisany.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/30092025Aktualizacja_harmonogramu_FERS_III_kwartal_2025_30092025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Aktualizacja_harmonogramu_FERS_grudzien23122025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/FENG-Harmonogram-naborw-23.05.23.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/FENG-Harmonogram-naborw-31.03.23.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/FENG-harmonogram-naborow-30.09.2023.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/FENG_harmonogram-naborow_od-27.03.2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/FENG_harmonogram_naborow_17.10.23-r.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/FEPW_harmonogram_naboru_30.09.23.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM-NABORW-POWER_ost.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_22122023.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_23092025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_od_22.03.2024_25032024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FEPW_od_31.01.2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_NABOROW_FERS_27062024-3.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/HARMONOGRAM_POWER_30042020.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FENG_2.04.2026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FERS---aktualizacja-z-dnia-24-czerwca-2026-r.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-FERS_od-30.09.2026-r.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-wnioskow-POPW-2018.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow-wnioskow-POPW-2019-271118.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborow_FEPW_17022025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naboru-wniosk--w-POWER-na-2018-rok-v20180830.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-PARP_POIR_2019_20191031.docx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-POIR-na-rok-2020_20201202.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram-naborw-POPW-2022-jednol.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_FERS_aktualizacja_I_kw_2026_final_31032026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_Naborow-FEPW_25.03.2026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_Naborow-FEPW_3.07.2026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_-FEPW-wrzesien-2026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_25062025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_280325.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_29.12.2023.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FENG_29052025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_1.07.2025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_7072025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od-19.12.2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od-24.03.2025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FEPW_od30.09.2024_07_10_2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_FERS_czerwiec2025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_dla_FERS_aktualizacja_IIIkw-30_09_2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_dla_FERS_aktualizacja_IVkw.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborow_marzec_2025.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskow-FENG_obowiazuje-od-23.12.2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskow_FENG_obowiazuje-od-30.09.24_07_10_2024.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naboru_wnioskw_29.10.2019_FINAL_191029.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogram_naborw_POIR_0723072021.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/Harmonogramu-PARP-POIR-2018--zmiana-nr-2-w-2-3-3-20180926.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/POPW_Harmonogram-naborw_wersja_III_20052022.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/XIX_aktualizacja_harmonogramu_naborow_FENG-01_07_2026.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/XXI_aktualizacja_harmonogramu_naborow_FENG.xlsx",
+  "https://www.parp.gov.pl//storage/grants/schedule/Za_1_Aktualizacja-harmonogramu-naboru_112POPW_20211026.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/harmonogram-naborw-POPW-na-rok-2020_200814.pdf",
+  "https://www.parp.gov.pl//storage/grants/schedule/harmonogram_fepw_grudzien2025_09122025.xlsx",
+  "https://www.parp.gov.pl/back",
+  "https://www.parp.gov.pl/close-tooltip",
+  "https://www.parp.gov.pl/component/grants/grants/2023-platformy-startowe-dla-nowych-pomyslow-komponent-iia---wsparcie-rozwoju-dzialalnosci-gospodarczej-startupu",
+  "https://www.parp.gov.pl/component/grants/grants/cybersec-krajowe-centrum-bezpiecznej-transformacji-cyfrowej",
+  "https://www.parp.gov.pl/component/grants/grants/dostepnosc-dyrektywa-eaa---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/dostepnosc-szansa-na-rozwoj-3---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/erasmus-dla-mlodych-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/goz---to-sie-oplaca---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/granty-na-eurogranty-1",
+  "https://www.parp.gov.pl/component/grants/grants/kluczowe-kompetencje-dla-sektorow---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/kompetencje-z-automatyzacji-dla-transformacji-cyfrowej-oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/konkurs-na-powierzenie-organizacji-i-prowadzenia-sektorowych-rad-ds-kompetencji",
+  "https://www.parp.gov.pl/component/grants/grants/platforma-startowa-unicorn-hub---edycja-ii",
+  "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-dla-nowych-pomyslow-1",
+  "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-dla-nowych-pomyslow-1-1-komponent-IIb",
+  "https://www.parp.gov.pl/component/grants/grants/platformy-startowe-start-in",
+  "https://www.parp.gov.pl/component/grants/grants/podniesienie-kompetencji-kadr-podmiotow-bur---oferta-dla-dostawcow-uslug-i-trenerow-bur",
+  "https://www.parp.gov.pl/component/grants/grants/pozyczki-na-cyfrowa-i-zielona-transformacje-przedsiebiorstw",
+  "https://www.parp.gov.pl/component/grants/grants/program-horizon-bridge",
+  "https://www.parp.gov.pl/component/grants/grants/promocja-marki-innowacyjnych-msp",
+  "https://www.parp.gov.pl/component/grants/grants/rozwoj-oferty-osrodkow-innowacji-dla-firm---oferta-indywidualna",
+  "https://www.parp.gov.pl/component/grants/grants/sciezka-smart",
+  "https://www.parp.gov.pl/component/grants/grants/sciezka-smart---nabor-projektow-dotyczacych-wdrozenia-wynikow-prac-b-r",
+  "https://www.parp.gov.pl/component/grants/grants/start-ups-are-us---branza-it-ict",
+  "https://www.parp.gov.pl/component/grants/grants/startup-booster-poland---Scale-Up-Green",
+  "https://www.parp.gov.pl/component/grants/grants/startup-booster-poland---Startups-Exchange-oferta-dla-startupow",
+  "https://www.parp.gov.pl/component/grants/grants/wsparcie-firm-w-okresowych-trudnosciach---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grants/zielone-rekomendacje---oferta-dla-przedsiebiorcow",
+  "https://www.parp.gov.pl/component/grants/grantss",
+  "https://www.parp.gov.pl/component/grants/grantss?sort=default&term%5B%5D=1&term%5B%5D=2&text_search=",
+  "https://www.parp.gov.pl/component/grants/resources",
+  "https://www.parp.gov.pl/component/site/site/4digital",
+  "https://www.parp.gov.pl/component/site/site/akademia-transformacji",
+  "https://www.parp.gov.pl/component/site/site/definicja-msp",
+  "https://www.parp.gov.pl/component/site/site/kompetencje-przyszlosci",
+  "https://www.parp.gov.pl/component/site/site/konkurs-ai-w-praktyce-od-wizji-do-wdrozenia",
+  "https://www.parp.gov.pl/component/site/site/kursy-online",
+  "https://www.parp.gov.pl/component/site/site/polski-produkt-przyszlosci",
+  "https://www.parp.gov.pl/component/site/site/pomoc-de-minimis",
+  "https://www.parp.gov.pl/component/site/site/probny--ikr",
+  "https://www.parp.gov.pl/component/site/site/projekt-mastt2040",
+  "https://www.parp.gov.pl/component/site/site/przemysl-bez-barier",
+  "https://www.parp.gov.pl/component/site/site/start-ups-are-us",
+  "https://www.parp.gov.pl/component/site/site/szkolenia-stacjonarne",
+  "https://www.parp.gov.pl/open-tooltip",
+  "https://www.parp.gov.pl/regulamin-ochrony-danych-osobowych?_ga=2.189418664.2089000167.1539244160-38521217.1534588793",
+  "https://www.parp.gov.pl/www.itc.darr.pl",
+  "https://www.parp.gov.pl/www.ochrona.fundacjainicjatyw.eu ",
+  "https://www.parp.gov.pl/www.oditk.pl ",
+  "https://www.parp.gov.pl/www.opiekunjutra.pl",
+  "https://www.parp.gov.pl/www.turystyka.darr.pl",
+  "https://www.programwsparciafirm.com.pl",
+  "https://www.swo2.pl"
+ ]
+}

@@ -1,69 +1,27 @@
 {
  "id": "DAAD",
  "adres": "https://www.daad.pl/pl/",
- "adres_koncowy": "https://www.daad.pl/pl/",
+ "adres_koncowy": "https://www.daad-interim.de/de/",
  "status": 200,
- "sprawdzono": "2026-12-21",
+ "sprawdzono": "2026-12-22",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "Więcej informacji",
-   "url": "https://www.daad.pl/pl/o-nas"
+   "tekst": "Opfer eines Cyberangriffs",
+   "url": "https://www.presseportal.de/pm/59097/6414769"
   },
   {
-   "tekst": "Ikona linków zewnętrznych Więcej",
-   "url": "https://www.daad-ukraine.org/en"
+   "tekst": "hier weitere Informationen.",
+   "url": "https://www.daad-interim.de/de/moodle-de"
   },
   {
-   "tekst": "Idziemy na studia do Niemiec - warsztaty online",
-   "url": "https://www.daad.pl/pl/2026/12/02/idziemy-na-studia-do-niemiec-warsztaty-dla-poczatkujacych-3"
-  },
-  {
-   "tekst": "Aplikacja na studia medyczne w Niemczech - warsztaty online",
-   "url": "https://www.daad.pl/pl/2026/11/05/aplikacja-na-studia-medyczne-w-niemczech-warsztaty-online-3"
-  },
-  {
-   "tekst": "Polsko-Niemieckie Spotkania Naukowe",
-   "url": "https://www.daad.pl/pl/2026/11/04/dpwb_2026-11-17"
-  },
-  {
-   "tekst": "DAAD wspiera utworzenie nowego Centrum Studiów o Niemczech i Europie w Polsce",
-   "url": "https://www.daad.pl/pl/2026/10/21/centrum-studiow-o-niemczech-i-europie-w-polsce"
-  },
-  {
-   "tekst": "Pokaż wszystkie artykuły",
-   "url": "https://www.daad.pl/pl/o-nas/aktualnosci"
-  },
-  {
-   "tekst": "Więcej informacji o Study future technologies in Stuttgart - Germany’s innovation hub!",
-   "url": "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
-  },
-  {
-   "tekst": "Więcej informacji o CERES Master: Shape the Future",
-   "url": "https://www.daad.pl/pl/university-ad/nuernberg-ma-ceres-261203"
-  },
-  {
-   "tekst": "Więcej informacji o A Master’s program for geoscientists of the future",
-   "url": "https://www.daad.pl/pl/university-ad/erlangen-fau-esde-261201"
-  },
-  {
-   "tekst": "Więcej informacji o English-taught Bachelor’s and Master’s programs at Hof University",
-   "url": "https://www.daad.pl/pl/university-ad/hof-hs-io-ma-ba-260801"
-  },
-  {
-   "tekst": "Więcej informacji o Study in Berlin - MBA & International Master’s Programmes",
-   "url": "https://www.daad.pl/pl/university-ad/berlin-hwr-bps-261201"
-  },
-  {
-   "tekst": "Więcej informacji o Advance your career with an MBA from Pforzheim University - one of the leading Business Schools in Germany!",
-   "url": "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120"
-  },
-  {
-   "tekst": "Więcej informacji o Beyond data: MSc Project Management & Data Science - Berlin",
-   "url": "https://www.daad.pl/pl/university-ad/berlin-htw-mpmd-261101"
+   "tekst": "https://www.bsi.bund.de",
+   "url": "https://www.bsi.bund.de"
   }
  ],
  "archiwum": [
+  "https://www.bsi.bund.de",
+  "https://www.daad-interim.de/de/moodle-de",
   "https://www.daad-ukraine.org/en",
   "https://www.daad.pl/pl/2026/10/05/stypendium-na-letni-kurs-jezyka-niemieckiego-w-niemczech-spotkania-informacyjne-2",
   "https://www.daad.pl/pl/2026/10/21/centrum-studiow-o-niemczech-i-europie-w-polsce",
@@ -91,7 +49,7 @@
   "https://www.daad.pl/pl/university-ad/hof-hs-io-ma-ba-260801",
   "https://www.daad.pl/pl/university-ad/nuernberg-ma-ceres-261203",
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
-  "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915"
- ],
- "ostatni_blad": "HTTP 403"
+  "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915",
+  "https://www.presseportal.de/pm/59097/6414769"
+ ]
 }

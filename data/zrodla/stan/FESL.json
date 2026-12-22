@@ -1,0 +1,247 @@
+{
+ "id": "FESL",
+ "adres": "https://funduszeue.slaskie.pl/lsi/nabory?slownik_instytucja_id=&slownik_poziom_wdrazania_id=&status=trwajacy",
+ "adres_koncowy": "https://funduszeue.slaskie.pl/lsi/nabory?slownik_instytucja_id=&slownik_poziom_wdrazania_id=&status=trwajacy",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Trwa ocena spełnienia standardów dostępności w programie FE SL 2021-2027",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/trwa-ocena-spelnienia-standardow-dostepnosci-w-programie-fesl"
+  },
+  {
+   "tekst": "Ruszają badania ankietowe w ramach ewaluacji sposobu wdrażania FE SL 2021-2027 w zakresie zgodności z zasadami równościowymi",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/badania-ankietowe-w-ramach-ewaluacji"
+  },
+  {
+   "tekst": "Bezpieczeństwo w CST2021, SM EFS, LSI2021",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/bezpieczenstwo-cst2021-sm-efs-lsi2021"
+  },
+  {
+   "tekst": "2.2 Efektywność energetyczna budynków użyteczności publicznej – ZIT - wyniki naboru i aktualizacja regulaminu",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/2.2-wyniki_naboru"
+  },
+  {
+   "tekst": "7.5 Strategiczne projekty dla obszaru usług społecznych - zmiana terminu roztrzygnięcia naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/zmiana_terminu_7.5"
+  },
+  {
+   "tekst": "3.3 Regionalne Trasy Rowerowe - ZIT - aktualizacja wyników naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/3.3-wyniki-naboru"
+  },
+  {
+   "tekst": "14.1 Odbudowa dróg lokalnych - wyniki naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/14.1-wyniki-naboru"
+  },
+  {
+   "tekst": "Aktualizacja harmonogramu naborów wniosków o dofinansowanie",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/aktualizacja-harmonogramuv18"
+  },
+  {
+   "tekst": "5.13 Zdrowy pracownik - wnioski zakwalifikowane do etapu negocjacji",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/etap_negocjacji"
+  },
+  {
+   "tekst": "10.03. Wsparcie MŚP na rzecz transformacji, Przemysł czasu wolnego w MŚP - rozpoczynamy ocenę",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/wsparcie_msp_na_rzecz_transf_przemysl_czasu_wolnego"
+  },
+  {
+   "tekst": "8.5 E-zdrowie – zmiana terminu rozstrzygnięcia naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/8.5-e-zdrowie-zmiana-terminu-rozstrzygni%C4%99cia-naboru"
+  },
+  {
+   "tekst": "5.11 Równość szans na rynku pracy (Typ 4) - lista wniosków skierowanych do negocjacji",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/5.11-akt-wynikow_20261216"
+  },
+  {
+   "tekst": "2.3 Efektywność energetyczna budynków mieszkalnych – aktualizacja regulaminu",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/2.3-efektywnosc-energetyczna-budynkow-mieszkalnych-aktualizacja-regulaminu"
+  },
+  {
+   "tekst": "8.6 Infrastruktura ochrony zdrowia - aktualizacja wyników naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/8.6-infrastruktura-ochrony-zdrowia-aktualizacja-wynik%C3%B3w-naboru"
+  },
+  {
+   "tekst": "8.6 Infrastruktura ochrony zdrowia - wyniki naboru i aktualizacja regulaminu",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/8.6-infrastruktura-ochrony-zdrowia-wyniki-naboru-i-aktualizacja-regulaminu"
+  },
+  {
+   "tekst": "9.2 Rozwój ZIT – wyniki naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/9.2-rozwoj-zit-wyniki-naboru-1"
+  },
+  {
+   "tekst": "17.6 Szkolenia podwójnego zastosowania (SPZ) – IF – wyniki naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/wyniki-naboru-17-6-spz-if-121526"
+  },
+  {
+   "tekst": "IX posiedzenie Grupy roboczej ds. rewitalizacji",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/ix-posiedzenie-grupy-roboczej-ds.-rewitalizacji"
+  },
+  {
+   "tekst": "10.19 Outplacement FST - wnioski zakwalifikowane do etapu negocjacji",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/10.19-nagocjacje_20261211"
+  },
+  {
+   "tekst": "2.10 Wzmocnienie potencjału służb ratowniczych - aktualizacja wyników naboru",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/2.10-wzmocnienie-potencjalu-sluzb-ratowniczych-aktualizacja-wynik%C3%B3w-naboru"
+  },
+  {
+   "tekst": "zobacz więcej Aktualności",
+   "url": "https://funduszeue.slaskie.pl/web/guest/aktualnosci"
+  },
+  {
+   "tekst": "Mobilny Punkt Informacyjny Funduszy Europejskich w Sosnowcu",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/mpi_sosno_08012027"
+  },
+  {
+   "tekst": "Mobilny Punkt Informacyjny Funduszy Europejskich w Mysłowicach",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/mobilny-punkt-informacyjny-funduszy-europejskich-w-mys%C5%82owicach"
+  },
+  {
+   "tekst": "Dofinansowanie na szkolenia z Funduszy Europejskich",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/spot_inf_jaworzno_19012027"
+  },
+  {
+   "tekst": "zobacz więcej WYDARZEŃ",
+   "url": "https://funduszeue.slaskie.pl/web/guest/wydarzenia"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-248"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-249"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-250"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/szop-wersja-26"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/przewodnik-efrr-wersja-14"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/zestawienie-dok-effr-v-7"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/wzory-umowy/porozumienia/podjecia-decyzji-o-dofinansowanie-projektu-dfr-aktualizacja"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/protokol-z-komitetu-monitorujcego-xviii-posiedzenie"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/uchwa%C5%82y-komitetu-monitorujacego-xix-posiedzenie-uchwaly-nr-241-247"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/szczegolowy-opis-priorytetow-programu-fesl-2021-2027-wersja-25"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/wytyczne-dotyczace-realizacji-zasad-rownosciowych-2021-2027"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v.17"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/uchwaly-km-nr-228-240"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-sl-2021-zamowienia-publiczne-1.12.2"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-uzytkownika-sl2021-2.4.15"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-uzytkownika-sl-2021-2.4.23"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/szop-24"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/przewodnik-wersja13"
+  },
+  {
+   "tekst": "Zobacz szczegóły",
+   "url": "https://funduszeue.slaskie.pl/web/guest/w/protokol-km-xvii"
+  },
+  {
+   "tekst": "Przejdź do wyszukiwarki wsparcia",
+   "url": "https://funduszeue.slaskie.pl/nabory/lsi"
+  },
+  {
+   "tekst": "Polityce Prywatności",
+   "url": "https://bip.slaskie.pl/polityka-prywatnosci.html"
+  }
+ ],
+ "archiwum": [
+  "https://bip.slaskie.pl/polityka-prywatnosci.html",
+  "https://funduszeue.slaskie.pl/nabory/lsi",
+  "https://funduszeue.slaskie.pl/web/guest/aktualnosci",
+  "https://funduszeue.slaskie.pl/web/guest/w/10.19-nagocjacje_20261211",
+  "https://funduszeue.slaskie.pl/web/guest/w/14.1-wyniki-naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/2.10-wzmocnienie-potencjalu-sluzb-ratowniczych-aktualizacja-wynik%C3%B3w-naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/2.2-wyniki_naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/2.3-efektywnosc-energetyczna-budynkow-mieszkalnych-aktualizacja-regulaminu",
+  "https://funduszeue.slaskie.pl/web/guest/w/3.3-wyniki-naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/5.11-akt-wynikow_20261216",
+  "https://funduszeue.slaskie.pl/web/guest/w/8.5-e-zdrowie-zmiana-terminu-rozstrzygni%C4%99cia-naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/8.6-infrastruktura-ochrony-zdrowia-aktualizacja-wynik%C3%B3w-naboru",
+  "https://funduszeue.slaskie.pl/web/guest/w/8.6-infrastruktura-ochrony-zdrowia-wyniki-naboru-i-aktualizacja-regulaminu",
+  "https://funduszeue.slaskie.pl/web/guest/w/9.2-rozwoj-zit-wyniki-naboru-1",
+  "https://funduszeue.slaskie.pl/web/guest/w/aktualizacja-harmonogramuv18",
+  "https://funduszeue.slaskie.pl/web/guest/w/badania-ankietowe-w-ramach-ewaluacji",
+  "https://funduszeue.slaskie.pl/web/guest/w/bezpieczenstwo-cst2021-sm-efs-lsi2021",
+  "https://funduszeue.slaskie.pl/web/guest/w/etap_negocjacji",
+  "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v.17",
+  "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
+  "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-sl-2021-zamowienia-publiczne-1.12.2",
+  "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-uzytkownika-sl-2021-2.4.23",
+  "https://funduszeue.slaskie.pl/web/guest/w/instrukcja-uzytkownika-sl2021-2.4.15",
+  "https://funduszeue.slaskie.pl/web/guest/w/ix-posiedzenie-grupy-roboczej-ds.-rewitalizacji",
+  "https://funduszeue.slaskie.pl/web/guest/w/mobilny-punkt-informacyjny-funduszy-europejskich-w-mys%C5%82owicach",
+  "https://funduszeue.slaskie.pl/web/guest/w/mpi_sosno_08012027",
+  "https://funduszeue.slaskie.pl/web/guest/w/protokol-km-xvii",
+  "https://funduszeue.slaskie.pl/web/guest/w/protokol-z-komitetu-monitorujcego-xviii-posiedzenie",
+  "https://funduszeue.slaskie.pl/web/guest/w/przewodnik-efrr-wersja-14",
+  "https://funduszeue.slaskie.pl/web/guest/w/przewodnik-wersja13",
+  "https://funduszeue.slaskie.pl/web/guest/w/spot_inf_jaworzno_19012027",
+  "https://funduszeue.slaskie.pl/web/guest/w/szczegolowy-opis-priorytetow-programu-fesl-2021-2027-wersja-25",
+  "https://funduszeue.slaskie.pl/web/guest/w/szop-24",
+  "https://funduszeue.slaskie.pl/web/guest/w/szop-wersja-26",
+  "https://funduszeue.slaskie.pl/web/guest/w/trwa-ocena-spelnienia-standardow-dostepnosci-w-programie-fesl",
+  "https://funduszeue.slaskie.pl/web/guest/w/uchwa%C5%82y-komitetu-monitorujacego-xix-posiedzenie-uchwaly-nr-241-247",
+  "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-248",
+  "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-249",
+  "https://funduszeue.slaskie.pl/web/guest/w/uchwala-komitetu-monitorujacego-tryb-obiegowy-uchwala-nr-250",
+  "https://funduszeue.slaskie.pl/web/guest/w/uchwaly-km-nr-228-240",
+  "https://funduszeue.slaskie.pl/web/guest/w/wsparcie_msp_na_rzecz_transf_przemysl_czasu_wolnego",
+  "https://funduszeue.slaskie.pl/web/guest/w/wyniki-naboru-17-6-spz-if-121526",
+  "https://funduszeue.slaskie.pl/web/guest/w/wytyczne-dotyczace-realizacji-zasad-rownosciowych-2021-2027",
+  "https://funduszeue.slaskie.pl/web/guest/w/wzory-umowy/porozumienia/podjecia-decyzji-o-dofinansowanie-projektu-dfr-aktualizacja",
+  "https://funduszeue.slaskie.pl/web/guest/w/zestawienie-dok-effr-v-7",
+  "https://funduszeue.slaskie.pl/web/guest/w/zmiana_terminu_7.5",
+  "https://funduszeue.slaskie.pl/web/guest/wydarzenia"
+ ]
+}
