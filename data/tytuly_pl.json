@@ -1,0 +1,1956 @@
+{
+ "opis": "Polskie tytuły tematów konkursowych z Portalu Funding & Tenders – tłumaczenie robocze do wyszukiwarki i listy na stronie; obowiązuje tytuł oryginalny. „en” to tytuł, który tłumaczono: gdy Komisja go zmieni, strona nie pokaże starego tłumaczenia. „nabory” to krótkie nazwy naborów, pod którymi strona grupuje tematy. Uzupełnia asystent AI (agent/INSTRUKCJA.md).",
+ "nabory": {
+  "CERV-2026-CITIZENS-REM": "Europejska pamięć – upamiętnianie i historia XX wieku",
+  "CERV-2027-EQUAL": "Równość i przeciwdziałanie dyskryminacji",
+  "CREA-MEDIA-2027-TVONLINE": "Treści telewizyjne i internetowe",
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11": "Cyberbezpieczeństwo – technologie, zdolności i gotowość",
+  "ERASMUS-EDU-2027-CB-VET": "Budowanie potencjału w kształceniu zawodowym (regiony świata)",
+  "ERASMUS-EDU-2027-CBHE": "Budowanie potencjału w szkolnictwie wyższym (regiony świata)",
+  "ERASMUS-EDU-2027-VIRT-EXCH": "Wirtualne wymiany w szkolnictwie wyższym i dla młodzieży",
+  "ERASMUS-JMO-2027-HEI-TCH-RSCH": "Jean Monnet: nauczanie i badania o Unii Europejskiej w uczelniach",
+  "ERASMUS-JMO-2027-NETWORKS": "Jean Monnet: sieci i debata o politykach UE",
+  "ERASMUS-YOUTH-2027-CB": "Budowanie potencjału w dziedzinie młodzieży (regiony świata)",
+  "EU4H-2027-SANTE-01-PJ": "EU4Health: projekty na rzecz zdrowia publicznego",
+  "HORIZON-BRIDGING-2027-01": "Działania pomostowe: wdrażanie sztucznej inteligencji",
+  "HORIZON-BRIDGING-2027-03": "Działania pomostowe: infrastruktury badawcze",
+  "HORIZON-BRIDGING-2027-04": "Działania pomostowe: klimat",
+  "HORIZON-CL2-2027-01": "Klaster 2: kultura, kreatywność i społeczeństwo włączające",
+  "HORIZON-CL2-2027-02-TWO-STAGE": "Klaster 2: tematy otwarte – nabór dwuetapowy",
+  "HORIZON-CL3-2027-01": "Klaster 3: bezpieczeństwo cywilne",
+  "HORIZON-CL3-2027-02-CS-ECCC": "Klaster 3: cyberbezpieczeństwo",
+  "HORIZON-CL4-2027-01": "Klaster 4: przemysł, materiały i surowce",
+  "HORIZON-CL4-2027-03": "Klaster 4: przestrzeń kosmiczna",
+  "HORIZON-CL4-2027-04": "Klaster 4: technologie cyfrowe i sztuczna inteligencja",
+  "HORIZON-CL5-2027-01": "Klaster 5: nauka o klimacie",
+  "HORIZON-CL5-2027-02": "Klaster 5: baterie i energia odnawialna",
+  "HORIZON-CL5-2027-03": "Klaster 5: transport i mobilność",
+  "HORIZON-CL5-2027-05": "Klaster 5: energia w budynkach i przemyśle, magazynowanie",
+  "HORIZON-CL5-2027-06": "Klaster 5: mobilność zautomatyzowana i dostępna",
+  "HORIZON-CL5-2027-07": "Klaster 5: energia – sieci, fotowoltaika, woda",
+  "HORIZON-CL6-2027-01": "Klaster 6: różnorodność biologiczna, obieg zamknięty, czyste środowisko",
+  "HORIZON-CL6-2027-02": "Klaster 6: klimat, żywność i społeczności wiejskie",
+  "HORIZON-CL6-2027-02-two-stage": "Klaster 6: nabór dwuetapowy",
+  "HORIZON-CL6-2027-03": "Klaster 6: rolnictwo – odporność, wiedza i doradztwo",
+  "HORIZON-EIE-2027-01": "Europejskie ekosystemy innowacji",
+  "HORIZON-HLTH-2027-01": "Klaster 1: zdrowie – nabór jednoetapowy",
+  "HORIZON-HLTH-2027-02-two-stage": "Klaster 1: zdrowie – nabór dwuetapowy",
+  "HORIZON-HLTH-2027-03": "Klaster 1: zdrowie – technologie i sztuczna inteligencja",
+  "HORIZON-INFRA-2027-01": "Infrastruktury badawcze",
+  "HORIZON-JU-SNS-2027": "Partnerstwo SNS: sieci 6G i inteligentne usługi",
+  "HORIZON-MISS-2027-01": "Misja UE: adaptacja do zmian klimatu",
+  "HORIZON-MISS-2027-02": "Misja UE: walka z rakiem",
+  "HORIZON-MISS-2027-03": "Misja UE: odnowa oceanów i wód",
+  "HORIZON-MISS-2027-04": "Misja UE: miasta neutralne klimatycznie i inteligentne",
+  "HORIZON-MISS-2027-05-two-stage": "Misja UE: zdrowe gleby",
+  "HORIZON-NATURE-2027-01": "Zmiana na rzecz gospodarki i społeczeństwa przyjaznych przyrodzie",
+  "HORIZON-NATURE-2027-02": "Zmiana na rzecz gospodarki i społeczeństwa przyjaznych przyrodzie",
+  "HORIZON-NEB-2027-01": "Nowy Europejski Bauhaus: zrównoważone, piękne i włączające osiedla",
+  "HORIZON-RAISE-2027-01": "RAISE – sztuczna inteligencja w nauce",
+  "HORIZON-WIDERA-2027-05": "Wzmacnianie europejskiego systemu badań (ERA)",
+  "INNOVFUND-2026-AUC-HEAT": "Fundusz Innowacyjny: aukcje – ciepło przemysłowe",
+  "INNOVFUND-2026-NZT": "Fundusz Innowacyjny: technologie zeroemisyjne"
+ },
+ "tytuly": {
+  "CERV-2026-CITIZENS-REM-GENCRIME-1": {
+   "en": "Strengthening the remembrance of Roma victims",
+   "pl": "Upamiętnianie romskich ofiar prześladowań"
+  },
+  "CERV-2026-CITIZENS-REM-GENCRIME-2": {
+   "en": "Strengthening the remembrance of LGBTIQ+ victims and other victims",
+   "pl": "Upamiętnianie ofiar LGBTIQ+ i innych ofiar prześladowań"
+  },
+  "CERV-2026-CITIZENS-REM-HISTMIGRATION": {
+   "en": "Fostering remembrance of the legacy of colonialism, slavery, and migration, and their impact on contemporary multicultural European societies.",
+   "pl": "Pamięć o dziedzictwie kolonializmu, niewolnictwa i migracji oraz ich wpływie na współczesne wielokulturowe społeczeństwa Europy"
+  },
+  "CERV-2026-CITIZENS-REM-HOLOCAUSTJEW": {
+   "en": "Strengthening the remembrance of the Holocaust against Jewish people.",
+   "pl": "Upamiętnianie żydowskich ofiar Holokaustu"
+  },
+  "CERV-2026-CITIZENS-REM-TRANSITION": {
+   "en": "Remembering democratic transitions, the (re-)building of democratic institutions, and strengthening society based on the rule of law, democracy, and fundamental rights.",
+   "pl": "Pamięć o przemianach demokratycznych, (od)budowie instytucji demokratycznych i umacnianiu praworządności, demokracji i praw podstawowych"
+  },
+  "CERV-2026-CITIZENS-VALUES": {
+   "en": "CERV-2026-CITIZENS-VALUES",
+   "pl": "Obywatele i wartości Unii – wsparcie organizacji społeczeństwa obywatelskiego"
+  },
+  "CERV-2027-CITIZENS-TOWN-NT": {
+   "en": "Networks of Towns",
+   "pl": "Sieci miast"
+  },
+  "CERV-2027-EQUAL-DISA": {
+   "en": "Promoting the rights of persons with disabilities.",
+   "pl": "Promowanie praw osób z niepełnosprawnościami"
+  },
+  "CERV-2027-EQUAL-DIVERSITYMGT": {
+   "en": "Promoting diversity management and inclusion in public and private sector workplaces.",
+   "pl": "Zarządzanie różnorodnością i włączanie w miejscach pracy w sektorze publicznym i prywatnym"
+  },
+  "CERV-2027-EQUAL-LGBTIQ": {
+   "en": "Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.",
+   "pl": "Przeciwdziałanie dyskryminacji osób LGBTIQ, promowanie ich równości i bezpieczeństwa"
+  },
+  "CERV-2027-EQUAL-RACI-DISC": {
+   "en": "Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.",
+   "pl": "Zwalczanie rasizmu, ksenofobii i innych form nietolerancji, w tym wobec Romów, osób czarnoskórych i pochodzenia azjatyckiego"
+  },
+  "CERV-2027-EQUAL-RESTRICTED": {
+   "en": "Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.",
+   "pl": "Wsparcie władz publicznych w promowaniu równości i zwalczaniu rasizmu, ksenofobii i wszelkich form dyskryminacji"
+  },
+  "CREA-CROSS-2027-INNOVLAB": {
+   "en": "Creative Innovation Lab",
+   "pl": "Laboratorium innowacji kreatywnych"
+  },
+  "CREA-CROSS-2027-JOURPART-COLLABORATIONS": {
+   "en": "NEWS - JOURNALISM PARTNERSHIPS - COLLABORATIONS",
+   "pl": "Partnerstwa dziennikarskie – współpraca mediów"
+  },
+  "CREA-CROSS-2027-JOURPART-PLURALISM": {
+   "en": "NEWS - JOURNALISM PARTNERSHIPS - PLURALISM",
+   "pl": "Partnerstwa dziennikarskie – pluralizm mediów"
+  },
+  "CREA-CROSS-2027-MEDIALITERACY": {
+   "en": "NEWS - Media Literacy",
+   "pl": "Edukacja medialna"
+  },
+  "CREA-CROSS-2027-MFP": {
+   "en": "NEWS - Media Freedom Rapid Response Mechanism",
+   "pl": "Wolność mediów – mechanizm szybkiego reagowania"
+  },
+  "CREA-CULT-2027-EUPPA": {
+   "en": "European Union Prize for Performing Arts",
+   "pl": "Nagroda Unii Europejskiej w dziedzinie sztuk performatywnych"
+  },
+  "CREA-CULT-2027-LIT": {
+   "en": "Circulation of European literary works",
+   "pl": "Obieg europejskich dzieł literackich (przekłady i promocja)"
+  },
+  "CREA-MEDIA-2027-AUDFILMEDU": {
+   "en": "Audience Development and Film Education",
+   "pl": "Rozwój publiczności i edukacja filmowa"
+  },
+  "CREA-MEDIA-2027-CINNET": {
+   "en": "Networks of European Cinemas",
+   "pl": "Sieci kin europejskich"
+  },
+  "CREA-MEDIA-2027-CODEV": {
+   "en": "European co-development",
+   "pl": "Europejski wspólny rozwój projektów filmowych"
+  },
+  "CREA-MEDIA-2027-DEVMINISLATE": {
+   "en": "European mini-slate development",
+   "pl": "Rozwój małych pakietów projektów filmowych (mini-slate)"
+  },
+  "CREA-MEDIA-2027-DEVVGIM": {
+   "en": "European video games and immersive content",
+   "pl": "Europejskie gry wideo i treści immersyjne"
+  },
+  "CREA-MEDIA-2027-FEST": {
+   "en": "European Festivals",
+   "pl": "Europejskie festiwale filmowe"
+  },
+  "CREA-MEDIA-2027-FILMDIST": {
+   "en": "European Film Distribution",
+   "pl": "Dystrybucja filmów europejskich"
+  },
+  "CREA-MEDIA-2027-FILMOVE": {
+   "en": "Films on the Move",
+   "pl": "Filmy w ruchu – dystrybucja filmów zagranicznych"
+  },
+  "CREA-MEDIA-2027-FILMSALES": {
+   "en": "European Film sales agent",
+   "pl": "Agenci sprzedaży filmów europejskich"
+  },
+  "CREA-MEDIA-2027-INNOVBUSMOD": {
+   "en": "Innovative tools and business models",
+   "pl": "Innowacyjne narzędzia i modele biznesowe w sektorze audiowizualnym"
+  },
+  "CREA-MEDIA-2027-TRAINING": {
+   "en": "Skills and Talent Development",
+   "pl": "Rozwój umiejętności i talentów w sektorze audiowizualnym"
+  },
+  "CREA-MEDIA-2027-TVONLINE-1": {
+   "en": "TV and online content Animation projects",
+   "pl": "Treści telewizyjne i internetowe – animacja"
+  },
+  "CREA-MEDIA-2027-TVONLINE-2": {
+   "en": "TV and online content Documentary projects",
+   "pl": "Treści telewizyjne i internetowe – dokument"
+  },
+  "CREA-MEDIA-2027-TVONLINE-3": {
+   "en": "TV and online content Fiction projects",
+   "pl": "Treści telewizyjne i internetowe – fabuła"
+  },
+  "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION": {
+   "en": "Coordination and collaboration for deployment of proof of age attestations for minors across the EU",
+   "pl": "Koordynacja wdrażania potwierdzeń wieku dla niepełnoletnich w całej UE"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME": {
+   "en": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions",
+   "pl": "Cyberbezpieczeństwo europejskich MŚP – bezpieczne rozwiązania oparte na sztucznej inteligencji"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP": {
+   "en": "Coordinated preparedness testing and other preparedness actions",
+   "pl": "Skoordynowane testy gotowości i inne działania przygotowawcze w cyberbezpieczeństwie"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI": {
+   "en": "Cybersecure tools, technologies and services relying on AI",
+   "pl": "Cyberbezpieczne narzędzia, technologie i usługi oparte na sztucznej inteligencji"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE": {
+   "en": "Dual-use technologies",
+   "pl": "Technologie podwójnego zastosowania"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG": {
+   "en": "Strengthening EU cybersecurity capacities & capabilities in line with legislative requirements",
+   "pl": "Wzmacnianie zdolności UE w cyberbezpieczeństwie zgodnie z wymogami prawa"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC": {
+   "en": "Enhancing the NCC Network",
+   "pl": "Wzmocnienie sieci krajowych centrów koordynacji cyberbezpieczeństwa (NCC)"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH": {
+   "en": "Regional Cable Hubs",
+   "pl": "Regionalne centra ochrony kabli"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH": {
+   "en": "Cross-border Cyber Hubs",
+   "pl": "Transgraniczne centra cyberbezpieczeństwa"
+  },
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH": {
+   "en": "National Cyber Hubs",
+   "pl": "Krajowe centra cyberbezpieczeństwa"
+  },
+  "ED-2026-CZECHIA-FPA": {
+   "en": "Selection of partners to carry out EUROPE DIRECT activities in CZECHIA (2027-2030)",
+   "pl": "Wybór partnerów prowadzących punkty EUROPE DIRECT w Czechach (2027–2030)"
+  },
+  "EDF-EDIP-P-2026-2027-FNLC-SA-SEAP": {
+   "en": "Support for the functioning of SEAPs, including for the purpose of establishing, managing and maintaining defence industrial readiness pools",
+   "pl": "Wsparcie działania struktur europejskiego programu uzbrojenia (SEAP), w tym rezerw gotowości przemysłu obronnego"
+  },
+  "EDF-EDIP-P-2026-FNLC-CSA-PREP": {
+   "en": "Maturing projects for possible future European Defence Projects of Common Interest and preparing their implementation roadmap",
+   "pl": "Dojrzewanie europejskich projektów obronnych będących przedmiotem wspólnego zainteresowania"
+  },
+  "EDF-EDIP-P-2027-FNLC-CPA-AMDS": {
+   "en": "Air and missile defence systems",
+   "pl": "Systemy obrony powietrznej i przeciwrakietowej"
+  },
+  "EDF-EDIP-P-2027-FNLC-CPA-C5ISRS": {
+   "en": "C5ISR and other space-related products",
+   "pl": "Systemy dowodzenia, łączności i rozpoznania (C5ISR) oraz inne produkty związane z kosmosem"
+  },
+  "EDF-EDIP-P-2027-FNLC-CPA-GNPS": {
+   "en": "Ground and naval platforms and systems",
+   "pl": "Lądowe i morskie platformy oraz systemy"
+  },
+  "EDF-EDIP-P-2027-LS-IRA-KEC": {
+   "en": "Key electronic components",
+   "pl": "Kluczowe podzespoły elektroniczne"
+  },
+  "EDF-EDIP-P-2027-LS-IRA-PE": {
+   "en": "Platforms and end-products",
+   "pl": "Platformy i produkty końcowe"
+  },
+  "EDF-EDIP-USI-2027-LS-IRA-CUXS": {
+   "en": "Unmanned systems and counter-unmanned systems",
+   "pl": "Systemy bezzałogowe i systemy do ich zwalczania"
+  },
+  "EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES": {
+   "en": "Improving scientific knowledge to strengthen the science-basis of management decisions under the CFP",
+   "pl": "Lepsza wiedza naukowa jako podstawa decyzji w ramach wspólnej polityki rybołówstwa"
+  },
+  "ERASMUS-EDU-2026-EUED": {
+   "en": "European Degree Exploratory Action",
+   "pl": "Działania sondażowe dotyczące dyplomu europejskiego"
+  },
+  "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA": {
+   "en": "European Higher Education Area (EHEA)",
+   "pl": "Europejski Obszar Szkolnictwa Wyższego – wsparcie reform"
+  },
+  "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC": {
+   "en": "National Academic Recognition Information Centres (NARIC)",
+   "pl": "Krajowe ośrodki informacji o uznawaniu dyplomów (NARIC)"
+  },
+  "ERASMUS-EDU-2027-CB-VET-CA": {
+   "en": "Capacity building in VET in Caribbean",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – Karaiby"
+  },
+  "ERASMUS-EDU-2027-CB-VET-LA": {
+   "en": "Capacity building in VET in Latin America",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – Ameryka Łacińska"
+  },
+  "ERASMUS-EDU-2027-CB-VET-NE": {
+   "en": "Capacity building in VET in Neighborhood East",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – sąsiedztwo wschodnie"
+  },
+  "ERASMUS-EDU-2027-CB-VET-SMC": {
+   "en": "Capacity building in VET in South Mediterranean Countries",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – kraje południowego regionu Morza Śródziemnego"
+  },
+  "ERASMUS-EDU-2027-CB-VET-SSA": {
+   "en": "Capacity building in VET in Sub-Saharan Africa",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – Afryka Subsaharyjska"
+  },
+  "ERASMUS-EDU-2027-CB-VET-WB": {
+   "en": "Capacity building in VET in Western Balkans",
+   "pl": "Budowanie potencjału w kształceniu zawodowym – Bałkany Zachodnie"
+  },
+  "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
+   "en": "Capacity Building in Higher Education: Cross-Regional",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – projekty międzyregionalne"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-1": {
+   "en": "Capacity Building in Higher Education: Western Balkans",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Bałkany Zachodnie"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-10": {
+   "en": "Capacity Building in Higher Education: Latin America",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Ameryka Łacińska"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-11": {
+   "en": "Capacity Building in Higher Education: Caribbean",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Karaiby"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-2": {
+   "en": "Capacity Building in Higher Education: Neighbourhood East",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – sąsiedztwo wschodnie"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-3": {
+   "en": "Capacity Building in Higher Education: South Mediterranean",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – południowy region Morza Śródziemnego"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-5A": {
+   "en": "Capacity Building in Higher Education: Asia",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Azja"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-6": {
+   "en": "Capacity Building in Higher Education: Central Asia",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Azja Środkowa"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-7A": {
+   "en": "Capacity Building in Higher Education: Middle East",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Bliski Wschód"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-8A": {
+   "en": "Capacity Building in Higher Education: Pacific",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – region Pacyfiku"
+  },
+  "ERASMUS-EDU-2027-CBHE-REGION-9": {
+   "en": "Capacity Building in Higher Education: Sub-Saharan Africa",
+   "pl": "Budowanie potencjału w szkolnictwie wyższym – Afryka Subsaharyjska"
+  },
+  "ERASMUS-EDU-2027-EMJM-DESIGN": {
+   "en": "Erasmus Mundus Design Measures",
+   "pl": "Erasmus Mundus – przygotowanie wspólnych studiów magisterskich"
+  },
+  "ERASMUS-EDU-2027-EUR-UNIV": {
+   "en": "European Universities",
+   "pl": "Uniwersytety Europejskie"
+  },
+  "ERASMUS-EDU-2027-PCOOP-ENGO": {
+   "en": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
+   "pl": "Partnerstwa współpracy w edukacji i szkoleniach – wnioski europejskich organizacji pozarządowych"
+  },
+  "ERASMUS-EDU-2027-PEX-COVE-TOP1": {
+   "en": "Centres of Vocational Excellence",
+   "pl": "Centra doskonałości zawodowej"
+  },
+  "ERASMUS-EDU-2027-PEX-COVE-TOP2": {
+   "en": "Community of practice",
+   "pl": "Centra doskonałości zawodowej – wspólnota praktyków"
+  },
+  "ERASMUS-EDU-2027-PEX-EMJM-MOB": {
+   "en": "Erasmus Mundus Joint Masters",
+   "pl": "Erasmus Mundus – wspólne studia magisterskie"
+  },
+  "ERASMUS-EDU-2027-PEX-TEACH-ACA": {
+   "en": "Erasmus + Teacher Academies",
+   "pl": "Akademie nauczycielskie Erasmus+"
+  },
+  "ERASMUS-EDU-2027-POL-EXP-CB": {
+   "en": "Capacity building for advisory and support services on evidence-based school improvement",
+   "pl": "Budowanie potencjału doradztwa dla szkół opartego na dowodach"
+  },
+  "ERASMUS-EDU-2027-POL-EXP-T01-EDTECH": {
+   "en": "Developing a European quality assurance framework for educational technology (EdTech)",
+   "pl": "Europejskie zasady zapewniania jakości technologii edukacyjnych (EdTech)"
+  },
+  "ERASMUS-EDU-2027-POL-EXP-T02-AI": {
+   "en": "ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "pl": "Sztuczna inteligencja (AI) w edukacji – testowanie AI w nauce spersonalizowanej i ocenianiu kształtującym w szkołach"
+  },
+  "ERASMUS-EDU-2027-VIRT-EXCH-NE": {
+   "en": "Erasmus+ Virtual Exchanges in Neighborhood East",
+   "pl": "Wirtualne wymiany Erasmus+ – sąsiedztwo wschodnie"
+  },
+  "ERASMUS-EDU-2027-VIRT-EXCH-SMC": {
+   "en": "Erasmus+ Virtual Exchanges in South Mediterranean Countries",
+   "pl": "Wirtualne wymiany Erasmus+ – kraje południowego regionu Morza Śródziemnego"
+  },
+  "ERASMUS-EDU-2027-VIRT-EXCH-SSA": {
+   "en": "Erasmus+ Virtual Exchanges in Sub-Saharan Africa",
+   "pl": "Wirtualne wymiany Erasmus+ – Afryka Subsaharyjska"
+  },
+  "ERASMUS-EDU-2027-VIRT-EXCH-WB": {
+   "en": "Erasmus+ Virtual Exchanges in Western Balkans",
+   "pl": "Wirtualne wymiany Erasmus+ – Bałkany Zachodnie"
+  },
+  "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR": {
+   "en": "ERASMUS-JMO-2027-CHAIR",
+   "pl": "Katedry Jeana Monneta – nauczanie i badania o Unii Europejskiej"
+  },
+  "ERASMUS-JMO-2027-HEI-TCH-RSCH-COE": {
+   "en": "ERASMUS-JMO-2027-CoE",
+   "pl": "Centra Doskonałości Jeana Monneta – studia o Unii Europejskiej"
+  },
+  "ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE": {
+   "en": "ERASMUS-JMO-2027-MODULE",
+   "pl": "Moduły Jeana Monneta – zajęcia dydaktyczne o Unii Europejskiej"
+  },
+  "ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO": {
+   "en": "Jean Monnet Networks on internal policy: Strategic autonomy of the European political area – digital and economic independence",
+   "pl": "Sieci Jeana Monneta, polityka wewnętrzna UE – strategiczna autonomia Europy, niezależność cyfrowa i gospodarcza"
+  },
+  "ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL": {
+   "en": "Jean Monnet Network on internal policy: The role of education and culture for integration and cooperation in Europe",
+   "pl": "Sieci Jeana Monneta, polityka wewnętrzna UE – rola edukacji i kultury w integracji i współpracy w Europie"
+  },
+  "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA": {
+   "en": "Jean Monnet Network on external policy: EU-Canada",
+   "pl": "Sieci Jeana Monneta, polityka zagraniczna UE – UE i Kanada"
+  },
+  "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD": {
+   "en": "Jean Monnet Network on external policy: EU-Ukraine-Moldova",
+   "pl": "Sieci Jeana Monneta, polityka zagraniczna UE – UE, Ukraina i Mołdawia"
+  },
+  "ERASMUS-JMO-2027-NETWORKS-SCHOOLS": {
+   "en": "Jean Monnet Networks in other fields of education and training",
+   "pl": "Sieci Jeana Monneta w innych obszarach edukacji i szkoleń"
+  },
+  "ERASMUS-JMO-2027-OFET-LEARNING-EU": {
+   "en": "Jean Monnet Actions for other fields of Education and Training: Learning EU",
+   "pl": "Jean Monnet dla szkół – nauka o Unii Europejskiej"
+  },
+  "ERASMUS-JMO-2027-OFET-TT": {
+   "en": "Jean Monnet Actions for other fields of Education and Training: Teacher Training",
+   "pl": "Jean Monnet dla szkół – kształcenie nauczycieli"
+  },
+  "ERASMUS-SPORT-2027-CB": {
+   "en": "ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport",
+   "pl": "Budowanie potencjału w dziedzinie sportu"
+  },
+  "ERASMUS-SPORT-2027-LSSNCESE": {
+   "en": "Large scale not-for-profit European sport event",
+   "pl": "Duże europejskie wydarzenia sportowe non profit"
+  },
+  "ERASMUS-SPORT-2027-SCP": {
+   "en": "Cooperation Partnerships",
+   "pl": "Partnerstwa współpracy w sporcie"
+  },
+  "ERASMUS-SPORT-2027-SNCESE": {
+   "en": "Not-for-profit European sport events",
+   "pl": "Europejskie wydarzenia sportowe non profit"
+  },
+  "ERASMUS-SPORT-2027-SSCP": {
+   "en": "Small-scale Partnerships",
+   "pl": "Partnerstwa na małą skalę w sporcie"
+  },
+  "ERASMUS-YOUTH-2027-CB-NE": {
+   "en": "Capacity Building in the field of Youth in Neighborhood East",
+   "pl": "Budowanie potencjału w dziedzinie młodzieży – sąsiedztwo wschodnie"
+  },
+  "ERASMUS-YOUTH-2027-CB-SMC": {
+   "en": "Capacity Building in the field of Youth in South Mediterranean Countries",
+   "pl": "Budowanie potencjału w dziedzinie młodzieży – kraje południowego regionu Morza Śródziemnego"
+  },
+  "ERASMUS-YOUTH-2027-CB-SSA": {
+   "en": "Capacity Building in the field of Youth in Sub-Saharan Africa",
+   "pl": "Budowanie potencjału w dziedzinie młodzieży – Afryka Subsaharyjska"
+  },
+  "ERASMUS-YOUTH-2027-CB-WB": {
+   "en": "Capacity Building in the field of Youth in Western Balkans",
+   "pl": "Budowanie potencjału w dziedzinie młodzieży – Bałkany Zachodnie"
+  },
+  "ERASMUS-YOUTH-2027-PCOOP-ENGO": {
+   "en": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
+   "pl": "Partnerstwa współpracy w dziedzinie młodzieży – wnioski europejskich organizacji pozarządowych"
+  },
+  "ERASMUS-YOUTH-2027-YOUTH-TOG": {
+   "en": "European Youth Together 2027",
+   "pl": "Europejska młodzież razem 2027"
+  },
+  "ERC-2027-COG": {
+   "en": "ERC Consolidator Grant",
+   "pl": "Grant ERC dla badaczy umacniających niezależność (Consolidator Grant)"
+  },
+  "ERC-2027-POC": {
+   "en": "Proof of Concept Grant",
+   "pl": "Grant ERC na sprawdzenie potencjału wyników badań (Proof of Concept)"
+  },
+  "ESC-HUMAID-2027-QUAL-LABEL": {
+   "en": "Quality Label Humanitarian Aid Strand",
+   "pl": "Znak jakości dla organizacji – wolontariat w pomocy humanitarnej"
+  },
+  "ESC-HUMAID-2027-VOLUN": {
+   "en": "Volunteering in support of humanitarian aid operations",
+   "pl": "Wolontariat wspierający pomoc humanitarną"
+  },
+  "ESC-SOLID-2027-VTHPA": {
+   "en": "ESC-SOLID-2027-VTHPA",
+   "pl": "Wolontariat w obszarach o wysokim priorytecie"
+  },
+  "EU4H-2027-SANTE-01-PJ-01": {
+   "en": "Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09",
+   "pl": "Nierówności w zdrowiu osób z niepełnosprawnością intelektualną i rozwojową – zdrowie układu krążenia"
+  },
+  "EU4H-2027-SANTE-01-PJ-02": {
+   "en": "Call for proposals to address the broader impacts of social media on health and well-being, focusing on the mental health of children and young people (DG SANTE) - DP-g-26-10",
+   "pl": "Wpływ mediów społecznościowych na zdrowie i dobrostan – zdrowie psychiczne dzieci i młodzieży"
+  },
+  "EU4H-2027-SANTE-01-PJ-03": {
+   "en": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
+   "pl": "Upowszechnianie i ocena znajomości 5. edycji Europejskiego kodeksu walki z rakiem"
+  },
+  "EU4H-2027-SANTE-01-PJ-04": {
+   "en": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14",
+   "pl": "Kontynuacja międzyspecjalizacyjnego programu szkoleń w onkologii"
+  },
+  "EU4H-2027-SANTE-01-PJ-05": {
+   "en": "Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15",
+   "pl": "Flagowy program UE w chorobach układu krążenia – profilaktyka, wczesne wykrywanie, leczenie i opieka"
+  },
+  "EU4H-2027-SANTE-01-PJ-06": {
+   "en": "Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16",
+   "pl": "Nowe narzędzia sztucznej inteligencji w podstawowej opiece zdrowotnej i umiejętności kadr"
+  },
+  "EU4H-2027-SANTE-01-PJ-07": {
+   "en": "Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26-23",
+   "pl": "Europejska przestrzeń danych dotyczących zdrowia – gotowość do wtórnego wykorzystania danych"
+  },
+  "EU4H-2027-SANTE-01-PJ-08": {
+   "en": "Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24",
+   "pl": "Sztuczna inteligencja wspierająca zgodność z europejską przestrzenią danych dotyczących zdrowia"
+  },
+  "EU4H-2027-SANTE-01-PJ-09": {
+   "en": "Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26-25",
+   "pl": "Sztuczna inteligencja w ochronie zdrowia – lokalna ocena działania"
+  },
+  "EU4H-2027-SANTE-01-PJ-10": {
+   "en": "Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26",
+   "pl": "Multimodalna sztuczna inteligencja w profilaktyce i wczesnym wykrywaniu chorób neurodegeneracyjnych"
+  },
+  "EU4H-2027-SANTE-01-PJ-11": {
+   "en": "Call for proposals to contribute to the organisation of conferences (DG SANTE) - OA-g-26-27",
+   "pl": "Współorganizacja konferencji z zakresu zdrowia"
+  },
+  "EU4H-2027-SANTE-OG": {
+   "en": "Call for proposals for operating grants in 2027 to non-governmental organisations: financial contribution to the functioning of health non-governmental organisations implementing one or more specific objectives of Regulation (EU) 2021/522 (OA-g-26-91 )",
+   "pl": "Dotacje operacyjne na 2027 r. dla organizacji pozarządowych działających na rzecz zdrowia"
+  },
+  "EUBA-EFSA-2026-PLANTS-02": {
+   "en": "Database on alternatives to pesticides (emergency authorisations)",
+   "pl": "Baza danych o alternatywach dla pestycydów (zezwolenia w sytuacjach nadzwyczajnych)"
+  },
+  "EUBA-EFSA-2027-ENREL-01": {
+   "en": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme",
+   "pl": "Wybór ośrodków i stypendystów programu EFSA w ocenie ryzyka żywności (EU-FORA)"
+  },
+  "EUBA-EFSA-2027-FIP-01": {
+   "en": "Support to the re-evaluation of approved food additives under Regulation (EU) No 257/2010",
+   "pl": "Wsparcie ponownej oceny zatwierdzonych dodatków do żywności"
+  },
+  "HORIZON-BRIDGING-2027-01-09": {
+   "en": "EU AI Media Platform – modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
+   "pl": "Unijna platforma medialna AI – wielojęzyczna infrastruktura dla europejskich wiadomości i mediów audiowizualnych"
+  },
+  "HORIZON-BRIDGING-2027-01-10": {
+   "en": "Autonomous Drive Ambition Cities (IA) - Apply AI",
+   "pl": "Miasta pionierskie w autonomicznej mobilności"
+  },
+  "HORIZON-BRIDGING-2027-01-12": {
+   "en": "Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI",
+   "pl": "Pilotaże platform cyfrowych opartych na AI dla tańszego, bezpiecznego i zrównoważonego systemu energetycznego"
+  },
+  "HORIZON-BRIDGING-2027-01-13": {
+   "en": "EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI",
+   "pl": "Europejska inicjatywa na rzecz przełomowej AI – skalowanie modeli o wysokiej wydajności"
+  },
+  "HORIZON-BRIDGING-2027-02-05": {
+   "en": "Advancing promising results from Pillar II collaborative research through the innovation journey",
+   "pl": "Rozwijanie obiecujących wyników projektów II filaru Horyzontu Europa w stronę innowacji"
+  },
+  "HORIZON-BRIDGING-2027-03-04": {
+   "en": "Supporting the long-term resilience and European sovereignty of critical research data and knowledge repositories and scientific services for the life sciences",
+   "pl": "Trwałość i suwerenność europejskich repozytoriów danych badawczych w naukach o życiu"
+  },
+  "HORIZON-BRIDGING-2027-03-06": {
+   "en": "Access to research infrastructure services to enable R&I addressing industry needs in priority areas",
+   "pl": "Dostęp do infrastruktur badawczych na potrzeby przemysłu w obszarach priorytetowych"
+  },
+  "HORIZON-BRIDGING-2027-03-07": {
+   "en": "Europe’s world class research and technology infrastructures as strategic assets for talent to Choose Europe",
+   "pl": "Europejskie infrastruktury badawcze jako atut w przyciąganiu talentów (Choose Europe)"
+  },
+  "HORIZON-BRIDGING-2027-04-03": {
+   "en": "Bringing innovative climate preparedness and resilience solutions closer to the market",
+   "pl": "Innowacyjne rozwiązania w przygotowaniu i odporności na zmiany klimatu bliżej rynku"
+  },
+  "HORIZON-BRIDGING-2027-04-08": {
+   "en": "Sustainability and resilience of climate projections and related data records for European and global science and policy",
+   "pl": "Trwałość projekcji klimatycznych i danych klimatycznych na potrzeby nauki i polityki"
+  },
+  "HORIZON-BRIDGING-2027-04-11": {
+   "en": "Detection, monitoring, modelling, and attribution capabilities for Solar Radiation Modification (SRM) activities and assessing their impacts on Earth's climate and ecosystems",
+   "pl": "Wykrywanie, monitorowanie i modelowanie modyfikacji promieniowania słonecznego oraz jej skutki dla klimatu i ekosystemów"
+  },
+  "HORIZON-BRIDGING-2027-05-01": {
+   "en": "Skills for innovative SMEs",
+   "pl": "Umiejętności dla innowacyjnych MŚP"
+  },
+  "HORIZON-BRIDGING-2027-06-02": {
+   "en": "Valorising Horizon project results via innovation ecosystems",
+   "pl": "Waloryzacja wyników projektów Horyzontu przez ekosystemy innowacji"
+  },
+  "HORIZON-CID-2027-01-01": {
+   "en": "R&I in Support of the Clean Industrial Deal: Decarbonisation of energy intensive industries (IA) (Processes4Planet and Clean Steel partnerships)",
+   "pl": "Badania na rzecz czystego przemysłu – dekarbonizacja branż energochłonnych"
+  },
+  "HORIZON-CID-2027-01-02": {
+   "en": "R&I in Support of the Clean Industrial Deal: Clean Technologies for Climate Action",
+   "pl": "Badania na rzecz czystego przemysłu – czyste technologie dla klimatu"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-01": {
+   "en": "Advisory support and network for countering and preventing radicalisation, extremism, hate speech and polarisation",
+   "pl": "Doradztwo i sieć na rzecz przeciwdziałania radykalizacji, ekstremizmowi, mowie nienawiści i polaryzacji"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-02": {
+   "en": "Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts",
+   "pl": "Prawa kobiet, osób LGBTIQ i mniejszości w obliczu autokracji, konfliktów i zmian geopolitycznych"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-03": {
+   "en": "Student and family engagement for developing a culture of democratic/civic participation",
+   "pl": "Zaangażowanie uczniów i rodzin w budowanie kultury uczestnictwa demokratycznego i obywatelskiego"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-04": {
+   "en": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies",
+   "pl": "Wpływ sztucznej inteligencji, cyberprzemocy i deepfake’ów na równość, demokrację i społeczeństwo włączające"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-05": {
+   "en": "Development aid and democratic governance",
+   "pl": "Pomoc rozwojowa a demokratyczne rządzenie"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-06": {
+   "en": "Identifying user-focused solutions to support news media freedom",
+   "pl": "Rozwiązania wspierające wolność mediów informacyjnych z perspektywy odbiorców"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-07": {
+   "en": "The role of private companies in democracy",
+   "pl": "Rola prywatnych przedsiębiorstw w demokracji"
+  },
+  "HORIZON-CL2-2027-01-DEMOCRACY-08": {
+   "en": "Global Human Rights and EU values",
+   "pl": "Prawa człowieka na świecie i wartości UE"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-01": {
+   "en": "Towards a consolidated culture and creativity driven European innovation ecosystem",
+   "pl": "Europejski ekosystem innowacji oparty na kulturze i kreatywności"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-02": {
+   "en": "AI4Creatives Support Platform: embracing a fair AI revolution",
+   "pl": "AI dla twórców – platforma wsparcia i uczciwa rewolucja sztucznej inteligencji"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-03": {
+   "en": "Crafting routes to a circular economy",
+   "pl": "Rzemiosło jako droga do gospodarki o obiegu zamkniętym"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-04": {
+   "en": "Culture, heritage and creative industries for health and well-being",
+   "pl": "Kultura, dziedzictwo i przemysły kreatywne dla zdrowia i dobrostanu"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-05": {
+   "en": "Re-imagining the creative economy: the interplay between the cultural and creative sectors and industries and the social economy",
+   "pl": "Gospodarka kreatywna na nowo – związki sektora kultury i przemysłów kreatywnych z ekonomią społeczną"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-06": {
+   "en": "Future-proofing sustainable cultural tourism",
+   "pl": "Zrównoważona turystyka kulturowa przyszłości"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-07": {
+   "en": "Societal impact of cultural heritage",
+   "pl": "Społeczny wpływ dziedzictwa kulturowego"
+  },
+  "HORIZON-CL2-2027-01-HERITAGE-08": {
+   "en": "Safeguarding & transmission of intangible cultural heritage",
+   "pl": "Ochrona i przekazywanie niematerialnego dziedzictwa kulturowego"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-01": {
+   "en": "Impact of access to nature-positive environments in promoting social cohesion and reducing inequalities in urban and peri-urban settings",
+   "pl": "Wpływ dostępu do przyrody na spójność społeczną i nierówności w miastach i na obszarach podmiejskich"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-02": {
+   "en": "Impact of in-kind benefits on income distribution and on vulnerable populations",
+   "pl": "Wpływ świadczeń rzeczowych na podział dochodów i grupy w trudnej sytuacji"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-03": {
+   "en": "Rethinking sustainable competitiveness beyond traditional perspectives: role and contribution of the Social Economy",
+   "pl": "Zrównoważona konkurencyjność – rola i wkład ekonomii społecznej"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-04": {
+   "en": "The impact of EU labour mobility on the Member States of the EU",
+   "pl": "Wpływ mobilności pracowników w UE na państwa członkowskie"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-05": {
+   "en": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
+   "pl": "Skuteczne wykorzystanie sztucznej inteligencji w przedszkolach i szkołach podstawowych"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-06": {
+   "en": "Closing the learning gap: uncovering causes and effective policy interventions for declining youth skills in mathematics, reading, and science",
+   "pl": "Luka w uczeniu się – przyczyny spadku umiejętności młodzieży w matematyce, czytaniu i naukach przyrodniczych oraz skuteczne działania"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-07": {
+   "en": "Persons with disabilities: opportunities for labour inclusion and social protection through the life course",
+   "pl": "Osoby z niepełnosprawnościami – praca i ochrona socjalna w ciągu całego życia"
+  },
+  "HORIZON-CL2-2027-01-TRANSFO-08": {
+   "en": "Scaling and deploying innovations in migration management",
+   "pl": "Skalowanie i wdrażanie innowacji w zarządzaniu migracjami"
+  },
+  "HORIZON-CL2-2027-02-DEMOCRACY-09-TWO-STAGE": {
+   "en": "Open topic on reinvigorating and shielding European democracy",
+   "pl": "Temat otwarty – ożywienie i ochrona europejskiej demokracji"
+  },
+  "HORIZON-CL2-2027-02-HERITAGE-09-TWO-STAGE": {
+   "en": "Open topic: Impact-driven research on realising the full potential of cultural heritage, arts and cultural and creative industries",
+   "pl": "Temat otwarty – badania nad potencjałem dziedzictwa kulturowego, sztuki oraz sektorów kultury i kreatywnych"
+  },
+  "HORIZON-CL2-2027-02-TRANSFO-09-TWO-STAGE": {
+   "en": "Improving socio-economic outcomes for persons with dementia and informal caregivers",
+   "pl": "Poprawa sytuacji społeczno-ekonomicznej osób z demencją i ich nieformalnych opiekunów"
+  },
+  "HORIZON-CL3-2027-01-BM-01": {
+   "en": "Open topic on research and innovation for effective management of EU external borders that promotes fundamental rights and EU values",
+   "pl": "Temat otwarty – zarządzanie granicami zewnętrznymi UE z poszanowaniem praw podstawowych i wartości UE"
+  },
+  "HORIZON-CL3-2027-01-BM-02": {
+   "en": "Trusted, secure, quality future digital travel credentials",
+   "pl": "Zaufane i bezpieczne cyfrowe dokumenty podróży"
+  },
+  "HORIZON-CL3-2027-01-BM-03": {
+   "en": "Detection and characterisation of threats or illegal/ smuggled goods in cargo",
+   "pl": "Wykrywanie zagrożeń i przemycanych towarów w ładunkach"
+  },
+  "HORIZON-CL3-2027-01-DRS-01": {
+   "en": "Open Topic on advanced protective gear optimized for CBRN-E (Chemical, Biological, Radiological, Nuclear, Explosives) environments and new generation of smart protective equipment for disaster responders",
+   "pl": "Temat otwarty – ochrona przed zagrożeniami CBRN-E i inteligentne wyposażenie ratowników"
+  },
+  "HORIZON-CL3-2027-01-DRS-02": {
+   "en": "Societal resilience, engagement of the younger generations and digital innovation for disaster resilience",
+   "pl": "Odporność społeczna na katastrofy – zaangażowanie młodych i innowacje cyfrowe"
+  },
+  "HORIZON-CL3-2027-01-DRS-03": {
+   "en": "Enhancing decision support system for disaster crises: leveraging emerging technologies for improved civil preparedness and crisis management",
+   "pl": "Wspomaganie decyzji w kryzysach i katastrofach z użyciem nowych technologii"
+  },
+  "HORIZON-CL3-2027-01-DRS-04": {
+   "en": "Enhancing preparedness for large-scale cross-border disasters",
+   "pl": "Lepsze przygotowanie na rozległe katastrofy transgraniczne"
+  },
+  "HORIZON-CL3-2027-01-FCT-01": {
+   "en": "Online harms detection and investigation tools using a short development cycle model",
+   "pl": "Narzędzia do wykrywania i badania szkodliwych treści i działań w internecie"
+  },
+  "HORIZON-CL3-2027-01-FCT-02": {
+   "en": "Community policing in diverse societies in Europe",
+   "pl": "Policja w zróżnicowanych społecznościach Europy"
+  },
+  "HORIZON-CL3-2027-01-FCT-03": {
+   "en": "Open topic on enhanced prevention, detection and deterrence of societal issues related to various forms of crime",
+   "pl": "Temat otwarty – zapobieganie problemom społecznym związanym z przestępczością i ich wykrywanie"
+  },
+  "HORIZON-CL3-2027-01-FCT-04": {
+   "en": "Open topic on increasing security of citizens against terrorism, including in public spaces",
+   "pl": "Temat otwarty – bezpieczeństwo obywateli wobec terroryzmu, także w przestrzeni publicznej"
+  },
+  "HORIZON-CL3-2027-01-FCT-05": {
+   "en": "Effective and evidence-based responses to the increased availability and use of synthetic drugs and stimulants in Europe",
+   "pl": "Skuteczne reagowanie na wzrost dostępności i używania narkotyków syntetycznych i stymulantów w Europie"
+  },
+  "HORIZON-CL3-2027-01-INFRA-01": {
+   "en": "Enhancing physical protection of critical infrastructures",
+   "pl": "Fizyczna ochrona infrastruktury krytycznej"
+  },
+  "HORIZON-CL3-2027-01-INFRA-02": {
+   "en": "Impact of malicious use of Open-Source Intelligence on critical infrastructure business continuity",
+   "pl": "Złośliwe użycie białego wywiadu (OSINT) a ciągłość działania infrastruktury krytycznej"
+  },
+  "HORIZON-CL3-2027-01-SSRI-01": {
+   "en": "Accelerating uptake through open proposals for advanced SME innovation",
+   "pl": "Szybsze wdrażanie – temat otwarty dla zaawansowanych innowacji MŚP w bezpieczeństwie"
+  },
+  "HORIZON-CL3-2027-01-SSRI-02": {
+   "en": "Open grounds for future pre-commercial procurement of innovative security technologies",
+   "pl": "Przygotowanie przyszłych zamówień przedkomercyjnych na innowacyjne technologie bezpieczeństwa"
+  },
+  "HORIZON-CL3-2027-01-SSRI-03": {
+   "en": "Demand-led innovation in security",
+   "pl": "Innowacje w bezpieczeństwie odpowiadające na potrzeby użytkowników"
+  },
+  "HORIZON-CL3-2027-02-CS-ECCC-01": {
+   "en": "Artificial Intelligence for Cybersecurity applications",
+   "pl": "Sztuczna inteligencja w cyberbezpieczeństwie"
+  },
+  "HORIZON-CL3-2027-02-CS-ECCC-02": {
+   "en": "Secure Computing Continuum (IoT, Edge, Cloud, Data spaces)",
+   "pl": "Bezpieczne kontinuum obliczeniowe (internet rzeczy, przetwarzanie brzegowe, chmura, przestrzenie danych)"
+  },
+  "HORIZON-CL3-2027-02-CS-ECCC-03": {
+   "en": "Secure PQC implementations, Cryptanalysis and Post-quantum Digital Trust",
+   "pl": "Bezpieczne wdrożenia kryptografii postkwantowej, kryptoanaliza i cyfrowe zaufanie"
+  },
+  "HORIZON-CL3-2027-02-CS-ECCC-04": {
+   "en": "New primitives and protocols for functionalities of future hybrid classical-hybrid and quantum networks",
+   "pl": "Nowe elementy i protokoły dla przyszłych sieci klasyczno-kwantowych"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-02": {
+   "en": "Advanced manufacturing for key products (IA) (Made in Europe partnership)",
+   "pl": "Zaawansowana produkcja kluczowych wyrobów"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-03": {
+   "en": "Factory processes and automation for de- and re-manufacturing (RIA) (Made in Europe partnership)",
+   "pl": "Procesy i automatyzacja demontażu i ponownej produkcji"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-06": {
+   "en": "Circular innovative advanced materials: facilitating the transition from design to markets (RIA) (Innovative Advanced Materials for the EU and Made in Europe partnerships)",
+   "pl": "Obiegowe zaawansowane materiały – przejście od projektu do rynku"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-08": {
+   "en": "Textile circularity through advanced processing and manufacturing technologies and system approaches (IA) (Textiles for the Future partnership)",
+   "pl": "Obieg zamknięty tekstyliów dzięki zaawansowanym technologiom przetwarzania"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-16": {
+   "en": "Technologies for innovative processing of raw materials (IA)",
+   "pl": "Technologie innowacyjnego przetwarzania surowców"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-17": {
+   "en": "Expert network on Critical raw materials (CSA)",
+   "pl": "Sieć ekspercka ds. surowców krytycznych"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-22": {
+   "en": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA) (Innovative Advanced Materials for the EU and Processes4Planet partnerships)",
+   "pl": "Zaawansowane materiały i nowe procesy produkcji – mniejsza zależność od surowców krytycznych i strategicznych"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-42": {
+   "en": "Unlocking the potential of academic intellectual assets for industry, SMEs and startups (CSA)",
+   "pl": "Wykorzystanie własności intelektualnej uczelni w przemyśle, MŚP i start-upach"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-47": {
+   "en": "Pilot access schemes to Technology Infrastructures for European startups, scaleups and innovative SMEs (CSA)",
+   "pl": "Pilotażowy dostęp do infrastruktur technologicznych dla start-upów i innowacyjnych MŚP"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-49": {
+   "en": "‘Proof of market’ to improve valorisation and commercialisation of Horizon generated R&I results (IA)",
+   "pl": "„Dowód rynku” – lepsza waloryzacja i komercjalizacja wyników badań Horyzontu"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-50": {
+   "en": "European network for upscaling venture builders’ roles in research performing organisations (CSA)",
+   "pl": "Europejska sieć wzmacniająca budowanie spółek w organizacjach badawczych"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-61": {
+   "en": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Research and Innovation Action)",
+   "pl": "Szybka ścieżka do badań i innowacji – przełomy w technologiach przemysłowych"
+  },
+  "HORIZON-CL4-2027-01-MAT-PROD-62": {
+   "en": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan (Research and Innovation Action)",
+   "pl": "Szybka ścieżka do innowacji – przełomy w przemyśle chemicznym"
+  },
+  "HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-TWO-STAGE": {
+   "en": "New approaches for Human/AI collaboration for the workforce of the future (RIA) (Made in Europe and AI, Data and Robotics partnerships)",
+   "pl": "Nowe podejścia do współpracy człowieka i sztucznej inteligencji w pracy przyszłości"
+  },
+  "HORIZON-CL4-2027-02-MAT-PROD-32-TWO-STAGE": {
+   "en": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
+   "pl": "Energia odnawialna i zarządzanie energią w przemyśle procesowym"
+  },
+  "HORIZON-CL4-2027-04-DATA-03": {
+   "en": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
+   "pl": "Zdecentralizowane, federacyjne i zrównoważone przetwarzanie danych na potrzeby AI"
+  },
+  "HORIZON-CL4-2027-04-DATA-08": {
+   "en": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
+   "pl": "Pilotaże połączonej infrastruktury telekomunikacyjno-brzegowo-chmurowej po stronie popytu"
+  },
+  "HORIZON-CL4-2027-04-DATA-09": {
+   "en": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)",
+   "pl": "Efektywność energetyczna przetwarzania danych AI w centrach danych"
+  },
+  "HORIZON-CL4-2027-04-DIGITAL-EMERGING-04": {
+   "en": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors (RIA) (Partnership in AI, Data and Robotics)",
+   "pl": "Wdrażanie AI – innowacje w sektorach priorytetowych oparte na wyzwaniach"
+  },
+  "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05": {
+   "en": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
+   "pl": "Wdrażanie AI – robotyka oparta na sztucznej inteligencji w przemyśle"
+  },
+  "HORIZON-CL4-2027-04-DIGITAL-EMERGING-06": {
+   "en": "International cooperation in AI (IA)",
+   "pl": "Współpraca międzynarodowa w dziedzinie sztucznej inteligencji"
+  },
+  "HORIZON-CL4-2027-04-DIGITAL-EMERGING-10": {
+   "en": "Horizon scanning and foresight in future enabling digital technologies (CSA)",
+   "pl": "Rozpoznawanie trendów i prognozowanie rozwoju przyszłych technologii cyfrowych"
+  },
+  "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11": {
+   "en": "EU Frontier AI Initiative: Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)",
+   "pl": "Europejska inicjatywa na rzecz przełomowej AI – rozwiązania bezpieczne i wydajne obliczeniowo"
+  },
+  "HORIZON-CL4-2027-04-HUMAN-01": {
+   "en": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
+   "pl": "Zaawansowane podzespoły sprzętowe dla światów wirtualnych"
+  },
+  "HORIZON-CL4-2027-04-HUMAN-02": {
+   "en": "Create a thriving and competitive Virtual Worlds and Web 4.0 ecosystem (CSA) (Virtual Worlds Partnership)",
+   "pl": "Konkurencyjny ekosystem światów wirtualnych i sieci Web 4.0"
+  },
+  "HORIZON-CL4-2027-04-HUMAN-07": {
+   "en": "Facilitate the engagement of European stakeholders in international digital standardisation (CSA)",
+   "pl": "Udział europejskich podmiotów w międzynarodowej standaryzacji cyfrowej"
+  },
+  "HORIZON-CL4-2027-05-DIGITAL-EMERGING-03": {
+   "en": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)",
+   "pl": "Zaawansowane zintegrowane układy fotoniczne o bardzo niskim zużyciu energii"
+  },
+  "HORIZON-CL4-2027-SPACE-03-12": {
+   "en": "Digital solutions for autonomy for space transportation systems, design and simulation tools - Digital enablers and building blocks (Space Partnership)",
+   "pl": "Cyfrowe rozwiązania dla autonomii systemów transportu kosmicznego – projektowanie i symulacje"
+  },
+  "HORIZON-CL4-2027-SPACE-03-21": {
+   "en": "ISOS4I Pilot Mission Integrated Ground Test and consolidation of space-compatible USI solutions",
+   "pl": "Zintegrowany test naziemny misji pilotażowej ISOS4I"
+  },
+  "HORIZON-CL4-2027-SPACE-03-33": {
+   "en": "Digital enablers and building blocks for collaborative Earth Observation and Satellite telecommunications for Space solutions (Space Partnership)",
+   "pl": "Cyfrowe elementy łączące obserwację Ziemi i telekomunikację satelitarną"
+  },
+  "HORIZON-CL4-2027-SPACE-03-34": {
+   "en": "Preparing demonstration missions for collaborative Earth Observation and Satellite telecommunication for Space solutions (Space Partnership)",
+   "pl": "Przygotowanie misji demonstracyjnych łączących obserwację Ziemi i telekomunikację satelitarną"
+  },
+  "HORIZON-CL4-2027-SPACE-03-71": {
+   "en": "Quantum Space Gravimetry topic",
+   "pl": "Kwantowa grawimetria kosmiczna"
+  },
+  "HORIZON-CL4-2027-SPACE-07-83": {
+   "en": "Space critical EEE components for EU non-dependence",
+   "pl": "Krytyczne podzespoły elektroniczne dla kosmosu – niezależność UE"
+  },
+  "HORIZON-CL4-2027-SPACE-07-84": {
+   "en": "Space critical equipment for EU non-dependence",
+   "pl": "Krytyczne wyposażenie kosmiczne – niezależność UE"
+  },
+  "HORIZON-CL5-2027-01-D1-07": {
+   "en": "Advancing understanding, modelling and prediction of extreme events in a changing climate",
+   "pl": "Lepsze rozumienie, modelowanie i prognozowanie zjawisk ekstremalnych w zmieniającym się klimacie"
+  },
+  "HORIZON-CL5-2027-01-D1-08": {
+   "en": "Palaeoclimate science for a better understanding of Earth system dynamics",
+   "pl": "Paleoklimatologia dla lepszego rozumienia dynamiki systemu Ziemi"
+  },
+  "HORIZON-CL5-2027-01-D1-09": {
+   "en": "Assessing the performance of policy instruments to inform climate change mitigation action",
+   "pl": "Ocena skuteczności instrumentów polityki łagodzenia zmian klimatu"
+  },
+  "HORIZON-CL5-2027-01-D1-10": {
+   "en": "Understanding and avoiding maladaptation to climate change",
+   "pl": "Rozumienie i unikanie błędnej adaptacji do zmian klimatu"
+  },
+  "HORIZON-CL5-2027-01-D1-11": {
+   "en": "Africa-EU CO-FUND action on climate",
+   "pl": "Afrykańsko-europejski wspólny program badań klimatu"
+  },
+  "HORIZON-CL5-2027-01-D1-12": {
+   "en": "Better understanding and attribution of land and ocean carbon sources and sinks",
+   "pl": "Lepsze rozumienie lądowych i oceanicznych źródeł i pochłaniaczy węgla"
+  },
+  "HORIZON-CL5-2027-01-D1-13": {
+   "en": "Next generation scenarios for informing climate and sustainability transitions",
+   "pl": "Scenariusze nowej generacji dla transformacji klimatycznej i zrównoważonego rozwoju"
+  },
+  "HORIZON-CL5-2027-02-D2-05": {
+   "en": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
+   "pl": "Elastyczność i wydajność istniejących procesów recyklingu baterii"
+  },
+  "HORIZON-CL5-2027-02-D2-06": {
+   "en": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
+   "pl": "Zrównoważone techniki produkcji ogniw litowo-jonowych i sodowo-jonowych"
+  },
+  "HORIZON-CL5-2027-02-D3-07": {
+   "en": "Concentrated solar thermal systems for decarbonising industrial processes",
+   "pl": "Skoncentrowana energia słoneczna w dekarbonizacji procesów przemysłowych"
+  },
+  "HORIZON-CL5-2027-02-D3-08": {
+   "en": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+   "pl": "Współfinansowanie łańcuchów wartości paliw odnawialnych w ramach planu SET"
+  },
+  "HORIZON-CL5-2027-02-D3-09": {
+   "en": "Innovative technologies and solutions to improve wave and tidal energy systems",
+   "pl": "Innowacyjne technologie energii fal i pływów"
+  },
+  "HORIZON-CL5-2027-02-D3-10": {
+   "en": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
+   "pl": "Doliny energii odnawialnej w Afryce – bezpieczeństwo i dostęp do energii"
+  },
+  "HORIZON-CL5-2027-02-D3-15": {
+   "en": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
+   "pl": "Technologie produkcji fotowoltaiki wykraczające poza obecny stan techniki"
+  },
+  "HORIZON-CL5-2027-02-D3-24": {
+   "en": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
+   "pl": "Walidacja i skalowanie narzędzi generatywnej AI dla cyfrowego systemu energetycznego"
+  },
+  "HORIZON-CL5-2027-02-D3-30": {
+   "en": "Advancements in Direct Air Capture",
+   "pl": "Postępy w bezpośrednim wychwytywaniu CO2 z powietrza"
+  },
+  "HORIZON-CL5-2027-02-D3-33": {
+   "en": "Support to the SET Plan stakeholders’ groups in geothermal energy",
+   "pl": "Wsparcie interesariuszy planu SET w dziedzinie geotermii"
+  },
+  "HORIZON-CL5-2027-03-D5-03": {
+   "en": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
+   "pl": "Obieg zamknięty w elektromobilności oparty na danych"
+  },
+  "HORIZON-CL5-2027-03-D5-04": {
+   "en": "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)",
+   "pl": "Demonstracja bezemisyjnych autokarów i autobusów na długich trasach"
+  },
+  "HORIZON-CL5-2027-03-D5-05": {
+   "en": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
+   "pl": "Modułowy napęd wysokonapięciowy dla pojazdów ciężkich, zgodny z ładowaniem megawatowym"
+  },
+  "HORIZON-CL5-2027-03-D5-06": {
+   "en": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+   "pl": "Zapobieganie pożarom pojazdów elektrycznych w zamkniętych przestrzeniach"
+  },
+  "HORIZON-CL5-2027-03-D5-08": {
+   "en": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+   "pl": "Zrównoważone, obiegowe projektowanie samolotów i wytwarzanie przyrostowe"
+  },
+  "HORIZON-CL5-2027-03-D5-14": {
+   "en": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
+   "pl": "Odnawialne źródła energii na statkach i oszczędność paliwa o co najmniej 55%"
+  },
+  "HORIZON-CL5-2027-03-D5-15": {
+   "en": "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)",
+   "pl": "Ocena potencjału energii jądrowej w żegludze"
+  },
+  "HORIZON-CL5-2027-03-D5-16": {
+   "en": "Autonomous vessels in short sea shipping and inland waterways",
+   "pl": "Autonomiczne statki w żegludze bliskiego zasięgu i śródlądowej"
+  },
+  "HORIZON-CL5-2027-03-D5-17": {
+   "en": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
+   "pl": "Ograniczanie wpływu transportu wodnego na ekosystemy morskie i wodne"
+  },
+  "HORIZON-CL5-2027-03-D5-18": {
+   "en": "Enhanced electric operation and battery durability (ZEWT Partnership)",
+   "pl": "Napęd elektryczny i trwałość baterii na statkach"
+  },
+  "HORIZON-CL5-2027-03-D5-20": {
+   "en": "Assessing the effect of airport operations on air quality and noise in nearby communities",
+   "pl": "Wpływ działania lotnisk na jakość powietrza i hałas w okolicznych społecznościach"
+  },
+  "HORIZON-CL5-2027-04-TWO-STAGE-D2-07": {
+   "en": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
+   "pl": "Nowe koncepcje baterii następnej generacji z zaawansowanymi materiałami"
+  },
+  "HORIZON-CL5-2027-04-TWO-STAGE-D5-09": {
+   "en": "Noise reduction breakthroughs for new ultraefficient aircraft",
+   "pl": "Przełomy w ograniczaniu hałasu nowych, bardzo wydajnych samolotów"
+  },
+  "HORIZON-CL5-2027-05-D2-08": {
+   "en": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+   "pl": "Demonstracja długoterminowych bateryjnych magazynów energii"
+  },
+  "HORIZON-CL5-2027-05-D3-31": {
+   "en": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
+   "pl": "Wsparcie unijnych ram polityki dla infrastruktury transportu i składowania CO2"
+  },
+  "HORIZON-CL5-2027-05-D4-05": {
+   "en": "On-site robotic and automated techniques for building renovation and new construction",
+   "pl": "Robotyka i automatyzacja na budowie – renowacja i nowe budynki"
+  },
+  "HORIZON-CL5-2027-05-D4-06": {
+   "en": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres",
+   "pl": "Odzysk ciepła odpadowego z serwerowni w budynkach i małych centrów danych"
+  },
+  "HORIZON-CL5-2027-05-D4-07": {
+   "en": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
+   "pl": "Obieg zamknięty w modelowaniu cyklu życia przy renowacji budynków"
+  },
+  "HORIZON-CL5-2027-05-D4-09": {
+   "en": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
+   "pl": "Demonstracja zamiany przemysłowego ciepła odpadowego w energię mechaniczną lub elektryczną"
+  },
+  "HORIZON-CL5-2027-06-D6-04": {
+   "en": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
+   "pl": "Kompleksowe rozwiązania dla mobilności zautomatyzowanej w sytuacjach krytycznych"
+  },
+  "HORIZON-CL5-2027-06-D6-05": {
+   "en": "European CCAM knowledge hub and tools for safe and scalable deployment (CCAM Partnership)",
+   "pl": "Europejskie centrum wiedzy i narzędzia dla mobilności połączonej i zautomatyzowanej"
+  },
+  "HORIZON-CL5-2027-06-D6-08": {
+   "en": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
+   "pl": "Mobilność dla wszystkich – dostępny transport multimodalny w miastach i na wsi"
+  },
+  "HORIZON-CL5-2027-06-D6-11": {
+   "en": "Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
+   "pl": "Odporność i dokładność systemów pozycjonowania, nawigacji i czasu"
+  },
+  "HORIZON-CL5-2027-06-D6-12": {
+   "en": "Support for dissemination events in the field of Transport Research",
+   "pl": "Wsparcie wydarzeń upowszechniających badania nad transportem"
+  },
+  "HORIZON-CL5-2027-07-D3-11": {
+   "en": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
+   "pl": "Demonstracja technologii modernizacji istniejących elektrowni wodnych"
+  },
+  "HORIZON-CL5-2027-07-D3-16": {
+   "en": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)",
+   "pl": "Procesy przemysłowe dla niezawodnej i skalowalnej fotowoltaiki tandemowej"
+  },
+  "HORIZON-CL5-2027-07-D3-17": {
+   "en": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
+   "pl": "Fotowoltaika w elektryfikacji przemysłu i na rynkach energii"
+  },
+  "HORIZON-CL5-2027-07-D3-25": {
+   "en": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
+   "pl": "Zaawansowane dyspozytornie operatorów przesyłowych – stabilność i odporność sieci"
+  },
+  "HORIZON-CL5-2027-07-D3-26": {
+   "en": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
+   "pl": "Zaawansowane systemy zarządzania siecią dystrybucyjną"
+  },
+  "HORIZON-CL5-2027-07-D3-27": {
+   "en": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies",
+   "pl": "Modernizacja infrastruktury z użyciem innowacyjnych magazynów energii"
+  },
+  "HORIZON-CL5-2027-07-D3-28": {
+   "en": "Community of practice - Data-Driven Decision-Making in Energy",
+   "pl": "Wspólnota praktyków – decyzje w energetyce oparte na danych"
+  },
+  "HORIZON-CL5-2027-07-D3-32": {
+   "en": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
+   "pl": "Tworzenie przemysłowych klastrów wychwytu, wykorzystania i składowania CO2"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-01": {
+   "en": "Integrating Remote Sensing and in-situ observations of Biodiversity, towards a fully interoperable observation and data framework",
+   "pl": "Łączenie teledetekcji i obserwacji terenowych różnorodności biologicznej"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-02": {
+   "en": "Science-policy support to the implementation of EU and global biodiversity policies and strategies",
+   "pl": "Wsparcie nauki dla unijnej i światowej polityki różnorodności biologicznej"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-03": {
+   "en": "Technical innovation to protect ecosystems and to scale up their restoration",
+   "pl": "Innowacje techniczne w ochronie i odbudowie ekosystemów"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-04": {
+   "en": "Living Labs for the eradication and/or management of invasive alien species",
+   "pl": "Żywe laboratoria – zwalczanie inwazyjnych gatunków obcych i zarządzanie nimi"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-05": {
+   "en": "Accelerating the transition to a nature positive economy: Integrating biodiversity into the private sector",
+   "pl": "Gospodarka przyjazna przyrodzie – różnorodność biologiczna w sektorze prywatnym"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-06": {
+   "en": "Living labs driving transformative change via knowledge integration and inclusive governance",
+   "pl": "Żywe laboratoria jako motor zmiany – integracja wiedzy i włączające zarządzanie"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-07": {
+   "en": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach",
+   "pl": "Zdrowie ekosystemów i dzikich gatunków a zdrowie ludzi – podejście „Jedno zdrowie”"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-08": {
+   "en": "Fostering common farmland birds and mammals for resilient food production systems",
+   "pl": "Pospolite ptaki i ssaki krajobrazu rolniczego a odporna produkcja żywności"
+  },
+  "HORIZON-CL6-2027-01-BIODIV-09": {
+   "en": "Enhancing the competitiveness of organic crop breeding: focus on intercropping adapted varieties",
+   "pl": "Konkurencyjność hodowli roślin ekologicznych – odmiany do upraw współrzędnych"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-01": {
+   "en": "Enhancing ecodesign and circularity of consumer electronics",
+   "pl": "Ekoprojekt i obieg zamknięty elektroniki użytkowej"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE": {
+   "en": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
+   "pl": "Systemowe rozwiązania obiegu zamkniętego – żywe laboratoria w miastach i regionach"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-02": {
+   "en": "Enhancing ecodesign and circularity of construction products",
+   "pl": "Ekoprojekt i obieg zamknięty wyrobów budowlanych"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE": {
+   "en": "Open topic: Using the Circular Cities and Regions Initiative to strengthen urban manufacturing in support of the Clean Industrial Deal",
+   "pl": "Temat otwarty – produkcja miejska w ramach inicjatywy miast i regionów o obiegu zamkniętym"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-03": {
+   "en": "Developing novel recycling technologies for complex plastic materials applying biotech solutions",
+   "pl": "Biotechnologiczny recykling złożonych tworzyw sztucznych"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-04": {
+   "en": "Capacity building for extending product lifecycles through repair and refurbishment",
+   "pl": "Budowanie potencjału – przedłużanie życia produktów przez naprawę i odnawianie"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-05": {
+   "en": "Innovative circular solutions for end-of-life footwear through collection, sorting and recycling",
+   "pl": "Zbiórka, sortowanie i recykling zużytego obuwia"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-06": {
+   "en": "Towards a Europe of Bioeconomy Places",
+   "pl": "W stronę Europy miejsc biogospodarki"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-07": {
+   "en": "Improving biomass flows for a sustainable and circular bioeconomy",
+   "pl": "Lepsze przepływy biomasy dla zrównoważonej biogospodarki o obiegu zamkniętym"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-08": {
+   "en": "Biotechnology application for CCU",
+   "pl": "Biotechnologia w wychwycie i wykorzystaniu CO2"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-09": {
+   "en": "Increasing the circularity of bio-based sector: upcycling and recycling for higher value and environmental benefits",
+   "pl": "Obieg zamknięty w sektorze produktów biologicznych – recykling o wyższej wartości"
+  },
+  "HORIZON-CL6-2027-01-CIRCBIO-10": {
+   "en": "Strengthening forest research for the support of Ukraine",
+   "pl": "Wzmocnienie badań leśnych na rzecz Ukrainy"
+  },
+  "HORIZON-CL6-2027-01-ZEROPOLLUTION-01": {
+   "en": "Replacing hazardous substances in biocidal products",
+   "pl": "Zastępowanie substancji niebezpiecznych w produktach biobójczych"
+  },
+  "HORIZON-CL6-2027-01-ZEROPOLLUTION-02": {
+   "en": "Developing effective air quality planning strategies through innovative multi-scale modelling",
+   "pl": "Skuteczne planowanie jakości powietrza dzięki modelowaniu wieloskalowemu"
+  },
+  "HORIZON-CL6-2027-01-ZEROPOLLUTION-03": {
+   "en": "Improve the capacity to monitor and reduce air pollution from agriculture",
+   "pl": "Monitorowanie i ograniczanie zanieczyszczeń powietrza z rolnictwa"
+  },
+  "HORIZON-CL6-2027-01-ZEROPOLLUTION-04": {
+   "en": "Europe-wide environmental benchmarking system of the industrial bioeconomy sectors",
+   "pl": "Europejski system porównywania oddziaływania biogospodarki przemysłowej na środowisko"
+  },
+  "HORIZON-CL6-2027-02-CLIMATE-01": {
+   "en": "Governance, sustainable development and international politics of a future ice-free Arctic",
+   "pl": "Zarządzanie, zrównoważony rozwój i polityka międzynarodowa Arktyki bez lodu"
+  },
+  "HORIZON-CL6-2027-02-CLIMATE-01-TWO-STAGE": {
+   "en": "Open topic: Innovative solutions for the European Water Resilience Strategy",
+   "pl": "Temat otwarty – innowacje dla europejskiej strategii odporności wodnej"
+  },
+  "HORIZON-CL6-2027-02-CLIMATE-02": {
+   "en": "Strengthening evidence-based policies for the resilience of European agriculture and forestry and related supply chains against crises and systemic risks",
+   "pl": "Polityka oparta na dowodach – odporność rolnictwa, leśnictwa i łańcuchów dostaw na kryzysy"
+  },
+  "HORIZON-CL6-2027-02-CLIMATE-03": {
+   "en": "Carbon farming innovation and scale-up",
+   "pl": "Innowacje w rolnictwie węglowym i ich skalowanie"
+  },
+  "HORIZON-CL6-2027-02-CLIMATE-04": {
+   "en": "Unlocking a safe operating space for Antarctica and the Southern Ocean",
+   "pl": "Bezpieczna przestrzeń działania dla Antarktyki i Oceanu Południowego"
+  },
+  "HORIZON-CL6-2027-02-COMMUNITIES-01": {
+   "en": "Strengthening rural communities' resilience to shocks",
+   "pl": "Odporność społeczności wiejskich na wstrząsy"
+  },
+  "HORIZON-CL6-2027-02-COMMUNITIES-02": {
+   "en": "Empowering local urban food systems entrepreneurship and innovation",
+   "pl": "Przedsiębiorczość i innowacje w miejskich systemach żywnościowych"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-01": {
+   "en": "Increasing the resilience of agriculture in water and nutrient-scarce environments through digital innovations",
+   "pl": "Cyfrowe innowacje dla rolnictwa na obszarach ubogich w wodę i składniki odżywcze"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-01-TWO-STAGE": {
+   "en": "Strengthening plant health: addressing emerging plant pest risks",
+   "pl": "Zdrowie roślin – ryzyko związane z nowymi agrofagami"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-02": {
+   "en": "Increasing mitigation of GHG emissions and feed efficiency through feed additives",
+   "pl": "Dodatki paszowe – mniejsze emisje gazów cieplarnianych i lepsze wykorzystanie paszy"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-02-TWO-STAGE": {
+   "en": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)",
+   "pl": "Woda, składniki odżywcze i energia w rolnictwie zrównoważonym w Afryce"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-03": {
+   "en": "Microbiome for terrestrial livestock sustainability and health within a One Health approach",
+   "pl": "Mikrobiom a zrównoważona hodowla i zdrowie zwierząt – podejście „Jedno zdrowie”"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-04": {
+   "en": "Improving understanding of the contribution of the organic farming sector to sustainability",
+   "pl": "Wkład rolnictwa ekologicznego w zrównoważony rozwój"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-05": {
+   "en": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains",
+   "pl": "Opłacalność i odporność gospodarstw – zróżnicowane uprawy i łańcuchy wartości"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-06": {
+   "en": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries for prosperous local communities",
+   "pl": "Zrównoważona drobna akwakultura i rybołówstwo rekreacyjne dla lokalnych społeczności"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-07": {
+   "en": "Towards commercialization of food systems microbiome solutions",
+   "pl": "Komercjalizacja rozwiązań opartych na mikrobiomie systemów żywnościowych"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-08": {
+   "en": "AI-powered foodome characterization",
+   "pl": "Charakterystyka składu żywności (foodomu) z użyciem sztucznej inteligencji"
+  },
+  "HORIZON-CL6-2027-02-FARM2FORK-09": {
+   "en": "African Union – European Union Partnership on Food and Nutrition Security and Sustainable Agriculture (FNSSA)",
+   "pl": "Partnerstwo Unii Afrykańskiej i UE – bezpieczeństwo żywnościowe i zrównoważone rolnictwo"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-01": {
+   "en": "Strengthening the resilience of European farmers through improved capacity in coping with risks and crises",
+   "pl": "Odporność europejskich rolników – radzenie sobie z ryzykiem i kryzysami"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-02": {
+   "en": "Improving analytical capacity for sustainable competitiveness of the agricultural sector",
+   "pl": "Zdolności analityczne dla zrównoważonej konkurencyjności rolnictwa"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-03": {
+   "en": "International dimension of the circular bio-based economy: seeking win-win opportunities",
+   "pl": "Międzynarodowy wymiar biogospodarki o obiegu zamkniętym – wspólne korzyści"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-04": {
+   "en": "AI supporting informed advice for farmers and foresters to improve competitiveness and sustainability",
+   "pl": "Sztuczna inteligencja w doradztwie dla rolników i leśników"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-05": {
+   "en": "Increasing knowledge flows to practice within AKIS via EU thematic knowledge hubs",
+   "pl": "Przepływ wiedzy do praktyki rolniczej przez unijne tematyczne centra wiedzy"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-06": {
+   "en": "Fostering generational renewal in agriculture via EU advisory network",
+   "pl": "Wymiana pokoleń w rolnictwie – unijna sieć doradcza"
+  },
+  "HORIZON-CL6-2027-03-GOVERNANCE-07": {
+   "en": "Strengthening strategic advice and synergies between EU and national Research and Innovation agendas and investments",
+   "pl": "Doradztwo strategiczne i synergie unijnych i krajowych programów badań i innowacji"
+  },
+  "HORIZON-EIC-2027-ACCELERATOR-01": {
+   "en": "Short proposal",
+   "pl": "EIC Accelerator – krótki wniosek (dla start-upów i MŚP)"
+  },
+  "HORIZON-EIC-2027-DEFENCE-01": {
+   "en": "EIC STEP Defence",
+   "pl": "EIC STEP – inwestycje kapitałowe w obronność"
+  },
+  "HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE": {
+   "en": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+   "pl": "EIC Pathfinder Open – przełomowe technologie na wczesnym etapie (nabór dwuetapowy)"
+  },
+  "HORIZON-EIC-2027-STEP": {
+   "en": "EIC STEP Scale Up",
+   "pl": "EIC STEP – inwestycje kapitałowe w skalowanie firm"
+  },
+  "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED": {
+   "en": "Startup Europe - CANCELLED",
+   "pl": "Startup Europe – nabór odwołany"
+  },
+  "HORIZON-EIE-2027-01-CONNECT-02": {
+   "en": "Reinforcing synergies between experimentation spaces and innovation procurement",
+   "pl": "Synergie przestrzeni eksperymentalnych i zamówień na innowacje"
+  },
+  "HORIZON-EIE-2027-01-CONNECT-03": {
+   "en": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
+   "pl": "Większy udział organizacji filantropijnych w ekosystemach innowacji"
+  },
+  "HORIZON-EIE-2027-02-CONNECT-01": {
+   "en": "European Startup and Scaleup Hubs pilot",
+   "pl": "Pilotaż europejskich centrów dla start-upów i scale-upów"
+  },
+  "HORIZON-EURATOM-2027-01-01": {
+   "en": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
+   "pl": "Kluczowe technologie dla elektrowni termojądrowych"
+  },
+  "HORIZON-EURATOM-2027-02-01": {
+   "en": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
+   "pl": "Kluczowe technologie dla elektrowni termojądrowych"
+  },
+  "HORIZON-HLTH-2026-03-DISEASE-13": {
+   "en": "European Partnership for Pandemic Preparedness (Phase 2)",
+   "pl": "Europejskie partnerstwo na rzecz gotowości na pandemie (faza 2)"
+  },
+  "HORIZON-HLTH-2027-01-CARE-02": {
+   "en": "Personalised approaches to reduce risks from Adverse Drug Reactions due to administration of multiple medications",
+   "pl": "Podejście spersonalizowane – ryzyko działań niepożądanych przy przyjmowaniu wielu leków"
+  },
+  "HORIZON-HLTH-2027-01-DISEASE-05": {
+   "en": "Development of novel small molecule antiviral therapeutics for pathogens with epidemic potential",
+   "pl": "Nowe małocząsteczkowe leki przeciwwirusowe na patogeny o potencjale epidemicznym"
+  },
+  "HORIZON-HLTH-2027-01-DISEASE-06": {
+   "en": "Development of monoclonal antibodies to prevent and treat infections from Flaviviruses",
+   "pl": "Przeciwciała monoklonalne w zapobieganiu i leczeniu zakażeń flawiwirusami"
+  },
+  "HORIZON-HLTH-2027-01-DISEASE-07": {
+   "en": "Development of monoclonal antibodies to prevent and treat infections from Filo-, Nairo-, Phenui-, Picorna- and Toga viruses",
+   "pl": "Przeciwciała monoklonalne na zakażenia filo-, nairo-, phenui-, pikorna- i togawirusami"
+  },
+  "HORIZON-HLTH-2027-01-DISEASE-08": {
+   "en": "Development of innovative antimicrobials against pathogens resistant to antimicrobials",
+   "pl": "Innowacyjne leki na patogeny oporne na środki przeciwdrobnoustrojowe"
+  },
+  "HORIZON-HLTH-2027-01-DISEASE-10": {
+   "en": "Prevention and management of chronic non-communicable diseases in children and young people (GACD)",
+   "pl": "Zapobieganie przewlekłym chorobom niezakaźnym u dzieci i młodzieży i ich leczenie"
+  },
+  "HORIZON-HLTH-2027-01-ENVHLTH-02": {
+   "en": "Integrating climate-related exposures into the human exposome and characterising its changes in response to climate change",
+   "pl": "Czynniki klimatyczne w ludzkim eksposomie i ich zmiany"
+  },
+  "HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03": {
+   "en": "Tools and technologies to support health adaptation to climate change",
+   "pl": "Narzędzia i technologie adaptacji zdrowia do zmian klimatu"
+  },
+  "HORIZON-HLTH-2027-01-IND-01": {
+   "en": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals",
+   "pl": "Bezkomórkowa synteza białek w odkrywaniu i produkcji leków biologicznych"
+  },
+  "HORIZON-HLTH-2027-01-STAYHLTH-01": {
+   "en": "Addressing disabilities through the life course to support independent living and inclusion",
+   "pl": "Niepełnosprawność w ciągu życia – samodzielność i włączenie"
+  },
+  "HORIZON-HLTH-2027-02-DISEASE-01-TWO-STAGE": {
+   "en": "Innovative healthcare interventions for non-communicable diseases",
+   "pl": "Innowacyjne interwencje zdrowotne w chorobach niezakaźnych"
+  },
+  "HORIZON-HLTH-2027-02-DISEASE-14-TWO-STAGE": {
+   "en": "Clinical trials for advancing innovative interventions for neurodegenerative diseases",
+   "pl": "Badania kliniczne innowacyjnych terapii chorób neurodegeneracyjnych"
+  },
+  "HORIZON-HLTH-2027-02-IND-02-TWO-STAGE": {
+   "en": "Portable and versatile Point-of-care diagnostics",
+   "pl": "Przenośna diagnostyka przy pacjencie (point-of-care)"
+  },
+  "HORIZON-HLTH-2027-02-TOOL-01-TWO-STAGE": {
+   "en": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases",
+   "pl": "Biomarkery przebiegu chorób przewlekłych i odpowiedzi na leczenie z użyciem AI"
+  },
+  "HORIZON-HLTH-2027-03-TOOL-02": {
+   "en": "Advancing bio-printing of living cells for regenerative medicine",
+   "pl": "Biodruk żywych komórek w medycynie regeneracyjnej"
+  },
+  "HORIZON-HLTH-2027-03-TOOL-04": {
+   "en": "Virtual Human Twins (VHTs) for integrated clinical decision support in prevention and diagnosis",
+   "pl": "Wirtualne bliźniaki człowieka we wspomaganiu decyzji klinicznych"
+  },
+  "HORIZON-HLTH-2027-03-TOOL-08": {
+   "en": "Towards the next generation of frontier Artificial Intelligence models for healthcare",
+   "pl": "Modele przełomowej sztucznej inteligencji nowej generacji dla ochrony zdrowia"
+  },
+  "HORIZON-INFRA-2027-01-EOSC-01": {
+   "en": "Expanding and deepening the EOSC Federation (EOSC Partnership)",
+   "pl": "Rozbudowa federacji Europejskiej Chmury Otwartej Nauki (EOSC)"
+  },
+  "HORIZON-INFRA-2027-01-EOSC-02": {
+   "en": "Strengthening the potential of the EOSC for knowledge valorisation and industry-academia collaboration (EOSC Partnership)",
+   "pl": "EOSC w waloryzacji wiedzy i współpracy nauki z przemysłem"
+  },
+  "HORIZON-INFRA-2027-DEV-01-01": {
+   "en": "Preparatory phase of new ESFRI research infrastructure projects",
+   "pl": "Faza przygotowawcza nowych infrastruktur badawczych ESFRI"
+  },
+  "HORIZON-INFRA-2027-DEV-01-02": {
+   "en": "Consolidation of the research infrastructure landscape – development of complementarities, synergies and/or integration between a set of pan-European research infrastructures",
+   "pl": "Konsolidacja infrastruktur badawczych – synergie i integracja grup infrastruktur ogólnoeuropejskich"
+  },
+  "HORIZON-INFRA-2027-DEV-01-03": {
+   "en": "Consolidation of the research infrastructure landscape – individual support for evolution, long-term sustainability and emerging needs of pan-European research infrastructures",
+   "pl": "Konsolidacja infrastruktur badawczych – indywidualne wsparcie rozwoju i trwałości"
+  },
+  "HORIZON-INFRA-2027-SERV-01-01": {
+   "en": "Access to research infrastructures, their resources and services: large-scale pilots for more integrated scheme across (sub)domains",
+   "pl": "Dostęp do infrastruktur badawczych – duże pilotaże zintegrowanego modelu"
+  },
+  "HORIZON-INFRA-2027-SERV-01-02": {
+   "en": "Access to research infrastructure services to enable R&I addressing EU priorities and emerging challenges",
+   "pl": "Dostęp do usług infrastruktur badawczych w priorytetach UE i nowych wyzwaniach"
+  },
+  "HORIZON-INFRA-2027-SERV-01-03": {
+   "en": "Connecting research infrastructures and a wider user community across the European Research Area through access to advanced research infrastructure services",
+   "pl": "Infrastruktury badawcze i szersze grono użytkowników w Europejskiej Przestrzeni Badawczej"
+  },
+  "HORIZON-INFRA-2027-TECH-01-01": {
+   "en": "Testing and optimising models of co-creation of advanced research infrastructure technologies",
+   "pl": "Modele wspólnego tworzenia zaawansowanych technologii dla infrastruktur badawczych"
+  },
+  "HORIZON-INFRA-2027-TECH-01-02": {
+   "en": "Pioneering Destination Earth for a Sustainable Future: Large-Scale Pilots and Demonstrators",
+   "pl": "Destination Earth – duże pilotaże i demonstracje dla zrównoważonej przyszłości"
+  },
+  "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA": {
+   "en": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+   "pl": "Ekosystem i narzędzia projektowania układów kwantowych"
+  },
+  "HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA": {
+   "en": "Quantum Chips: Enabling Technologies",
+   "pl": "Układy kwantowe – technologie wspomagające"
+  },
+  "HORIZON-JU-EUROHPC-2026-AIFSW-15": {
+   "en": "Development of the Artificial Intelligence Factories software stack",
+   "pl": "Oprogramowanie dla fabryk sztucznej inteligencji"
+  },
+  "HORIZON-JU-EUROHPC-2026-QML-07-01": {
+   "en": "Quantum Machine Learning",
+   "pl": "Kwantowe uczenie maszynowe"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-01": {
+   "en": "Future Networks and Services Flagship",
+   "pl": "Sieci i usługi przyszłości – projekt flagowy"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-02": {
+   "en": "Neuromorphic Communications",
+   "pl": "Komunikacja neuromorficzna"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-03": {
+   "en": "Quantum Internet",
+   "pl": "Internet kwantowy"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-04": {
+   "en": "Electromagnetic Continuum innovations",
+   "pl": "Innowacje w kontinuum elektromagnetycznym"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-05": {
+   "en": "Wireless Communications",
+   "pl": "Komunikacja bezprzewodowa"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-06": {
+   "en": "Optical Connectivity for Massive AI",
+   "pl": "Łączność optyczna dla AI na masową skalę"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-07": {
+   "en": "Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics",
+   "pl": "Bezpieczeństwo i odporność suwerennych sieci nowej generacji"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-08": {
+   "en": "End-to-end AI-native Smart Networks and Services",
+   "pl": "Inteligentne sieci i usługi z wbudowaną sztuczną inteligencją"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-B-09": {
+   "en": "EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN",
+   "pl": "Współpraca UE–Tajwan – architektury i technologie sieci radiowych wspomaganych AI"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-C-01": {
+   "en": "Front End Module (FEM) for 6G – Phase 3",
+   "pl": "Moduł czołowy (FEM) dla sieci 6G – faza 3"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-C-02": {
+   "en": "Quantum Enhanced Connectivity",
+   "pl": "Łączność wspomagana technologiami kwantowymi"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-CSA-01": {
+   "en": "SNS Operational CSA",
+   "pl": "Partnerstwo SNS – działanie koordynacyjne"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-CSA-02": {
+   "en": "ITU-R IMT-2030 European Evaluation",
+   "pl": "Europejska ocena standardu IMT-2030 (6G) dla ITU-R"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-01": {
+   "en": "Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G",
+   "pl": "Usługi medialne w sieci – komunikacja immersyjna w czasie rzeczywistym w 6G"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-02": {
+   "en": "Smart Industry",
+   "pl": "Inteligentny przemysł"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-03": {
+   "en": "Non-Terrestrial Networks (NTN)",
+   "pl": "Sieci pozaziemskie (NTN)"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-04": {
+   "en": "Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform",
+   "pl": "Platforma AI dla telekomunikacji – suwerenna europejska platforma brzegowa"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-05": {
+   "en": "ISAC for public policies",
+   "pl": "Zintegrowane wykrywanie i komunikacja (ISAC) dla polityk publicznych"
+  },
+  "HORIZON-JU-SNS-2027-STREAM-D-06": {
+   "en": "Quantum Safe Security Project",
+   "pl": "Bezpieczeństwo odporne na komputery kwantowe"
+  },
+  "HORIZON-MISS-2026-07-CROSS-04": {
+   "en": "Demonstrating place-based experimentation and innovation spaces as enabling environments for scaling EU Missions",
+   "pl": "Lokalne przestrzenie eksperymentowania i innowacji w skalowaniu misji UE"
+  },
+  "HORIZON-MISS-2027-01-CLIMA-01": {
+   "en": "Demonstrating transformative solutions to increase cross-border climate resilience",
+   "pl": "Rozwiązania zwiększające transgraniczną odporność na zmiany klimatu"
+  },
+  "HORIZON-MISS-2027-01-CLIMA-02": {
+   "en": "Researching and applying the potential of Artificial Intelligence to foster climate resilience at the regional and local levels",
+   "pl": "Sztuczna inteligencja dla odporności klimatycznej regionów i gmin"
+  },
+  "HORIZON-MISS-2027-02-CANCER-01": {
+   "en": "Leveraging functional genomics to reveal novel targets for cancer treatment",
+   "pl": "Genomika funkcjonalna – nowe cele terapii nowotworów"
+  },
+  "HORIZON-MISS-2027-02-CANCER-02": {
+   "en": "Clinical research by Comprehensive Cancer Infrastructures for the benefit of patients with common cancers",
+   "pl": "Badania kliniczne w kompleksowych ośrodkach onkologicznych – częste nowotwory"
+  },
+  "HORIZON-MISS-2027-02-CANCER-03": {
+   "en": "Phase 1 including first-in-human clinical trials to test biomarker-guided medicines or multi-modal treatment interventions for patients with rare or very rare cancers or cancer subtypes",
+   "pl": "Badania kliniczne I fazy w rzadkich i bardzo rzadkich nowotworach"
+  },
+  "HORIZON-MISS-2027-02-CANCER-04": {
+   "en": "Improving equitable health outcomes and added value for and with cancer patients through health-economics research, health systems research and outcomes research",
+   "pl": "Równość wyników leczenia nowotworów – ekonomika zdrowia i badania systemów ochrony zdrowia"
+  },
+  "HORIZON-MISS-2027-02-CANCER-05": {
+   "en": "Pre-commercial procurement of affordable solutions for healthcare systems in the areas of cancer technologies, cancer medical devices, or cancer medicines",
+   "pl": "Zamówienia przedkomercyjne na przystępne rozwiązania w onkologii"
+  },
+  "HORIZON-MISS-2027-02-CANCER-06": {
+   "en": "Support a Young Cancer Survivor Quality of Life (QoL) research programme by cancer charities and funding agencies",
+   "pl": "Jakość życia młodych osób po chorobie nowotworowej"
+  },
+  "HORIZON-MISS-2027-03-OCEAN-01": {
+   "en": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
+   "pl": "Odporność obszarów nadrzecznych i nadmorskich na zmiany klimatu"
+  },
+  "HORIZON-MISS-2027-03-OCEAN-02": {
+   "en": "Circularity of seafood supply chain",
+   "pl": "Obieg zamknięty w łańcuchu dostaw owoców morza i ryb"
+  },
+  "HORIZON-MISS-2027-03-OCEAN-03": {
+   "en": "Green, circular and resilient harbours",
+   "pl": "Zielone, obiegowe i odporne porty"
+  },
+  "HORIZON-MISS-2027-03-OCEAN-04": {
+   "en": "Towards community-driven business models: coastal and freshwaters sustainable tourism",
+   "pl": "Modele biznesowe społeczności lokalnych – zrównoważona turystyka nad morzem i wodami słodkimi"
+  },
+  "HORIZON-MISS-2027-03-OCEAN-05": {
+   "en": "Large-scale demonstration of protection, restoration and management of blue forest ecosystems in European sea basins",
+   "pl": "Ochrona i odbudowa ekosystemów niebieskich lasów w morzach europejskich"
+  },
+  "HORIZON-MISS-2027-04-CIT-01": {
+   "en": "Innovative microgrids for improved energy system integration and efficiency in urban contexts",
+   "pl": "Innowacyjne mikrosieci energetyczne w miastach"
+  },
+  "HORIZON-MISS-2027-04-CIT-02": {
+   "en": "Hydrogen cities",
+   "pl": "Miasta wodorowe"
+  },
+  "HORIZON-MISS-2027-04-CIT-03": {
+   "en": "Inclusive and climate resilient multimodal passenger hubs enhancing modal shift towards sustainable transport and shared mobility",
+   "pl": "Włączające i odporne na klimat multimodalne węzły przesiadkowe"
+  },
+  "HORIZON-MISS-2027-04-CIT-CCRI-04": {
+   "en": "Advancing circular logistics solutions in cities",
+   "pl": "Obiegowe rozwiązania logistyczne w miastach"
+  },
+  "HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE": {
+   "en": "Living labs to enhance soil health in Continental, Black Sea, Pannonian and Steppic biogeographical regions",
+   "pl": "Żywe laboratoria na rzecz zdrowia gleby w regionach kontynentalnym, czarnomorskim, panońskim i stepowym"
+  },
+  "HORIZON-MISS-2027-05-SOIL-02-TWO-STAGE": {
+   "en": "Living Labs for co-creating solutions to reduce eutrophication from agriculture",
+   "pl": "Żywe laboratoria – ograniczanie eutrofizacji z rolnictwa"
+  },
+  "HORIZON-MISS-2027-05-SOIL-03-TWO-STAGE": {
+   "en": "Agroforestry for soil health at landscape level",
+   "pl": "Agroleśnictwo dla zdrowia gleby w skali krajobrazu"
+  },
+  "HORIZON-MISS-2027-05-SOIL-04-TWO-STAGE": {
+   "en": "Participatory research on the health of communities in contact with polluted soils",
+   "pl": "Badania partycypacyjne nad zdrowiem społeczności żyjących przy zanieczyszczonych glebach"
+  },
+  "HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE": {
+   "en": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness and resilience",
+   "pl": "Biotechnologie odbudowujące zdrowie gleby i odporność rolnictwa"
+  },
+  "HORIZON-MISS-2027-05-SOIL-06-TWO-STAGE": {
+   "en": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health",
+   "pl": "Długofalowe przyczyny i skutki degradacji gleby – wnioski z przeszłości"
+  },
+  "HORIZON-MISS-2027-06-SOIL-CANCER": {
+   "en": "Living labs to monitor and mitigate carcinogenic substances in and originating from soils: Evaluating their effects on human cancer risks",
+   "pl": "Żywe laboratoria – substancje rakotwórcze w glebie i ich wpływ na ryzyko nowotworów"
+  },
+  "HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02": {
+   "en": "Deploying innovative wastewater management, treatment and valorisation solutions in European cities and regions in the context of climate change",
+   "pl": "Innowacyjne oczyszczanie i wykorzystanie ścieków w miastach i regionach wobec zmian klimatu"
+  },
+  "HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01": {
+   "en": "Urban nature: supporting restoration of urban ecosystems, along urban transport networks and in the built environment",
+   "pl": "Przyroda w mieście – odbudowa ekosystemów wzdłuż sieci transportowych i w zabudowie"
+  },
+  "HORIZON-MSCA-2027-CITIZENS-01-01": {
+   "en": "MSCA and Citizens 2027",
+   "pl": "MSCA i obywatele 2027 – popularyzacja nauki (m.in. Noc Naukowców)"
+  },
+  "HORIZON-MSCA-2027-COFUND-01-01": {
+   "en": "MSCA COFUND 2027",
+   "pl": "MSCA COFUND 2027 – współfinansowanie programów doktorskich i podoktorskich"
+  },
+  "HORIZON-MSCA-2027-COFUND-02-01": {
+   "en": "MSCA Choose Europe for Science 2027",
+   "pl": "MSCA Choose Europe for Science 2027 – zatrudnianie badaczy po doktoracie"
+  },
+  "HORIZON-MSCA-2027-DN-01-01": {
+   "en": "MSCA Doctoral Networks 2027",
+   "pl": "MSCA Doctoral Networks 2027 – sieci doktoranckie"
+  },
+  "HORIZON-MSCA-2027-PF-01-01": {
+   "en": "MSCA Postdoctoral Fellowships 2027",
+   "pl": "MSCA Postdoctoral Fellowships 2027 – stypendia podoktorskie"
+  },
+  "HORIZON-MSCA-2027-SE-01-01": {
+   "en": "MSCA Staff Exchanges 2027",
+   "pl": "MSCA Staff Exchanges 2027 – wymiana pracowników"
+  },
+  "HORIZON-NATURE-2027-01-01": {
+   "en": "Understanding the nature and the extent of the effects of PFAS on biodiversity and ecosystem services",
+   "pl": "Wpływ związków PFAS na różnorodność biologiczną i usługi ekosystemowe"
+  },
+  "HORIZON-NATURE-2027-01-02": {
+   "en": "Better understanding, anticipating and addressing the biodiversity benefits and impacts of the clean and digital industries",
+   "pl": "Wpływ czystego i cyfrowego przemysłu na różnorodność biologiczną"
+  },
+  "HORIZON-NATURE-2027-01-03": {
+   "en": "Systemic approaches to accelerate transformative change for biodiversity",
+   "pl": "Systemowe podejście do przyspieszenia zmiany na rzecz różnorodności biologicznej"
+  },
+  "HORIZON-NATURE-2027-02-01": {
+   "en": "Assessing direct and indirect drivers of biodiversity decline of invertebrates",
+   "pl": "Bezpośrednie i pośrednie przyczyny zaniku bezkręgowców"
+  },
+  "HORIZON-NATURE-2027-02-02": {
+   "en": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks",
+   "pl": "Żywe laboratoria – wspólne rozwiązania dla odbudowy ekosystemów"
+  },
+  "HORIZON-NATURE-2027-02-03": {
+   "en": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
+   "pl": "Sieć żywych laboratoriów na rzecz odbudowy przyrody"
+  },
+  "HORIZON-NATURE-2027-02-04": {
+   "en": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species",
+   "pl": "Zwalczanie nielegalnego handlu dziką fauną i florą oraz inwazji gatunków obcych"
+  },
+  "HORIZON-NATURE-2027-02-05": {
+   "en": "Cost-effective biodiversity monitoring for EU policies",
+   "pl": "Oszczędny monitoring różnorodności biologicznej dla polityk UE"
+  },
+  "HORIZON-NATURE-2027-03-01": {
+   "en": "Advancing interdisciplinary, data-driven research at the biodiversity- health interface under a One Health approach",
+   "pl": "Badania na styku różnorodności biologicznej i zdrowia – podejście „Jedno zdrowie”"
+  },
+  "HORIZON-NATURE-2027-04-01": {
+   "en": "A stronger Global Ocean Observing System to enhance Europe’s strategic autonomy, climate resilience and biodiversity conservation",
+   "pl": "Światowy system obserwacji oceanów – autonomia Europy, klimat i różnorodność biologiczna"
+  },
+  "HORIZON-NEB-2027-01-BUSINESS-01": {
+   "en": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment",
+   "pl": "Prefabrykowane moduły budowlane w przekształcaniu istniejącej zabudowy"
+  },
+  "HORIZON-NEB-2027-01-BUSINESS-02": {
+   "en": "Innovative models for collective community investment and ownership",
+   "pl": "Innowacyjne modele wspólnotowych inwestycji i własności"
+  },
+  "HORIZON-NEB-2027-01-BUSINESS-03": {
+   "en": "Anticipating the long-term future of neighbourhoods in line with the New European Bauhaus",
+   "pl": "Długofalowa przyszłość osiedli w duchu Nowego Europejskiego Bauhausu"
+  },
+  "HORIZON-NEB-2027-01-PARTICIPATION-01": {
+   "en": "The transformative potential of co-governance in the green transition of neighbourhoods",
+   "pl": "Współrządzenie w zielonej transformacji osiedli"
+  },
+  "HORIZON-NEB-2027-01-PARTICIPATION-02": {
+   "en": "Intergenerational neighbourhoods and communities aligned with the New European Bauhaus",
+   "pl": "Międzypokoleniowe osiedla i społeczności"
+  },
+  "HORIZON-NEB-2027-01-PARTICIPATION-03": {
+   "en": "Novel combinations of knowledge and research methods to address social issues and advance a fair green transition of neighbourhoods",
+   "pl": "Nowe połączenia wiedzy i metod badawczych dla sprawiedliwej, zielonej transformacji osiedli"
+  },
+  "HORIZON-NEB-2027-01-REGEN-01": {
+   "en": "Combining conventional and innovative construction materials, products and techniques for sustainable and beautiful buildings",
+   "pl": "Łączenie tradycyjnych i innowacyjnych materiałów i technik w zrównoważonym, pięknym budownictwie"
+  },
+  "HORIZON-NEB-2027-01-REGEN-02": {
+   "en": "Sustainable, beautiful and healthy construction and renovation sites",
+   "pl": "Zrównoważone, piękne i zdrowe place budowy i remontów"
+  },
+  "HORIZON-NEB-2027-01-REGEN-03-CANCELLED": {
+   "en": "Revitalising neighbourhoods around existing railway and motorway corridors",
+   "pl": "Ożywianie osiedli wzdłuż korytarzy kolejowych i autostradowych – nabór odwołany"
+  },
+  "HORIZON-NEB-2027-01-REGEN-04": {
+   "en": "Enabling environments for a sustainable and circular construction sector",
+   "pl": "Warunki dla zrównoważonego budownictwa o obiegu zamkniętym"
+  },
+  "HORIZON-NEB-2027-02-NEB-SOIL-01": {
+   "en": "Reducing soil sealing through sustainable urban and territorial design in the New European Bauhaus",
+   "pl": "Ograniczanie uszczelniania gleby dzięki zrównoważonemu projektowaniu miast i terytoriów"
+  },
+  "HORIZON-RAISE-2027-01-01": {
+   "en": "Automated Scientific Discovery - Materials Science (RAISE pilot) (RIA)",
+   "pl": "Automatyzacja odkryć naukowych – inżynieria materiałowa (pilotaż RAISE)"
+  },
+  "HORIZON-RAISE-2027-01-02": {
+   "en": "Automated Scientific Discovery – Food (RAISE pilot)",
+   "pl": "Automatyzacja odkryć naukowych – żywność (pilotaż RAISE)"
+  },
+  "HORIZON-RAISE-2027-01-04": {
+   "en": "Developing a model for a Data Lab for Science linking with EOSC and RAISE (RAISE pilot) (CSA)",
+   "pl": "Model laboratorium danych dla nauki, połączony z EOSC i RAISE"
+  },
+  "HORIZON-WIDERA-2027-01-WIDENING-01": {
+   "en": "EIC Pre-accelerator - Widening",
+   "pl": "Preakcelerator EIC dla krajów Widening"
+  },
+  "HORIZON-WIDERA-2027-02-WIDENING-01": {
+   "en": "ERA Chairs",
+   "pl": "ERA Chairs – wybitni badacze w krajach Widening"
+  },
+  "HORIZON-WIDERA-2027-02-WIDENING-02": {
+   "en": "ERA Research Managers",
+   "pl": "ERA Research Managers – menedżerowie badań"
+  },
+  "HORIZON-WIDERA-2027-03-WIDENING-01": {
+   "en": "ERA Fellowships",
+   "pl": "ERA Fellowships – stypendia podoktorskie w krajach Widening"
+  },
+  "HORIZON-WIDERA-2027-04-WIDENING-01": {
+   "en": "Excellence Hubs",
+   "pl": "Excellence Hubs – regionalne ekosystemy doskonałości"
+  },
+  "HORIZON-WIDERA-2027-05-ERA-01": {
+   "en": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
+   "pl": "Instytucjonalne polityki otwartego dostępu – zachowanie praw autorskich"
+  },
+  "HORIZON-WIDERA-2027-05-ERA-02": {
+   "en": "Pillar II: Talent ecosystems for attractive early research careers",
+   "pl": "Atrakcyjne początki kariery naukowej – ekosystemy talentów"
+  },
+  "HORIZON-WIDERA-2027-05-ERA-03": {
+   "en": "Pillar III: Science comes to town 2029",
+   "pl": "Nauka przyjeżdża do miasta 2029"
+  },
+  "HORIZON-WIDERA-2027-05-ERA-04": {
+   "en": "Pillar III: Promoting public engagement in R&I and scientific literacy",
+   "pl": "Zaangażowanie społeczne w badania i kompetencje naukowe obywateli"
+  },
+  "HORIZON-WIDERA-2027-05-ERA-05": {
+   "en": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system",
+   "pl": "Niezależna wiedza UE o systemie nauki i innowacji w Chinach"
+  },
+  "HUMA-2028-2034-PARTNERSHIP-CERT": {
+   "en": "EU Humanitarian Partnership Certificate 2028-2034",
+   "pl": "Certyfikat partnerstwa humanitarnego UE 2028–2034"
+  },
+  "IMCAP-2027-INFOME": {
+   "en": "Support for information measures relating to the common agricultural policy (IMCAP)",
+   "pl": "Działania informacyjne o wspólnej polityce rolnej"
+  },
+  "IMREG-2026-INFOME": {
+   "en": "Information measures for the EU Cohesion policy for 2026",
+   "pl": "Działania informacyjne o polityce spójności UE"
+  },
+  "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL": {
+   "en": "Fixed Premium Auction for RFNBO hydrogen production",
+   "pl": "Aukcja – produkcja wodoru odnawialnego"
+  },
+  "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL": {
+   "en": "Fixed Premium Auction for RFNBO and/or electrolytic low-carbon hydrogen production",
+   "pl": "Aukcja – produkcja wodoru odnawialnego i niskoemisyjnego"
+  },
+  "INNOVFUND-2026-AUC-HEAT-HIGHTEMP": {
+   "en": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - High Temperature Heat - Above 3 MW",
+   "pl": "Aukcja – dekarbonizacja ciepła przemysłowego (wysoka temperatura)"
+  },
+  "INNOVFUND-2026-AUC-HEAT-LOWTEMP": {
+   "en": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Low Temperature Heat - Above 5 MW",
+   "pl": "Aukcja – dekarbonizacja ciepła przemysłowego (niska temperatura)"
+  },
+  "INNOVFUND-2026-AUC-HEAT-MEDTEMP": {
+   "en": "Fixed Premium Auction for Industrial Process Heat Decarbonisation - Medium Temperature Heat - Above 3 MW",
+   "pl": "Aukcja – dekarbonizacja ciepła przemysłowego (średnia temperatura)"
+  },
+  "INNOVFUND-2026-MAR": {
+   "en": "Innovation Fund 2026 – Maritime",
+   "pl": "Fundusz Innowacyjny 2026 – żegluga"
+  },
+  "INNOVFUND-2026-NZT-CTM-CRM": {
+   "en": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
+   "pl": "Fundusz Innowacyjny 2026 – produkcja czystych technologii i surowce krytyczne"
+  },
+  "INNOVFUND-2026-NZT-GENERAL-LSP": {
+   "en": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Large-Scale Projects",
+   "pl": "Fundusz Innowacyjny 2026 – dekarbonizacja, duże projekty"
+  },
+  "INNOVFUND-2026-NZT-GENERAL-SMSP": {
+   "en": "Innovation Fund 2026 Net Zero Technologies - General decarbonisation – Small and Medium-Scale Projects",
+   "pl": "Fundusz Innowacyjny 2026 – dekarbonizacja, małe i średnie projekty"
+  },
+  "INNOVFUND-2026-NZT-PILOTS": {
+   "en": "Innovation Fund 2026 Net Zero Technologies - Pilot projects",
+   "pl": "Fundusz Innowacyjny 2026 – projekty pilotażowe"
+  },
+  "INNOVFUND-2026-SME": {
+   "en": "Innovation Fund 2026 – SME",
+   "pl": "Fundusz Innowacyjny 2026 – MŚP"
+  },
+  "JTM-2026-PSLF-FRAMEWORK-LOANS": {
+   "en": "Framework Loans",
+   "pl": "Mechanizm sprawiedliwej transformacji – pożyczki ramowe"
+  },
+  "JTM-2026-PSLF-STANDALONE-PROJECTS": {
+   "en": "Standalone projects",
+   "pl": "Mechanizm sprawiedliwej transformacji – projekty samodzielne"
+  },
+  "JUST-2027-JCOO-CIVIL-EJN": {
+   "en": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priorities Civil Matters and EJN",
+   "pl": "Współpraca sądowa w sprawach cywilnych i Europejska Sieć Sądowa"
+  },
+  "JUST-2027-JCOO-CRIMINAL": {
+   "en": "Call for proposals for action grants to promote judicial cooperation in civil and criminal matters. Priority Criminal Matters",
+   "pl": "Współpraca sądowa w sprawach karnych"
+  },
+  "JUST-2027-JTRA": {
+   "en": "Call for proposals for action grants to support transnational projects on judicial training covering civil law, criminal law or fundamental rights",
+   "pl": "Ponadnarodowe szkolenia sądowe – prawo cywilne, karne i prawa podstawowe"
+  },
+  "LIFE-2027-CET-ENERCOMFACILITY": {
+   "en": "European Energy Communities Facility",
+   "pl": "Europejski instrument dla społeczności energetycznych"
+  },
+  "NDICI-2026-MOBAF": {
+   "en": "Intra-Africa Academic Mobility Scheme",
+   "pl": "Mobilność akademicka wewnątrz Afryki"
+  },
+  "PPPA-SPORT-2026-EMERGENCY-YOUTH": {
+   "en": "Sport Supports - emergency sport actions for youth",
+   "pl": "Doraźne wsparcie sportu dla młodzieży w sytuacjach kryzysowych"
+  },
+  "UCPM-2027-RESPONSE-IBA": {
+   "en": "UCPM response emergency actions",
+   "pl": "Doraźne działania reagowania w ramach Unijnego Mechanizmu Ochrony Ludności"
+  }
+ }
+}

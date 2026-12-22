@@ -134,88 +134,73 @@
   "wykryto": "2026-12-22"
  },
  {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 22, 2026 The first call for the Visegrad Grants 2027 opens on 1 January We are opening the very first call in 2027 for Visegrad Grants schemes and sharing how to apply:You can apply for Visegrâ¦ Read more",
+  "url": "https://www.visegradfund.org/news/the-first-call-for-the-visegrad-grants-2027-opens-on-1-january",
+  "wykryto": "2026-12-22"
+ },
+ {
   "zrodlo": "FESL-HARMONOGRAM",
   "instytucja": "FESL",
   "tekst": "FE SL – harmonogram naborów v.18 (PDF)",
   "url": "https://funduszeue.slaskie.pl/documents/20117/1372572/za%C5%82+1+Harmonogram+nabor%C3%B3w+wniosk%C3%B3w+o+dofinansowanie+FESL.pdf/8c830fb3-053c-ee80-e748-fc56854c2d09?t=1797841140615/",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "uczeln|szkolnictw\\w* wyższ|jednostk\\w* naukow|organizacj\\w* badawcz|instytut\\w* badawcz|doktoran"
- },
- {
-  "zrodlo": "FESL-HARMONOGRAM",
-  "instytucja": "FESL",
-  "tekst": "FE SL – strona harmonogramu",
-  "url": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza."
- },
- {
-  "zrodlo": "FESL-WYSZUKIWARKA",
-  "instytucja": "FESL",
-  "tekst": "FE SL 10.22 – Regionalne Obserwatorium Procesu Transformacji (nabór do 29.01.2027)",
-  "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/601",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "uprawnion|kto może|uczeln|naukow|szkolnictw"
- },
- {
-  "zrodlo": "FESL-WYSZUKIWARKA",
-  "instytucja": "FESL",
-  "tekst": "FE SL 2.14 – Ochrona przyrody i bioróżnorodność",
-  "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/599",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "uprawnion|kto może|uczeln|naukow|szkolnictw"
- },
- {
-  "zrodlo": "FESL-WYSZUKIWARKA",
-  "instytucja": "FESL",
-  "tekst": "FE SL – wyszukiwarka naborów",
-  "url": "https://funduszeue.slaskie.pl/nabory/lsi",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza."
+  "szukaj": "Instytucje nauki i edukacji"
  },
  {
   "zrodlo": "MKIDN",
   "instytucja": "MKIDN",
-  "tekst": "Programy Ministra Kultury 2027 – pełne ogłoszenie ze specyfikacjami programów (PDF)",
+  "tekst": "Programy Ministra Kultury 2027 – pełne ogłoszenie (PDF)",
   "url": "https://www.gov.pl/attachment/ddfd75a3-4916-4d31-b526-94f872442e53",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "uczeln|szkoł\\w* wyższ|szkolnictw\\w* wyższ"
+  "szukaj": "PODSTAWOWE INFORMACJE O PROGRAMIE"
  },
  {
-  "zrodlo": "ERASMUS-SZKOLNICTWO",
+  "zrodlo": "FRSE",
   "instytucja": "FRSE",
   "tekst": "Erasmus+ – przewodnik po programie na 2027 r. (PDF)",
   "url": "https://erasmusplus.org.pl/brepo/panel_repo_files/2026/11/18/ds63be/programme-guide-erasmus-27-pl.pdf",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "(?:lutego|marca|czerwca|października)[^.]{0,40}(?:godz|12:00|17:00)"
+  "szukaj": "ryczałtow\\w*[^.]{0,300}(?:120|250|400)\\s?000"
  },
  {
-  "zrodlo": "WFOSIGW-2027",
-  "instytucja": "WFOSIGW",
-  "tekst": "WFOŚiGW w Katowicach – harmonogram naborów 2027",
-  "url": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "zrodlo": "FWPN-ZASADY",
+  "instytucja": "FWPN",
+  "tekst": "FWPN – zasady wspierania projektów (PDF)",
+  "url": "https://fwpn.org.pl/assets/ZASADY_WSPIERANIA_PROJEKTOW_FWPN_2026_styczen.pdf",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "edukac|bada[ńn]|naukow|uczeln|publikac|konferenc"
+  "szukaj": "wymagane terminy|miesi\\w+ przed|tygodni\\w* przed|najpóźniej|nauk"
  },
  {
-  "zrodlo": "FNP",
-  "instytucja": "FNP",
-  "tekst": "Proof of Concept FENG 2/2026 – strona działania",
-  "url": "https://www.fnp.org.pl/component/fnp_programs/program/proof-of-concept-feng/2-2026",
+  "zrodlo": "PAU-LANCKORONSCY",
+  "instytucja": "PAU",
+  "tekst": "PAU – stypendia Fundacji Lanckorońskich",
+  "url": "https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich",
   "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza."
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "maja|termin|202[78]"
  },
  {
-  "zrodlo": "VISEGRAD",
-  "instytucja": "VISEGRAD",
-  "tekst": "Dec 22, 2026 The first call for the Visegrad Grants 2027 opens on 1 January We are opening the very first call in 2027 for Visegrad Grants schemes and sharing how to apply:You can apply for Visegrâ¦ Read more",
-  "url": "https://www.visegradfund.org/news/the-first-call-for-the-visegrad-grants-2027-opens-on-1-january",
-  "wykryto": "2026-12-22"
+  "zrodlo": "HENKEL",
+  "instytucja": "HENKEL",
+  "tekst": "Gerda Henkel Stiftung – projekty badawcze",
+  "url": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "deadline|2027|30[.,]000"
+ },
+ {
+  "zrodlo": "ESA-OSIP",
+  "instytucja": "ESA",
+  "tekst": "ESA OSIP – opis platformy",
+  "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "any time|permanent|continuous|always|general channel|open channel"
  }
 ]

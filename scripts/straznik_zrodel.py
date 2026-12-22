@@ -168,7 +168,7 @@ MAKS_DOKUMENT = 15_000_000   # bajtów (PDF, DOCX)
 MAKS_STRON_PDF = 25
 MAKS_STRON_SZUKANIA = 700    # gdy pozycja kolejki ma pole „szukaj”, dokument czytany jest w całości
 MAKS_FRAGMENTOW = 40
-OKNO_FRAGMENTU = 260         # znaków przed i po trafieniu
+OKNO_FRAGMENTU = 450         # znaków przed i po trafieniu
 MAKS_DOKUMENTOW = 2
 MAKS_ODNOSNIKOW = 40
 POCZATEK = 1500              # znaków początku treści strony (dokumentu: połowa)
@@ -325,7 +325,7 @@ def fragmenty(tekst, wzor):
             zakresy.append([od, do])
         if len(zakresy) > MAKS_FRAGMENTOW:
             break
-    return [("… " if od else "") + tekst[od:do].strip()[:1500] + (" …" if do < len(tekst) else "") for od, do in zakresy[:MAKS_FRAGMENTOW]]
+    return [("… " if od else "") + tekst[od:do].strip()[:2400] + (" …" if do < len(tekst) else "") for od, do in zakresy[:MAKS_FRAGMENTOW]]
 
 
 def tekst_pdf(dane, maks_stron=MAKS_STRON_PDF):

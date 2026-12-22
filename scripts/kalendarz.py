@@ -9,6 +9,7 @@ Wejście:
   data/krajowe.csv   – nabory krajowe wpisywane ręcznie (NCN, NCBR, NAWA, FNP, MNiSW…)
   data/programy_strategiczne.json – wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113
                                     Rektora UŚ z 14 lipca 2025 r.) zapisany jako reguły
+  data/tytuly_pl.json – polskie tytuły tematów UE i krótkie nazwy naborów (tłumaczenie robocze, uzupełnia asystent AI)
 
 Wynik:
   data/krajowe.json                – nabory krajowe po sprawdzeniu (do dopasowań)
@@ -46,6 +47,25 @@ INSTYTUCJE = {
     "DAAD": "DAAD – Niemiecka Centrala Wymiany Akademickiej",
     "FULBRIGHT": "Polsko-Amerykańska Komisja Fulbrighta",
     "HUMBOLDT": "Fundacja Alexandra von Humboldta",
+    "INTERREG": "Interreg – europejska współpraca terytorialna",
+    "UW": "Uniwersytet Warszawski",
+    "MKIDN": "Ministerstwo Kultury i Dziedzictwa Narodowego",
+    "NCK": "Narodowe Centrum Kultury",
+    "FRSE": "Fundacja Rozwoju Systemu Edukacji (Erasmus+ w Polsce)",
+    "FESL": "Fundusze Europejskie dla Śląskiego 2021–2027",
+    "GZM": "Górnośląsko-Zagłębiowska Metropolia",
+    "MIEROSZEWSKI": "Centrum Dialogu im. Juliusza Mieroszewskiego",
+    "FWPN": "Fundacja Współpracy Polsko-Niemieckiej",
+    "PAU": "Polska Akademia Umiejętności",
+    "WFOSIGW": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+    "LOREAL": "L’Oréal-UNESCO Dla Kobiet i Nauki",
+    "THYSSEN": "Fundacja Fritza Thyssena",
+    "HENKEL": "Fundacja Gerdy Henkel",
+    "WENNER-GREN": "Fundacja Wenner-Gren",
+    "CLARIN": "CLARIN ERIC – infrastruktura językowa",
+    "HFSP": "Human Frontier Science Program",
+    "KASKADOWE": "Granty z projektów UE (finansowanie kaskadowe)",
+    "EIT": "Europejski Instytut Innowacji i Technologii (EIT)",
 }
 PROGRAMY_UE = {
     "HORIZON": "Horyzont Europa", "DIGITAL": "Cyfrowa Europa", "LIFE": "LIFE", "ERASMUS": "Erasmus+",
@@ -55,11 +75,17 @@ PROGRAMY_UE = {
 }
 # Instytucje zagraniczne i międzynarodowe (poza programami UE z Portalu F&T) – ich nabory też są w data/krajowe.csv,
 # ale strona oznacza je jako zagraniczne.
-ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG"}
+ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG", "FWPN", "THYSSEN", "HENKEL",
+               "WENNER-GREN", "CLARIN", "HFSP"}
+# Pieniądze UE rozdzielane poza Portalem F&T: granty kaskadowe z projektów i nabory EIT – strona pokazuje je wśród unijnych.
+UNIJNE = {"KASKADOWE", "EIT"}
 STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: wnioski na bieżąco; w „terminy” najwyżej koniec naboru
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
-# I – inżynieryjno-techniczne, M – medyczne i o zdrowiu; „*” – konkurs otwarty dla wszystkich dziedzin.
-DZIEDZINY = {"H", "S", "P", "I", "M"}
+# I – inżynieryjno-techniczne, M – medyczne i o zdrowiu, A – sztuki; „*” – konkurs otwarty dla wszystkich dziedzin.
+DZIEDZINY = {"H", "S", "P", "I", "M", "A"}
+# Dla kogo (filtr na stronie): D – doktoranci, M – osoby w pierwszych latach po doktoracie, B – doświadczeni badacze,
+# K – zespół w konsorcjum, U – uczelnia, wydział lub instytut jako wnioskodawca.
+DLA_KOGO = {"D", "M", "B", "K", "U"}
 START_RADARU = "2026-11-30"  # wszystko, co było na radarze w dniu startu, nie jest „nowością”
 # Filary Horyzontu Europa według opisów z Portalu F&T (programmeDivision); gdy szczegółów brak – według kodu tematu.
 FILARY_OPISY = {"Excellent Science": "I", "Global Challenges and European Industrial Competitiveness": "II",
@@ -142,7 +168,10 @@ def wczytaj_krajowe(sciezka, dzis):
                 ogloszono = data_iso(w.get("ogloszono"))
                 dziedziny = [d.strip().upper() for d in (w.get("dziedziny") or "*").split("|") if d.strip()]
                 if dziedziny != ["*"] and not set(dziedziny) <= DZIEDZINY:
-                    raise ValueError(f"dziedziny „{w.get('dziedziny')}” – dozwolone: * albo H, S, P, I, M rozdzielone |")
+                    raise ValueError(f"dziedziny „{w.get('dziedziny')}” – dozwolone: * albo H, S, P, I, M, A rozdzielone |")
+                dla_kogo = [d.strip().upper() for d in (w.get("dla_kogo") or "").split("|") if d.strip()]
+                if not set(dla_kogo) <= DLA_KOGO:
+                    raise ValueError(f"dla_kogo „{w.get('dla_kogo')}” – dozwolone: D, M, B, K, U rozdzielone |")
             except (KeyError, ValueError) as blad:
                 odrzucone.append(f"wiersz {nr}: {blad}")
                 continue
@@ -176,12 +205,13 @@ def wczytaj_krajowe(sciezka, dzis):
                 "flagi": [],
                 "link": w["link"],
                 "zrodlo": "krajowe",
-                "zasieg": "zagraniczny" if instytucja in ZAGRANICZNE else "krajowy",
+                "zasieg": "zagraniczny" if instytucja in ZAGRANICZNE else "unijny" if instytucja in UNIJNE else "krajowy",
                 "zrodlo_opis": w.get("zrodlo") or None,
                 "sprawdzono": sprawdzono,
                 "ogloszono": ogloszono,
                 "ciagly": ciagly,
                 "partnerstwo": (w.get("partnerstwo") or "").strip() or None,
+                "dla_kogo": dla_kogo,
             })
     log(f"krajowe: {len(wynik)} aktualnych; po terminie: {po_terminie}; odrzucone: {len(odrzucone)}")
     for wpis in odrzucone:
@@ -210,7 +240,7 @@ def dziedziny_ue(r):
     d = set()
     reguly = [
         ("HORIZON-HLTH", "MP"), ("HORIZON-CL2", "HS"), ("HORIZON-CL3", "SIP"), ("HORIZON-CL4", "IP"),
-        ("HORIZON-CL5", "IP"), ("HORIZON-CL6", "P"), ("HORIZON-NEB", "HSI"), ("HORIZON-EIC", "IPM"),
+        ("HORIZON-CL5", "IP"), ("HORIZON-CL6", "P"), ("HORIZON-NEB", "HSIA"), ("HORIZON-EIC", "IPM"),
         ("HORIZON-EIE", "IS"), ("HORIZON-EIT", "IS"), ("HORIZON-JU", "IP"), ("HORIZON-MISS", "PIS"),
         ("HORIZON-NATURE", "PS"), ("HORIZON-BRIDGING", "SIP"),
     ]
@@ -218,7 +248,7 @@ def dziedziny_ue(r):
         if ident.startswith(prefiks):
             d |= set(kody)
     d |= {
-        "EU4H": set("M"), "DIGITAL": set("IP"), "CREA": set("H"), "CERV": set("SH"), "JUST": set("S"),
+        "EU4H": set("M"), "DIGITAL": set("IP"), "CREA": set("HA"), "CERV": set("SH"), "JUST": set("S"),
         "EDF": set("IP"), "ISF": set("SI"), "LIFE": set("P"), "EURATOM": set("PI"), "EMFAF": set("PS"),
         "JTM": set("SI"), "SMP": set("IS"), "CEF": set("I"), "RFCS": set("IP"), "EUBA": set("PM"),
         "ERASMUS": set("S"),
@@ -227,7 +257,38 @@ def dziedziny_ue(r):
         d.add("M")
     if "SSH" in flagi:
         d |= {"H", "S"}
+    if re.match(r"HORIZON-CL2-.*HERITAGE", ident):   # dziedzictwo, sztuka, przemysły kreatywne
+        d.add("A")
     return sorted(d) if d else ["*"]
+
+
+# Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (dla firm, państw, producentów i dystrybutorów filmów,
+# organizacji pomocowych). Strona domyślnie je pomija, a pokazuje po zaznaczeniu opcji w filtrach.
+NIE_DLA_UCZELNI = re.compile(
+    r"^(INNOVFUND|JTM|HUMA|ESC|UCPM|ED-|PPPA-SPORT|EDF-EDIP|HORIZON-EIC-\d{4}-(ACCELERATOR|STEP|DEFENCE)|DIGITAL-JU-SME"
+    r"|CREA-MEDIA-\d{4}-(TVONLINE|FILMOVE|FILMDIST|FILMSALES|CINNET|DEVVGIM|DEVSLATE|DEVMINISLATE|CODEV|FEST|MARKETNET|SUBOTT|VODMOD))")
+ODWOLANY = re.compile(r"(?i)\bcancelled\b")
+
+
+def dla_kogo_ue(r):
+    """Dla kogo jest temat UE – orientacyjnie, według rodzaju działania. Większość to konsorcja kilku instytucji."""
+    ident, dzialanie = (r.get("id") or "").upper(), (r.get("dzialanie") or "").upper()
+    if "MSCA-PF" in dzialanie or re.match(r"ERC-\d{4}-STG", ident) or "WIDERA-2027-03" in ident:
+        return ["M"]
+    if re.match(r"ERC-\d{4}-COG", ident):
+        return ["M", "B"]
+    if ident.startswith("ERC-") or ident.endswith(("-CHAIR", "-MODULE")):
+        return ["B"]
+    if "COFUND" in dzialanie and "MSCA" in dzialanie:
+        return ["U"]
+    if ident.startswith("ERASMUS") or "MSCA" in ident or "WIDERA" in ident:
+        return ["K", "U"]
+    return ["K"]
+
+
+def bez_twardych_spacji(tekst):
+    """Tytuły z portalu miewają spacje niełamliwe – na telefonie rozpychałyby stronę."""
+    return re.sub(r"[\s\u00a0\u2000-\u200b\u202f\u205f\u3000]+", " ", tekst or "").strip()
 
 
 def slowa_kluczowe(ident):
@@ -273,7 +334,10 @@ def zawin(linia):
     return "\r\n ".join(kawalki)
 
 
-SKROTY = {"MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta"}  # zapis instytucji w tytułach wydarzeń
+SKROTY = {"MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta",
+          "INTERREG": "Interreg", "MKIDN": "MKiDN", "FESL": "FE SL", "MIEROSZEWSKI": "Centrum Mieroszewskiego", "WFOSIGW": "WFOŚiGW",
+          "LOREAL": "L’Oréal-UNESCO", "THYSSEN": "Fundacja Thyssena", "HENKEL": "Fundacja Gerdy Henkel",
+          "WENNER-GREN": "Fundacja Wenner-Gren", "KASKADOWE": "Grant kaskadowy"}  # zapis instytucji w tytułach wydarzeń
 
 
 def nazwa_programu(r):
@@ -409,8 +473,31 @@ def main(dzis=None):
     krajowe = wczytaj_krajowe(os.path.join(DANE, "krajowe.csv"), dzis)
     wykaz = wczytaj_strategiczne(os.path.join(DANE, "programy_strategiczne.json"))
     log(f"UE: {len(tematy_ue)} tematów z automatu")
+    odwolane = [r["id"] for r in tematy_ue if ODWOLANY.search(f"{r['id']} {r.get('tytul') or ''}".replace("-", " "))]
+    tematy_ue = [r for r in tematy_ue if r["id"] not in odwolane]
+    if odwolane:
+        log(f"UE: pominięte tematy odwołane: {', '.join(odwolane)}")
+    polskie = wczytaj_json(os.path.join(DANE, "tytuly_pl.json"), {}) or {}
+    bez_polskiego = []
     for r in tematy_ue:
+        r["tytul"] = bez_twardych_spacji(r.get("tytul"))
         r["filary"] = filary_tematu(r)
+        r["dla_kogo"] = dla_kogo_ue(r)
+        if NIE_DLA_UCZELNI.match(r["id"]):
+            r["nie_dla_uczelni"] = True
+        wpis = (polskie.get("tytuly") or {}).get(r["id"]) or {}
+        if wpis.get("pl") and bez_twardych_spacji(wpis.get("en")) == r["tytul"]:
+            r["tytul_pl"] = wpis["pl"]
+        else:
+            bez_polskiego.append(r["id"])
+        if (polskie.get("nabory") or {}).get(r.get("nabor")):
+            r["nabor_pl"] = polskie["nabory"][r["nabor"]]
+    # lista dla asystenta: tematy, którym trzeba dopisać polski tytuł (nowe albo ze zmienionym tytułem oryginalnym)
+    zapisz_json(os.path.join(DANE, "tytuly_do_tlumaczenia.json"),
+                [{"id": r["id"], "en": r["tytul"], "nabor": r.get("nabor"), "nabor_tytul": r.get("nabor_tytul")}
+                 for r in tematy_ue if r["id"] in set(bez_polskiego)])
+    if bez_polskiego:
+        log(f"UE: bez polskiego tytułu: {len(bez_polskiego)} (data/tytuly_do_tlumaczenia.json)")
     for r in tematy_ue + krajowe:
         if strategiczny(r, wykaz):
             r["strategiczny"] = True
