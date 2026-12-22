@@ -3461,5 +3461,40 @@
    "U"
   ],
   "pierwsze": "2026-11-18"
+ },
+ {
+  "id": "MKIDN-PROGRAMY-2027",
+  "tytul": "Programy Ministra Kultury 2027: straty wojenne, miejsca pamięci za granicą, zabytki archeologiczne",
+  "nabor": null,
+  "program": "MKIDN",
+  "program_nazwa": "Ministerstwo Kultury i Dziedzictwa Narodowego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-14",
+  "terminy": [
+   "2027-01-18"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Z ponad 30 programów ministra dla uczelni publicznych otwarte są m.in. trzy: Badanie polskich strat wojennych, Miejsca pamięci narodowej za granicą i Ochrona zabytków archeologicznych. Programy artystyczne kierowane są do instytucji kultury, firm i uczelni artystycznych. Wniosek składa uczelnia w Systemie Obsługi Programów (SOP).",
+  "orientacyjny": false,
+  "dziedziny": [
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MKiDN: ogłoszenie o naborze z 14.12.2026 i specyfikacje programów 5.22, 5.23 i 5.27 (PDF)",
+  "sprawdzono": "2026-12-22",
+  "ogloszono": "2026-12-14",
+  "ciagly": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "pierwsze": "2026-12-14"
  }
 ]

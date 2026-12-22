@@ -266,21 +266,6 @@
   "dokumenty": 0
  },
  {
-  "url": "https://www.gov.pl/attachment/ddfd75a3-4916-4d31-b526-94f872442e53",
-  "tekst": "Programy Ministra Kultury 2027 – pełne ogłoszenie (PDF)",
-  "rodzaj": "kolejka",
-  "zrodlo": "MKIDN",
-  "instytucja": "MKIDN",
-  "szukaj": "PODSTAWOWE INFORMACJE O PROGRAMIE",
-  "plik": "data/zrodla/fiszki/9b1d2bf8fa55.md",
-  "poziom": 1,
-  "sprawdzono": "2026-12-22",
-  "zmieniono": "2026-12-22",
-  "skrot": "151332bfbdac222d",
-  "status": 200,
-  "dokumenty": 0
- },
- {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
@@ -652,6 +637,20 @@
   "sprawdzono": "2026-12-22",
   "zmieniono": "2026-12-22",
   "skrot": "9201473fafcfa587",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
+  "tekst": "Programy Ministra Kultury 2027: straty wojenne, miejsca pamięci za granicą, zabytki archeologiczne",
+  "rodzaj": "wiersz",
+  "id": "MKIDN-PROGRAMY-2027",
+  "instytucja": "MKIDN",
+  "plik": "data/zrodla/fiszki/188c0b92c2a3.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-22",
+  "zmieniono": "2026-12-22",
+  "skrot": "b07eb247c3ea0037",
   "status": 200,
   "dokumenty": 0
  }
