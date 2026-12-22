@@ -1,6 +1,6 @@
 # Instrukcja dla asystenta AI – pilnowanie naborów spoza Portalu F&T
 
-Ten plik czyta zadanie zaplanowane w Claude (dwa razy w tygodniu). Działa na koncie, na którym je utworzono; po przeniesieniu na konto uczelni wystarczy utworzyć zadanie z tym samym poleceniem.
+Ten plik czyta zadanie zaplanowane w Claude (dwa razy w tygodniu). Działa na koncie, na którym je utworzono; po przeniesieniu na konto uczelni wystarczy utworzyć zadanie z tym samym poleceniem – kroki i treść polecenia są w `agent/PRZENOSINY.md`.
 
 ## Cel
 

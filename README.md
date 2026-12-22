@@ -82,6 +82,10 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `docs/czcionki/` | krój PT Sans (licencja OFL) – strona nie łączy się z serwerami Google |
 | `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
 
+## Przeniesienie na konta uczelni
+
+Przeniesienie repozytorium i asystenta AI na konta uczelni, krok po kroku, opisuje `agent/PRZENOSINY.md` (razem z treścią polecenia dla asystenta).
+
 ## Przeniesienie na serwer uczelni
 
 Strona to katalog `docs/`: zwykłe pliki (HTML, JSON, ICS, czcionki, logo), bez bazy danych, bez plików cookie i bez danych osobowych. Wystarczy go kopiować na serwer po każdym przebiegu automatu; wszystkie adresy w środku są względne. Jeśli strona ma być dostępna po zalogowaniu, pliki `kalendarz-*.ics` muszą zostać dostępne bez logowania – Outlook i Google pobierają subskrybowany kalendarz same i nie potrafią się zalogować. Adres strony wpisany jest w jednym miejscu: `ADRES_STRONY` w `scripts/kalendarz.py`.

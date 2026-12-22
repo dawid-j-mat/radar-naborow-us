@@ -1241,6 +1241,8 @@
         b.addEventListener("click", function () { zrodlo = b.getAttribute("data-zrodlo"); zmianaFiltrow(); });
       });
       odswiezPasek(); zapiszAdres(); rysuj();
+      var waski = window.matchMedia("(max-width: 640px)"); // po obrocie telefonu lub zmianie okna opisy skracamy od nowa
+      if (waski.addEventListener) waski.addEventListener("change", rysuj);
     }).catch(function () {
       el("podsumowanie").textContent = "Nie udało się wczytać danych. Spróbuj odświeżyć stronę.";
     });
