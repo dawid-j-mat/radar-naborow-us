@@ -166,6 +166,9 @@ DNI_PRZEGLADU = 30           # wiersze krajowe z terminem w ciągu tylu dni dost
 MAKS_HTML = 4_000_000        # bajtów
 MAKS_DOKUMENT = 15_000_000   # bajtów (PDF, DOCX)
 MAKS_STRON_PDF = 25
+MAKS_STRON_SZUKANIA = 700    # gdy pozycja kolejki ma pole „szukaj”, dokument czytany jest w całości
+MAKS_FRAGMENTOW = 40
+OKNO_FRAGMENTU = 260         # znaków przed i po trafieniu
 MAKS_DOKUMENTOW = 2
 MAKS_ODNOSNIKOW = 40
 POCZATEK = 1500              # znaków początku treści strony (dokumentu: połowa)
@@ -180,7 +183,7 @@ DATA = re.compile(rf"(?i)\b\d{{1,2}}[./]\d{{1,2}}[./]\d{{2,4}}\b|\b\d{{4}}-\d{{2
 KWOTA = re.compile(r"(?i)\d[\d\s.,]*\s*(?:zł|pln|eur\b|euro|€|chf|usd|nok|mln|mld|tys\.)|(?:€|eur)\s*\d")
 SLOWA = re.compile(r"(?i)termin|nab[oó]r|wnios|og[łl]osz|bud[żz]et|kwot|finansow|uprawnion|kto mo[żz]e|godz|deadline|"
                    r"eligib|applica|budget|call for|submission|stypendi|warunk|kryteri|wynagrodz|czas trwania")
-DOKUMENT = re.compile(r"(?i)\.(pdf|docx)(\?|$)|/download\b|attachment")
+DOKUMENT = re.compile(r"(?i)\.(pdf|docx)(\?|/|$)|/download\b|attachment")
 DOKUMENT_WAZNY = re.compile(r"(?i)og[łl]osz|announcement|call[ _-]?for|regulamin|zasad|warunk|guide|kryteri|wytyczn|terms")
 DOKUMENT_ZBEDNY = re.compile(r"(?i)rodo|klauzul|privacy|cookie|dost[eę]pno|accessib|logo|polityk|wz[oó]r umowy")
 
@@ -309,13 +312,29 @@ def dekoduj(dane, typ):
     return dane.decode("cp1250", "replace")
 
 
-def tekst_pdf(dane):
+def fragmenty(tekst, wzor):
+    """Otoczenia miejsc, w których występują hasła z pola „szukaj” (np. „uczeln|szkolnictw”) – z długich dokumentów,
+    w których sam wyciąg nie wystarcza, np. z harmonogramu naborów albo przewodnika po programie."""
+    tekst = re.sub(r"\s+", " ", tekst)
+    zakresy = []
+    for t in re.finditer(wzor, tekst, re.I):
+        od, do = max(0, t.start() - OKNO_FRAGMENTU), min(len(tekst), t.end() + OKNO_FRAGMENTU)
+        if zakresy and od <= zakresy[-1][1]:
+            zakresy[-1][1] = do
+        else:
+            zakresy.append([od, do])
+        if len(zakresy) > MAKS_FRAGMENTOW:
+            break
+    return [("… " if od else "") + tekst[od:do].strip()[:1500] + (" …" if do < len(tekst) else "") for od, do in zakresy[:MAKS_FRAGMENTOW]]
+
+
+def tekst_pdf(dane, maks_stron=MAKS_STRON_PDF):
     from pypdf import PdfReader  # brak biblioteki zgłasza wywołujący
     czytnik = PdfReader(io.BytesIO(dane))
     if czytnik.is_encrypted:
         czytnik.decrypt("")
     strony = []
-    for strona in czytnik.pages[:MAKS_STRON_PDF]:
+    for strona in czytnik.pages[:maks_stron]:
         try:
             strony.append(strona.extract_text() or "")
         except Exception:  # noqa: BLE001 – jedna nieczytelna strona nie przekreśla dokumentu
@@ -392,7 +411,7 @@ def wybierz_dokumenty(linki, adres_strony=""):
     return wazne or [k[2] for k in kandydaci if witryna is None or urlparse(k[2]["url"]).hostname == witryna][:1]
 
 
-def czytaj_dokument(adres, pobieranie_pliku):
+def czytaj_dokument(adres, pobieranie_pliku, maks_stron=MAKS_STRON_PDF):
     """Zwraca (opis, akapity) dokumentu PDF/DOCX albo zgłasza wyjątek."""
     status, koncowy, typ, dane = pobieranie_pliku(adres, MAKS_DOKUMENT)
     if status != 200 or not dane:
@@ -400,12 +419,12 @@ def czytaj_dokument(adres, pobieranie_pliku):
     rodzaj = rodzaj_pliku(koncowy, typ, dane)
     if rodzaj == "pdf":
         try:
-            tekst, stron = tekst_pdf(dane)
+            tekst, stron = tekst_pdf(dane, maks_stron)
         except ImportError:
             raise ValueError("brak biblioteki pypdf – nie odczytano PDF-u")
         opis = f"PDF, {stron} {'strona' if stron == 1 else 'strony' if 2 <= stron % 10 <= 4 and not 12 <= stron % 100 <= 14 else 'stron'}"
-        if stron > MAKS_STRON_PDF:
-            opis += f" (odczytano pierwsze {MAKS_STRON_PDF})"
+        if stron > maks_stron:
+            opis += f" (odczytano pierwsze {maks_stron})"
     elif rodzaj == "docx":
         tekst, opis = tekst_docx(dane), "DOCX"
     else:
@@ -423,6 +442,12 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         raise ValueError(f"HTTP {status}")
     rodzaj = rodzaj_pliku(koncowy, typ, dane)
     sekcje, info = [], {"status": status, "dokumenty": 0}
+    szukaj, maks_stron = cel.get("szukaj"), MAKS_STRON_SZUKANIA if cel.get("szukaj") else MAKS_STRON_PDF
+
+    def dodaj_fragmenty(akapity_tekstu):
+        trafienia = fragmenty(" ".join(akapity_tekstu), szukaj) if szukaj else []
+        if szukaj:
+            sekcje.extend(["", f"## Fragmenty z hasłami „{szukaj}”", ""] + ([f"- {t}" for t in trafienia] or ["(brak trafień)"]))
     przekierowanie = f" (przekierowanie: {koncowy})" if norm(koncowy) != norm(cel["url"]) else ""
     if rodzaj == "html":
         if len(dane) > MAKS_HTML:
@@ -433,12 +458,14 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         sekcje += ["", "## Początek treści", "", poczatek or "(strona bez tekstu – być może treść ładuje się skryptem)"]
         if wazne:
             sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
+        dodaj_fragmenty(strona["akapity"])
         for dok in wybierz_dokumenty(strona["wszystkie_linki"], koncowy):
             sekcje += ["", f"## Dokument: {dok['tekst'] or 'bez nazwy'}", "", f"- adres: {dok['url']}"]
             try:
-                opis, akapity_dok = czytaj_dokument(dok["url"], pobieranie_pliku)
+                opis, akapity_dok = czytaj_dokument(dok["url"], pobieranie_pliku, maks_stron)
                 pocz_dok, wazne_dok = wyciag(akapity_dok, POCZATEK // 2, MAKS_ZDAN // 2)
                 sekcje += [f"- rodzaj: {opis}", "", pocz_dok] + ([""] + [f"- {z}" for z in wazne_dok] if wazne_dok else [])
+                dodaj_fragmenty(akapity_dok)
                 info["dokumenty"] += 1
             except Exception as blad:  # noqa: BLE001 – fiszka strony zostaje i bez dokumentu
                 sekcje.append(f"- nie odczytano: {blad}")
@@ -450,11 +477,12 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         if odnosniki:
             sekcje += ["", "## Odnośniki na stronie", ""] + odnosniki[:MAKS_ODNOSNIKOW]
     elif rodzaj in ("pdf", "docx"):
-        opis, akapity_dok = czytaj_dokument(cel["url"], lambda adres, limit: (status, koncowy, typ, dane))
+        opis, akapity_dok = czytaj_dokument(cel["url"], lambda adres, limit: (status, koncowy, typ, dane), maks_stron)
         poczatek, wazne = wyciag(akapity_dok)
         sekcje += [f"- rodzaj: {opis}{przekierowanie}", "", "## Początek treści", "", poczatek]
         if wazne:
             sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
+        dodaj_fragmenty(akapity_dok)
     else:
         raise ValueError(f"nieobsługiwany rodzaj treści ({typ or 'brak typu'})")
     return "\n".join(sekcje).strip() + "\n", info
@@ -467,7 +495,7 @@ def cele_fiszek(dzis, kolejka):
         if norm(k.get("url")).startswith("http") and norm(k["url"]) not in widziane:
             widziane.add(norm(k["url"]))
             cele.append({"url": k["url"], "tekst": k.get("tekst") or k["url"], "rodzaj": "kolejka",
-                         "zrodlo": k.get("zrodlo"), "instytucja": k.get("instytucja")})
+                         "zrodlo": k.get("zrodlo"), "instytucja": k.get("instytucja"), "szukaj": k.get("szukaj")})
     granica = (dt.date.fromisoformat(dzis) + dt.timedelta(days=DNI_PRZEGLADU)).isoformat()
     sciezka = os.path.join(KATALOG, "data", "krajowe.csv")
     if os.path.exists(sciezka):
@@ -526,7 +554,8 @@ def fiszki(dzis, kolejka, pobieranie_pliku=pobierz_plik, odstep=1):
                                  "z ich fiszek – automat go nie pobiera"})
             nowy_spis.append(wpis)
             continue
-        if poprzedni.get("sprawdzono") == dzis and (poprzedni.get("plik") or poprzedni.get("blad")):
+        if (poprzedni.get("sprawdzono") == dzis and (poprzedni.get("plik") or poprzedni.get("blad"))
+                and poprzedni.get("szukaj") == wpis.get("szukaj")):
             nowy_spis.append(dict(poprzedni, **wpis))   # sprawdzone dziś w poprzednim przebiegu
             continue
         plik = f"data/zrodla/fiszki/{klucz_fiszki(cel['url'])}.md"

@@ -228,8 +228,24 @@ def test_fiszki():
         shutil.rmtree(tmp)
 
 
+def test_szukanie_w_dokumencie():
+    """Pole „szukaj” pozycji kolejki dokłada do fiszki otoczenia haseł – także z dalszych stron długiego dokumentu."""
+    tekst = "Wstęp. " + "Nabór dla gmin i powiatów. " * 120 + "Działanie 17.05 Budowanie odpornego szkolnictwa wyższego – uczelnie, I kwartał 2027. " + "Drogi lokalne. " * 120
+    trafienia = st.fragmenty(tekst, "uczeln|szkolnictw")
+    assert len(trafienia) == 1 and "17.05" in trafienia[0] and trafienia[0].startswith("… ") and trafienia[0].endswith(" …"), trafienia
+    assert st.fragmenty(tekst, "akademik") == []
+    strona = "<html><head><title>Harmonogram</title></head><body><main><p>" + tekst + "</p></main></body></html>"
+    pobieranie = lambda adres, limit: (200, adres, "text/html; charset=utf-8", strona.encode("utf-8"))
+    tresc, _ = st.zbuduj_fiszke({"url": "https://instytucja.example.org/harmonogram", "tekst": "Harmonogram", "szukaj": "uczeln|szkolnictw"}, pobieranie)
+    assert "## Fragmenty z hasłami" in tresc and "17.05" in tresc.split("## Fragmenty z hasłami")[1], tresc[:400]
+    bez, _ = st.zbuduj_fiszke({"url": "https://instytucja.example.org/harmonogram", "tekst": "Harmonogram"}, pobieranie)
+    assert "## Fragmenty z hasłami" not in bez
+    assert st.DOKUMENT.search("https://urzad.example.org/documents/1/Harmonogram.pdf/8c83-05?t=1")   # adresy Liferay
+
+
 if __name__ == "__main__":
     test_wyciaganie_linkow()
     test_przebieg()
     test_fiszki()
+    test_szukanie_w_dokumencie()
     print("testy strażnika OK")
