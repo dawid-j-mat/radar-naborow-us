@@ -1,54 +1,46 @@
 {
  "id": "POLSA",
- "adres": "https://polsa.gov.pl/",
- "adres_koncowy": "https://polsa.gov.pl/",
+ "adres": "https://polsa.gov.pl/o-polsa/aktualnosci",
+ "adres_koncowy": "https://polsa.gov.pl/o-polsa/aktualnosci/",
  "status": 200,
  "sprawdzono": "2026-12-22",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "Informacje i wnioski",
+   "tekst": "O Agencji",
+   "url": "https://polsa.gov.pl/o-polsa"
+  },
+  {
+   "tekst": "Struktura organizacyjna",
+   "url": "https://polsa.gov.pl/o-polsa/struktura-organizacyjna"
+  },
+  {
+   "tekst": "Ustawa o działalności kosmicznej",
    "url": "https://polsa.gov.pl/o-polsa/ustawa-o-dzialalnosci-kosmicznej-informacje-i-wnioski"
   },
   {
-   "tekst": "Raport",
-   "url": "https://polsa.gov.pl/polsa.gov.pl/wydarzenia/podsumowanie-projektu-edukacyjnego-klucz-do-kosmosu-w-ramach-misji-ignis"
-  },
-  {
-   "tekst": "Zobacz wszystkie",
-   "url": "https://polsa.gov.pl/o-polsa/aktualnosci"
-  },
-  {
-   "tekst": "Zobacz wszystkie",
-   "url": "https://polsa.gov.pl/projekty"
-  },
-  {
-   "tekst": "BRAND HUB FENG BRAND HUB FENG Celem projektu jest umiędzynarodowienie polskich MŚP sektorów kosmicznego i lotniczego i wsparcie w zawieraniu nowych partnerstw biznesowych z zagranicznymi podmiotami. Czytaj więcej",
-   "url": "https://polsa.gov.pl/projekty/brand-hub-feng"
-  },
-  {
-   "tekst": "GEXTRECS GEXTRECS GEXTRECS to innowacyjne scenariuszy oraz demonstracje dotyczące sytuacji kryzysowych przy wykorzystaniu usług bezpiecznej łączności satelitarnej dla użytkowników rządowych (GOVSATCOM) Czytaj więcej",
-   "url": "https://polsa.gov.pl/projekty/gextrecs"
-  },
-  {
-   "tekst": "EUSST EUSST Przestrzeń kosmiczna wokół Ziemi jest coraz bardziej zatłoczona i zanieczyszczona. W przestrzeni kosmicznej jest ponad milion sztucznych obiektów kosmicznych. W większości są to śmieci – satelity, które zakończyły misję, element",
-   "url": "https://polsa.gov.pl/projekty/eusst"
-  },
-  {
-   "tekst": "O Agencji",
-   "url": "https://polsa.gov.pl/o-polsa"
+   "tekst": "Publikacje",
+   "url": "https://polsa.gov.pl/o-polsa/publikacje"
   },
   {
    "tekst": "Kariera",
    "url": "https://polsa.gov.pl/o-polsa/kariera"
   },
   {
-   "tekst": "Patronaty",
-   "url": "https://polsa.gov.pl/o-polsa/patronaty"
-  },
-  {
    "tekst": "Dla mediów",
    "url": "https://polsa.gov.pl/o-polsa/dla-mediow"
+  },
+  {
+   "tekst": "Informacje prasowe",
+   "url": "https://polsa.gov.pl/o-polsa/dla-mediow/informacje-prasowe"
+  },
+  {
+   "tekst": "Multimedia",
+   "url": "https://polsa.gov.pl/o-polsa/multimedia"
+  },
+  {
+   "tekst": "Patronaty",
+   "url": "https://polsa.gov.pl/o-polsa/patronaty"
   },
   {
    "tekst": "Prawa autorskie",
@@ -87,8 +79,12 @@
   "https://polsa.gov.pl/o-polsa",
   "https://polsa.gov.pl/o-polsa/aktualnosci",
   "https://polsa.gov.pl/o-polsa/dla-mediow",
+  "https://polsa.gov.pl/o-polsa/dla-mediow/informacje-prasowe",
   "https://polsa.gov.pl/o-polsa/kariera",
+  "https://polsa.gov.pl/o-polsa/multimedia",
   "https://polsa.gov.pl/o-polsa/patronaty",
+  "https://polsa.gov.pl/o-polsa/publikacje",
+  "https://polsa.gov.pl/o-polsa/struktura-organizacyjna",
   "https://polsa.gov.pl/o-polsa/ustawa-o-dzialalnosci-kosmicznej-informacje-i-wnioski",
   "https://polsa.gov.pl/polityka-prywatnosci",
   "https://polsa.gov.pl/polsa.gov.pl/wydarzenia/podsumowanie-projektu-edukacyjnego-klucz-do-kosmosu-w-ramach-misji-ignis",

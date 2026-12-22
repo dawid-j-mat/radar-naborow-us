@@ -1,17 +1,53 @@
 {
  "id": "WENNER-GREN",
- "adres": "https://wennergren.org/programs/",
- "adres_koncowy": "https://wennergren.org/grants-fellowships/",
+ "adres": "https://wennergren.org/program/post-phd-research-grant/",
+ "adres_koncowy": "https://wennergren.org/program/post-phd-research-grant/",
  "status": 200,
  "sprawdzono": "2026-12-22",
  "wersja_regul": 2,
  "linki": [
   {
-   "tekst": "Open Questionnaire",
-   "url": "https://wennergren.org/help-to-find-my-grant"
+   "tekst": "Go to all Grants and Fellowships",
+   "url": "https://wennergren.org/grants-fellowships"
+  },
+  {
+   "tekst": "Bluesky",
+   "url": "https://bsky.app/profile/wennergrenorg.bsky.social"
+  },
+  {
+   "tekst": "Motion of the 32nd RBA: Diversify Information and Education about the Global Anthropologies of Foreign Researchers and Anthropology Students.",
+   "url": "https://www.abant.org.br/files/20210108_5ff8624aac67c.pdf"
+  },
+  {
+   "tekst": "Application Guide",
+   "url": "https://wennergren.org/application-guide/post-phd-research-grant"
+  },
+  {
+   "tekst": "U.S. tax information on our website",
+   "url": "https://wennergren.org/united-states-tax-issues-and-the-wenner-gren-foundations-tax-reporting-requirements"
+  },
+  {
+   "tekst": "OFAC Guidelines",
+   "url": "https://wennergren.org/ofac-guidelines"
+  },
+  {
+   "tekst": "U.S. Department of the Treasury",
+   "url": "https://home.treasury.gov/policy-issues/office-of-foreign-assets-control-sanctions-programs-and-information"
+  },
+  {
+   "tekst": "policy",
+   "url": "https://wennergren.org/ai-policy"
   }
  ],
  "archiwum": [
-  "https://wennergren.org/help-to-find-my-grant"
+  "https://bsky.app/profile/wennergrenorg.bsky.social",
+  "https://home.treasury.gov/policy-issues/office-of-foreign-assets-control-sanctions-programs-and-information",
+  "https://wennergren.org/ai-policy",
+  "https://wennergren.org/application-guide/post-phd-research-grant",
+  "https://wennergren.org/grants-fellowships",
+  "https://wennergren.org/help-to-find-my-grant",
+  "https://wennergren.org/ofac-guidelines",
+  "https://wennergren.org/united-states-tax-issues-and-the-wenner-gren-foundations-tax-reporting-requirements",
+  "https://www.abant.org.br/files/20210108_5ff8624aac67c.pdf"
  ]
 }

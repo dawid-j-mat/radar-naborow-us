@@ -1,0 +1,92 @@
+{
+ "id": "FESL-WYSZUKIWARKA",
+ "adres": "https://funduszeue.slaskie.pl/nabory/lsi",
+ "adres_koncowy": "https://funduszeue.slaskie.pl/nabory/lsi",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Przejdź do strony głównej portalu",
+   "url": "https://funduszeue.slaskie.pl/web/guest"
+  },
+  {
+   "tekst": "Harmonogram naborów",
+   "url": "https://funduszeue.slaskie.pl/web/guest/harmonogram-naborow"
+  },
+  {
+   "tekst": "od najnowszych",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist"
+  },
+  {
+   "tekst": "od najstarszych",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist&_pl_slaskie_fes_RecruitmentPortlet_order=ASC"
+  },
+  {
+   "tekst": "Nabór nr FESL.15.02-IP.01-360/26 15.2 Inwestycje w produkty podwójnego zastosowania - MŚP",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/603"
+  },
+  {
+   "tekst": "Nabór nr FESL.17.06-IZ.01-364/26 17.6 Szkolenia podwójnego zastosowania (SPZ) - IF",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/609"
+  },
+  {
+   "tekst": "Nabór nr FESL.10.04-IP.01-359/26 10.4 Wsparcie dużych przedsiębiorstw na rzecz transformacji",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/602"
+  },
+  {
+   "tekst": "Nabór nr FESL.10.22-IP.02-358/26 10.22 Regionalne Obserwatorium Procesu Transformacji - FST",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/601"
+  },
+  {
+   "tekst": "Nabór nr FESL.10.27-IZ.01-363/26 10.27 Wsparcie infrastrukturalne na rzecz włączenia społecznego",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/607"
+  },
+  {
+   "tekst": "Nabór nr FESL.13.01-IZ.01-362/26 13.1 Pomoc Techniczna FST",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/606"
+  },
+  {
+   "tekst": "Nabór nr FESL.02.03-IZ.01-361/26 2.3 Efektywność energetyczna budynków mieszkalnych",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/605"
+  },
+  {
+   "tekst": "Nabór nr FESL.05.03-IP.02-352/26 5.3 ALMA - staże zagraniczne dla młodych",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/595"
+  },
+  {
+   "tekst": "Nabór nr FESL.02.14-IZ.01-356/26 2.14 Ochrona przyrody i bioróżnorodność",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/599"
+  },
+  {
+   "tekst": "Nabór nr FESL.11.01-IZ.01-354/26 11.1 Pomoc Techniczna EFRR",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/597"
+  },
+  {
+   "tekst": "Następna strona",
+   "url": "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist&_pl_slaskie_fes_RecruitmentPortlet_page=2"
+  },
+  {
+   "tekst": "Polityce Prywatności",
+   "url": "https://bip.slaskie.pl/polityka-prywatnosci.html"
+  }
+ ],
+ "archiwum": [
+  "https://bip.slaskie.pl/polityka-prywatnosci.html",
+  "https://funduszeue.slaskie.pl/web/guest",
+  "https://funduszeue.slaskie.pl/web/guest/harmonogram-naborow",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/595",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/597",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/599",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/601",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/602",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/603",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/605",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/606",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/607",
+  "https://funduszeue.slaskie.pl/web/guest/nabory/lsi/609",
+  "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist",
+  "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist&_pl_slaskie_fes_RecruitmentPortlet_order=ASC",
+  "https://funduszeue.slaskie.pl/web/guest/nabory?p_p_id=pl_slaskie_fes_RecruitmentPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_pl_slaskie_fes_RecruitmentPortlet_mvcRenderCommandName=%2Frecruitment%2Flist&_pl_slaskie_fes_RecruitmentPortlet_page=2"
+ ]
+}

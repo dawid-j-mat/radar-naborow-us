@@ -1,0 +1,87 @@
+{
+ "id": "CLARIN-MOBILNOSC",
+ "adres": "https://www.clarin.eu/news/clarin-mobility-grants",
+ "adres_koncowy": "https://www.clarin.eu/content/clarin-mobility-grants",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "CLARIN ERIC country",
+   "url": "https://www.clarin.eu/content/participating-consortia"
+  },
+  {
+   "tekst": "CLARIN centre",
+   "url": "https://www.clarin.eu/content/clarin-centres"
+  },
+  {
+   "tekst": "this application form",
+   "url": "https://office.clarin.eu/v/CE-2013-0117-MobilityGrants-ApplicationForm.docx"
+  },
+  {
+   "tekst": "CLARIN ERIC travel reimbursement rules",
+   "url": "https://office.clarin.eu/v/CE-2012-0035-Guidelines_Travel_Reimbursement_2025.03.pdf"
+  },
+  {
+   "tekst": "Bringing Syntactic Corpus Search to CLARIN.SI",
+   "url": "https://www.clarin.eu/blog/bringing-syntactic-corpus-search-clarinsi"
+  },
+  {
+   "tekst": "Corpus Linguistics, Collocations and Heritage Talks at the IDS Institute",
+   "url": "https://www.clarin.eu/blog/corpus-linguistics-collocations-and-heritage-talks-ids-institute"
+  },
+  {
+   "tekst": "Multilingual Wordnets, Metaphor and a Warm Welcome in Wrocław",
+   "url": "https://www.clarin.eu/blog/multilingual-wordnets-metaphor-and-warm-welcome-wroclaw"
+  },
+  {
+   "tekst": "Building a ParlaMint Sample for the Canary Islands",
+   "url": "https://www.clarin.eu/blog/building-parlamint-sample-canary-islands"
+  },
+  {
+   "tekst": "CLARIN ERIC Exchange Venice-Leuven 2025",
+   "url": "https://www.clarin.eu/blog/clarin-eric-exchange-venice-leuven-2025"
+  },
+  {
+   "tekst": "Mobility Grant: Preparing Kielipankki Corpus for EuReCo",
+   "url": "https://www.clarin.eu/blog/mobility-grant-preparing-kielipankki-corpus-eureco"
+  },
+  {
+   "tekst": "Rap Lyrics Corpora: Comparing Tools, Merging Data and Presenting in Paris",
+   "url": "https://www.clarin.eu/blog/rap-lyrics-corpora-comparing-tools-merging-data-and-presenting-paris"
+  },
+  {
+   "tekst": "CLARIN Exchange Venice-Lisbon 2023",
+   "url": "https://www.clarin.eu/blog/clarin-exchange-venice-lisbon-2023"
+  },
+  {
+   "tekst": "CLARIN seminars on legal issues in Pisa",
+   "url": "https://www.clarin.eu/blog/clarin-seminars-legal-issues-pisa"
+  },
+  {
+   "tekst": "Encoding parliamentary data in TEI",
+   "url": "https://www.clarin.eu/blog/encoding-parliamentary-data-tei"
+  },
+  {
+   "tekst": "Terms & Disclaimer",
+   "url": "https://www.clarin.eu/content/terms-use-and-disclaimer"
+  }
+ ],
+ "archiwum": [
+  "https://office.clarin.eu/v/CE-2012-0035-Guidelines_Travel_Reimbursement_2025.03.pdf",
+  "https://office.clarin.eu/v/CE-2013-0117-MobilityGrants-ApplicationForm.docx",
+  "https://www.clarin.eu/blog/bringing-syntactic-corpus-search-clarinsi",
+  "https://www.clarin.eu/blog/building-parlamint-sample-canary-islands",
+  "https://www.clarin.eu/blog/clarin-eric-exchange-venice-leuven-2025",
+  "https://www.clarin.eu/blog/clarin-exchange-venice-lisbon-2023",
+  "https://www.clarin.eu/blog/clarin-seminars-legal-issues-pisa",
+  "https://www.clarin.eu/blog/corpus-linguistics-collocations-and-heritage-talks-ids-institute",
+  "https://www.clarin.eu/blog/encoding-parliamentary-data-tei",
+  "https://www.clarin.eu/blog/mobility-grant-preparing-kielipankki-corpus-eureco",
+  "https://www.clarin.eu/blog/multilingual-wordnets-metaphor-and-warm-welcome-wroclaw",
+  "https://www.clarin.eu/blog/rap-lyrics-corpora-comparing-tools-merging-data-and-presenting-paris",
+  "https://www.clarin.eu/content/clarin-centres",
+  "https://www.clarin.eu/content/participating-consortia",
+  "https://www.clarin.eu/content/terms-use-and-disclaimer"
+ ]
+}

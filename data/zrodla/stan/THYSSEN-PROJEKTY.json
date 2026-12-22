@@ -1,0 +1,72 @@
+{
+ "id": "THYSSEN-PROJEKTY",
+ "adres": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects/",
+ "adres_koncowy": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Deutsch de",
+   "url": "https://www.fritz-thyssen-stiftung.de/foerderung/foerderarten/projektfoerderung"
+  },
+  {
+   "tekst": "Fritz-Thyssen-Stiftung_logo_rgb Logo der Fritz Thyssen Stiftung",
+   "url": "https://www.fritz-thyssen-stiftung.de/en"
+  },
+  {
+   "tekst": "History, Language & Culture",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/history-language-culture"
+  },
+  {
+   "tekst": "State, Economy and Society",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/state-economy-society"
+  },
+  {
+   "tekst": "Medicine and the Natural Sciences",
+   "url": "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/medicine-and-natural-sciences"
+  },
+  {
+   "tekst": "Instructions for submitting applications in the humanities and social sciences [PDF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2025/02/FTS_en_Projects_H_Feb_2025.pdf"
+  },
+  {
+   "tekst": "Instructions for submitting applications in medicine [PDF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2026/10/FTS_en_Projects_M_Oct_2026.pdf"
+  },
+  {
+   "tekst": "Application form [PDF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2019/08/Antragsformular-Projekt-en-DS-GVO_19_März19.pdf"
+  },
+  {
+   "tekst": "Form employer confirmation [PDF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2019/01/Employer-Confirmation-en-Jan-2019.pdf"
+  },
+  {
+   "tekst": "Statement of accounts [RTF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2017/10/Verwendungsnachweis_engl_Projekt_Formular_27_03_2017-1.rtf"
+  },
+  {
+   "tekst": "Daily or monthly rates for the respective country of travel [PDF]",
+   "url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2026/12/Auslandszuschlaege-der-FTS-1.1.2027.pdf"
+  },
+  {
+   "tekst": "Unsere Datenschutzhinweise",
+   "url": "https://www.fritz-thyssen-stiftung.de/datenschutzerklaerung"
+  }
+ ],
+ "archiwum": [
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2017/10/Verwendungsnachweis_engl_Projekt_Formular_27_03_2017-1.rtf",
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2019/01/Employer-Confirmation-en-Jan-2019.pdf",
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2019/08/Antragsformular-Projekt-en-DS-GVO_19_März19.pdf",
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2025/02/FTS_en_Projects_H_Feb_2025.pdf",
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2026/10/FTS_en_Projects_M_Oct_2026.pdf",
+  "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2026/12/Auslandszuschlaege-der-FTS-1.1.2027.pdf",
+  "https://www.fritz-thyssen-stiftung.de/datenschutzerklaerung",
+  "https://www.fritz-thyssen-stiftung.de/en",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/history-language-culture",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/medicine-and-natural-sciences",
+  "https://www.fritz-thyssen-stiftung.de/en/funding/promotion-areas/state-economy-society",
+  "https://www.fritz-thyssen-stiftung.de/foerderung/foerderarten/projektfoerderung"
+ ]
+}

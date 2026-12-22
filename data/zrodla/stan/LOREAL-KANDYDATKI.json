@@ -1,0 +1,97 @@
+{
+ "id": "LOREAL-KANDYDATKI",
+ "adres": "https://www.lorealdlakobietinauki.pl/dla-kandydatek",
+ "adres_koncowy": "https://www.lorealdlakobietinauki.pl/dla-kandydatek/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Idea programu",
+   "url": "https://www.lorealdlakobietinauki.pl/idea-programu"
+  },
+  {
+   "tekst": "Jury i Partnerzy",
+   "url": "https://www.lorealdlakobietinauki.pl/jury-i-partnerzy"
+  },
+  {
+   "tekst": "Aktualności",
+   "url": "https://www.lorealdlakobietinauki.pl/aktualnosci"
+  },
+  {
+   "tekst": "Stypendystki",
+   "url": "https://www.lorealdlakobietinauki.pl/stypendystki"
+  },
+  {
+   "tekst": "25-lecie programu",
+   "url": "https://www.lorealdlakobietinauki.pl/25-lecie-programu"
+  },
+  {
+   "tekst": "Dla mediów",
+   "url": "https://www.lorealdlakobietinauki.pl/dla-mediow"
+  },
+  {
+   "tekst": "regulaminem",
+   "url": "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2025/12/Regulamin-Konkursu-Dla-Kobiet-i-Nauki-20261.docx"
+  },
+  {
+   "tekst": "Aplikuj",
+   "url": "https://www.forwomeninscience.com/challenge/show/147"
+  },
+  {
+   "tekst": "zgody dziekana",
+   "url": "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2026/02/zgoda-dziekana-2026.docx"
+  },
+  {
+   "tekst": "zgody na przetwarzanie danych osobowych",
+   "url": "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2024/12/Oswiadczenie-FWIS_2025.docx"
+  },
+  {
+   "tekst": "[email protected]",
+   "url": "https://www.lorealdlakobietinauki.pl/cdn-cgi/l/email-protection"
+  },
+  {
+   "tekst": "Polski Komitet do spraw UNESCO",
+   "url": "http://www.unesco.pl"
+  },
+  {
+   "tekst": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "url": "https://www.gov.pl/web/nauka"
+  },
+  {
+   "tekst": "Polska Akademia Nauk",
+   "url": "https://www.pan.pl"
+  },
+  {
+   "tekst": "UN Global Compact Network Poland",
+   "url": "https://ungc.org.pl"
+  },
+  {
+   "tekst": "Polityka prywatności",
+   "url": "https://www.lorealdlakobietinauki.pl/polityka-prywatnosci"
+  },
+  {
+   "tekst": "Polityka cookies",
+   "url": "https://www.lorealdlakobietinauki.pl/cookies-policy"
+  }
+ ],
+ "archiwum": [
+  "http://www.unesco.pl",
+  "https://ungc.org.pl",
+  "https://www.forwomeninscience.com/challenge/show/147",
+  "https://www.gov.pl/web/nauka",
+  "https://www.lorealdlakobietinauki.pl/25-lecie-programu",
+  "https://www.lorealdlakobietinauki.pl/aktualnosci",
+  "https://www.lorealdlakobietinauki.pl/cdn-cgi/l/email-protection",
+  "https://www.lorealdlakobietinauki.pl/cookies-policy",
+  "https://www.lorealdlakobietinauki.pl/dla-mediow",
+  "https://www.lorealdlakobietinauki.pl/idea-programu",
+  "https://www.lorealdlakobietinauki.pl/jury-i-partnerzy",
+  "https://www.lorealdlakobietinauki.pl/polityka-prywatnosci",
+  "https://www.lorealdlakobietinauki.pl/stypendystki",
+  "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2024/12/Oswiadczenie-FWIS_2025.docx",
+  "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2025/12/Regulamin-Konkursu-Dla-Kobiet-i-Nauki-20261.docx",
+  "https://www.lorealdlakobietinauki.pl/wp-content/uploads/2026/02/zgoda-dziekana-2026.docx",
+  "https://www.pan.pl"
+ ]
+}

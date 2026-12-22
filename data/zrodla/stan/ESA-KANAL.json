@@ -1,0 +1,27 @@
+{
+ "id": "ESA-KANAL",
+ "adres": "https://ideas.esa.int/servlet/hype/IMT?documentTableId=45087661364156417&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622",
+ "adres_koncowy": "https://ideas.esa.int/core/servlet/hype/IMT?documentTableId=45087661364156417&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "www.esa.int/Discovery",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Implemented_OSIP_ideas_2023"
+  },
+  {
+   "tekst": "here",
+   "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Ideas_selected_through_the_Open_Space_Innovation_Platform"
+  },
+  {
+   "tekst": "https://activities.esa.int",
+   "url": "https://activities.esa.int"
+  }
+ ],
+ "archiwum": [
+  "https://activities.esa.int",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Ideas_selected_through_the_Open_Space_Innovation_Platform",
+  "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/Implemented_OSIP_ideas_2023"
+ ]
+}

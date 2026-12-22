@@ -1,14 +1,14 @@
-start: 2026-12-22T09:09:38+00:00
+start: 2026-12-22T09:18:33+00:00
 wyszukiwarka: totalResults = 1259
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1065; inne wyniki wyszukiwarki: 193
 aktualne tematy: 475; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
 nabory kaskadowe z terminem w przyszłości: 64
-meta: {"aktualizacja": "2026-12-22T09:10:13+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 475, "wg_statusu": {"otwarty": 248, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 193, "nieaktualne": 589, "bledy": 0, "czas_s": 34.6}
+meta: {"aktualizacja": "2026-12-22T09:19:10+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 475, "wg_statusu": {"otwarty": 248, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 193, "nieaktualne": 589, "bledy": 0, "czas_s": 36.9}
 krajowe: 65 aktualnych; po terminie: 5; odrzucone: 0
 UE: 475 tematów z automatu
 kalendarz: 540 pozycji na stronie; wydarzenia: 288 (strategiczne: 92); konkursy strategiczne: UE 295, krajowe 10
-strażnik: 54 źródeł
+strażnik: 49 źródeł
   NCN: HTTP 200, linków 24; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 27; nowych linków: 0
   NCBR: HTTP 200, linków 25; nowych linków: 0
@@ -22,49 +22,44 @@ strażnik: 54 źródeł
   MNISW: HTTP 200, linków 15; nowych linków: 0
   MNISW-START: HTTP 200, linków 22; nowych linków: 0
   MNISW-NPRH: HTTP 200, linków 4; nowych linków: 0
-  MNISW-FUNDUSZE: HTTP 200, linków 16; nowych linków: 0
+  MNISW-FUNDUSZE: BŁĄD ConnectTimeout: HTTPSConnectionPool(host='finansowanienauki.nauka.gov.pl', port=443): Max retries exceeded with url: /harmonogram-aktualnych-naborow/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='finansowanienauki.nauka.gov.pl', port=443) at 0x7fd5fe239f90>, 'Connection to finansowanienauki.nauka.gov.pl timed out. (connect timeout=40)'))
   MNISW-PROGRAMY: HTTP 200, linków 31; nowych linków: 0
   MNISW-STYPENDIA: HTTP 200, linków 9; nowych linków: 0
   OSF: HTTP 200, linków 38; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
   PNFN: HTTP 200, linków 14; nowych linków: 0
-  VISEGRAD: HTTP 200, linków 12; nowych linków: 1
-  COST: HTTP 200, linków 18; nowych linków: 1
+  VISEGRAD: HTTP 200, linków 12; nowych linków: 0
+  COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 200, linków 3; nowych linków: 3 (przekierowanie: https://www.daad-interim.de/de/)
+  DAAD: HTTP 403 – bez zmian w stanie
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-  MKIDN: HTTP 200, linków 14; pierwsze odwiedziny – zapisany stan wyjściowy
-  NCK: HTTP 200, linków 12; pierwsze odwiedziny – zapisany stan wyjściowy
-  FRSE: HTTP 200, linków 12; pierwsze odwiedziny – zapisany stan wyjściowy
-  FRSE-ERASMUS: HTTP 200, linków 22; pierwsze odwiedziny – zapisany stan wyjściowy
-  FESL: HTTP 200, linków 47; pierwsze odwiedziny – zapisany stan wyjściowy
-  PARP: HTTP 200, linków 137; pierwsze odwiedziny – zapisany stan wyjściowy
-  GZM: HTTP 200, linków 24; pierwsze odwiedziny – zapisany stan wyjściowy
-  GZM-FUNDUSZ: HTTP 200, linków 17; pierwsze odwiedziny – zapisany stan wyjściowy
-  MIEROSZEWSKI: HTTP 200, linków 51; pierwsze odwiedziny – zapisany stan wyjściowy
-  MIEROSZEWSKI-KONKURS: HTTP 200, linków 6; pierwsze odwiedziny – zapisany stan wyjściowy
-  FWPN: HTTP 200, linków 400; pierwsze odwiedziny – zapisany stan wyjściowy
-  LANCKORONSCY: HTTP 200, linków 0; pierwsze odwiedziny – zapisany stan wyjściowy
-  KOSCIUSZKO: BŁĄD SSLError: HTTPSConnectionPool(host='www.thekf.org', port=443): Max retries exceeded with url: /kf/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)')))
-  THYSSEN: HTTP 200, linków 5; pierwsze odwiedziny – zapisany stan wyjściowy
-  HENKEL: HTTP 200, linków 17; pierwsze odwiedziny – zapisany stan wyjściowy
-  VOLKSWAGEN: HTTP 404 – bez zmian w stanie
-  DAAD-STYPENDIA: HTTP 200, linków 3; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.daad-interim.de/de/)
-  DAAD-WEIMAR: HTTP 200, linków 3; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.daad-interim.de/de/)
-  HFSP: HTTP 404 – bez zmian w stanie
-  WENNER-GREN: HTTP 200, linków 1; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://wennergren.org/grants-fellowships/)
-  ESA-OSIP: HTTP 200, linków 96; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.esa.int/articles/the-open-space-innovation-platform-osip)
-  POLSA: HTTP 200, linków 18; pierwsze odwiedziny – zapisany stan wyjściowy
-  NBP: HTTP 200, linków 0; pierwsze odwiedziny – zapisany stan wyjściowy
-  WFOSIGW: HTTP 200, linków 40; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://wfosigw.katowice.pl/)
-  NAWA-HARMONOGRAM: HTTP 200, linków 29; pierwsze odwiedziny – zapisany stan wyjściowy
-  CLARIN: HTTP 200, linków 4; pierwsze odwiedziny – zapisany stan wyjściowy
-  LOREAL: HTTP 200, linków 15; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.lorealdlakobietinauki.pl/)
-strażnik: nowe pozycje w kolejce do sprawdzenia: 5 (razem w kolejce: 45)
-fiszki: 64 adresów; pobrano teraz: 61; błędy: 3; spoza źródeł: 0
-  fiszka https://www.thekf.org/kf/: SSLError: HTTPSConnectionPool(host='www.thekf.org', port=443): Max retries exceeded with url: /kf/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)')))
-  fiszka https://www.volkswagenstiftung.de/en/funding/funding-offer: ValueError: HTTP 404
-  fiszka https://www.hfsp.org/funding/hfsp-funding: ValueError: HTTP 404
+  MKIDN: HTTP 200, linków 14; nowych linków: 0
+  NCK: HTTP 200, linków 12; nowych linków: 0
+  FRSE: HTTP 200, linków 12; nowych linków: 0
+  FESL: HTTP 200, linków 47; nowych linków: 0
+  GZM: BŁĄD ConnectTimeout: HTTPSConnectionPool(host='metropoliagzm.pl', port=443): Max retries exceeded with url: /metropolia-nauki/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='metropoliagzm.pl', port=443) at 0x7fd5fe23a490>, 'Connection to metropoliagzm.pl timed out. (connect timeout=40)'))
+  MIEROSZEWSKI-KONKURS: HTTP 200, linków 6; nowych linków: 0
+  NAWA-HARMONOGRAM: HTTP 200, linków 29; nowych linków: 0
+  MIEROSZEWSKI-STYPENDIA: HTTP 200, linków 6; pierwsze odwiedziny – zapisany stan wyjściowy
+  ERASMUS-SZKOLNICTWO: HTTP 200, linków 81; pierwsze odwiedziny – zapisany stan wyjściowy
+  FESL-HARMONOGRAM: HTTP 200, linków 21; pierwsze odwiedziny – zapisany stan wyjściowy
+  FESL-WYSZUKIWARKA: HTTP 200, linków 16; pierwsze odwiedziny – zapisany stan wyjściowy
+  GZM-BIP: BŁĄD SSLError: HTTPSConnectionPool(host='bip.metropoliagzm.pl', port=443): Max retries exceeded with url: /artykul/31846/132610/zmiana-regulaminu-udzielania-dotacji-w-ramach-metropolitalnego-funduszu-wspierania-nauki (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)')))
+  FWPN-DOTACJE: HTTP 200, linków 2; pierwsze odwiedziny – zapisany stan wyjściowy
+  THYSSEN-PROJEKTY: HTTP 200, linków 12; pierwsze odwiedziny – zapisany stan wyjściowy
+  WFOSIGW-2027: HTTP 200, linków 126; pierwsze odwiedziny – zapisany stan wyjściowy
+  LOREAL-KANDYDATKI: HTTP 200, linków 17; pierwsze odwiedziny – zapisany stan wyjściowy
+  CLARIN-MOBILNOSC: HTTP 200, linków 15; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://www.clarin.eu/content/clarin-mobility-grants)
+  HFSP: HTTP 403 – bez zmian w stanie
+  WENNER-GREN: HTTP 200, linków 8; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  ESA-KANAL: HTTP 200, linków 3; pierwsze odwiedziny – zapisany stan wyjściowy (przekierowanie: https://ideas.esa.int/core/servlet/hype/IMT?documentTableId=45087661364156417&userAction=Browse&templateName=&documentId=d43f47acc4ff42c1a58d463ce4518622)
+  POLSA: HTTP 200, linków 16; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  EIT-HEI: HTTP 403 – bez zmian w stanie
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 36)
+fiszki: 55 adresów; pobrano teraz: 14; błędy: 3; spoza źródeł: 0
+  fiszka https://bip.metropoliagzm.pl/artykul/31846/132610/zmiana-regulaminu-udzielania-dotacji-w-ramach-metropolitalnego-funduszu-wspierania-nauki: SSLError: HTTPSConnectionPool(host='bip.metropoliagzm.pl', port=443): Max retries exceeded with url: /artykul/31846/132610/zmiana-regulaminu-udzielania-dotacji-w-ramach-metropolitalnego-funduszu-wspierania-nauki (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certif
+  fiszka https://www.hfsp.org/funding: ValueError: HTTP 403
+  fiszka https://eit-hei.eu/: ValueError: HTTP 403

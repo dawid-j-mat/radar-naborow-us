@@ -1,0 +1,642 @@
+{
+ "id": "WFOSIGW-2027",
+ "adres": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+ "adres_koncowy": "https://wfosigw.katowice.pl/harmonogram-naborow-2027/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "O Funduszu",
+   "url": "https://wfosigw.katowice.pl/o-funduszu"
+  },
+  {
+   "tekst": "Nasi specjaliści",
+   "url": "https://wfosigw.katowice.pl"
+  },
+  {
+   "tekst": "Doradztwo Energetyczne 2.0",
+   "url": "https://wfosigw.katowice.pl/doradztwo-energetyczne-2-0"
+  },
+  {
+   "tekst": "Oferty pracy",
+   "url": "https://wfosigw.katowice.pl/oferty-pracy-2"
+  },
+  {
+   "tekst": "Oferta dla pracowników – ZDROWY FUNDUSZ",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/zdrowy-pracownik"
+  },
+  {
+   "tekst": "Aktualności",
+   "url": "https://wfosigw.katowice.pl/category/aktualnosci"
+  },
+  {
+   "tekst": "Oferta",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie"
+  },
+  {
+   "tekst": "Wyszukiwarka dofinansowania",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania"
+  },
+  {
+   "tekst": "Harmonogram naborów 2026",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/harmonogram-naborow-2026"
+  },
+  {
+   "tekst": "Nabór ciągły wniosków",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/typ_naboru-ciagly"
+  },
+  {
+   "tekst": "Podstawowe dokumenty",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/podstawowe-dokumenty"
+  },
+  {
+   "tekst": "Wzory dokumentów rozliczeniowych",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wzory-dokumentow-rozliczeniowych"
+  },
+  {
+   "tekst": "Umorzenia pożyczek",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wniosek-o-umorzenie"
+  },
+  {
+   "tekst": "Zasady oznakowania przedsięwzięć",
+   "url": "https://wfosigw.katowice.pl/zasady-oznakowania-przedsiewziec-dofinansowanych-ze-srodkow-wfosigw-w-katowicach"
+  },
+  {
+   "tekst": "Fundusze Europejskie (POIiŚ)",
+   "url": "https://stara.wfosigw.katowice.pl/fundusze-europejskie.html"
+  },
+  {
+   "tekst": "Linia kredytowa LKD_2024",
+   "url": "https://wfosigw.katowice.pl/linia-kredytowa-lkd_2024"
+  },
+  {
+   "tekst": "Informacje dla PJB",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/informacje-dla-pjb"
+  },
+  {
+   "tekst": "Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/program-priorytetowy-czyste-powietrze"
+  },
+  {
+   "tekst": "Nabór wniosków o dofinansowanie od 20.07.2026",
+   "url": "https://wfosigw.katowice.pl/ogloszenie-o-zmianie-programu-priorytetowego-czyste-powietrze-20-07-2026"
+  },
+  {
+   "tekst": "Sprawdź status wniosku o dofinansowanie",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/sprawdz_status_wniosku"
+  },
+  {
+   "tekst": "Sprawdź status wniosku o płatność",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/status-platnosci"
+  },
+  {
+   "tekst": "Gminni operatorzy programu Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/gminni-operatorzy-programu-czyste-powietrze"
+  },
+  {
+   "tekst": "Punkty przyjmowania wniosków w ramach Programu Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/punkty-przyjmowania-wnioskow-w-ramach-programu-czyste-powietrze"
+  },
+  {
+   "tekst": "Nieodpłatne porady prawne",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/nieodplatne-porady-prawne"
+  },
+  {
+   "tekst": "Mikroretencja",
+   "url": "https://wfosigw.katowice.pl/mikroretencja"
+  },
+  {
+   "tekst": "Informacje dla Grantobiorców",
+   "url": "https://wfosigw.katowice.pl/mikroretencja/informacje-dla-grantobiorcow"
+  },
+  {
+   "tekst": "FEnIKS",
+   "url": "https://wfosigw.katowice.pl/mikroretencja/feniks"
+  },
+  {
+   "tekst": "Nowy Portal Beneficjenta",
+   "url": "https://wfosigw.katowice.pl/nowy-portal-beneficjenta"
+  },
+  {
+   "tekst": "Portal Beneficjenta",
+   "url": "https://portal.wfosigw.katowice.pl"
+  },
+  {
+   "tekst": "Kontakt – Program Czyste Powietrze",
+   "url": "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/kontakt-czyste-powietrze"
+  },
+  {
+   "tekst": "Dla mediów",
+   "url": "https://wfosigw.katowice.pl/dla-mediow"
+  },
+  {
+   "tekst": "RODO",
+   "url": "https://wfosigw.katowice.pl/o-funduszu/klauzule-informacyjne"
+  },
+  {
+   "tekst": "Szczególne warunki dofinansowania inwestycji z zakresu gospodarki o obiegu zamkniętym oraz działań związanych z selektywną zbiórką odpadów komunalnych",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-12"
+  },
+  {
+   "tekst": "Program „Błękitno-zielona Infrastruktura”",
+   "url": "https://wfosigw.katowice.pl/nabory/bz-infrastruktura"
+  },
+  {
+   "tekst": "Program gospodarki wodno-ściekowej na terenach aglomeracji od 2000 RLM do 15.000 RLM",
+   "url": "https://wfosigw.katowice.pl/nabory/program-aglomeracja-do-15000-rlm"
+  },
+  {
+   "tekst": "Szczególne zasady dofinansowania ze środków Wojewódzkiego Funduszu Ochrony Środowiska i Gospodarki Wodnej w Katowicach projektów z zakresu gospodarki wodno-ściekowej, które zostały pozytywnie ocenione a nie uzyskały dofinansowania ze środkó",
+   "url": "https://wfosigw.katowice.pl/nabory/gosp-wodna-sciekowa-brak-dofinansowania-ue"
+  },
+  {
+   "tekst": "Program \"Bezpieczeństwo dostaw wody pitnej na obszarze województwa śląskiego\"",
+   "url": "https://wfosigw.katowice.pl/nabory/bezpieczenstwo-dostaw-wody"
+  },
+  {
+   "tekst": "Program Priorytetowy: „Ogólnopolski program finansowania usuwania wyrobów zawierających azbest” - unieszkodliwienie odpadów zawierających azbest w gospodarstwach rolnych należących do beneficjentów Działania A1.4.1 w ramach Krajowego Planu ",
+   "url": "https://wfosigw.katowice.pl/nabory/azbest-rolnicy"
+  },
+  {
+   "tekst": "Konkurs „Zielone Czeki”",
+   "url": "https://wfosigw.katowice.pl/nabory/zielone-czeki"
+  },
+  {
+   "tekst": "Nauka na rzecz zielonej transformacji regionu - konkurs na najlepsze prace magisterskie i rozprawy doktorskie”",
+   "url": "https://wfosigw.katowice.pl/nabory/nauka-na-rzecz-zielonej-transformacji-regionu-konkurs-na-najlepsze-prace-magisterskie-i-rozprawy-doktorskie"
+  },
+  {
+   "tekst": "Zakres opracowań i ekspertyz",
+   "url": "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/obszar_dofinansowania-opracowania-i-ekspertyzy-zs"
+  },
+  {
+   "tekst": "Konkurs \"Ekopracownia pod chmurką\"",
+   "url": "https://wfosigw.katowice.pl/nabory/pod-chmurka"
+  },
+  {
+   "tekst": "Konkurs \"Zielona Pracownia\"",
+   "url": "https://wfosigw.katowice.pl/nabory/zp-zpprojket"
+  },
+  {
+   "tekst": "Poprawa Jakości Powietrza w obiektach użyteczności publicznej zlokalizowanych w województwie śląskim",
+   "url": "https://wfosigw.katowice.pl/nabory/obiekty-uzytecznosci-publicznej"
+  },
+  {
+   "tekst": "OZE na start",
+   "url": "https://wfosigw.katowice.pl/nabory/oze-na-start"
+  },
+  {
+   "tekst": "Program „Bezpieczny Strażak”",
+   "url": "https://wfosigw.katowice.pl/nabory/bezpieczny-strazak"
+  },
+  {
+   "tekst": "Szczególne zasady dofinansowania zadań związanych z usuwaniem i unieszkodliwieniem azbestu realizowanych przez jednostki samorządu terytorialnego",
+   "url": "https://wfosigw.katowice.pl/nabory/azbest-gminy"
+  },
+  {
+   "tekst": "Program „Gospodarka wodno-sciekowa poza obszarem aglomeracji”",
+   "url": "https://wfosigw.katowice.pl/nabory/program-pgs-poza-aglomeracja"
+  },
+  {
+   "tekst": "Program Przydomowa oczyszczalnia lub podłączenie do kanalizacji",
+   "url": "https://wfosigw.katowice.pl/nabory/przydomowa-oczyszczalnia"
+  },
+  {
+   "tekst": "Konkurs \"EkoPrzedszkolak\"",
+   "url": "https://wfosigw.katowice.pl/nabory/konkurs-ekoprzedszkolak"
+  },
+  {
+   "tekst": "Ochrona parków wpisanych do rejestru zabytków i parków o charakterze regionalnym",
+   "url": "https://wfosigw.katowice.pl/nabory/__op-12"
+  },
+  {
+   "tekst": "Doposażenie uczelnianych laboratoriów na kierunkach kształcenia i specjalizacjach związanych z ochroną środowiska i gospodarką wodną",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-21"
+  },
+  {
+   "tekst": "Doposażenie ośrodków edukacji ekologicznej, organizacji realizujących programy edukacji ekologicznej, posiadających bazę dydaktyczną na terenie województwa",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-12"
+  },
+  {
+   "tekst": "Realizacja warsztatów, organizowanych na terenie województwa śląskiego przez jednostki wyspecjalizowane w prowadzeniu edukacji ekologicznej",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-11"
+  },
+  {
+   "tekst": "EKO Remiza",
+   "url": "https://wfosigw.katowice.pl/nabory/eko-remiza"
+  },
+  {
+   "tekst": "Doposażenie i zapewnienie gotowości Młodzieżowym Drużynom Pożarniczym (MDP) w ramach priorytetu NZ 2.1.",
+   "url": "https://wfosigw.katowice.pl/nabory/mdp"
+  },
+  {
+   "tekst": "Bezpieczne województwo śląskie – wzmocnienie gotowości OSP w roku 2027",
+   "url": "https://wfosigw.katowice.pl/nabory/osp-cz1"
+  },
+  {
+   "tekst": "Konkurs \"Zielona Przestrzeń\"",
+   "url": "https://wfosigw.katowice.pl/nabory/op-52"
+  },
+  {
+   "tekst": "Oznakowanie ścieżek dydaktycznych przyrodniczych i ekologicznych oraz obiektów cennych przyrodniczo",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-53"
+  },
+  {
+   "tekst": "Cykliczne upowszechnianie zasady zrównoważonego rozwoju poprzez media",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-51"
+  },
+  {
+   "tekst": "EKO Wspólnota",
+   "url": "https://wfosigw.katowice.pl/nabory/ekowspolnota"
+  },
+  {
+   "tekst": "Zamień piec na sieć",
+   "url": "https://wfosigw.katowice.pl/nabory/zamien-piec-na-siec"
+  },
+  {
+   "tekst": "Seminaria, sympozja i konferencje z zakresu ochrony środowiska i gospodarki wodnej.",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-31"
+  },
+  {
+   "tekst": "Upowszechnianie zasad dobrej praktyki rolniczej i metod oraz celów produkcji rolniczej metodami ekologicznymi.",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-32"
+  },
+  {
+   "tekst": "Programy edukacji ekologicznej, kampanie i akcje edukacyjno – informacyjne, w tym przedsięwzięcia związane z obchodami świąt ekologicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-41"
+  },
+  {
+   "tekst": "Jednorazowe publikacje propagujące ochronę środowiska i gospodarkę wodną.",
+   "url": "https://wfosigw.katowice.pl/nabory/ee-52"
+  },
+  {
+   "tekst": "Działania związane z realizacją celów ochrony oraz zachowaniem przedmiotów ochrony obowiązujących w rezerwatach przyrody, parkach krajobrazowych, obszarach chronionego krajobrazu, użytkach ekologicznych, stanowiskach dokumentacyjnych, zespo",
+   "url": "https://wfosigw.katowice.pl/nabory/op-11"
+  },
+  {
+   "tekst": "Ochrona pomników przyrody, ochrona obiektów przyrody nieożywionej.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-13"
+  },
+  {
+   "tekst": "Rozwój ogrodów botanicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-14"
+  },
+  {
+   "tekst": "Działania na rzecz utrzymania i poprawy właściwego stanu ochrony populacji gatunków roślin i zwierząt oraz siedlisk, dla których ochrony wyznaczono specjalne obszary ochrony ptaków oraz obszary specjalnej ochrony siedlisk Natura 2000.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-15"
+  },
+  {
+   "tekst": "Ochrona i rehabilitacja zagrożonych rodzimych gatunków zwierząt lub roślin.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-21"
+  },
+  {
+   "tekst": "Rehabilitacja zwierząt dziko żyjących, w ośrodkach rehabilitacyjnych.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-22"
+  },
+  {
+   "tekst": "Ochrona cennych przyrodniczo biotopów o dużej bioróżnorodności, w szczególności torfowisk, muraw kserotermicznych i zarośli śródpolnych.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-23"
+  },
+  {
+   "tekst": "Zachowanie i wzbogacenie różnorodności biologicznej na obszarach chronionych na mocy ustawy o ochronie przyrody.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-24"
+  },
+  {
+   "tekst": "Naprawianie szkód w środowisku przyrodniczym spowodowanych nadzwyczajnymi zagrożeniami: wichurami, pożarami, gradobiciem, powodziami i okiścią.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-41"
+  },
+  {
+   "tekst": "Zapobieganie wprowadzaniu do środowiska i przeciwdziałanie rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-42"
+  },
+  {
+   "tekst": "Zakładanie mini ogrodów botanicznych, mini arboretów przy placówkach, w których prowadzona jest edukacja ekologiczna.",
+   "url": "https://wfosigw.katowice.pl/nabory/op-51"
+  },
+  {
+   "tekst": "Profilaktyka dzieci chorych lub zagrożonych schorzeniami związanymi z zanieczyszczeniem środowiska, realizowana w trakcie wyjazdów.",
+   "url": "https://wfosigw.katowice.pl/nabory/mn-11"
+  },
+  {
+   "tekst": "Profilaktyka wraz z edukacją ekologiczną, realizowana w trakcie wyjazdów śródrocznych na tzw. zielone szkoły.",
+   "url": "https://wfosigw.katowice.pl/nabory/mn-21"
+  },
+  {
+   "tekst": "Profilaktyka wraz z edukacją ekologiczną, realizowana w okresie wakacji",
+   "url": "https://wfosigw.katowice.pl/nabory/kolonie"
+  },
+  {
+   "tekst": "Wdrażanie projektów nowoczesnych, efektywnych i przyjaznych środowisku układów technologicznych oraz systemów wytwarzania, przesyłu lub użytkowania energii.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-11"
+  },
+  {
+   "tekst": "Budowa lub zmiana systemu ogrzewania na bardziej efektywny ekologicznie i energetycznie.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-12"
+  },
+  {
+   "tekst": "Budowa i modernizacja systemów redukcji zanieczyszczeń pyłowo-gazowych.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-13"
+  },
+  {
+   "tekst": "Wdrażanie obszarowych programów ograniczenia emisji pyłowo-gazowych.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-14"
+  },
+  {
+   "tekst": "Termoizolacja budynków w zakresie wynikającym z audytu energetycznego.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-15"
+  },
+  {
+   "tekst": "Inwestycje z zakresu ochrony atmosfery, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-18"
+  },
+  {
+   "tekst": "Budowa infrastruktury ładowania drogowego transportu samochodowego.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-19"
+  },
+  {
+   "tekst": "Zakup samochodów elektrycznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-110"
+  },
+  {
+   "tekst": "Inwestycje z zakresu ochrony atmosfery realizowane w ramach wspólnych programów z NFOŚiGW.",
+   "url": "https://wfosigw.katowice.pl/nabory/ao-111"
+  },
+  {
+   "tekst": "Wdrażanie programów lub projektów z zastosowaniem odnawialnych lub alternatywnych źródeł energii.",
+   "url": "https://wfosigw.katowice.pl/nabory/oa-21"
+  },
+  {
+   "tekst": "Działania zmierzające do zmniejszenia uciążliwości hałasu drogowego",
+   "url": "https://wfosigw.katowice.pl/nabory/ha-11"
+  },
+  {
+   "tekst": "Inwestycje zgodne z Krajowym Programem Oczyszczania Ścieków Komunalnych oraz Planami gospodarowania wodami na obszarze dorzeczy.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-11"
+  },
+  {
+   "tekst": "Inwestycje z zakresu gospodarki ściekowej, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-12"
+  },
+  {
+   "tekst": "Budowa, rozbudowa lub modernizacja oczyszczalni ścieków komunalnych na terenie aglomeracji o równoważnej liczbie mieszkańców (RLM) powyżej 2000.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-13"
+  },
+  {
+   "tekst": "Budowa lub modernizacja sieci kanalizacji w aglomeracjach o równoważnej liczbie mieszkańców (RLM) powyżej 2000.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-14"
+  },
+  {
+   "tekst": "Budowa indywidualnych systemów odprowadzania lub oczyszczania ścieków spełniających wymogi obowiązujących przepisów prawa.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-15"
+  },
+  {
+   "tekst": "Budowa i modernizacja oczyszczalni ścieków przemysłowych lub bytowych oraz systemów odprowadzania ścieków.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-16"
+  },
+  {
+   "tekst": "Budowa i modernizacja obiektów gospodarki osadowej w zakresie przeróbki osadów ściekowych z oczyszczania ścieków komunalnych.",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-17"
+  },
+  {
+   "tekst": "Zadania związane z ograniczeniem emisji zanieczyszczeń odprowadzanych w ściekach, wodach opadowych, roztopowych lub ze źródeł rolniczych, a zwłaszcza substancji szczególnie szkodliwych dla środowiska wodnego oraz właściwym utrzymaniem syste",
+   "url": "https://wfosigw.katowice.pl/nabory/ow-18"
+  },
+  {
+   "tekst": "Uzupełnienie w sprzęt przeciwpowodziowy Komendy Wojewódzkiej Państwowej Straży Pożarnej, Komendy Wojewódzkiej Policji, wojewódzkich lub powiatowych magazynów przeciwpowodziowych.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-11"
+  },
+  {
+   "tekst": "Inwestycje w zakresie dostosowania do zmian klimatu, przeciwdziałania suszy, ograniczenia zużycia wody oraz ochrony przeciwpowodziowej, w tym dotyczące wykorzystania technologii monitoringu i zarządzania.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-12"
+  },
+  {
+   "tekst": "Inwestycje z zakresu gospodarki wodnej, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-13"
+  },
+  {
+   "tekst": "Usuwanie skutków powodzi w urządzeniach wodnych, brzegach rzek lub potoków oraz urządzeniach ochrony środowiska.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-21"
+  },
+  {
+   "tekst": "Wspomaganie wykorzystania wodno-ściekowych źródeł energii odnawialnej.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-31"
+  },
+  {
+   "tekst": "Inwestycje z zakresu gospodarki wodnej, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-41"
+  },
+  {
+   "tekst": "Wymiana sieci wodociągowych azbestowo-cementowych i ołowianych wraz z wykonaniem przyłączy.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-42"
+  },
+  {
+   "tekst": "Wymiana zdegradowanych sieci wodociągowych, w których występują znaczne straty wody.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-43"
+  },
+  {
+   "tekst": "Zaopatrzenie ludności w wodę: budowa urządzeń wodociągowych na terenach nie objętych zbiorowym systemem zaopatrzenia w wodę; budowa lub modernizacja urządzeń wodociągowych na terenach, na których działają bądź są budowane sieci kanalizacji ",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-44"
+  },
+  {
+   "tekst": "Modernizacja, budowa stacji uzdatniania wody, ujęć wody oraz urządzeń, w celu zapewnienia bezpieczeństwa dostaw wody pitnej.",
+   "url": "https://wfosigw.katowice.pl/nabory/gw-45"
+  },
+  {
+   "tekst": "Inwestycje zgodne z Planem Gospodarki Odpadami dla Województwa Śląskiego.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-11"
+  },
+  {
+   "tekst": "Pokrywanie kosztów zagospodarowania odpadów z wypadków, zgodnie z obowiązkiem ustawowym.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-13"
+  },
+  {
+   "tekst": "Zapobieganie lub usuwanie skutków zanieczyszczenia środowiska odpadami.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-14"
+  },
+  {
+   "tekst": "Inwestycje z zakresu gospodarki odpadami, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-15"
+  },
+  {
+   "tekst": "Zakup sprzętu specjalistycznego – maszyn i pojazdów komunalnych służących realizacji zadań z zakresu gospodarki odpadami.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-16"
+  },
+  {
+   "tekst": "Budowa, rozbudowa oraz doposażenie systemów selektywnego zbierania odpadów komunalnych, w tym bioodpadów.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-17"
+  },
+  {
+   "tekst": "Budowa, rozbudowa i modernizacja składowisk odpadów w ramach Planu Gospodarki Odpadami dla Województwa Śląskiego.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-21"
+  },
+  {
+   "tekst": "Usuwanie i unieszkodliwianie azbestu.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-22"
+  },
+  {
+   "tekst": "Likwidacja zagrożeń środowiskowych powodowanych zdeponowaniem niebezpiecznych odpadów.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-23"
+  },
+  {
+   "tekst": "Zamykanie składowisk odpadów.",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-24"
+  },
+  {
+   "tekst": "Likwidacja mogilników i magazynów przeterminowanych środków ochrony roślin oraz \"dzikich wysypisk\".",
+   "url": "https://wfosigw.katowice.pl/nabory/oz-25"
+  },
+  {
+   "tekst": "Przywracanie terenom zdegradowanym wartości przyrodniczych.",
+   "url": "https://wfosigw.katowice.pl/nabory/tp-11"
+  },
+  {
+   "tekst": "Zadania z zakresu ochrony powierzchni ziemi, dofinansowane ze środków zagranicznych.",
+   "url": "https://wfosigw.katowice.pl/nabory/tp-12"
+  },
+  {
+   "tekst": "Remediacja zdegradowanego terenu poprzez oczyszczanie gleby, ziemi lub wód gruntowych, oraz ograniczenie możliwości rozprzestrzeniania się zanieczyszczeń w glebie, ziemi lub wodach.",
+   "url": "https://wfosigw.katowice.pl/nabory/tp-13"
+  },
+  {
+   "tekst": "Tworzenie warunków do przeciwdziałania poważnym awariom.",
+   "url": "https://wfosigw.katowice.pl/nabory/nz-11"
+  },
+  {
+   "tekst": "Usuwanie skutków zagrożeń środowiska, w tym poważnych awarii poprzez doposażenie służb ratowniczych.",
+   "url": "https://wfosigw.katowice.pl/nabory/nz-21"
+  },
+  {
+   "tekst": "Opracowanie informacji o stanie środowiska. Upowszechnianie informacji o stanie środowiska. Tworzenie baz danych o zanieczyszczeniach.",
+   "url": "https://wfosigw.katowice.pl/nabory/mo-31"
+  }
+ ],
+ "archiwum": [
+  "https://portal.wfosigw.katowice.pl",
+  "https://stara.wfosigw.katowice.pl/fundusze-europejskie.html",
+  "https://wfosigw.katowice.pl",
+  "https://wfosigw.katowice.pl/category/aktualnosci",
+  "https://wfosigw.katowice.pl/dla-mediow",
+  "https://wfosigw.katowice.pl/dofinansowanie",
+  "https://wfosigw.katowice.pl/dofinansowanie/harmonogram-naborow-2026",
+  "https://wfosigw.katowice.pl/dofinansowanie/informacje-dla-pjb",
+  "https://wfosigw.katowice.pl/dofinansowanie/program-priorytetowy-czyste-powietrze",
+  "https://wfosigw.katowice.pl/dofinansowanie/wniosek-o-umorzenie",
+  "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania",
+  "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/obszar_dofinansowania-opracowania-i-ekspertyzy-zs",
+  "https://wfosigw.katowice.pl/dofinansowanie/wyszukiwarka-dofinansowania/swoof/typ_naboru-ciagly",
+  "https://wfosigw.katowice.pl/dofinansowanie/wzory-dokumentow-rozliczeniowych",
+  "https://wfosigw.katowice.pl/doradztwo-energetyczne-2-0",
+  "https://wfosigw.katowice.pl/gminni-operatorzy-programu-czyste-powietrze",
+  "https://wfosigw.katowice.pl/linia-kredytowa-lkd_2024",
+  "https://wfosigw.katowice.pl/mikroretencja",
+  "https://wfosigw.katowice.pl/mikroretencja/feniks",
+  "https://wfosigw.katowice.pl/mikroretencja/informacje-dla-grantobiorcow",
+  "https://wfosigw.katowice.pl/nabory/__op-12",
+  "https://wfosigw.katowice.pl/nabory/ao-111",
+  "https://wfosigw.katowice.pl/nabory/azbest-gminy",
+  "https://wfosigw.katowice.pl/nabory/azbest-rolnicy",
+  "https://wfosigw.katowice.pl/nabory/bezpieczenstwo-dostaw-wody",
+  "https://wfosigw.katowice.pl/nabory/bezpieczny-strazak",
+  "https://wfosigw.katowice.pl/nabory/bz-infrastruktura",
+  "https://wfosigw.katowice.pl/nabory/ee-11",
+  "https://wfosigw.katowice.pl/nabory/ee-12",
+  "https://wfosigw.katowice.pl/nabory/ee-21",
+  "https://wfosigw.katowice.pl/nabory/ee-31",
+  "https://wfosigw.katowice.pl/nabory/ee-32",
+  "https://wfosigw.katowice.pl/nabory/ee-41",
+  "https://wfosigw.katowice.pl/nabory/ee-51",
+  "https://wfosigw.katowice.pl/nabory/ee-52",
+  "https://wfosigw.katowice.pl/nabory/ee-53",
+  "https://wfosigw.katowice.pl/nabory/eko-remiza",
+  "https://wfosigw.katowice.pl/nabory/ekowspolnota",
+  "https://wfosigw.katowice.pl/nabory/gosp-wodna-sciekowa-brak-dofinansowania-ue",
+  "https://wfosigw.katowice.pl/nabory/gw-11",
+  "https://wfosigw.katowice.pl/nabory/gw-12",
+  "https://wfosigw.katowice.pl/nabory/gw-13",
+  "https://wfosigw.katowice.pl/nabory/gw-21",
+  "https://wfosigw.katowice.pl/nabory/gw-31",
+  "https://wfosigw.katowice.pl/nabory/gw-41",
+  "https://wfosigw.katowice.pl/nabory/gw-42",
+  "https://wfosigw.katowice.pl/nabory/gw-43",
+  "https://wfosigw.katowice.pl/nabory/gw-44",
+  "https://wfosigw.katowice.pl/nabory/gw-45",
+  "https://wfosigw.katowice.pl/nabory/ha-11",
+  "https://wfosigw.katowice.pl/nabory/kolonie",
+  "https://wfosigw.katowice.pl/nabory/konkurs-ekoprzedszkolak",
+  "https://wfosigw.katowice.pl/nabory/mdp",
+  "https://wfosigw.katowice.pl/nabory/mn-11",
+  "https://wfosigw.katowice.pl/nabory/mn-21",
+  "https://wfosigw.katowice.pl/nabory/mo-31",
+  "https://wfosigw.katowice.pl/nabory/nauka-na-rzecz-zielonej-transformacji-regionu-konkurs-na-najlepsze-prace-magisterskie-i-rozprawy-doktorskie",
+  "https://wfosigw.katowice.pl/nabory/nz-11",
+  "https://wfosigw.katowice.pl/nabory/nz-21",
+  "https://wfosigw.katowice.pl/nabory/oa-11",
+  "https://wfosigw.katowice.pl/nabory/oa-110",
+  "https://wfosigw.katowice.pl/nabory/oa-12",
+  "https://wfosigw.katowice.pl/nabory/oa-13",
+  "https://wfosigw.katowice.pl/nabory/oa-14",
+  "https://wfosigw.katowice.pl/nabory/oa-15",
+  "https://wfosigw.katowice.pl/nabory/oa-18",
+  "https://wfosigw.katowice.pl/nabory/oa-19",
+  "https://wfosigw.katowice.pl/nabory/oa-21",
+  "https://wfosigw.katowice.pl/nabory/obiekty-uzytecznosci-publicznej",
+  "https://wfosigw.katowice.pl/nabory/op-11",
+  "https://wfosigw.katowice.pl/nabory/op-13",
+  "https://wfosigw.katowice.pl/nabory/op-14",
+  "https://wfosigw.katowice.pl/nabory/op-15",
+  "https://wfosigw.katowice.pl/nabory/op-21",
+  "https://wfosigw.katowice.pl/nabory/op-22",
+  "https://wfosigw.katowice.pl/nabory/op-23",
+  "https://wfosigw.katowice.pl/nabory/op-24",
+  "https://wfosigw.katowice.pl/nabory/op-41",
+  "https://wfosigw.katowice.pl/nabory/op-42",
+  "https://wfosigw.katowice.pl/nabory/op-51",
+  "https://wfosigw.katowice.pl/nabory/op-52",
+  "https://wfosigw.katowice.pl/nabory/osp-cz1",
+  "https://wfosigw.katowice.pl/nabory/ow-11",
+  "https://wfosigw.katowice.pl/nabory/ow-12",
+  "https://wfosigw.katowice.pl/nabory/ow-13",
+  "https://wfosigw.katowice.pl/nabory/ow-14",
+  "https://wfosigw.katowice.pl/nabory/ow-15",
+  "https://wfosigw.katowice.pl/nabory/ow-16",
+  "https://wfosigw.katowice.pl/nabory/ow-17",
+  "https://wfosigw.katowice.pl/nabory/ow-18",
+  "https://wfosigw.katowice.pl/nabory/oz-11",
+  "https://wfosigw.katowice.pl/nabory/oz-12",
+  "https://wfosigw.katowice.pl/nabory/oz-13",
+  "https://wfosigw.katowice.pl/nabory/oz-14",
+  "https://wfosigw.katowice.pl/nabory/oz-15",
+  "https://wfosigw.katowice.pl/nabory/oz-16",
+  "https://wfosigw.katowice.pl/nabory/oz-17",
+  "https://wfosigw.katowice.pl/nabory/oz-21",
+  "https://wfosigw.katowice.pl/nabory/oz-22",
+  "https://wfosigw.katowice.pl/nabory/oz-23",
+  "https://wfosigw.katowice.pl/nabory/oz-24",
+  "https://wfosigw.katowice.pl/nabory/oz-25",
+  "https://wfosigw.katowice.pl/nabory/oze-na-start",
+  "https://wfosigw.katowice.pl/nabory/pod-chmurka",
+  "https://wfosigw.katowice.pl/nabory/program-aglomeracja-do-15000-rlm",
+  "https://wfosigw.katowice.pl/nabory/program-pgs-poza-aglomeracja",
+  "https://wfosigw.katowice.pl/nabory/przydomowa-oczyszczalnia",
+  "https://wfosigw.katowice.pl/nabory/tp-11",
+  "https://wfosigw.katowice.pl/nabory/tp-12",
+  "https://wfosigw.katowice.pl/nabory/tp-13",
+  "https://wfosigw.katowice.pl/nabory/zamien-piec-na-siec",
+  "https://wfosigw.katowice.pl/nabory/zielone-czeki",
+  "https://wfosigw.katowice.pl/nabory/zp-zpprojket",
+  "https://wfosigw.katowice.pl/nowy-portal-beneficjenta",
+  "https://wfosigw.katowice.pl/o-funduszu",
+  "https://wfosigw.katowice.pl/o-funduszu/klauzule-informacyjne",
+  "https://wfosigw.katowice.pl/o-funduszu/podstawowe-dokumenty",
+  "https://wfosigw.katowice.pl/o-funduszu/zdrowy-pracownik",
+  "https://wfosigw.katowice.pl/oferty-pracy-2",
+  "https://wfosigw.katowice.pl/ogloszenie-o-zmianie-programu-priorytetowego-czyste-powietrze-20-07-2026",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/kontakt-czyste-powietrze",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/nieodplatne-porady-prawne",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/punkty-przyjmowania-wnioskow-w-ramach-programu-czyste-powietrze",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/sprawdz_status_wniosku",
+  "https://wfosigw.katowice.pl/program-priorytetowy-czyste-powietrze/status-platnosci",
+  "https://wfosigw.katowice.pl/zasady-oznakowania-przedsiewziec-dofinansowanych-ze-srodkow-wfosigw-w-katowicach"
+ ]
+}
