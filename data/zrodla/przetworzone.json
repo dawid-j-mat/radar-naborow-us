@@ -1477,5 +1477,50 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Strona pomocnicza: strona główna sieci nie prowadzi jeszcze do konkursu 2027 – w wierszu NCN-MERANET4-2027 zostają terminy orientacyjne (miesiące według NCN, dni według konkursu z 2026 r.) do ogłoszenia konkursu.",
   "przejrzano": "2026-12-21"
+ },
+ {
+  "zrodlo": "MKIDN",
+  "instytucja": "MKIDN",
+  "tekst": "Programy Ministra Kultury 2027 – ogłoszenie o naborze",
+  "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Strona ogłoszenia – treść programów jest w PDF-ie, który czeka w kolejce jako osobna pozycja.",
+  "przejrzano": "2026-12-22"
+ },
+ {
+  "zrodlo": "FESL-HARMONOGRAM",
+  "instytucja": "FESL",
+  "tekst": "FE SL – harmonogram naborów v.18 (PDF)",
+  "url": "https://funduszeue.slaskie.pl/documents/20117/1372572/za%C5%82+1+Harmonogram+nabor%C3%B3w+wniosk%C3%B3w+o+dofinansowanie+FESL.pdf/8c830fb3-053c-ee80-e748-fc56854c2d09?t=1797841140615/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "Subregiony odporne|dual-use|studia podyplomowe|studi\\w+",
+  "decyzja": "dodano",
+  "uzasadnienie": "FESL-17-04-2027, FESL-17-03-2027, FESL-10-23-2027, FESL-06-02-2027 – nabory konkurencyjne, w których harmonogram wymienia instytucje nauki i edukacji. Niekonkurencyjne (np. 17.5, 10.10, 16.2) pominięte.",
+  "przejrzano": "2026-12-22"
+ },
+ {
+  "zrodlo": "FWPN-ZASADY",
+  "instytucja": "FWPN",
+  "tekst": "FWPN – zasady dotacji",
+  "url": "https://fwpn.org.pl/en/grants/general-information/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "deadline|month|week|PLN|EUR|scien|research",
+  "decyzja": "dodano",
+  "uzasadnienie": "FWPN-DOTACJE – nabór ciągły; wyprzedzenie złożenia wniosku podaje PDF z zasadami, którego automat nie odczytał.",
+  "przejrzano": "2026-12-22"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Ogłoszenie informacji o naborze wniosków 2/2026 w działaniu Proof of Concept FENG",
+  "url": "https://www.fnp.org.pl/aktualnosci/ogloszenie-informacji-o-naborze-wnioskow-w-dzialaniu-proof-of-concept-feng-2",
+  "wykryto": "2026-12-21",
+  "decyzja": "dodano",
+  "uzasadnienie": "FNP-POC-FENG-2-2026",
+  "przejrzano": "2026-12-22"
  }
 ]

@@ -85,13 +85,6 @@
   "wykryto": "2026-12-21"
  },
  {
-  "zrodlo": "FNP",
-  "instytucja": "FNP",
-  "tekst": "Ogłoszenie informacji o naborze wniosków 2/2026 w działaniu Proof of Concept FENG",
-  "url": "https://www.fnp.org.pl/aktualnosci/ogloszenie-informacji-o-naborze-wnioskow-w-dzialaniu-proof-of-concept-feng-2",
-  "wykryto": "2026-12-21"
- },
- {
   "zrodlo": "COST",
   "instytucja": "COST",
   "tekst": "COST in review 2026",
@@ -141,36 +134,19 @@
   "wykryto": "2026-12-22"
  },
  {
-  "zrodlo": "MKIDN",
-  "instytucja": "MKIDN",
-  "tekst": "Programy Ministra Kultury 2027 – ogłoszenie o naborze",
-  "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza."
- },
- {
-  "zrodlo": "FESL-HARMONOGRAM",
-  "instytucja": "FESL",
-  "tekst": "FE SL – harmonogram naborów v.18 (PDF)",
-  "url": "https://funduszeue.slaskie.pl/documents/20117/1372572/za%C5%82+1+Harmonogram+nabor%C3%B3w+wniosk%C3%B3w+o+dofinansowanie+FESL.pdf/8c830fb3-053c-ee80-e748-fc56854c2d09?t=1797841140615/",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "Subregiony odporne|dual-use|studia podyplomowe|studi\\w+"
- },
- {
-  "zrodlo": "FWPN-ZASADY",
-  "instytucja": "FWPN",
-  "tekst": "FWPN – zasady dotacji",
-  "url": "https://fwpn.org.pl/en/grants/general-information/",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "deadline|month|week|PLN|EUR|scien|research"
- },
- {
   "zrodlo": "NAWA",
   "instytucja": "NAWA",
   "tekst": "Wspólne projekty badawcze Polska – Niemcy 2026",
   "url": "https://nawa.gov.pl/nawa/aktualnosci/wspolne-projekty-badawcze-polska-niemcy-2026",
   "wykryto": "2026-12-22"
+ },
+ {
+  "zrodlo": "MKIDN",
+  "instytucja": "MKIDN",
+  "tekst": "Programy Ministra Kultury 2027 – pełne ogłoszenie (PDF)",
+  "url": "https://www.gov.pl/attachment/ddfd75a3-4916-4d31-b526-94f872442e53",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
+  "szukaj": "PODSTAWOWE INFORMACJE O PROGRAMIE"
  }
 ]

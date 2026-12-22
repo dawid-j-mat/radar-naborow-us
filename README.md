@@ -16,7 +16,7 @@ Kalendarz: **https://dawid-j-mat.github.io/radar-naborow-us/**
 | `agent/INSTRUKCJA.md` | instrukcja dla asystenta AI, który dopisuje nabory krajowe i zagraniczne |
 | `scripts/kalendarz.py` | łączy tematy UE z naborami krajowymi z `data/krajowe.csv` i zapisuje stronę (`docs/nabory.json`, `docs/meta.json`) oraz kalendarze do subskrypcji (`docs/*.ics`) |
 | `docs/index.html` | strona z kalendarzem naborów (GitHub Pages z katalogu `docs/`) |
-| `tests/` | testy bez dostępu do sieci |
+| `tests/` | testy bez dostępu do sieci; `tests/sprawdz_dane.py` to kontrola danych przed zapisem (niczego nie blokuje, wypisuje uwagi) |
 
 ## Nabory krajowe i zagraniczne – jak trafiają na radar
 
@@ -31,9 +31,10 @@ Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na Gi
 | Kolumna | Co wpisać |
 | --- | --- |
 | `id` | stały, unikalny kod, np. `NCN-SONATA-22` |
-| `instytucja` | `NCN`, `NCBR`, `NAWA`, `FNP`, `MNISW` lub `ABM` |
+| `instytucja` | skrót, np. `NCN`, `NAWA`, `FRSE`, `THYSSEN` – pełne nazwy są w `scripts/kalendarz.py` (`INSTYTUCJE`); tam też zapisano, które instytucje strona pokazuje jako zagraniczne, a które jako unijne (`FRSE`, `EIT`, `KASKADOWE`) |
 | `nazwa`, `opis` | nazwa naboru i jedno–dwa zdania: dla kogo i na co |
-| `dziedziny` | `*` (konkurs dla wszystkich dziedzin) albo kody rozdzielone `\|`: `H` humanistyczne i teologiczne, `S` społeczne, `P` ścisłe i przyrodnicze, `I` inżynieryjno-techniczne, `M` medyczne i o zdrowiu |
+| `dziedziny` | `*` (konkurs dla wszystkich dziedzin) albo kody rozdzielone `\|`: `H` humanistyczne i teologiczne, `S` społeczne, `P` ścisłe i przyrodnicze, `I` inżynieryjno-techniczne, `M` medyczne i o zdrowiu, `A` sztuki |
+| `dla_kogo` | kto może złożyć wniosek albo być kierownikiem, kody rozdzielone `\|`: `D` doktoranci, `M` młodzi badacze (limit lat po doktoracie), `B` doświadczeni badacze, `K` zespół w konsorcjum, `U` uczelnia, wydział lub instytut |
 | `status` | `otwarty`, `zapowiedziany`, `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat) albo `ciągły` (wnioski na bieżąco; w `terminy` koniec naboru lub rundy, a gdy go nie ma – samo `otwarcie`; bez obu dat tylko nabory „w dowolnym terminie”) |
 | `otwarcie` | data otwarcia naboru, `RRRR-MM-DD` (może być pusta) |
 | `terminy` | data lub kilka dat rozdzielonych `\|`, np. `2027-01-11\|2027-06-16` |
@@ -49,6 +50,10 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 ## Kalendarz na stronie i w kalendarzach osobistych
 
 - **Dziedziny.** Tematy UE dostają dziedziny z reguł (program, klaster, oznaczenie SSH – `dziedziny_ue` w `scripts/kalendarz.py`); konkursy otwarte dla wszystkich (ERC, MSCA, NCN) pokazują się przy każdej dziedzinie. Przypisanie jest orientacyjne.
+- **Dla kogo.** Nabory z `data/krajowe.csv` mają kolumnę `dla_kogo`, a tematy UE dostają ją z reguł według rodzaju działania (`dla_kogo_ue`).
+- **Polskie tytuły.** Tematy UE mają na stronie polski tytuł (tłumaczenie robocze) i pod nim oryginalny. Źródłem jest `data/tytuly_pl.json`; gdy Komisja zmieni tytuł, strona pokaże oryginał, a temat trafi do `data/tytuly_do_tlumaczenia.json`.
+- **Duże nabory.** Co najmniej 4 tematy jednego naboru UE z tym samym terminem strona zwija w jedną pozycję z polską nazwą naboru; przy wyszukiwaniu hasłem pokazuje tematy osobno.
+- **Pominięte.** Tematy odwołane nie trafiają na stronę. Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (np. dla firm, producentów filmów, państw – `NIE_DLA_UCZELNI`), są domyślnie ukryte; pokazuje je opcja w „Więcej filtrów”.
 - **Nowości.** `data/historia.json` zapamiętuje, kiedy konkurs pojawił się na radarze; przez 7 dni ma znacznik „nowość”.
 - **Wybrane.** Gwiazdka zapisuje konkurs w przeglądarce; wybrane można dodać razem do kalendarza (jeden plik .ics) albo wysłać jako link `?wybrane=KOD1,KOD2`.
 - **Linki do widoków.** Filtry zapisują się w adresie strony (np. `?dziedzina=H&konkursy=krajowe`), więc widok można wysłać.
@@ -63,7 +68,9 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/szczegoly/<KOD>.json` | to samo oraz opis tematu, warunki, słowa kluczowe i tagi |
 | `data/krajowe.csv`, `data/krajowe.json` | nabory krajowe: plik do edycji i jego sprawdzona wersja |
 | `data/programy_strategiczne.json` | wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113 Rektora UŚ) zapisany jako reguły dla zakładki „Strategiczne” |
-| `data/inne.json` | pozostałe wyniki wyszukiwarki, np. nabory finansowania kaskadowego |
+| `data/kaskadowe.json`, `data/zrodla/kaskadowe_przejrzane.json` | trwające nabory kaskadowe (małe granty z projektów UE i EIT) i decyzje, które z nich trafiły na radar |
+| `data/tytuly_pl.json`, `data/tytuly_do_tlumaczenia.json` | polskie tytuły tematów UE, nazwy naborów i obszarów oraz lista tematów, którym brakuje tłumaczenia |
+| `data/inne.json` | pozostałe wyniki wyszukiwarki |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
 | `zrodla/zrodla.csv` | rejestr oficjalnych źródeł spoza Portalu F&T (adres listy ogłoszeń i co na niej śledzić) |
@@ -72,7 +79,12 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/zrodla/pytania.json` | pytania asystenta do właściciela narzędzia (np. czy nabór jest strategiczny) i odpowiedzi, które stosuje w kolejnych przeglądach |
 | `data/historia.json` | data pierwszego pojawienia się każdego konkursu na radarze |
 | `docs/nabory.json`, `docs/meta.json`, `docs/*.ics` | dane strony i kalendarze (tworzone automatycznie – nie edytować ręcznie) |
+| `docs/czcionki/` | krój PT Sans (licencja OFL) – strona nie łączy się z serwerami Google |
 | `docs/logo-us-poziome-biale.png` | oficjalne logo UŚ (wersja pozioma, biała – na granatowe tło), zgodnie z SIW UŚ |
+
+## Przeniesienie na serwer uczelni
+
+Strona to katalog `docs/`: zwykłe pliki (HTML, JSON, ICS, czcionki, logo), bez bazy danych, bez plików cookie i bez danych osobowych. Wystarczy go kopiować na serwer po każdym przebiegu automatu; wszystkie adresy w środku są względne. Jeśli strona ma być dostępna po zalogowaniu, pliki `kalendarz-*.ics` muszą zostać dostępne bez logowania – Outlook i Google pobierają subskrybowany kalendarz same i nie potrafią się zalogować. Adres strony wpisany jest w jednym miejscu: `ADRES_STRONY` w `scripts/kalendarz.py`.
 
 ## Uruchomienie lokalne
 

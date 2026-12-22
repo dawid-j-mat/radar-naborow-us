@@ -64,6 +64,7 @@ INSTYTUCJE = {
     "WENNER-GREN": "Fundacja Wenner-Gren",
     "CLARIN": "CLARIN ERIC – infrastruktura językowa",
     "HFSP": "Human Frontier Science Program",
+    "ESA": "Europejska Agencja Kosmiczna",
     "KASKADOWE": "Granty z projektów UE (finansowanie kaskadowe)",
     "EIT": "Europejski Instytut Innowacji i Technologii (EIT)",
 }
@@ -76,9 +77,10 @@ PROGRAMY_UE = {
 # Instytucje zagraniczne i międzynarodowe (poza programami UE z Portalu F&T) – ich nabory też są w data/krajowe.csv,
 # ale strona oznacza je jako zagraniczne.
 ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG", "FWPN", "THYSSEN", "HENKEL",
-               "WENNER-GREN", "CLARIN", "HFSP"}
-# Pieniądze UE rozdzielane poza Portalem F&T: granty kaskadowe z projektów i nabory EIT – strona pokazuje je wśród unijnych.
-UNIJNE = {"KASKADOWE", "EIT"}
+               "WENNER-GREN", "CLARIN", "HFSP", "ESA"}
+# Pieniądze UE rozdzielane poza Portalem F&T: akcje Erasmus+ prowadzone przez agencję narodową (FRSE), granty kaskadowe
+# z projektów i nabory EIT – strona pokazuje je wśród unijnych.
+UNIJNE = {"FRSE", "KASKADOWE", "EIT"}
 STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: wnioski na bieżąco; w „terminy” najwyżej koniec naboru
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
 # I – inżynieryjno-techniczne, M – medyczne i o zdrowiu, A – sztuki; „*” – konkurs otwarty dla wszystkich dziedzin.
@@ -335,7 +337,7 @@ def zawin(linia):
 
 
 SKROTY = {"MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta",
-          "INTERREG": "Interreg", "MKIDN": "MKiDN", "FESL": "FE SL", "MIEROSZEWSKI": "Centrum Mieroszewskiego", "WFOSIGW": "WFOŚiGW",
+          "INTERREG": "Interreg", "FRSE": "Erasmus+", "MKIDN": "MKiDN", "FESL": "FE SL", "MIEROSZEWSKI": "Centrum Mieroszewskiego", "WFOSIGW": "WFOŚiGW",
           "LOREAL": "L’Oréal-UNESCO", "THYSSEN": "Fundacja Thyssena", "HENKEL": "Fundacja Gerdy Henkel",
           "WENNER-GREN": "Fundacja Wenner-Gren", "KASKADOWE": "Grant kaskadowy"}  # zapis instytucji w tytułach wydarzeń
 
@@ -409,18 +411,18 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
         if len(tematy) == 1:
             t = tematy[0]
             etap = " (etap 1)" if len(t.get("terminy") or []) > 1 and termin == t["terminy"][0] else ""
-            tytul = f"{program}: {t.get('tytul') or t['id']} – termin{etap}"
+            tytul = f"{program}: {t.get('tytul_pl') or t.get('tytul') or t['id']} – termin{etap}"
             url = t["link"]
         else:
             ile = f"{len(tematy)} {odmiana(len(tematy), 'temat', 'tematy', 'tematów')}"
-            nazwa = (tematy[0].get("nabor_tytul") or "").strip()
+            nazwa = (tematy[0].get("nabor_pl") or tematy[0].get("nabor_tytul") or "").strip()
             if nazwa and not re.match(r"(?i)^call\s*\d", nazwa):
                 tytul = f"{program}: {nazwa} – termin ({ile})"
             else:
                 tytul = f"{program}: nabór {nabor}{f' ({nazwa})' if nazwa else ''} – termin ({ile})"
             url = ADRES_STRONY + "?q=" + nabor
         linie = [f"Nabór {nabor}" + (f": {tematy[0]['nabor_tytul']}" if tematy[0].get("nabor_tytul") else "")]
-        linie += [f"• {t.get('tytul') or t['id']} ({t['id']})" for t in tematy[:15]]
+        linie += [f"• {t.get('tytul_pl') or t.get('tytul') or t['id']} ({t['id']})" for t in tematy[:15]]
         if len(tematy) > 15:
             linie.append(f"… i {len(tematy) - 15} innych")
         linie.append("Szczegóły: " + url)
@@ -492,6 +494,8 @@ def main(dzis=None):
             bez_polskiego.append(r["id"])
         if (polskie.get("nabory") or {}).get(r.get("nabor")):
             r["nabor_pl"] = polskie["nabory"][r["nabor"]]
+        if (polskie.get("obszary") or {}).get(r.get("obszar")):
+            r["obszar_pl"] = polskie["obszary"][r["obszar"]]
     # lista dla asystenta: tematy, którym trzeba dopisać polski tytuł (nowe albo ze zmienionym tytułem oryginalnym)
     zapisz_json(os.path.join(DANE, "tytuly_do_tlumaczenia.json"),
                 [{"id": r["id"], "en": r["tytul"], "nabor": r.get("nabor"), "nabor_tytul": r.get("nabor_tytul")}

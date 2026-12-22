@@ -254,6 +254,44 @@ def test_nowosci_krajowe():
         shutil.rmtree(tmp)
 
 
+def test_dla_kogo_i_polskie_tytuly():
+    """Kolumna dla_kogo, sztuki, zasięg unijny, polskie tytuły, tematy odwołane i konkursy nie dla uczelni."""
+    tmp = przygotuj()
+    try:
+        naglowek = "id,instytucja,nazwa,opis,dziedziny,dla_kogo,status,otwarcie,terminy,etapy,godzina,budzet,link,zrodlo,sprawdzono\n"
+        with open(os.path.join(kal.DANE, "krajowe.csv"), "w", encoding="utf-8") as f:
+            f.write(naglowek + "FRSE-KA220,FRSE,KA220,x,H|A,K|U,otwarty,,2027-03-09,,12:00,,https://example.org/,FRSE,2026-12-01\n"
+                    "NCN-A,NCN,A,x,*,M|B,otwarty,,2027-03-09,,,,https://example.org/,NCN,2026-12-01\n"
+                    "NCN-ZLE,NCN,B,x,*,X,otwarty,,2027-03-09,,,,https://example.org/,NCN,2026-12-01\n")
+        ue = [dict(UE[0], tytul="Democracy\u202fA", obszar="Democracy and Governance"), dict(UE[1]), dict(UE[2]),
+              {"id": "HORIZON-NEB-2027-01-X-CANCELLED", "tytul": "Y", "nabor": "N", "program": "HORIZON", "status": "otwarty",
+               "terminy": ["2027-02-10"], "flagi": [], "link": "https://ec.europa.eu/y"},
+              {"id": "CREA-MEDIA-2027-FILMDIST", "tytul": "Films", "nabor": "F", "program": "CREA2027", "status": "otwarty",
+               "terminy": ["2027-02-10"], "flagi": [], "link": "https://ec.europa.eu/f"}]
+        with open(os.path.join(kal.DANE, "nabory.json"), "w", encoding="utf-8") as f:
+            json.dump(ue, f)
+        with open(os.path.join(kal.DANE, "tytuly_pl.json"), "w", encoding="utf-8") as f:
+            json.dump({"nabory": {"HORIZON-CL2-2027-01": "Klaster 2"}, "obszary": {"Democracy and Governance": "demokracja"},
+                       "tytuly": {"HORIZON-CL2-2027-01-DEMO-01": {"en": "Democracy A", "pl": "Demokracja A"},
+                                  "HORIZON-CL2-2027-01-DEMO-02": {"en": "Dawny tytuł", "pl": "Nieaktualne"}}}, f)
+        kal.main(DZIS)
+        strona = {r["id"]: r for r in json.load(open(os.path.join(kal.STRONA, "nabory.json"), encoding="utf-8"))}
+        assert "HORIZON-NEB-2027-01-X-CANCELLED" not in strona and "NCN-ZLE" not in strona, sorted(strona)
+        assert strona["FRSE-KA220"]["zasieg"] == "unijny" and strona["FRSE-KA220"]["dla_kogo"] == ["K", "U"]
+        assert strona["FRSE-KA220"]["dziedziny"] == ["H", "A"] and strona["NCN-A"]["zasieg"] == "krajowy"
+        demo = strona["HORIZON-CL2-2027-01-DEMO-01"]
+        assert demo["tytul"] == "Democracy A" and demo["tytul_pl"] == "Demokracja A" and demo["nabor_pl"] == "Klaster 2" and demo["obszar_pl"] == "demokracja"
+        assert "tytul_pl" not in strona["HORIZON-CL2-2027-01-DEMO-02"]          # tytuł oryginalny zmieniony → tłumaczenie do poprawy
+        do_tlumaczenia = [t["id"] for t in json.load(open(os.path.join(kal.DANE, "tytuly_do_tlumaczenia.json"), encoding="utf-8"))]
+        assert do_tlumaczenia == ["HORIZON-CL2-2027-01-DEMO-02", "ERC-2027-COG", "CREA-MEDIA-2027-FILMDIST"], do_tlumaczenia
+        assert strona["CREA-MEDIA-2027-FILMDIST"].get("nie_dla_uczelni") and not demo.get("nie_dla_uczelni")
+        assert strona["ERC-2027-COG"]["dla_kogo"] == ["M", "B"] and demo["dla_kogo"] == ["K"]
+        ics = open(os.path.join(kal.STRONA, "kalendarz.ics"), encoding="utf-8").read().replace("\r\n ", "")
+        assert "Horyzont Europa: Klaster 2 – termin (2 tematy)" in ics and "Demokracja A" in ics, ics[:800]
+    finally:
+        shutil.rmtree(tmp)
+
+
 if __name__ == "__main__":
     test_krajowe_z_csv()
     test_dziedziny()
@@ -263,4 +301,5 @@ if __name__ == "__main__":
     test_przebieg()
     test_nabory_ciagle()
     test_nowosci_krajowe()
+    test_dla_kogo_i_polskie_tytuly()
     print("testy kalendarza OK")
