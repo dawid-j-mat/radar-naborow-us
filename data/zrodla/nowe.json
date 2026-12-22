@@ -97,5 +97,221 @@
   "tekst": "COST in review 2026",
   "url": "https://www.cost.eu/cost-in-review-2026",
   "wykryto": "2026-12-21"
+ },
+ {
+  "zrodlo": "MKIDN",
+  "instytucja": "MKIDN",
+  "tekst": "Ministerstwo Kultury i Dziedzictwa Narodowego – programy ministra",
+  "url": "https://www.gov.pl/web/kultura/programy-mkidn",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "NCK",
+  "instytucja": "NCK",
+  "tekst": "Narodowe Centrum Kultury – programy dotacyjne",
+  "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "Fundacja Rozwoju Systemu Edukacji – aktualności",
+  "url": "https://www.frse.org.pl/aktualnosci",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "FRSE-ERASMUS",
+  "instytucja": "FRSE",
+  "tekst": "Erasmus+ w Polsce (Narodowa Agencja) – strona główna",
+  "url": "https://erasmusplus.org.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "FESL",
+  "instytucja": "FESL",
+  "tekst": "Fundusze Europejskie dla Śląskiego 2021–2027 – trwające nabory",
+  "url": "https://funduszeue.slaskie.pl/lsi/nabory?slownik_instytucja_id=&slownik_poziom_wdrazania_id=&status=trwajacy",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "PARP",
+  "instytucja": "PARP",
+  "tekst": "Polska Agencja Rozwoju Przedsiębiorczości – harmonogram naborów",
+  "url": "https://www.parp.gov.pl/harmonogram-naborow",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "GZM",
+  "instytucja": "GZM",
+  "tekst": "Górnośląsko-Zagłębiowska Metropolia – Metropolia nauki",
+  "url": "https://metropoliagzm.pl/metropolia-nauki/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "GZM-FUNDUSZ",
+  "instytucja": "GZM",
+  "tekst": "Górnośląsko-Zagłębiowska Metropolia – wpisy o Funduszu Wspierania Nauki",
+  "url": "https://metropoliagzm.pl/tag/fundusz-wspierania-nauki/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "MIEROSZEWSKI",
+  "instytucja": "MIEROSZEWSKI",
+  "tekst": "Centrum Dialogu im. Juliusza Mieroszewskiego – strona główna",
+  "url": "https://mieroszewski.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "MIEROSZEWSKI-KONKURS",
+  "instytucja": "MIEROSZEWSKI",
+  "tekst": "Centrum Dialogu im. Juliusza Mieroszewskiego – konkurs otwarty",
+  "url": "https://mieroszewski.pl/en/open-competition",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "FWPN",
+  "instytucja": "FWPN",
+  "tekst": "Fundacja Współpracy Polsko-Niemieckiej – strona główna",
+  "url": "https://fwpn.org.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "LANCKORONSCY",
+  "instytucja": "LANCKORONSCY",
+  "tekst": "Fundacja Lanckorońskich – strona główna",
+  "url": "https://fundacjalanckoronskich.org/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "KOSCIUSZKO",
+  "instytucja": "KOSCIUSZKO",
+  "tekst": "Fundacja Kościuszkowska – strona główna",
+  "url": "https://www.thekf.org/kf/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "THYSSEN",
+  "instytucja": "THYSSEN",
+  "tekst": "Fritz Thyssen Stiftung – strona główna z najbliższymi terminami",
+  "url": "https://www.fritz-thyssen-stiftung.de/en/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "HENKEL",
+  "instytucja": "HENKEL",
+  "tekst": "Gerda Henkel Stiftung – strona główna",
+  "url": "https://www.gerda-henkel-stiftung.de/en/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "VOLKSWAGEN",
+  "instytucja": "VOLKSWAGEN",
+  "tekst": "Volkswagen Stiftung – oferta",
+  "url": "https://www.volkswagenstiftung.de/en/funding/funding-offer",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "DAAD-STYPENDIA",
+  "instytucja": "DAAD",
+  "tekst": "DAAD w Polsce – stypendia dla nauczycieli akademickich i naukowców",
+  "url": "https://daad.pl/de/foerderung-finden/stipendien-nach-deutschland/stipendien-fuer-hochschullehrer-und-wissenschaftler",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "DAAD-WEIMAR",
+  "instytucja": "DAAD",
+  "tekst": "DAAD – Sieć przyszłości Trójkąt Weimarski (doktoranci)",
+  "url": "https://www.daad.de/en/the-daad/future-network-weimar-triangle/phd-students/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "HFSP",
+  "instytucja": "HFSP",
+  "tekst": "Human Frontier Science Program – finansowanie",
+  "url": "https://www.hfsp.org/funding/hfsp-funding",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "WENNER-GREN",
+  "instytucja": "WENNER-GREN",
+  "tekst": "Wenner-Gren Foundation – programy",
+  "url": "https://wennergren.org/programs/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "ESA-OSIP",
+  "instytucja": "ESA",
+  "tekst": "Europejska Agencja Kosmiczna – Open Space Innovation Platform",
+  "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "POLSA",
+  "instytucja": "POLSA",
+  "tekst": "Polska Agencja Kosmiczna – strona główna",
+  "url": "https://polsa.gov.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "NBP",
+  "instytucja": "NBP",
+  "tekst": "Narodowy Bank Polski – strona główna",
+  "url": "https://nbp.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "WFOSIGW",
+  "instytucja": "WFOSIGW",
+  "tekst": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+  "url": "https://www.wfosigw.katowice.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "NAWA-HARMONOGRAM",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – harmonogram naborów w programach",
+  "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/harmonogram-naborow",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "CLARIN",
+  "instytucja": "CLARIN",
+  "tekst": "CLARIN ERIC – możliwości finansowania",
+  "url": "https://www.clarin.eu/content/funding-opportunities",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
+ },
+ {
+  "zrodlo": "LOREAL",
+  "instytucja": "LOREAL",
+  "tekst": "L’Oréal-UNESCO Dla Kobiet i Nauki",
+  "url": "https://lorealdlakobietinauki.pl/",
+  "wykryto": "2026-12-22",
+  "uwaga": "Nowe źródło – strona do oceny przy uzupełnianiu radaru 22.12.2026 (Claude, sesja z Dawidem)."
  }
 ]

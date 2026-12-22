@@ -7,6 +7,7 @@ Wynik:
   data/nabory.json                – lista tematów (lekka: kalendarz i radar)
   data/szczegoly/<ID>.json        – opis tematu, słowa kluczowe, tagi, warunki
   data/inne.json                  – pozostałe wyniki wyszukiwarki (np. finansowanie kaskadowe)
+  data/kaskadowe.json             – trwające nabory kaskadowe (granty z projektów UE) z opisem, dla asystenta AI
   data/meta.json                  – data aktualizacji i liczby
   data/ostatnie_uruchomienie.txt  – dziennik ostatniego uruchomienia
 
@@ -94,9 +95,25 @@ def szukaj_strona(numer):
     raise RuntimeError(f"wyszukiwarka nie odpowiedziała (strona {numer})")
 
 
-def lista_tematow():
-    """Zwraca (tematy, inne): tematy to słownik ID -> status z wyszukiwarki."""
+def kaskadowy(wynik, metadane, ident, status):
+    """Nabór kaskadowy (typ 8): projekt UE rozdziela część swojego budżetu w otwartym naborze.
+    Zapisuje wszystkie krótkie pola wyszukiwarki, bo portal nie udostępnia dla nich osobnego pliku szczegółów."""
+    pola = {}
+    for klucz, wartosc in sorted(metadane.items()):
+        tekst = " | ".join(str(w) for w in wartosc) if isinstance(wartosc, list) else str(wartosc)
+        tekst = tekst_z_html(tekst)
+        if tekst and not klucz.startswith("es_"):
+            pola[klucz] = tekst[:4000]
+    return {"id": ident or None, "tytul": pierwszy(metadane.get("title")) or wynik.get("title") or wynik.get("summary"),
+            "status": status, "termin": (pierwszy(metadane.get("deadlineDate")) or "")[:10] or None,
+            "link": wynik.get("url"), "odnosnik": wynik.get("reference"), "pola": pola}
+
+
+def lista_tematow(kaskadowe=None):
+    """Zwraca (tematy, inne): tematy to słownik ID -> status z wyszukiwarki. Do listy kaskadowe (jeśli jest podana)
+    dopisuje nabory kaskadowe, których termin jeszcze nie minął."""
     tematy, inne, razem, numer = {}, [], None, 1
+    dzis = dt.date.today().isoformat()
     while True:
         odp = szukaj_strona(numer)
         wyniki = odp.get("results") or []
@@ -127,6 +144,10 @@ def lista_tematow():
                     "termin": pierwszy(metadane.get("deadlineDate")),
                     "link": wynik.get("url"),
                 })
+                if typ == "8" and kaskadowe is not None:
+                    k = kaskadowy(wynik, metadane, ident, status)
+                    if (k["termin"] or "") >= dzis:
+                        kaskadowe.append(k)
         if not wyniki or (razem and numer * ROZMIAR_STRONY >= int(razem)) or numer >= 80:
             break
         numer += 1
@@ -305,7 +326,8 @@ def main():
     start = time.time()
     log(f"start: {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}")
     try:
-        tematy, inne = lista_tematow()
+        kaskadowe = []
+        tematy, inne = lista_tematow(kaskadowe)
     except Exception as blad:  # noqa: BLE001 – dziennik ma pokazać każdy błąd
         log(f"BŁĄD: {blad}")
         zapisz_dziennik()
@@ -369,6 +391,9 @@ def main():
     }
     zapisz_json(os.path.join(DANE, "nabory.json"), lekkie)
     zapisz_json(os.path.join(DANE, "inne.json"), inne)
+    kaskadowe.sort(key=lambda k: (k["termin"], k["link"] or ""))
+    zapisz_json(os.path.join(DANE, "kaskadowe.json"), kaskadowe)
+    log(f"nabory kaskadowe z terminem w przyszłości: {len(kaskadowe)}")
     zapisz_json(os.path.join(DANE, "meta.json"), meta)
     log("meta: " + json.dumps(meta, ensure_ascii=False))
     zapisz_dziennik()

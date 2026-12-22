@@ -45,6 +45,26 @@ def test_budzet_bez_podwojnego_liczenia():
     assert pn.budzet_tematu(dwa_terminy, "ERC-2027-POC")["budzet_eur"] == 60000000
 
 
+def test_nabory_kaskadowe():
+    """Do listy trafiają tylko nabory kaskadowe (typ 8) z terminem w przyszłości, z opisem oczyszczonym z HTML."""
+    def wynik(termin, link):
+        return {"url": link, "reference": "1COMPETITIVE_CALLen", "metadata": {
+            "type": ["8"], "identifier": ["horizon-cl2-2024-heritage-eccch-01-05"], "title": ["Open call"], "status": ["31094502"],
+            "deadlineDate": [termin], "descriptionByte": ["<p>For <b>universities</b></p>"], "es_SortDate": ["1"]}}
+    oryginal = pn.szukaj_strona
+    pn.szukaj_strona = lambda numer: {"totalResults": 2, "results": [
+        wynik("2099-01-27T17:00:00.000+0000", "https://example.test/a"), wynik("2023-01-27T17:00:00.000+0000", "https://example.test/b")]}
+    try:
+        kaskadowe = []
+        tematy, inne = pn.lista_tematow(kaskadowe)
+    finally:
+        pn.szukaj_strona = oryginal
+    assert not tematy and len(inne) == 2
+    assert [k["link"] for k in kaskadowe] == ["https://example.test/a"], kaskadowe
+    assert kaskadowe[0]["termin"] == "2099-01-27" and kaskadowe[0]["pola"]["descriptionByte"] == "For universities"
+    assert "es_SortDate" not in kaskadowe[0]["pola"]
+
+
 def test_przebieg_bez_sieci():
     tmp = tempfile.mkdtemp()
     try:
@@ -60,7 +80,7 @@ def test_przebieg_bez_sieci():
                 raise AttributeError("nieoczekiwany format")
             return {"HORIZON-CL6-2027-01-BIODIV-04": SZCZ, "HORIZON-CL6-2024-01-STARY-01": zamkniety}.get(ident)
 
-        pn.lista_tematow = lambda: ({"HORIZON-CL6-2027-01-BIODIV-04": "zapowiedziany", "HORIZON-CL6-2024-01-STARY-01": "otwarty",
+        pn.lista_tematow = lambda kaskadowe=None: ({"HORIZON-CL6-2027-01-BIODIV-04": "zapowiedziany", "HORIZON-CL6-2024-01-STARY-01": "otwarty",
                                      "BRAK-1": "otwarty", "ZLY-1": "otwarty"}, [{"typ": "8", "tytul": "x"}])
         pn.pobierz_szczegoly = szczegoly
         assert pn.main() == 0
@@ -79,5 +99,6 @@ def test_przebieg_bez_sieci():
 if __name__ == "__main__":
     test_normalizacja()
     test_budzet_bez_podwojnego_liczenia()
+    test_nabory_kaskadowe()
     test_przebieg_bez_sieci()
     print("testy OK")

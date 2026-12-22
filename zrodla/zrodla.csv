@@ -14,10 +14,10 @@ MNISW-START,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – strona główna
 MNISW-NPRH,MNISW,Narodowy Program Rozwoju Humanistyki,https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki,krajowy,nabory NPRH (moduły dla humanistów)
 MNISW-FUNDUSZE,MNISW,MNiSW – portal Fundusze: harmonogram aktualnych naborów,https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/,krajowy,"zestawienie trwających naborów NAWA, NCN, NCBR i innych z datą zakończenia (wyłapuje nabory, których nie ma w aktualnościach instytucji); nowe pozycje sprawdzać u instytucji prowadzącej nabór"
 MNISW-PROGRAMY,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – programy aktywne,https://www.gov.pl/web/nauka/programy-aktywne,krajowy,"nowe programy ministra i kolejne edycje (np. Perły nauki, Wektory Nauki, Społeczna odpowiedzialność nauki, Doktorat wdrożeniowy); daty naboru są na stronie programu"
-MNISW-STYPENDIA,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – stypendia dla młodych naukowców,https://www.gov.pl/web/nauka/stypendia-dla-mlodych-naukowcow,krajowy,"coroczny konkurs na stypendia ministra dla wybitnych młodych naukowców (SMN; w 2026 r. wnioski od 1 do 31 grudnia)"
+MNISW-STYPENDIA,MNISW,Ministerstwo Nauki i Szkolnictwa Wyższego – stypendia dla młodych naukowców,https://www.gov.pl/web/nauka/stypendia-dla-mlodych-naukowcow,krajowy,coroczny konkurs na stypendia ministra dla wybitnych młodych naukowców (SMN; w 2026 r. wnioski od 1 do 31 grudnia)
 OSF,MNISW,OSF (Obsługa Strumieni Finansowania) – strona główna z aktualnościami,https://osf.opi.org.pl/,krajowy,"komunikaty „Uruchomienie naboru wniosków…” (programy i stypendia ministra, konkursy NCN), także te, których nie ma w harmonogramie portalu MNiSW Fundusze"
 ABM,ABM,Agencja Badań Medycznych – aktualne nabory,https://abm.gov.pl/pl/konkursy/aktualne-nabory-1,krajowy,"konkursy, w których mogą startować uczelnie (nauki o zdrowiu, biologia, chemia)"
-PNFN,PNFN,Polsko-Niemiecka Fundacja na rzecz Nauki,https://www.pnfn.pl/,zagraniczny,"konkursy na projekty polsko-niemieckie (także nauki humanistyczne i społeczne)"
+PNFN,PNFN,Polsko-Niemiecka Fundacja na rzecz Nauki,https://www.pnfn.pl/,zagraniczny,konkursy na projekty polsko-niemieckie (także nauki humanistyczne i społeczne)
 VISEGRAD,VISEGRAD,Międzynarodowy Fundusz Wyszehradzki – aktualności,https://www.visegradfund.org/news/,zagraniczny,"otwarcie rund Visegrad Grants, Visegrad+ i Strategic Grants (zwykle 1 lutego, 1 czerwca, 1 października)"
 COST,COST,COST – otwarty nabór akcji,https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/,zagraniczny,terminy zbierania wniosków (collection dates)
 EMBO,EMBO,EMBO – finansowanie,https://www.embo.org/funding/,zagraniczny,Installation Grants i stypendia (Polska jest członkiem EMBC)
@@ -26,3 +26,30 @@ DAAD,DAAD,DAAD w Polsce – strona główna (najnowsze aktualności),https://www
 HUMBOLDT,Humboldt,Fundacja Alexandra von Humboldta – programy,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes,zagraniczny,stypendia i nagrody dla badaczy
 INTERREG-CZPL,Interreg,Interreg Czechy–Polska,https://www.cz-pl.eu/,unijny,nabory w programie transgranicznym (region śląski)
 INTERREG-CE,Interreg,Interreg Central Europe,https://www.interreg-central.eu/,unijny,nabory projektów ponadnarodowych
+MKIDN,MKIDN,Ministerstwo Kultury i Dziedzictwa Narodowego – programy ministra,https://www.gov.pl/web/kultura/programy-mkidn,krajowy,"nabory do programów MKiDN (sztuki, dziedzictwo, czasopisma, kultura ludowa), w których mogą startować uczelnie"
+NCK,NCK,Narodowe Centrum Kultury – programy dotacyjne,https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck,krajowy,"nabory NCK dla uczelni i badaczy kultury (np. Kultura – Interwencje, Ojczysty – dodaj do ulubionych)"
+FRSE,FRSE,Fundacja Rozwoju Systemu Edukacji – aktualności,https://www.frse.org.pl/aktualnosci,krajowy,"terminy akcji Erasmus+ zarządzanych w kraju (partnerstwa współpracy KA220, mobilność KA131 i KA171)"
+FRSE-ERASMUS,FRSE,Erasmus+ w Polsce (Narodowa Agencja) – strona główna,https://erasmusplus.org.pl/,krajowy,terminy i przewodnik Erasmus+ dla szkolnictwa wyższego
+FESL,FESL,Fundusze Europejskie dla Śląskiego 2021–2027 – trwające nabory,https://funduszeue.slaskie.pl/lsi/nabory?slownik_instytucja_id=&slownik_poziom_wdrazania_id=&status=trwajacy,krajowy,"nabory regionalne, w których wnioskodawcą albo partnerem może być uczelnia (badania, edukacja, transformacja)"
+PARP,PARP,Polska Agencja Rozwoju Przedsiębiorczości – harmonogram naborów,https://www.parp.gov.pl/harmonogram-naborow,krajowy,"nabory, w których uczelnia może być konsorcjantem albo realizatorem (FENG, FERS)"
+GZM,GZM,Górnośląsko-Zagłębiowska Metropolia – Metropolia nauki,https://metropoliagzm.pl/metropolia-nauki/,krajowy,Metropolitalny Fundusz Wspierania Nauki – dotacje dla uczelni z terenu GZM
+GZM-FUNDUSZ,GZM,Górnośląsko-Zagłębiowska Metropolia – wpisy o Funduszu Wspierania Nauki,https://metropoliagzm.pl/tag/fundusz-wspierania-nauki/,krajowy,ogłoszenia kolejnych naborów Metropolitalnego Funduszu Wspierania Nauki
+MIEROSZEWSKI,MIEROSZEWSKI,Centrum Dialogu im. Juliusza Mieroszewskiego – strona główna,https://mieroszewski.pl/,krajowy,"konkurs otwarty i stypendia naukowe (Europa Wschodnia, historia, dziedzictwo)"
+MIEROSZEWSKI-KONKURS,MIEROSZEWSKI,Centrum Dialogu im. Juliusza Mieroszewskiego – konkurs otwarty,https://mieroszewski.pl/en/open-competition,krajowy,otwarcie konkursu na projekty z Europą Wschodnią
+FWPN,FWPN,Fundacja Współpracy Polsko-Niemieckiej – strona główna,https://fwpn.org.pl/,zagraniczny,nabory na projekty polsko-niemieckie (także uczelni)
+LANCKORONSCY,LANCKORONSCY,Fundacja Lanckorońskich – strona główna,https://fundacjalanckoronskich.org/,zagraniczny,stypendia na kwerendy i badania za granicą dla humanistów
+KOSCIUSZKO,KOSCIUSZKO,Fundacja Kościuszkowska – strona główna,https://www.thekf.org/kf/,zagraniczny,stypendia badawcze w USA dla polskich naukowców
+THYSSEN,THYSSEN,Fritz Thyssen Stiftung – strona główna z najbliższymi terminami,https://www.fritz-thyssen-stiftung.de/en/,zagraniczny,"terminy wniosków o projekty (humanistyka, nauki społeczne, medycyna)"
+HENKEL,HENKEL,Gerda Henkel Stiftung – strona główna,https://www.gerda-henkel-stiftung.de/en/,zagraniczny,"projekty i stypendia dla humanistów (archeologia, historia, historia sztuki)"
+VOLKSWAGEN,VOLKSWAGEN,Volkswagen Stiftung – oferta,https://www.volkswagenstiftung.de/en/funding/funding-offer,zagraniczny,konkursy otwarte dla partnerów spoza Niemiec
+DAAD-STYPENDIA,DAAD,DAAD w Polsce – stypendia dla nauczycieli akademickich i naukowców,https://daad.pl/de/foerderung-finden/stipendien-nach-deutschland/stipendien-fuer-hochschullehrer-und-wissenschaftler,zagraniczny,pobyty badawcze w Niemczech – terminy w bazie DAAD
+DAAD-WEIMAR,DAAD,DAAD – Sieć przyszłości Trójkąt Weimarski (doktoranci),https://www.daad.de/en/the-daad/future-network-weimar-triangle/phd-students/,zagraniczny,pobyty badawcze w Niemczech dla doktorantów i osób po doktoracie z Polski i Francji
+HFSP,HFSP,Human Frontier Science Program – finansowanie,https://www.hfsp.org/funding/hfsp-funding,zagraniczny,granty i stypendia w naukach o życiu
+WENNER-GREN,WENNER-GREN,Wenner-Gren Foundation – programy,https://wennergren.org/programs/,zagraniczny,granty dla antropologów i archeologów
+ESA-OSIP,ESA,Europejska Agencja Kosmiczna – Open Space Innovation Platform,https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP,zagraniczny,otwarte nabory pomysłów badawczych ESA (także współfinansowane doktoraty)
+POLSA,POLSA,Polska Agencja Kosmiczna – strona główna,https://polsa.gov.pl/,krajowy,"nabory kosmiczne dla uczelni, także w programach ESA"
+NBP,NBP,Narodowy Bank Polski – strona główna,https://nbp.pl/,krajowy,konkursy na projekty badawcze i edukację ekonomiczną
+WFOSIGW,WFOSIGW,Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach,https://www.wfosigw.katowice.pl/,krajowy,dotacje na edukację ekologiczną i badania środowiskowe
+NAWA-HARMONOGRAM,NAWA,NAWA – harmonogram naborów w programach,https://nawa.gov.pl/programy-nawa/programy-nawa-alias/harmonogram-naborow,krajowy,"roczny plan naborów NAWA (Bekker, Ulam, STER, Profesura NAWA i inne)"
+CLARIN,CLARIN,CLARIN ERIC – możliwości finansowania,https://www.clarin.eu/content/funding-opportunities,zagraniczny,małe granty dla językoznawców i humanistyki cyfrowej
+LOREAL,LOREAL,L’Oréal-UNESCO Dla Kobiet i Nauki,https://lorealdlakobietinauki.pl/,krajowy,stypendia dla naukowczyń
