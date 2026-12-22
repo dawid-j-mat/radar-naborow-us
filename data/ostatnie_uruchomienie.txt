@@ -1,15 +1,15 @@
-start: 2026-12-22T09:42:10+00:00
-wyszukiwarka: totalResults = 1259
+start: 2026-12-22T09:53:27+00:00
+wyszukiwarka: totalResults = 1260
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
-tematy do pobrania: 1065; inne wyniki wyszukiwarki: 193
+tematy do pobrania: 1065; inne wyniki wyszukiwarki: 194
 aktualne tematy: 475; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
 nabory kaskadowe z terminem w przyszłości: 64
-meta: {"aktualizacja": "2026-12-22T09:42:57+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 475, "wg_statusu": {"otwarty": 248, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 193, "nieaktualne": 589, "bledy": 0, "czas_s": 46.3}
+meta: {"aktualizacja": "2026-12-22T09:54:00+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 475, "wg_statusu": {"otwarty": 248, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "EUBA": 3, "ESC2027": 3, "JUST2027": 3, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 194, "nieaktualne": 589, "bledy": 0, "czas_s": 33.6}
 krajowe: 65 aktualnych; po terminie: 5; odrzucone: 0
 UE: 475 tematów z automatu
 UE: pominięte tematy odwołane: HORIZON-EIE-2027-01-CONNECT-01-CANCELLED, HORIZON-NEB-2027-01-REGEN-03-CANCELLED
 kalendarz: 538 pozycji na stronie; wydarzenia: 288 (strategiczne: 92); konkursy strategiczne: UE 293, krajowe 10
-strażnik: 45 źródeł
+strażnik: 43 źródeł
   NCN: HTTP 200, linków 24; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 27; nowych linków: 0
   NCBR: HTTP 200, linków 25; nowych linków: 0
@@ -17,7 +17,7 @@ strażnik: 45 źródeł
   NCBR-ZAPOWIEDZI: HTTP 200, linków 11; nowych linków: 0
   NCBR-EOG: HTTP 200, linków 20; nowych linków: 0
   NCBR-SZWAJCARIA: HTTP 200, linków 11; nowych linków: 0
-  NAWA: HTTP 200, linków 37; nowych linków: 0
+  NAWA: HTTP 200, linków 37; nowych linków: 1
   NAWA-NABORY: HTTP 200, linków 36; nowych linków: 0
   FNP: HTTP 200, linków 83; nowych linków: 0
   MNISW: HTTP 200, linków 15; nowych linków: 0
@@ -45,18 +45,13 @@ strażnik: 45 źródeł
   NAWA-HARMONOGRAM: HTTP 200, linków 29; nowych linków: 0
   FESL-HARMONOGRAM: HTTP 200, linków 21; nowych linków: 0
   FESL-WYSZUKIWARKA: HTTP 200, linków 16; nowych linków: 0
-  FWPN-DOTACJE: HTTP 200, linków 2; nowych linków: 0
   THYSSEN-PROJEKTY: HTTP 200, linków 12; nowych linków: 0
   WFOSIGW-2027: HTTP 200, linków 126; nowych linków: 0
   LOREAL-KANDYDATKI: HTTP 200, linków 17; nowych linków: 0
   CLARIN-MOBILNOSC: HTTP 200, linków 15; nowych linków: 0 (przekierowanie: https://www.clarin.eu/content/clarin-mobility-grants)
   WENNER-GREN: HTTP 200, linków 8; nowych linków: 0
   ESA-OSIP: HTTP 200, linków 96; nowych linków: 0 (przekierowanie: https://www.esa.int/articles/the-open-space-innovation-platform-osip)
-  HENKEL: HTTP 200, linków 14; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
-  PAU-LANCKORONSCY: BŁĄD SSLError: HTTPSConnectionPool(host='pau.krakow.pl', port=443): Max retries exceeded with url: /index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)')))
-  FWPN-ZASADY: HTTP 404 – bez zmian w stanie
-strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 26)
-fiszki: 45 adresów; pobrano teraz: 4; błędy: 2; spoza źródeł: 1
-  fiszka https://www.gov.pl/attachment/ddfd75a3-4916-4d31-b526-94f872442e53: adres spoza stron instytucji (stan źródeł, zrodla.csv, krajowe.csv) i odnośników z ich fiszek – automat go nie pobiera
-  fiszka https://fwpn.org.pl/assets/ZASADY_WSPIERANIA_PROJEKTOW_FWPN_2026_styczen.pdf: ValueError: HTTP 404
-  fiszka https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich: SSLError: HTTPSConnectionPool(host='pau.krakow.pl', port=443): Max retries exceeded with url: /index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificat
+  HENKEL: HTTP 200, linków 14; nowych linków: 0
+  FWPN-ZASADY: HTTP 200, linków 1; pierwsze odwiedziny – zapisany stan wyjściowy
+strażnik: nowe pozycje w kolejce do sprawdzenia: 1 (razem w kolejce: 23)
+fiszki: 42 adresów; pobrano teraz: 4; błędy: 0; spoza źródeł: 0

@@ -945,6 +945,14 @@
  },
  {
   "typ": "8",
+  "id": "HORIZON-EIC-2024-BOOSTER",
+  "tytul": "Financial Support under the EIC Booster Grant Scheme",
+  "status": "otwarty",
+  "termin": "2025-04-08T17:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46664623"
+ },
+ {
+  "typ": "8",
   "id": "HORIZON-EIE-2021-INNOVSMES-01-01",
   "tytul": "European Partnership on Innovative SMEs",
   "status": "zapowiedziany",

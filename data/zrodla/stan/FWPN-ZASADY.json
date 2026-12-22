@@ -1,0 +1,17 @@
+{
+ "id": "FWPN-ZASADY",
+ "adres": "https://fwpn.org.pl/en/grants/general-information/",
+ "adres_koncowy": "https://fwpn.org.pl/en/grants/general-information/",
+ "status": 200,
+ "sprawdzono": "2026-12-22",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "FWPN project support principles",
+   "url": "https://fwpn.org.pl/wp-content/uploads/2026/03/zasady-wspierania-fwpn.pdf"
+  }
+ ],
+ "archiwum": [
+  "https://fwpn.org.pl/wp-content/uploads/2026/03/zasady-wspierania-fwpn.pdf"
+ ]
+}
