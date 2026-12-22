@@ -141,66 +141,29 @@
   "wykryto": "2026-12-22"
  },
  {
+  "zrodlo": "MKIDN",
+  "instytucja": "MKIDN",
+  "tekst": "Programy Ministra Kultury 2027 – ogłoszenie o naborze",
+  "url": "https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027",
+  "wykryto": "2026-12-22",
+  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza."
+ },
+ {
   "zrodlo": "FESL-HARMONOGRAM",
   "instytucja": "FESL",
   "tekst": "FE SL – harmonogram naborów v.18 (PDF)",
   "url": "https://funduszeue.slaskie.pl/documents/20117/1372572/za%C5%82+1+Harmonogram+nabor%C3%B3w+wniosk%C3%B3w+o+dofinansowanie+FESL.pdf/8c830fb3-053c-ee80-e748-fc56854c2d09?t=1797841140615/",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "Instytucje nauki i edukacji"
- },
- {
-  "zrodlo": "MKIDN",
-  "instytucja": "MKIDN",
-  "tekst": "Programy Ministra Kultury 2027 – pełne ogłoszenie (PDF)",
-  "url": "https://www.gov.pl/attachment/ddfd75a3-4916-4d31-b526-94f872442e53",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "PODSTAWOWE INFORMACJE O PROGRAMIE"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Erasmus+ – przewodnik po programie na 2027 r. (PDF)",
-  "url": "https://erasmusplus.org.pl/brepo/panel_repo_files/2026/11/18/ds63be/programme-guide-erasmus-27-pl.pdf",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "ryczałtow\\w*[^.]{0,300}(?:120|250|400)\\s?000"
+  "szukaj": "Subregiony odporne|dual-use|studia podyplomowe|studi\\w+"
  },
  {
   "zrodlo": "FWPN-ZASADY",
   "instytucja": "FWPN",
-  "tekst": "FWPN – zasady wspierania projektów (PDF)",
-  "url": "https://fwpn.org.pl/assets/ZASADY_WSPIERANIA_PROJEKTOW_FWPN_2026_styczen.pdf",
+  "tekst": "FWPN – zasady dotacji",
+  "url": "https://fwpn.org.pl/en/grants/general-information/",
   "wykryto": "2026-12-22",
   "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "wymagane terminy|miesi\\w+ przed|tygodni\\w* przed|najpóźniej|nauk"
- },
- {
-  "zrodlo": "PAU-LANCKORONSCY",
-  "instytucja": "PAU",
-  "tekst": "PAU – stypendia Fundacji Lanckorońskich",
-  "url": "https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "maja|termin|202[78]"
- },
- {
-  "zrodlo": "HENKEL",
-  "instytucja": "HENKEL",
-  "tekst": "Gerda Henkel Stiftung – projekty badawcze",
-  "url": "https://www.gerda-henkel-stiftung.de/en/grants_projects",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "deadline|2027|30[.,]000"
- },
- {
-  "zrodlo": "ESA-OSIP",
-  "instytucja": "ESA",
-  "tekst": "ESA OSIP – opis platformy",
-  "url": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP",
-  "wykryto": "2026-12-22",
-  "uwaga": "Uzupełnianie radaru 22.12.2026 (Claude, sesja z Dawidem) – strona pomocnicza.",
-  "szukaj": "any time|permanent|continuous|always|general channel|open channel"
+  "szukaj": "deadline|month|week|PLN|EUR|scien|research"
  }
 ]
