@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar naborów grantowych – Uniwersytet Śląski w Katowicach</title>
-<meta name="description" content="Otwarte i zapowiedziane konkursy grantowe – krajowe, unijne i zagraniczne – w jednym miejscu. Uniwersytet Śląski w Katowicach.">
-<meta property="og:title" content="Radar naborów grantowych – Uniwersytet Śląski w Katowicach">
-<meta property="og:description" content="Otwarte i zapowiedziane konkursy grantowe – krajowe, unijne i zagraniczne – w jednym miejscu.">
+<title>Radar grantowy – Uniwersytet Śląski w Katowicach</title>
+<meta name="description" content="Otwarte i zapowiedziane konkursy grantowe – krajowe, unijne i inne zagraniczne – w jednym miejscu. Uniwersytet Śląski w Katowicach.">
+<!-- narzędzie dla pracowników UŚ: prosimy wyszukiwarki, żeby go nie pokazywały -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Radar grantowy – Uniwersytet Śląski w Katowicach">
+<meta property="og:description" content="Otwarte i zapowiedziane konkursy grantowe – krajowe, unijne i inne zagraniczne – w jednym miejscu.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <link rel="icon" href="ikona.svg" type="image/svg+xml">
@@ -47,19 +49,19 @@
   .naglowek .akcent { display: block; width: 56px; height: 5px; background: var(--pomaranczowy); margin-bottom: 12px; }
   .naglowek h1 { font-size: 36px; line-height: 1.1; margin: 0; font-weight: 700; letter-spacing: -.01em; }
   .naglowek .podtytul { margin: 6px 0 0; font-size: 17px; color: var(--granat-3); }
-  .naglowek .liczby { margin: 6px 0 0; font-size: 15px; color: var(--granat-3); }
-  .naglowek .liczby strong { color: var(--bialy); }
   .naglowek .przycisk { background: transparent; border-color: var(--granat-3); }
   .naglowek .przycisk:hover, .naglowek .przycisk[aria-expanded="true"] { background: var(--bialy); color: var(--granat); }
 
   /* jak korzystać */
   .o-radarze { margin: 16px 0 0; border: 1px solid var(--granat-3); padding: 4px 20px 16px; position: relative; }
-  .o-radarze .kolumny { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; }
+  .o-radarze .wstep p, .o-radarze .subskrypcja p { margin: 0; font-size: 15px; max-width: 70em; }
+  .o-radarze .kolumny { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 36px; }
   .o-radarze h2 { font-size: 17px; margin: 14px 0 6px; }
   .o-radarze ul { margin: 0; padding-left: 18px; font-size: 15px; }
   .o-radarze li { margin-bottom: 6px; }
-  .o-radarze .kopiuj { margin: 6px 0 8px; }
-  .o-radarze .legenda { border-top: 1px solid var(--pole); margin-top: 10px; }
+  .o-radarze .kopiuj { margin: 10px 0 8px; }
+  .o-radarze .kolumny, .o-radarze .subskrypcja, .o-radarze .legenda, .o-radarze .kontakt { border-top: 1px solid var(--pole); margin-top: 12px; }
+  .o-radarze .kontakt { margin-bottom: 0; padding-top: 12px; font-size: 15px; }
   .o-radarze .legenda dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; font-size: 14px; }
   .o-radarze .legenda dt { margin: 0; font-weight: 700; }
   .o-radarze .legenda dd { margin: 0; color: var(--granat-1); }
@@ -174,6 +176,7 @@
   .gwiazdka[aria-pressed="true"] svg { fill: var(--pomaranczowy); stroke: var(--pomaranczowy); }
   .pusto { padding: 28px 0 8px; }
   .pusto p { margin: 0 0 10px; }
+  .pusto .brakuje { margin-top: 16px; font-size: 15px; }
 
   /* pasek wybranych */
   .pasek-wybranych { position: fixed; left: 0; right: 0; bottom: 0; background: var(--granat); color: var(--bialy); z-index: 40; }
@@ -181,9 +184,27 @@
   .pasek-wybranych .ile-wybranych { font-weight: 700; margin-right: auto; }
   .pasek-wybranych .przycisk.jasny { border-color: var(--bialy); }
   .pasek-wybranych .tekstowy { color: var(--granat-3); }
-  .pasek-wybranych .komunikat { flex-basis: 100%; color: var(--granat-3); }
   body.ma-wybrane .stopka { padding-bottom: 90px; }
 
+  /* okno „Zapisz lub wyślij” */
+  .zapis { width: 780px; max-width: calc(100vw - 32px); max-height: calc(100vh - 32px); border: 0; padding: 0; background: var(--bialy); color: var(--granat); }
+  .zapis::backdrop { background: rgba(0, 46, 90, .6); }
+  .zapis-tresc { position: relative; padding: 20px 24px 24px; border-top: 5px solid var(--pomaranczowy); }
+  .zapis h2 { margin: 0 48px 6px 0; font-size: 22px; line-height: 1.2; }
+  .zapis p { margin: 0; font-size: 15px; }
+  .zapis .opcje { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; list-style: none; margin: 16px 0 0; padding: 0; }
+  .zapis .opcja { display: flex; flex-direction: column; justify-content: flex-start; gap: 4px; width: 100%; height: 100%; text-align: left;
+                  background: var(--bialy); color: var(--granat); border: 1px solid var(--granat-1); padding: 12px 14px 14px; cursor: pointer; }
+  .zapis .opcja strong { font-size: 16px; }
+  .zapis .opcja span { font-size: 14px; line-height: 1.4; color: var(--granat-1); }
+  .zapis .opcja:hover:enabled { background: var(--granat-4); border-color: var(--granat); }
+  .zapis .opcja:disabled { cursor: default; border-color: var(--linia); }
+  .zapis .komunikat { margin-top: 14px; border-left: 5px solid var(--zielony); padding: 4px 0 4px 12px; font-weight: 400; font-size: 15px; }
+  .zapis-zamknij { position: absolute; top: 10px; right: 14px; width: 40px; height: 40px; padding: 9px; border: 0; background: none; cursor: pointer; }
+  .zapis-zamknij svg { display: block; width: 22px; height: 22px; fill: none; stroke: var(--granat); stroke-width: 2.2; }
+  .zapis-zamknij:hover { background: var(--granat-4); }
+
+  .tylko-druk { display: none; }
   .dol { margin-top: 32px; }
   .dol h2 { font-size: 18px; margin: 0 0 6px; }
   .dol ul { margin: 0; padding-left: 18px; }
@@ -204,8 +225,6 @@
     .naglowek .akcent { margin-bottom: 9px; }
     .naglowek h1 { font-size: 27px; }
     .naglowek .podtytul { font-size: 15px; }
-    .naglowek .liczby { font-size: 14px; }
-    .naglowek .liczby .dopisek { display: none; }
     .widoki { margin-top: 14px; }
     .widok { padding: 8px 10px; font-size: 15px; flex: 1 1 auto; }
     .widok:last-child { margin-right: 0; }
@@ -239,11 +258,23 @@
     .o-radarze .legenda dl { grid-template-columns: 1fr; gap: 2px; }
     .o-radarze .legenda dd { margin-bottom: 8px; }
     .pasek-wybranych .przycisk { padding: 6px 10px; font-size: 14px; }
+    .zapis-tresc { padding: 14px 16px 16px; }
+    .zapis .opcje { grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+    .zapis .opcja { padding: 9px 12px 10px; gap: 2px; }
   }
   @media print {
-    .naglowek { background: none; color: #000; } .naglowek .logo, .wersja, .naglowek .przycisk, .o-radarze, .widoki, .filtry, .czynnosci, .gwiazdka, .kal, .rozwin, .pasek-wybranych, .dol, .miesiac h2 .stan { display: none !important; }
-    .naglowek .podtytul, .naglowek .liczby, .naglowek .liczby strong { color: #000; }
-    .temat { break-inside: avoid; }
+    @page { margin: 14mm; }
+    .skok, .naglowek .gora, .naglowek .akcent, .naglowek .podtytul, .wersja, .o-radarze, .widoki, .filtry, .opis-zakladki, .baner, .dalej, .podsumowanie, .komunikat,
+    .gwiazdka, .fakty .z-menu, .rozwin, .strzalka, .pasek-wybranych, .zapis, .miesiac h2 .stan, .opis-naboru + .tekstowy, .stopka { display: none !important; }
+    .tylko-druk { display: block; margin: 4px 0 0; font-size: 15px; color: var(--granat-1); }
+    .naglowek { background: none; color: var(--granat); } .naglowek .tytulowy { padding: 0; } .naglowek h1 { font-size: 26px; }
+    .wnetrze { max-width: none; padding: 0; }
+    .miesiac h2 { break-after: avoid; }
+    .temat, .tematy .temat { grid-template-columns: 78px minmax(0, 1fr); padding: 10px 0; break-inside: avoid; } .tematy .temat { grid-template-columns: minmax(0, 1fr); }
+    .temat.wybrany { box-shadow: none; padding-left: 0; margin-left: 0; }
+    .tytul { font-size: 16px; } .opis-naboru { font-size: 14px; } .opis-naboru.skrocony { display: block; }
+    .tytul a::after { content: attr(href); display: block; font-size: 11px; font-weight: 400; color: var(--granat-1); overflow-wrap: anywhere; }
+    .fakty > li:has(+ .z-menu)::after { content: none; }
   }
 </style>
 </head>
@@ -259,55 +290,66 @@
     </div>
     <div class="tytulowy">
       <span class="akcent" aria-hidden="true"></span>
-      <div class="z-wersja"><h1>Radar naborów grantowych</h1><span class="wersja">wersja testowa</span></div>
-      <p class="podtytul">Konkursy krajowe, unijne i zagraniczne<span class="dluzej"> w jednym miejscu</span></p>
-      <p class="liczby" id="liczby">&nbsp;</p>
+      <div class="z-wersja"><h1>Radar grantowy</h1><span class="wersja">wersja testowa</span></div>
+      <p class="podtytul">Otwarte i zapowiedziane konkursy w jednym miejscu</p>
+      <p class="tylko-druk" id="opis-wydruku"></p>
     </div>
   </div>
 </header>
 
 <main class="wnetrze">
-  <section class="o-radarze" id="o-radarze" aria-label="Jak korzystać z radaru" hidden>
+  <section class="o-radarze" id="o-radarze" aria-label="Czym jest Radar grantowy i jak z niego korzystać" hidden>
+    <div class="wstep">
+      <h2>Czym jest Radar grantowy</h2>
+      <p>To wyszukiwarka otwartych i zapowiedzianych konkursów, w których mogą wystartować badacze, doktoranci i jednostki Uniwersytetu Śląskiego. Zbiera w jednym miejscu konkursy krajowe (np. NCN, NCBR, NAWA), unijne (m.in. Horyzont Europa i Erasmus+) i inne zagraniczne (np. Fundusz Wyszehradzki, EMBO, prywatne fundacje). Pomaga znaleźć konkurs i dopilnować terminu, ale nie zastępuje regulaminu: zanim zaczniesz pisać wniosek, sprawdź ogłoszenie u źródła.</p>
+    </div>
     <div class="kolumny">
       <div>
-        <h2>Jak korzystać</h2>
+        <h2>Jak szukać</h2>
         <ul>
           <li>Wpisz hasło po polsku lub angielsku albo wybierz dziedzinę i pozycję „Dla kogo”. Hasła szukamy też w słowach kluczowych konkursów.</li>
           <li>Duże nabory unijne zajmują jedną pozycję – przycisk „pokaż tematy” rozwija całą listę.</li>
-          <li>Zaznacz gwiazdką ciekawe konkursy. Potem dodasz je razem do kalendarza albo wyślesz komuś link do swojego wyboru.</li>
-          <li>Zakładka „Strategiczne” pokazuje programy wpisujące się w strategię Uczelni, według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Określenia podkreślone kropkami mają objaśnienia – najedź na nie albo ich dotknij.</li>
+          <li>Zakładka „Strategiczne” pokazuje programy wpisujące się w strategię Uczelni, według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.</li>
         </ul>
       </div>
       <div>
-        <h2>Terminy w Twoim kalendarzu</h2>
+        <h2>Dlaczego konkursy unijne mają polskie tytuły</h2>
         <ul>
-          <li>„Dodaj do kalendarza” przy konkursie otwiera gotowe wydarzenie w Outlooku (konto uczelniane) albo w Google – wystarczy je zapisać.</li>
-          <li>Wybrane gwiazdką konkursy pobierzesz jako jeden plik .ics. W Outlooku w przeglądarce dodasz go przez Dodaj kalendarz → Przekaż z pliku.</li>
-          <li>Konkursy strategiczne możesz dodać jako kalendarz, który sam się aktualizuje:</li>
+          <li>Komisja Europejska podaje tytuły tematów po angielsku. Dodaliśmy polskie, żeby łatwiej było je przeglądać i wyszukiwać. To tłumaczenie robocze.</li>
+          <li>Oryginalny tytuł jest pod spodem i to on obowiązuje. W portalu Komisji i w dokumentach szukaj konkursu po nim albo po kodzie tematu, np. HORIZON-CL2-2027-01-HERITAGE-02.</li>
+          <li>Nazw, które wszyscy znają po angielsku, nie tłumaczymy – np. ERC Consolidator Grant ma tylko krótkie wyjaśnienie w nawiasie.</li>
         </ul>
-        <button type="button" class="przycisk jasny kopiuj" id="kopiuj-subskrypcje">Kopiuj adres kalendarza</button>
-        <p class="komunikat" id="komunikat-sub" role="status" aria-live="polite"></p>
+      </div>
+      <div>
+        <h2>Jak zapisać wybrane konkursy</h2>
         <ul>
-          <li><strong>Outlook:</strong> Dodaj kalendarz → subskrypcja z internetu → wklej adres.</li>
-          <li><strong>Google:</strong> Inne kalendarze (+) → Z adresu URL.</li>
-          <li><strong>Apple:</strong> Plik → Nowa subskrypcja kalendarza.</li>
+          <li>Zaznacz gwiazdką ciekawe konkursy. Znajdziesz je w zakładce „Wybrane” – pamięta je przeglądarka na tym urządzeniu.</li>
+          <li>Przycisk „Zapisz lub wyślij” na dole strony zrobi z nich dokument Word, tabelę Excel, PDF albo plik do kalendarza. Możesz też skopiować listę do maila lub link, który otworzy ten sam wybór na innym komputerze.</li>
+          <li>Pojedynczy termin dodasz przez „dodaj do kalendarza” przy konkursie: otworzy się gotowe wydarzenie w Outlooku (konto uczelniane) albo w Google.</li>
         </ul>
       </div>
       <div>
         <h2>Skąd są dane</h2>
         <ul>
-          <li><strong>Konkursy unijne</strong> – z Portalu Funding &amp; Tenders Komisji Europejskiej, pobierane automatycznie dwa razy dziennie. Polskie tytuły to tłumaczenie robocze; obowiązuje tytuł oryginalny.</li>
-          <li><strong>Konkursy krajowe i zagraniczne</strong> – z oficjalnych stron instytucji. Strony sprawdzamy codziennie, a nowe ogłoszenia dwa razy w tygodniu przegląda i weryfikuje u źródła asystent AI. Terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
-          <li>Pomijamy konkursy, w których uczelnia zwykle nie może być wnioskodawcą, np. dla firm. Pokażesz je w „Więcej filtrów”.</li>
+          <li><strong>Konkursy unijne</strong> – z Portalu Funding &amp; Tenders Komisji Europejskiej, pobierane automatycznie dwa razy dziennie.</li>
+          <li><strong>Krajowe i inne zagraniczne</strong> – z oficjalnych stron instytucji. Strony sprawdzamy codziennie, a nowe ogłoszenia dwa razy w tygodniu przegląda i weryfikuje u źródła asystent AI. Terminy, których instytucja jeszcze nie ogłosiła, oznaczamy jako orientacyjne.</li>
+          <li>Pomijamy konkursy, w których uczelnia ani jej pracownicy zwykle nie mogą złożyć wniosku, np. tylko dla firm. Unijne z tej grupy pokażesz w „Więcej filtrów”.</li>
           <li id="o-aktualizacja">Ostatnia aktualizacja: –</li>
         </ul>
       </div>
+    </div>
+    <div class="subskrypcja">
+      <h2>Kalendarz konkursów strategicznych</h2>
+      <p>Możesz go dodać do swojego kalendarza – nowe terminy pojawią się w nim same. Skopiuj adres i wklej go w Outlooku (Dodaj kalendarz → subskrypcja z internetu), Google (Inne kalendarze + → Z adresu URL) albo Apple (Plik → Nowa subskrypcja kalendarza).</p>
+      <button type="button" class="przycisk jasny kopiuj" id="kopiuj-subskrypcje">Kopiuj adres kalendarza</button>
+      <p class="komunikat" id="komunikat-sub" role="status" aria-live="polite"></p>
     </div>
     <div class="legenda">
       <h2>Oznaczenia</h2>
       <dl id="legenda"></dl>
     </div>
+    <p class="kontakt"><strong>Brakuje konkursu albo widzisz błąd?</strong> Napisz: <a href="mailto:radar@us.edu.pl">radar@us.edu.pl</a></p>
     <button type="button" class="przycisk jasny zamknij" id="zamknij-pomoc">Zamknij</button>
   </section>
 
@@ -365,7 +407,7 @@
         <button type="button" data-zrodlo="" aria-pressed="true">Wszystkie <span class="ile"></span></button>
         <button type="button" data-zrodlo="krajowe" aria-pressed="false">Krajowe <span class="ile"></span></button>
         <button type="button" data-zrodlo="ue" aria-pressed="false">Unijne <span class="ile"></span></button>
-        <button type="button" data-zrodlo="zagraniczne" aria-pressed="false">Zagraniczne <span class="ile"></span></button>
+        <button type="button" data-zrodlo="zagraniczne" aria-pressed="false">Inne zagraniczne <span class="ile"></span></button>
       </div>
       <div class="obok">
         <label class="wybor"><input type="checkbox" id="f-nowe"> Nowe w ostatnim tygodniu <span class="ile" id="ile-nowych"></span></label>
@@ -401,7 +443,9 @@
     </div>
   </form>
   <p class="opis-zakladki" id="opis-zakladki" hidden></p>
+  <div class="baner" id="baner-nieaktualne" hidden></div>
   <div class="baner" id="baner-linku" hidden></div>
+  <div class="baner" id="baner-zakonczonych" hidden></div>
   <div class="dalej" id="dalej-wybrane" hidden>
     <p><strong>Masz już swój konkurs?</strong> Zanim zaczniesz pisać, sprawdź <a href="https://us.edu.pl/pracownik/sprawy-naukowe/strefa-projektow/skladanie-wnioskow-projektowych/" target="_blank" rel="noopener">zasady składania wniosków na UŚ</a> i zapytaj <a href="https://us.edu.pl/pracownik/sprawy-naukowe/strefa-projektow/dzial-projektow/" target="_blank" rel="noopener">Dział Projektów</a>.</p>
   </div>
@@ -418,7 +462,7 @@
   <div id="lista" tabindex="-1"></div>
   <noscript><p>Radar działa po włączeniu JavaScriptu w przeglądarce.</p></noscript>
 
-  <section class="dalej dol" aria-label="Co dalej na Uniwersytecie Śląskim">
+  <section class="dalej dol" id="co-dalej" aria-label="Co dalej na Uniwersytecie Śląskim">
     <h2>Masz już swój konkurs? Następne kroki na UŚ</h2>
     <ul>
       <li>Sprawdź <a href="https://us.edu.pl/pracownik/sprawy-naukowe/strefa-projektow/skladanie-wnioskow-projektowych/" target="_blank" rel="noopener">zasady składania wniosków projektowych</a>.</li>
@@ -426,22 +470,40 @@
       <li>Zobacz <a href="https://us.edu.pl/pracownik/sprawy-naukowe/strefa-projektow/szkolenia-i-spotkania-sieciujace/" target="_blank" rel="noopener">szkolenia i spotkania sieciujące</a>.</li>
     </ul>
   </section>
-  <footer class="stopka">
-    <p>Radar naborów grantowych Uniwersytetu Śląskiego w Katowicach – wersja testowa. Radar pomaga się zorientować, ale nie zastępuje dokumentacji konkursu: przed przygotowaniem wniosku sprawdź ogłoszenie u źródła.</p>
-    <p>Strona nie używa plików cookie. Wybrane konkursy zapamiętuje tylko Twoja przeglądarka.</p>
+  <footer class="stopka" id="stopka">
+    <p><strong>Brakuje konkursu albo widzisz błąd?</strong> Napisz: <a href="mailto:radar@us.edu.pl">radar@us.edu.pl</a></p>
+    <p>Radar grantowy Uniwersytetu Śląskiego w Katowicach – wersja testowa. Pomaga się zorientować, ale nie zastępuje dokumentacji konkursu: przed przygotowaniem wniosku sprawdź ogłoszenie u źródła.</p>
+    <p><span id="stopka-aktualizacja"></span>Strona nie używa plików cookie. Wybrane konkursy zapamiętuje tylko Twoja przeglądarka.</p>
   </footer>
 </main>
 
 <div class="pasek-wybranych" id="pasek-wybranych" hidden>
   <div class="wnetrze">
     <span class="ile-wybranych" id="opis-wybranych"></span>
-    <button type="button" class="przycisk akcent" id="eksport-wybranych">Dodaj do kalendarza</button>
-    <button type="button" class="przycisk jasny" id="link-wybranych">Kopiuj link do wyboru</button>
+    <button type="button" class="przycisk akcent" id="zapisz-wybrane">Zapisz lub wyślij</button>
+    <button type="button" class="przycisk jasny" id="pokaz-wybrane">Pokaż listę</button>
     <button type="button" class="tekstowy" id="wyczysc-wybrane">wyczyść</button>
-    <p class="komunikat" id="komunikat-wybrane" role="status" aria-live="polite"></p>
   </div>
 </div>
 
+<dialog class="zapis" id="zapis" aria-labelledby="zapis-tytul">
+  <div class="zapis-tresc">
+    <h2 id="zapis-tytul">Zapisz lub wyślij</h2>
+    <p id="zapis-opis"></p>
+    <ul class="opcje">
+      <li><button type="button" class="opcja" data-zapis="word"><strong>Dokument Word</strong><span>Lista z terminami, opisami i linkami oraz miejscem na notatki.</span></button></li>
+      <li><button type="button" class="opcja" data-zapis="excel"><strong>Tabela Excel</strong><span>Do sortowania i dopisywania własnych uwag.</span></button></li>
+      <li><button type="button" class="opcja" data-zapis="druk"><strong>PDF lub wydruk</strong><span>Otworzy się okno drukowania. Żeby mieć plik, wybierz w nim „Zapisz jako PDF”.</span></button></li>
+      <li><button type="button" class="opcja" data-zapis="kalendarz"><strong>Terminy do kalendarza</strong><span id="opis-kalendarza"></span></button></li>
+      <li><button type="button" class="opcja" data-zapis="lista"><strong>Skopiuj listę</strong><span>Wkleisz ją do maila, notatek albo czatu.</span></button></li>
+      <li><button type="button" class="opcja" data-zapis="link"><strong>Skopiuj link</strong><span>Otworzy ten sam wybór na innym komputerze albo u kogoś, komu go wyślesz.</span></button></li>
+    </ul>
+    <p class="komunikat" id="komunikat-zapis" role="status" aria-live="polite"></p>
+    <button type="button" class="zapis-zamknij" id="zapis-zamknij" aria-label="Zamknij okno"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+</dialog>
+
+<script src="zapis.js"></script>
 <script>
 (function () {
   "use strict";
@@ -507,11 +569,11 @@
     "ryczałt": ["ryczałt", "Rozliczenie kwotą ryczałtową (lump sum): budżet ustala się z góry dla pakietów prac, a wypłata zależy od ich wykonania, nie od faktur. Budżet wniosku przygotowuje się inaczej niż zwykle."]
   };
   var GWIAZDKA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.9 6.4.7-4.8 4.3 1.4 6.3L12 16.8 6.3 20l1.4-6.3L2.9 9.4l6.4-.7z"/></svg>';
-  var KLUCZ_WYBRANYCH = "radar-naborow-wybrane";
+  var KLUCZ_WYBRANYCH = "radar-naborow-wybrane", KLUCZ_TYTULOW = "radar-naborow-wybrane-tytuly";   // dawna nazwa zostaje, żeby nie zgubić zapisanych wyborów
   var GRUPA_OD = 4;          // tyle tematów jednego naboru z tym samym terminem zwijamy w jedną pozycję
   var WIERSZY_NA_START = 20; // otwieramy kolejne miesiące, dopóki na stronie jest mniej pozycji
 
-  var dane = [], meta = {}, poId = {}, widok = "wszystkie", wybrane = [], zLinku = null, zrodlo = "";
+  var dane = [], meta = {}, poId = {}, widok = "wszystkie", wybrane = [], zakonczone = [], tytulyWybranych = {}, zLinku = null, zLinkuZakonczone = 0, zrodlo = "";
   var otwarteMiesiace = {}, rozwinieteGrupy = {}, wszystkieRozwiniete = false;
   var el = function (id) { return document.getElementById(id); };
   function nowyEl(nazwa, klasa, tekst) {
@@ -560,9 +622,12 @@
     return r.program || "inny";
   }
   function tytulPL(r) { return r.tytul_pl || r.tytul || r.id; }
+  // Tytuł oryginalny pokazujemy pod polskim tłumaczeniem. Przy nazwach własnych (np. ERC Consolidator Grant) byłby powtórzeniem.
+  function tytulOryginalny(r) { return r.tytul_pl && !r.nazwa_wlasna && r.tytul && r.tytul !== r.tytul_pl ? r.tytul : null; }
+  function bezNawiasu(s) { return String(s || "").replace(/ \([^)]*\)$/, ""); }
   // twarde spacje: „w”, „i”, „z” nie zostają na końcu wiersza, a kwota nie rozdziela się od jednostki
   function lamanie(s) {
-    return String(s).replace(/(^|[\s(„])([AaIiOoUuWwZz]) /g, "$1$2\u00a0").replace(/(\d) (?=mln|tys\.|EUR|USD|zł|dni|mies)/g, "$1\u00a0").replace(/(mln|tys\.) (?=zł|EUR|USD)/g, "$1\u00a0");
+    return String(s).replace(/(^|[\s(„])([AaIiOoUuWwZz]) (?=\S)/g, "$1$2\u00a0").replace(/(\d) (?=mln|tys\.|EUR|USD|zł|dni|mies)/g, "$1\u00a0").replace(/(mln|tys\.) (?=zł|EUR|USD)/g, "$1\u00a0");
   }
   // Programy strategiczne Uczelni – znacznik ustawia automat według data/programy_strategiczne.json.
   function strategiczny(r) { return !!r.strategiczny; }
@@ -616,13 +681,15 @@
   function prosty(s) { return String(s || "").toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   function bezpieczny(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   var KONCOWKI = /(?:ego|emu|ymi|imi|ami|iach|ach|iom|om|iej|ej|ych|ich|owi|iem|em|ow|ia|ie|iu|io|ii|ji|a|e|i|o|u|y)$/;
-  var SYNONIMY = { ai: "sztuczn\\w* inteligencj", si: "sztuczn\\w* inteligencj|artificial intelligence" };
+  var AI = "sztuczn\\w* inteligencj|artificial intelligence|(?:^|[^a-z0-9])ai(?![a-z0-9])", SYNONIMY = { ai: AI, si: AI };
   var POMIJANE = { i: 1, w: 1, z: 1, na: 1, "do": 1, dla: 1, o: 1, the: 1, of: 1, and: 1 };
   var nazwyKonkursow = {};   // słowa pisane wersalikami w tytułach (OPUS, SONATA, MAESTRO…) – szukamy ich dokładnie
   function warunki(q) {
     var wynik = [];
     q = q.replace(/["„]([^"”]+)["”]/g, function (_, f) { wynik.push(new RegExp(bezpieczny(prosty(f).trim()))); return " "; });
-    var slowa = prosty(q).split(/[\s,;]+/).filter(Boolean);
+    // „sztuczna inteligencja” w dowolnej odmianie znajduje też tematy, które mają w tytule samo „AI”
+    q = prosty(q).replace(/sztuczn\w* inteligencj\w*/g, function () { wynik.push(new RegExp(AI)); return " "; });
+    var slowa = q.split(/[\s,;]+/).filter(Boolean);
     slowa.forEach(function (s) {
       if (slowa.length > 1 && POMIJANE[s]) return;
       if (/[\d\-_/]/.test(s)) { wynik.push(new RegExp(bezpieczny(s))); return; }
@@ -661,7 +728,7 @@
       data: t, koniec: nastepnyDzien(t),
       tytul: "Termin: " + (zListy(r) ? skrot(r.program) + ": " : "") + tytulPL(r) + etap + (r.orientacyjny ? " (termin orientacyjny)" : ""),
       opis: (r.opis ? r.opis + "\n" : "") + (r.godzina && !r.orientacyjny ? "Termin do godz. " + r.godzina + ".\n" : "") +
-            (zListy(r) ? "" : (r.tytul_pl ? r.tytul + "\n" : "") + r.id + " · " + nazwaProgramu(r) + "\n") + r.link
+            (zListy(r) ? "" : (tytulOryginalny(r) ? r.tytul + "\n" : "") + r.id + " · " + nazwaProgramu(r) + "\n") + r.link
     };
   }
   function zapytanie(o) { return Object.keys(o).map(function (k) { return k + "=" + encodeURIComponent(o[k]); }).join("&"); }
@@ -689,38 +756,125 @@
     linie.push("END:VCALENDAR");
     return linie.map(zawin).join("\r\n") + "\r\n";
   }
-  function pobierzIcs(lista, nazwa) {
-    var url = URL.createObjectURL(new Blob([plikIcs(lista)], { type: "text/calendar;charset=utf-8" }));
+  function pobierzPlik(tresc, typ, nazwa) {
+    var url = URL.createObjectURL(new Blob([tresc], { type: typ }));
     var a = document.createElement("a"); a.href = url; a.download = nazwa;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
   }
+  function pobierzIcs(lista, nazwa) { pobierzPlik(plikIcs(lista), "text/calendar;charset=utf-8", nazwa); }
   function kopiuj(tekst, komunikat, opis) {
-    var gotowe = function () { el(komunikat).textContent = opis; setTimeout(function () { el(komunikat).textContent = ""; }, 6000); };
+    var gotowe = function () { el(komunikat).textContent = opis; setTimeout(function () { if (el(komunikat).textContent === opis) el(komunikat).textContent = ""; }, 8000); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(tekst).then(gotowe, function () { window.prompt("Skopiuj:", tekst); });
     } else { window.prompt("Skopiuj:", tekst); }
   }
 
   // ---------- wybrane ----------
-  function wczytajWybrane() {
-    try { var w = JSON.parse(localStorage.getItem(KLUCZ_WYBRANYCH) || "[]"); return Array.isArray(w) ? w : []; } catch (e) { return []; }
-  }
+  function zPamieci(klucz, puste) { try { return JSON.parse(localStorage.getItem(klucz)) || puste; } catch (e) { return puste; } }
+  function wczytajWybrane() { var w = zPamieci(KLUCZ_WYBRANYCH, []); return Array.isArray(w) ? w : []; }
   function zapiszWybrane() {
-    try { localStorage.setItem(KLUCZ_WYBRANYCH, JSON.stringify(wybrane)); } catch (e) { /* bez pamięci przeglądarki wybór działa do zamknięcia strony */ }
+    // tytuły zostają w pamięci po to, żeby po zakończeniu konkursu powiedzieć, co zniknęło z wyboru
+    var wszystkie = wybrane.concat(zakonczone), tytuly = {};
+    wszystkie.forEach(function (id) { var t = poId[id] ? tytulPL(poId[id]) : tytulyWybranych[id]; if (t) tytuly[id] = t; });
+    tytulyWybranych = tytuly;
+    try { localStorage.setItem(KLUCZ_WYBRANYCH, JSON.stringify(wszystkie)); localStorage.setItem(KLUCZ_TYTULOW, JSON.stringify(tytuly)); }
+    catch (e) { /* bez pamięci przeglądarki wybór działa do zamknięcia strony */ }
   }
   function przelaczWybrany(id) {
     var i = wybrane.indexOf(id);
     if (i >= 0) wybrane.splice(i, 1); else wybrane.push(id);
     zapiszWybrane(); odswiezPasek();
   }
-  function listaWybranych() { return wybrane.map(function (id) { return poId[id]; }).filter(Boolean); }
+  function konkursyZ(lista) {   // kody → konkursy, które jeszcze trwają, w kolejności terminów
+    var dzis = dzisISO(), data = function (r) { return kluczowa(r, dzis).data || "9999-12-31"; };
+    return lista.map(function (id) { return poId[id]; }).filter(function (r) { return r && aktualny(r, dzis); })
+      .sort(function (a, b) { return data(a) < data(b) ? -1 : data(a) > data(b) ? 1 : 0; });
+  }
+  function ileKonkursow(n) { return n + " " + odmiana(n, "konkurs", "konkursy", "konkursów"); }
   function odswiezPasek() {
-    var n = listaWybranych().length;
+    var n = konkursyZ(wybrane).length;
     el("ile-wybranych").textContent = n;
     el("pasek-wybranych").hidden = n === 0;
+    var naLiscie = widok === "wybrane" && !zLinku;
+    el("pokaz-wybrane").hidden = naLiscie; el("wyczysc-wybrane").hidden = !naLiscie;
     document.body.classList.toggle("ma-wybrane", n > 0);
-    el("opis-wybranych").textContent = "Wybrane: " + n + " " + odmiana(n, "konkurs", "konkursy", "konkursów");
+    el("opis-wybranych").textContent = "Wybrane: " + n;
+    el("opis-wybranych").appendChild(nowyEl("span", "dluzej", " " + odmiana(n, "konkurs", "konkursy", "konkursów")));
+  }
+  function otworzWybrane() { widok = "wybrane"; zLinku = null; zapiszAdres(); rysuj(); window.scrollTo(0, 0); }
+
+  // ---------- okno „Zapisz lub wyślij” ----------
+  var doZapisania = [], WKLEJ = window.matchMedia("(pointer: coarse)").matches ? "" : " (Ctrl+V)";
+  function otworzZapis(lista, zCudzegoLinku) {
+    doZapisania = lista;
+    var bezTerminu = lista.filter(function (r) { return !najblizszy(r, dzisISO()); }).length, kalendarz = document.querySelector('[data-zapis="kalendarz"]');
+    el("zapis-opis").textContent = (zCudzegoLinku ? "Wybór z linku: " : "Wybrane: ") + ileKonkursow(lista.length) + "." +
+      (zCudzegoLinku ? "" : " Ta przeglądarka pamięta je w zakładce „Wybrane”. Jeśli chcesz mieć je też gdzie indziej:");
+    kalendarz.disabled = bezTerminu === lista.length;
+    el("opis-kalendarza").textContent = kalendarz.disabled ? "Wybrane konkursy przyjmują wnioski w dowolnym terminie – nie ma czego dodać."
+      : "Jeden plik. Otwórz go po pobraniu, a terminy trafią do Outlooka albo kalendarza w telefonie." + (bezTerminu ? " Pominie " + ileKonkursow(bezTerminu) + " bez terminu." : "");
+    el("komunikat-zapis").textContent = "";
+    if (el("zapis").showModal) el("zapis").showModal(); else el("zapis").setAttribute("open", "");
+  }
+  function zamknijZapis() { if (el("zapis").close) el("zapis").close(); else el("zapis").removeAttribute("open"); }
+  function linkWyboru(lista) { return location.origin + location.pathname + "?wybrane=" + lista.map(function (r) { return encodeURIComponent(r.id); }).join(","); }
+  function doZapisu(r) {        // jeden konkurs w postaci tekstów – dla Worda, Excela i listy do wklejenia
+    var dzis = dzisISO(), k = kluczowa(r, dzis), i = indeksTerminu(r, dzis), terminy = r.terminy || [], etapy = r.etapy || [], kto = dlaKogo(r);
+    var dopiski = [], kwoty = [], dalej = [], jestTermin = k.rodzaj === "termin", godzina = jestTermin && r.godzina && !r.orientacyjny ? r.godzina : null;
+    if (godzina) dopiski.push("do godz. " + godzina);
+    if (r.orientacyjny) dopiski.push("termin orientacyjny");
+    if (jestTermin && etapy[i]) dopiski.push(etapy[i]);
+    for (var j = i + 1; jestTermin && j < terminy.length; j++) dalej.push(dataPL(terminy[j]) + " – " + (etapy[j] || "drugi etap"));
+    if (r.budzet_tekst) kwoty.push("budżet: " + r.budzet_tekst);
+    if (r.kwota_max_eur) kwoty.push(zakres(r.kwota_min_eur, r.kwota_max_eur) + " na projekt");
+    if (r.budzet_eur) kwoty.push("budżet tematu " + kwota(r.budzet_eur));
+    return {
+      data: jestTermin ? k.data : null, godzina: godzina, dopiski: dopiski, etap: jestTermin ? etapy[i] : null, dalej: dalej,
+      termin: jestTermin ? dataPL(k.data) : k.rodzaj === "od" ? "od " + dataPL(k.data) : "w dowolnym terminie",
+      tytul: tytulPL(r), oryginal: tytulOryginalny(r), kod: r.zrodlo === "ue" ? r.id : null, instytucja: nazwaProgramu(r), dlaKogo: kto ? kto[0] : null,
+      kwoty: kwoty.join(", "), opis: zListy(r) ? r.opis : null, link: r.link,
+      stan: r.orientacyjny ? "termin orientacyjny" : r.status === "zapowiedziany" ? (r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany") : r.ciagly ? "wnioski na bieżąco" : "nabór trwa"
+    };
+  }
+  function zestawDoZapisu() {
+    return {
+      tytul: "Wybrane konkursy grantowe", podtytul: "Radar grantowy · Uniwersytet Śląski w Katowicach · stan na " + dataPL(dzisISO()),
+      uwaga: "Terminy i warunki mogą się zmienić – zanim zaczniesz pisać wniosek, sprawdź ogłoszenie u źródła.",
+      adres: linkWyboru(doZapisania), konkursy: doZapisania.map(doZapisu)
+    };
+  }
+  function skopiujListe() {
+    var ul = nowyEl("ul"), tekst = [], gotowe = "Lista jest w schowku – wklej ją" + WKLEJ + " do maila, Worda albo notatek.";
+    doZapisania.map(doZapisu).forEach(function (k) {
+      var li = nowyEl("li"), a = nowyEl("a", "", k.tytul), wiersz = k.termin + (k.dopiski.length ? " (" + k.dopiski.join(", ") + ")" : "") + " · " + k.instytucja;
+      a.href = k.link; li.appendChild(nowyEl("strong")).appendChild(a); li.appendChild(nowyEl("br")); li.appendChild(document.createTextNode(wiersz)); ul.appendChild(li);
+      tekst.push(k.tytul + "\n" + wiersz + "\n" + k.link);
+    });
+    if (!(navigator.clipboard && navigator.clipboard.write && window.ClipboardItem)) { kopiuj(tekst.join("\n\n"), "komunikat-zapis", gotowe); return; }
+    navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([ul.outerHTML], { type: "text/html" }), "text/plain": new Blob([tekst.join("\n\n")], { type: "text/plain" }) })])
+      .then(function () { el("komunikat-zapis").textContent = gotowe; }, function () { kopiuj(tekst.join("\n\n"), "komunikat-zapis", gotowe); });
+  }
+  function drukujWybrane() {
+    widok = "wybrane"; otwarteMiesiace = {}; wszystkieRozwiniete = true;
+    zapiszAdres(); rysuj(); zamknijZapis();
+    var tytulStrony = document.title, przywroc = function () { document.title = tytulStrony; wszystkieRozwiniete = false; window.removeEventListener("afterprint", przywroc); };
+    window.addEventListener("afterprint", przywroc);
+    document.title = nazwaPliku("wybrane konkursy");   // pod tą nazwą przeglądarka zaproponuje plik PDF
+    setTimeout(function () { window.print(); }, 60);
+  }
+  function nazwaPliku(co, rozszerzenie) { return "Radar grantowy - " + co + " " + dzisISO() + (rozszerzenie ? "." + rozszerzenie : ""); }
+  function zapisz(jak) {
+    var pobrano = function (nazwa) { el("komunikat-zapis").textContent = "Pobrano plik „" + nazwa + "”. Zwykle trafia do folderu „Pobrane”."; }, nazwa;
+    if (jak === "druk") return drukujWybrane();
+    if (jak === "lista") return skopiujListe();
+    if (jak === "link") return kopiuj(linkWyboru(doZapisania), "komunikat-zapis", "Link jest w schowku – wklej go" + WKLEJ + " tam, gdzie chcesz go zachować albo wysłać.");
+    try {
+      if (jak === "word") pobierzPlik(ZapisRadaru.word(zestawDoZapisu()), ZapisRadaru.TYP_WORD, nazwa = nazwaPliku("wybrane konkursy", "docx"));
+      if (jak === "excel") pobierzPlik(ZapisRadaru.excel(zestawDoZapisu()), ZapisRadaru.TYP_EXCEL, nazwa = nazwaPliku("wybrane konkursy", "xlsx"));
+      if (jak === "kalendarz") pobierzIcs(doZapisania, nazwa = nazwaPliku("terminy", "ics"));
+      pobrano(nazwa);
+    } catch (e) { el("komunikat-zapis").textContent = "Nie udało się przygotować pliku. Odśwież stronę albo wybierz inny sposób zapisu."; }
   }
 
   // ---------- filtry w adresie strony ----------
@@ -740,7 +894,7 @@
     if (zrodlo) p.set("konkursy", zrodlo);
     Object.keys(POLA_WYBORU).forEach(function (k) { if (el(POLA_WYBORU[k]).checked) p.set(k, "1"); });
     if (widok !== "wszystkie") p.set("widok", widok);
-    if (zLinku) p.set("wybrane", zLinku.join(","));
+    if (zLinku && zLinku.length) p.set("wybrane", zLinku.join(","));
     var q = p.toString().replace(/%2C/g, ",");
     history.replaceState(null, "", location.pathname + (q ? "?" + q : ""));
   }
@@ -755,8 +909,9 @@
     if (["strategiczne", "wybrane"].indexOf(p.get("widok")) >= 0) widok = p.get("widok");
     if (p.get("q") && !p.has("okres")) el("f-okres").value = "";
     if (p.get("wybrane")) {
-      zLinku = p.get("wybrane").split(",").filter(function (id) { return poId[id]; });
-      if (zLinku.length) widok = "wybrane"; else zLinku = null;
+      var kody = p.get("wybrane").split(",").filter(Boolean);
+      zLinku = konkursyZ(kody).map(function (r) { return r.id; });
+      zLinkuZakonczone = kody.length - zLinku.length; widok = "wybrane";
     }
     if (DODATKOWE.some(function (k) { return p.get(k); }) || DODATKOWE_WYBORU.some(function (k) { return p.get(k) === "1"; })) pokazWiecej(true);
   }
@@ -836,16 +991,15 @@
   function rysuj() {
     var dzis = dzisISO(), f = stanFiltrow(dzis);
     document.querySelectorAll(".widok").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-widok") === widok)); });
-    var wynik = widok === "wybrane"
-      ? (zLinku || wybrane).map(function (id) { return poId[id]; }).filter(function (r) { return r && aktualny(r, dzis); })
-      : filtruj(dzis, f);
+    var wynik = widok === "wybrane" ? konkursyZ(zLinku || wybrane) : filtruj(dzis, f);
 
     odswiezLiczniki(dzis, f);
     opisZakladki();
     el("filtry").hidden = widok === "wybrane";
     el("dalej-wybrane").hidden = !(widok === "wybrane" && !zLinku && wynik.length);
     podsumuj(wynik, dzis, f);
-    banerLinku();
+    banerLinku(); banerZakonczonych(); odswiezPasek();
+    el("opis-wydruku").textContent = (widok === "wybrane" ? "Wybrane konkursy" : widok === "strategiczne" ? "Konkursy strategiczne dla Uczelni" : "Lista konkursów") + ", stan na " + dataPL(dzis) + ". Terminy i warunki mogą się zmienić – przed przygotowaniem wniosku sprawdź ogłoszenie u źródła.";
 
     var lista = el("lista");
     lista.textContent = "";
@@ -895,27 +1049,45 @@
     u.hidden = !(ukryte && (f.warunki.length || f.program || f.rodzaj));
     u.textContent = "pokaż też " + ukryte + " " + odmiana(ukryte, "ukryty", "ukryte", "ukrytych") + " (zwykle nie dla uczelni)";
     el("wyczysc").hidden = widok === "wybrane" || !(liczbaFiltrow() || el("f-tekst").value);
+    el("kopiuj-widok").hidden = widok === "wybrane";   // ten link pokazałby odbiorcy jego własną listę; wybór wysyła się z okna „Zapisz lub wyślij”
   }
 
   function banerLinku() {
     var baner = el("baner-linku");
     baner.hidden = !(widok === "wybrane" && zLinku);
     if (baner.hidden) return;
-    baner.textContent = "Ten link zawiera wybór " + zLinku.length + " " + odmiana(zLinku.length, "konkursu", "konkursów", "konkursów") + ".";
+    var n = zLinku.length, z = zLinkuZakonczone;
+    baner.textContent = !n ? "Konkursy z tego linku już się zakończyły." : "Ten link zawiera wybór " + n + " " + odmiana(n, "konkursu", "konkursów", "konkursów") + "." +
+      (z ? " " + z + " " + odmiana(z, "inny już się zakończył", "inne już się zakończyły", "innych już się zakończyło") + "." : "");
+    if (!n) return;
     var b1 = nowyEl("button", "przycisk", "Dodaj do moich wybranych"); b1.type = "button";
     b1.addEventListener("click", function () {
       zLinku.forEach(function (id) { if (wybrane.indexOf(id) < 0) wybrane.push(id); });
-      zLinku = null; zapiszWybrane(); odswiezPasek(); zapiszAdres(); rysuj();
+      zLinku = null; zapiszWybrane(); zapiszAdres(); rysuj();
     });
-    var b2 = nowyEl("button", "przycisk jasny", "Dodaj je do kalendarza"); b2.type = "button";
-    b2.addEventListener("click", function () { pobierzIcs(zLinku.map(function (id) { return poId[id]; }).filter(Boolean), "radar-naborow-wybor.ics"); });
+    var b2 = nowyEl("button", "przycisk jasny", "Zapisz lub wyślij"); b2.type = "button";
+    b2.addEventListener("click", function () { otworzZapis(konkursyZ(zLinku), true); });
     baner.appendChild(b1); baner.appendChild(b2);
+  }
+  function banerZakonczonych() {   // konkursy, które skończyły się od czasu, gdy ktoś je wybrał
+    var baner = el("baner-zakonczonych"), n = zakonczone.length;
+    baner.hidden = !(widok === "wybrane" && !zLinku && n);
+    if (baner.hidden) return;
+    var tytuly = zakonczone.map(function (id) { return tytulyWybranych[id]; }).filter(Boolean);
+    baner.textContent = tytuly.length === n ? "Z Twojego wyboru " + odmiana(n, "zakończył się", "zakończyły się", "zakończyły się") + ": " + tytuly.join("; ") + "."
+      : n + " " + odmiana(n, "konkurs", "konkursy", "konkursów") + " z Twojego wyboru już się " + odmiana(n, "zakończył", "zakończyły", "zakończyło") + ".";
+    var b = nowyEl("button", "przycisk jasny", "Usuń z wyboru"); b.type = "button";
+    b.addEventListener("click", function () { zakonczone = []; zapiszWybrane(); rysuj(); });
+    baner.appendChild(b);
   }
 
   function pustaLista(lista, dzis, f) {
     var d = nowyEl("div", "pusto");
     if (widok === "wybrane") {
-      d.appendChild(nowyEl("p", "", "Nie masz jeszcze wybranych konkursów. Zaznacz gwiazdką te, które Cię interesują."));
+      if (zLinku) {
+        var w = nowyEl("button", "przycisk", "Pokaż wszystkie konkursy"); w.type = "button";
+        w.addEventListener("click", function () { widok = "wszystkie"; zLinku = null; zapiszAdres(); rysuj(); }); d.appendChild(w);
+      } else d.appendChild(nowyEl("p", "", "Nie masz jeszcze wybranych konkursów. Zaznacz gwiazdką te, które Cię interesują – potem zapiszesz je w Wordzie, Excelu, PDF-ie albo kalendarzu."));
       lista.appendChild(d); return;
     }
     d.appendChild(nowyEl("p", "", "Brak konkursów, które spełniają wszystkie warunki."));
@@ -926,6 +1098,7 @@
       d.appendChild(b); d.appendChild(document.createTextNode(" "));
     }
     var c = nowyEl("button", "przycisk jasny", "Wyczyść filtry"); c.type = "button"; c.addEventListener("click", wyczyscFiltry); d.appendChild(c);
+    var brak = nowyEl("p", "brakuje", "Znasz konkurs, którego tu brakuje? Napisz: "), m = nowyEl("a", "", "radar@us.edu.pl"); m.href = "mailto:radar@us.edu.pl"; brak.appendChild(m); d.appendChild(brak);
     lista.appendChild(d);
   }
 
@@ -981,15 +1154,19 @@
     var pilne = wGrupie ? null : znacznikPilnosci(k, dzis, r.orientacyjny);
     if (pilne) gora.appendChild(pilne);
     if (nowy(r, dzis)) gora.appendChild(znacznik("nowość", "nowy"));
+    if (r.nie_dla_uczelni) gora.appendChild(znacznik("zwykle nie dla uczelni", null, "Wniosek składają tu zwykle inne podmioty, np. firmy, samorządy albo instytucje wskazane przez państwo. Dokładne warunki podaje ogłoszenie."));
     if (r.orientacyjny) gora.appendChild(znacznik("termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."));
     else if (r.status === "zapowiedziany" && k.rodzaj !== "od") gora.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
     if (r.ciagly) gora.appendChild(znacznik("wnioski na bieżąco", null, "Wnioski można składać przez cały okres naboru i są rozpatrywane w miarę wpływu – nie trzeba czekać do terminu. Nabór może się skończyć wcześniej, gdy wyczerpią się środki lub miejsca."));
     if (r.partnerstwo) gora.appendChild(znacznik("partnerstwo europejskie", null, "Nabór partnerstwa europejskiego " + r.partnerstwo + ", współfinansowanego z II filaru Horyzontu Europa. Polskie zespoły finansuje " + (r.program_nazwa || r.program) + " i to z tą instytucją podpisuje się umowę."));
     if (gora.childNodes.length) tresc.appendChild(gora);
 
-    var h3 = nowyEl(wGrupie ? "h4" : "h3", "tytul"), a = nowyEl("a", "", lamanie(tytulPL(r)));
+    var tytul = tytulPL(r);
+    // w grupie „Capacity Building in Higher Education (…)” wyjaśnienie z nawiasu wystarczy raz, w nazwie naboru
+    if (wGrupie && r.nazwa_wlasna && r.nabor_pl && tytul.indexOf(bezNawiasu(r.nabor_pl)) === 0) tytul = bezNawiasu(tytul);
+    var h3 = nowyEl(wGrupie ? "h4" : "h3", "tytul"), a = nowyEl("a", "", lamanie(tytul));
     a.href = r.link; a.target = "_blank"; a.rel = "noopener"; h3.appendChild(a); tresc.appendChild(h3);
-    if (r.tytul_pl && r.tytul && r.tytul !== r.tytul_pl) { var o = nowyEl("p", "oryginal", r.tytul); o.lang = "en"; tresc.appendChild(o); }
+    if (tytulOryginalny(r)) { var o = nowyEl("p", "oryginal", r.tytul); o.lang = "en"; tresc.appendChild(o); }
     if (zListy(r) && r.opis) tresc.appendChild(opisNaboru(r.opis));
     tresc.appendChild(fakty(r, k, i, dzis, wGrupie));
     art.appendChild(tresc);
@@ -1027,8 +1204,9 @@
     };
     var kto = dlaKogo(r);
     if (kto && !(wGrupie && r.dla_kogo.join() === "K")) dodaj(kto[0], kto[1]);
-    if (!wGrupie && r.zrodlo === "ue" && (r.nabor_pl || r.obszar_pl)) dodaj(r.nabor_pl || r.obszar_pl);
-    if (wGrupie && r.obszar_pl) dodaj(r.obszar_pl);
+    // nazwa naboru lub obszaru – chyba że powtarzałaby tytuł
+    var zakresTematu = wGrupie ? r.obszar_pl : r.nabor_pl || r.obszar_pl;
+    if (r.zrodlo === "ue" && zakresTematu && !r.nazwa_wlasna && tytulPL(r).indexOf(bezNawiasu(zakresTematu)) !== 0) dodaj(zakresTematu);
     var rk = rodzajKod(r);
     if (rk) dodaj(RODZAJE[rk][0], RODZAJE[rk][1]);
     if (k.rodzaj === "termin" && etapy.length) {
@@ -1043,7 +1221,7 @@
     ["Widening", "SSH", "FSTP", "ryczałt"].forEach(function (fl) { if ((r.flagi || []).indexOf(fl) >= 0) dodaj(FLAGI[fl][0], FLAGI[fl][1]); });
     if (r.zrodlo === "ue") dodaj(r.id);
     else if (r.sprawdzono) dodaj("sprawdzono " + dataKrotko(r.sprawdzono));
-    if (k.rodzaj === "termin") { var li = nowyEl("li"); li.appendChild(menuKalendarza(r, i)); ul.appendChild(li); }
+    if (k.rodzaj === "termin") { var li = nowyEl("li", "z-menu"); li.appendChild(menuKalendarza(r, i)); ul.appendChild(li); }
     return ul;
   }
 
@@ -1139,16 +1317,6 @@
     var r = dni(iso, dzisISO());
     return r === 0 ? "dziś" : r === 1 ? "wczoraj" : dataPL(iso);
   }
-  function naglowekLiczb(dlaUczelni, dzis) {
-    var p = el("liczby"), otwarte = dlaUczelni.filter(function (r) { return r.status === "otwarty"; }).length;
-    var bliskie = dlaUczelni.filter(function (r) { var t = najblizszy(r, dzis); return t && !r.orientacyjny && dni(dzis, t) <= 30; }).length;
-    p.textContent = "";
-    p.appendChild(nowyEl("strong", "", otwarte));
-    p.appendChild(document.createTextNode(" " + odmiana(otwarte, "otwarty konkurs", "otwarte konkursy", "otwartych konkursów") + " · "));
-    p.appendChild(nowyEl("strong", "", bliskie));
-    p.appendChild(document.createTextNode(" " + odmiana(bliskie, "termin", "terminy", "terminów") + " w ciągu 30 dni"));
-    if (meta.aktualizacja) p.appendChild(nowyEl("span", "dopisek", " · aktualizacja: " + opisAktualizacji(meta.aktualizacja)));
-  }
 
   function ustawDymek(e) {
     var t = e.target.closest && e.target.closest(".objasniany");
@@ -1167,6 +1335,10 @@
 
   function start() {
     legenda();
+    ["o-radarze", "zapis", "dalej-wybrane", "co-dalej", "stopka"].forEach(function (id) {
+      var teksty = document.createTreeWalker(el(id), NodeFilter.SHOW_TEXT), t;
+      while ((t = teksty.nextNode())) t.nodeValue = lamanie(t.nodeValue);
+    });
     document.addEventListener("mouseover", ustawDymek);
     document.addEventListener("focusin", ustawDymek);
     document.addEventListener("click", function (e) {
@@ -1192,14 +1364,14 @@
     document.querySelectorAll(".widok").forEach(function (b) {
       b.addEventListener("click", function () { widok = b.getAttribute("data-widok"); if (widok !== "wybrane") zLinku = null; otwarteMiesiace = {}; wszystkieRozwiniete = false; zapiszAdres(); rysuj(); });
     });
-    el("eksport-wybranych").addEventListener("click", function () { pobierzIcs(listaWybranych(), "radar-naborow-wybrane.ics"); });
-    el("link-wybranych").addEventListener("click", function () {
-      kopiuj(location.origin + location.pathname + "?wybrane=" + wybrane.map(encodeURIComponent).join(","), "komunikat-wybrane",
-        "Skopiowano link – osoba, która go otworzy, zobaczy Twój wybór i doda go do swojego kalendarza.");
-    });
+    el("zapisz-wybrane").addEventListener("click", function () { otworzZapis(konkursyZ(wybrane), false); });
+    el("pokaz-wybrane").addEventListener("click", otworzWybrane);
+    el("zapis-zamknij").addEventListener("click", zamknijZapis);
+    el("zapis").addEventListener("click", function (e) { if (e.target === el("zapis")) zamknijZapis(); });   // kliknięcie poza oknem
+    document.querySelectorAll("[data-zapis]").forEach(function (b) { b.addEventListener("click", function () { zapisz(b.getAttribute("data-zapis")); }); });
     el("wyczysc-wybrane").addEventListener("click", function () {
       if (!window.confirm("Wyczyścić listę wybranych konkursów?")) return;
-      wybrane = []; zapiszWybrane(); odswiezPasek(); rysuj();
+      wybrane = []; zapiszWybrane(); rysuj();
     });
 
     Promise.all([
@@ -1211,13 +1383,19 @@
         poId[r.id] = r;
         if (zListy(r)) (r.tytul.match(/[A-ZĄĆĘŁŃÓŚŹŻ]{4,}/g) || []).forEach(function (s) { nazwyKonkursow[prosty(s)] = 1; });
       });
-      wybrane = wybrane.filter(function (id) { return poId[id]; });
       var dzis = dzisISO(), aktualne = dane.filter(function (r) { return aktualny(r, dzis); });
-      naglowekLiczb(aktualne.filter(function (r) { return !r.nie_dla_uczelni; }), dzis);
+      tytulyWybranych = zPamieci(KLUCZ_TYTULOW, {});
+      zakonczone = wybrane.filter(function (id) { return !(poId[id] && aktualny(poId[id], dzis)); });
+      wybrane = wybrane.filter(function (id) { return zakonczone.indexOf(id) < 0; });
+      if (wybrane.length) zapiszWybrane();
       if (meta.aktualizacja) {
         var przeglad = (meta.przeglad && meta.przeglad.data) || (meta.krajowe && meta.krajowe.sprawdzono);
         el("o-aktualizacja").textContent = "Ostatnia aktualizacja: " + opisAktualizacji(meta.aktualizacja) + "." +
           (przeglad ? " Ostatni przegląd ogłoszeń przez asystenta AI: " + dzienWzgledny(przeglad) + "." : "");
+        el("stopka-aktualizacja").textContent = "Ostatnia aktualizacja danych: " + opisAktualizacji(meta.aktualizacja) + ". ";
+        var stare = (Date.now() - new Date(meta.aktualizacja)) / 864e5 > 3;
+        el("baner-nieaktualne").hidden = !stare;
+        if (stare) el("baner-nieaktualne").textContent = "Uwaga: dane nie odświeżyły się od " + opisAktualizacji(meta.aktualizacja) + ". Może brakować najnowszych konkursów.";
       }
       var liczby = {}, rodzaje = {};
       aktualne.forEach(function (r) {
@@ -1240,7 +1418,7 @@
       document.querySelectorAll(".segmenty button").forEach(function (b) {
         b.addEventListener("click", function () { zrodlo = b.getAttribute("data-zrodlo"); zmianaFiltrow(); });
       });
-      odswiezPasek(); zapiszAdres(); rysuj();
+      zapiszAdres(); rysuj();
       var waski = window.matchMedia("(max-width: 640px)"); // po obrocie telefonu lub zmianie okna opisy skracamy od nowa
       if (waski.addEventListener) waski.addEventListener("change", rysuj);
     }).catch(function () {
