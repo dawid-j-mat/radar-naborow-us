@@ -810,7 +810,7 @@
     doZapisania = lista;
     var bezTerminu = lista.filter(function (r) { return !najblizszy(r, dzisISO()); }).length, kalendarz = document.querySelector('[data-zapis="kalendarz"]');
     el("zapis-opis").textContent = (zCudzegoLinku ? "Wybór z linku: " : "Wybrane: ") + ileKonkursow(lista.length) + "." +
-      (zCudzegoLinku ? "" : " Ta przeglądarka pamięta je w zakładce „Wybrane”. Jeśli chcesz mieć je też gdzie indziej:");
+      (zCudzegoLinku ? "" : " Ta przeglądarka pamięta Twój wybór w zakładce „Wybrane”. Jeśli chcesz mieć go też gdzie indziej:");
     kalendarz.disabled = bezTerminu === lista.length;
     el("opis-kalendarza").textContent = kalendarz.disabled ? "Wybrane konkursy przyjmują wnioski w dowolnym terminie – nie ma czego dodać."
       : "Jeden plik. Otwórz go po pobraniu, a terminy trafią do Outlooka albo kalendarza w telefonie." + (bezTerminu ? " Pominie " + ileKonkursow(bezTerminu) + " bez terminu." : "");
