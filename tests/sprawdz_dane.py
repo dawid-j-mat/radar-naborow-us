@@ -36,6 +36,11 @@ def main():
     with open(os.path.join(KAT, "data", "tytuly_pl.json"), encoding="utf-8") as f:
         polskie = json.load(f)
     uwagi += [f"tytuly_pl.json: {i} bez pola en albo pl" for i, t in polskie["tytuly"].items() if not (t.get("en") and t.get("pl"))]
+    uwagi += [f"tytuly_pl.json: {i} – nazwa własna bez wyjaśnienia po polsku w nawiasie" for i, t in polskie["tytuly"].items()
+              if t.get("nazwa") and not re.search(r" \([^)]+\)", t.get("pl") or "")]
+    uwagi += [f"tytuly_pl.json: {i} – pauza (—) zamiast półpauzy (–)" for i, t in polskie["tytuly"].items() if "—" in (t.get("pl") or "")]
+    wylaczone = (kal.wczytaj_json(os.path.join(KAT, "data", "nie_dla_uczelni.json"), {}) or {}).get("tematy") or {}
+    uwagi += [f"nie_dla_uczelni.json: {i} bez powodu" for i, powod in wylaczone.items() if not powod]
     do_tlumaczenia = kal.wczytaj_json(os.path.join(KAT, "data", "tytuly_do_tlumaczenia.json"), []) or []
     if do_tlumaczenia:
         uwagi.append(f"tematy UE bez aktualnego polskiego tytułu: {len(do_tlumaczenia)} (data/tytuly_do_tlumaczenia.json)")

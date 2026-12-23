@@ -156,7 +156,7 @@ def test_przebieg():
             assert teksty[plik].startswith("BEGIN:VCALENDAR") and "\r\n" in teksty[plik]
         # dawny adres subskrypcji pokazuje to samo co nowy
         assert teksty["kalendarz-najwazniejsze.ics"] == teksty["kalendarz-strategiczne.ics"]
-        assert "X-WR-CALNAME:Radar naborów UŚ – programy strategiczne" in teksty["kalendarz-strategiczne.ics"]
+        assert "X-WR-CALNAME:Radar grantowy UŚ – programy strategiczne" in teksty["kalendarz-strategiczne.ics"]
         assert 0 < meta["kalendarze"]["kalendarz-strategiczne.ics"] < meta["kalendarze"]["kalendarz.ics"]
         assert meta["strategiczne"]["ue"] == 4 and meta["strategiczne"]["krajowe"] == 0, meta["strategiczne"]
         assert "zarządzenia nr 113" in meta["strategiczne"]["podstawa_krotko"]
@@ -273,7 +273,10 @@ def test_dla_kogo_i_polskie_tytuly():
         with open(os.path.join(kal.DANE, "tytuly_pl.json"), "w", encoding="utf-8") as f:
             json.dump({"nabory": {"HORIZON-CL2-2027-01": "Klaster 2"}, "obszary": {"Democracy and Governance": "demokracja"},
                        "tytuly": {"HORIZON-CL2-2027-01-DEMO-01": {"en": "Democracy A", "pl": "Demokracja A"},
-                                  "HORIZON-CL2-2027-01-DEMO-02": {"en": "Dawny tytuł", "pl": "Nieaktualne"}}}, f)
+                                  "HORIZON-CL2-2027-01-DEMO-02": {"en": "Dawny tytuł", "pl": "Nieaktualne", "nazwa": True},
+                                  "CREA-MEDIA-2027-FILMDIST": {"en": "Films", "pl": "Films (filmy)", "nazwa": True, "szukaj": "dystrybucja"}}}, f)
+        with open(os.path.join(kal.DANE, "nie_dla_uczelni.json"), "w", encoding="utf-8") as f:
+            json.dump({"tematy": {"HORIZON-CL2-2027-01-DEMO-02": "tylko dla firm"}}, f)
         kal.main(DZIS)
         strona = {r["id"]: r for r in json.load(open(os.path.join(kal.STRONA, "nabory.json"), encoding="utf-8"))}
         assert "HORIZON-NEB-2027-01-X-CANCELLED" not in strona and "NCN-ZLE" not in strona, sorted(strona)
@@ -283,8 +286,13 @@ def test_dla_kogo_i_polskie_tytuly():
         assert demo["tytul"] == "Democracy A" and demo["tytul_pl"] == "Demokracja A" and demo["nabor_pl"] == "Klaster 2" and demo["obszar_pl"] == "demokracja"
         assert "tytul_pl" not in strona["HORIZON-CL2-2027-01-DEMO-02"]          # tytuł oryginalny zmieniony → tłumaczenie do poprawy
         do_tlumaczenia = [t["id"] for t in json.load(open(os.path.join(kal.DANE, "tytuly_do_tlumaczenia.json"), encoding="utf-8"))]
-        assert do_tlumaczenia == ["HORIZON-CL2-2027-01-DEMO-02", "ERC-2027-COG", "CREA-MEDIA-2027-FILMDIST"], do_tlumaczenia
+        assert do_tlumaczenia == ["HORIZON-CL2-2027-01-DEMO-02", "ERC-2027-COG"], do_tlumaczenia
         assert strona["CREA-MEDIA-2027-FILMDIST"].get("nie_dla_uczelni") and not demo.get("nie_dla_uczelni")
+        assert strona["HORIZON-CL2-2027-01-DEMO-02"].get("nie_dla_uczelni")     # pojedynczy temat z data/nie_dla_uczelni.json
+        # nazwa własna zostaje po angielsku; przy zmienionym tytule oryginalnym oznaczenie znika razem z tłumaczeniem
+        assert strona["CREA-MEDIA-2027-FILMDIST"].get("nazwa_wlasna") and not demo.get("nazwa_wlasna")
+        assert "nazwa_wlasna" not in strona["HORIZON-CL2-2027-01-DEMO-02"]
+        assert strona["CREA-MEDIA-2027-FILMDIST"]["slowa"].startswith("dystrybucja") and "szukaj_pl" not in strona["CREA-MEDIA-2027-FILMDIST"]
         assert strona["ERC-2027-COG"]["dla_kogo"] == ["M", "B"] and demo["dla_kogo"] == ["K"]
         ics = open(os.path.join(kal.STRONA, "kalendarz.ics"), encoding="utf-8").read().replace("\r\n ", "")
         assert "Horyzont Europa: Klaster 2 – termin (2 tematy)" in ics and "Demokracja A" in ics, ics[:800]

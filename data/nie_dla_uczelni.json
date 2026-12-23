@@ -1,0 +1,14 @@
+{
+ "opis": "Tematy z Portalu Funding & Tenders, w których Uniwersytet Śląski ani jego pracownicy nie mogą złożyć wniosku – ani samodzielnie, ani jako członek konsorcjum. Strona domyślnie je ukrywa (opcja w „Więcej filtrów”). Klucz to kod tematu, wartość – powód. Uzupełnia asystent AI (agent/INSTRUKCJA.md, krok 5c); całe rodziny konkursów są w NIE_DLA_UCZELNI w scripts/kalendarz.py.",
+ "tematy": {
+  "CERV-2027-CITIZENS-TOWN-NT": "wnioskują miasta, samorządy i ich organizacje",
+  "CERV-2027-EQUAL-RESTRICTED": "tylko organy administracji publicznej",
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC": "tylko krajowe ośrodki koordynacji cyberbezpieczeństwa",
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH": "tylko krajowe centra cyberbezpieczeństwa wskazane przez państwa",
+  "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH": "tylko podmioty wyznaczone przez państwo",
+  "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC": "tylko krajowe ośrodki uznawania wykształcenia (w Polsce NAWA)",
+  "ERASMUS-JMO-2027-OFET-LEARNING-EU": "wnioskują szkoły i placówki kształcenia zawodowego",
+  "EU4H-2027-SANTE-OG": "dotacje na działalność pozarządowych organizacji zdrowotnych",
+  "HORIZON-WIDERA-2027-01-WIDENING-01": "tylko małe i średnie firmy"
+ }
+}

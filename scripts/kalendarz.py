@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Radar naborów UŚ – składa kalendarz: tematy UE z automatu + nabory krajowe z pliku CSV.
+"""Radar grantowy UŚ – składa kalendarz: tematy UE z automatu + nabory krajowe z pliku CSV.
 
 Tylko dane publiczne. Uruchamiany po pobierz_nabory.py (GitHub Actions) i po każdej zmianie data/krajowe.csv.
 
@@ -266,6 +266,7 @@ def dziedziny_ue(r):
 
 # Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (dla firm, państw, producentów i dystrybutorów filmów,
 # organizacji pomocowych). Strona domyślnie je pomija, a pokazuje po zaznaczeniu opcji w filtrach.
+# Tu są całe rodziny konkursów; pojedyncze tematy z powodem wyłączenia zbiera data/nie_dla_uczelni.json.
 NIE_DLA_UCZELNI = re.compile(
     r"^(INNOVFUND|JTM|HUMA|ESC|UCPM|ED-|PPPA-SPORT|EDF-EDIP|HORIZON-EIC-\d{4}-(ACCELERATOR|STEP|DEFENCE)|DIGITAL-JU-SME"
     r"|CREA-MEDIA-\d{4}-(TVONLINE|FILMOVE|FILMDIST|FILMSALES|CINNET|DEVVGIM|DEVSLATE|DEVMINISLATE|CODEV|FEST|MARKETNET|SUBOTT|VODMOD))")
@@ -480,16 +481,21 @@ def main(dzis=None):
     if odwolane:
         log(f"UE: pominięte tematy odwołane: {', '.join(odwolane)}")
     polskie = wczytaj_json(os.path.join(DANE, "tytuly_pl.json"), {}) or {}
+    wylaczone = (wczytaj_json(os.path.join(DANE, "nie_dla_uczelni.json"), {}) or {}).get("tematy") or {}
     bez_polskiego = []
     for r in tematy_ue:
         r["tytul"] = bez_twardych_spacji(r.get("tytul"))
         r["filary"] = filary_tematu(r)
         r["dla_kogo"] = dla_kogo_ue(r)
-        if NIE_DLA_UCZELNI.match(r["id"]):
+        if NIE_DLA_UCZELNI.match(r["id"]) or r["id"] in wylaczone:
             r["nie_dla_uczelni"] = True
         wpis = (polskie.get("tytuly") or {}).get(r["id"]) or {}
         if wpis.get("pl") and bez_twardych_spacji(wpis.get("en")) == r["tytul"]:
             r["tytul_pl"] = wpis["pl"]
+            if wpis.get("nazwa"):          # nazwa własna, np. ERC Consolidator Grant: zostaje po angielsku, z dopiskiem po polsku
+                r["nazwa_wlasna"] = True
+            if wpis.get("szukaj"):         # polskie słowa do wyszukiwarki, których nie ma w tytule
+                r["szukaj_pl"] = wpis["szukaj"]
         else:
             bez_polskiego.append(r["id"])
         if (polskie.get("nabory") or {}).get(r.get("nabor")):
@@ -506,7 +512,8 @@ def main(dzis=None):
         if strategiczny(r, wykaz):
             r["strategiczny"] = True
 
-    razem = [dict(r, zrodlo="ue", dziedziny=dziedziny_ue(r), slowa=slowa_kluczowe(r["id"])) for r in tematy_ue] + krajowe
+    razem = [dict(r, zrodlo="ue", dziedziny=dziedziny_ue(r), slowa=" | ".join(filter(None, [r.pop("szukaj_pl", None), slowa_kluczowe(r["id"])])))
+             for r in tematy_ue] + krajowe
     razem.sort(key=lambda r: (next((t for t in r.get("terminy") or [] if t >= dzis), "9999-12-31"), r["id"]))
     historia = historia_naborow(razem, dzis)
     for r in razem:
@@ -520,12 +527,12 @@ def main(dzis=None):
 
     lista = wydarzenia(tematy_ue, krajowe, dzis, granica)
     strategiczne = [w for w in lista if w["strategiczne"]]
-    ics_strategiczne = plik_ics(strategiczne, "Radar naborów UŚ – programy strategiczne",
+    ics_strategiczne = plik_ics(strategiczne, "Radar grantowy UŚ – programy strategiczne",
                                 "Konkursy z wykazu programów strategicznych Uczelni (" + (wykaz.get("podstawa_krotko") or "") +
                                 "): ERC, II i III filar Horyzontu Europa, programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET. "
                                 + ADRES_STRONY, teraz)
     pliki = {
-        "kalendarz.ics": plik_ics(lista, "Radar naborów UŚ – wszystkie terminy",
+        "kalendarz.ics": plik_ics(lista, "Radar grantowy UŚ – wszystkie terminy",
                                   "Terminy naborów UE (tematy jednego naboru razem) i krajowych. " + ADRES_STRONY, teraz),
         "kalendarz-strategiczne.ics": ics_strategiczne,
         # dawny adres subskrypcji „najważniejsze” – po zmianie zakładki pokazuje to samo co „strategiczne”

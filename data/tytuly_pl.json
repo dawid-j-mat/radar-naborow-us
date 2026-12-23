@@ -1,20 +1,20 @@
 {
- "opis": "Polskie tytuły tematów konkursowych z Portalu Funding & Tenders – tłumaczenie robocze do wyszukiwarki i listy na stronie; obowiązuje tytuł oryginalny. „en” to tytuł, który tłumaczono: gdy Komisja go zmieni, strona nie pokaże starego tłumaczenia. „nabory” to krótkie nazwy naborów, pod którymi strona grupuje tematy. „obszary” to polskie nazwy obszarów programów. Uzupełnia asystent AI (agent/INSTRUKCJA.md).",
+ "opis": "Polskie tytuły tematów konkursowych z Portalu Funding & Tenders – tłumaczenie robocze do wyszukiwarki i listy na stronie; obowiązuje tytuł oryginalny. „en” to tytuł, który tłumaczono: gdy Komisja go zmieni, strona nie pokaże starego tłumaczenia. „nazwa”: true oznacza nazwę własną programu lub konkursu (np. ERC Consolidator Grant): zostaje po angielsku, a w nawiasie jest krótkie wyjaśnienie po polsku. „szukaj” (niewidoczne na stronie) to polskie słowa, po których temat też ma się znaleźć, np. dosłowne tłumaczenie nazwy. „nabory” to krótkie nazwy naborów, pod którymi strona grupuje tematy. „obszary” to polskie nazwy obszarów programów. Uzupełnia asystent AI (agent/INSTRUKCJA.md).",
  "nabory": {
-  "CERV-2026-CITIZENS-REM": "Europejska pamięć – upamiętnianie i historia XX wieku",
+  "CERV-2026-CITIZENS-REM": "European Remembrance (europejska pamięć – historia XX wieku)",
   "CERV-2027-EQUAL": "Równość i przeciwdziałanie dyskryminacji",
-  "CREA-MEDIA-2027-TVONLINE": "Treści telewizyjne i internetowe",
+  "CREA-MEDIA-2027-TVONLINE": "TV and Online Content (treści telewizyjne i internetowe)",
   "DIGITAL-ECCC-2027-DEPLOY-CYBER-11": "Cyberbezpieczeństwo – technologie, zdolności i gotowość",
-  "ERASMUS-EDU-2027-CB-VET": "Budowanie potencjału w kształceniu zawodowym (regiony świata)",
-  "ERASMUS-EDU-2027-CBHE": "Budowanie potencjału w szkolnictwie wyższym (regiony świata)",
-  "ERASMUS-EDU-2027-VIRT-EXCH": "Wirtualne wymiany w szkolnictwie wyższym i dla młodzieży",
-  "ERASMUS-JMO-2027-HEI-TCH-RSCH": "Jean Monnet: nauczanie i badania o Unii Europejskiej w uczelniach",
-  "ERASMUS-JMO-2027-NETWORKS": "Jean Monnet: sieci i debata o politykach UE",
-  "ERASMUS-YOUTH-2027-CB": "Budowanie potencjału w dziedzinie młodzieży (regiony świata)",
+  "ERASMUS-EDU-2027-CB-VET": "Capacity Building in VET (kształcenie zawodowe w krajach partnerskich)",
+  "ERASMUS-EDU-2027-CBHE": "Capacity Building in Higher Education (współpraca z uczelniami spoza UE)",
+  "ERASMUS-EDU-2027-VIRT-EXCH": "Erasmus+ Virtual Exchanges (wymiany wirtualne)",
+  "ERASMUS-JMO-2027-HEI-TCH-RSCH": "Jean Monnet Actions (nauczanie i badania o Unii Europejskiej)",
+  "ERASMUS-JMO-2027-NETWORKS": "Jean Monnet Networks (sieci i debata o politykach UE)",
+  "ERASMUS-YOUTH-2027-CB": "Capacity Building in Youth (rozwój organizacji młodzieżowych)",
   "EU4H-2027-SANTE-01-PJ": "EU4Health: projekty na rzecz zdrowia publicznego",
-  "HORIZON-BRIDGING-2027-01": "Działania pomostowe: wdrażanie sztucznej inteligencji",
-  "HORIZON-BRIDGING-2027-03": "Działania pomostowe: infrastruktury badawcze",
-  "HORIZON-BRIDGING-2027-04": "Działania pomostowe: klimat",
+  "HORIZON-BRIDGING-2027-01": "Działania przekrojowe: wdrażanie sztucznej inteligencji (Apply AI)",
+  "HORIZON-BRIDGING-2027-03": "Działania przekrojowe: infrastruktury badawcze",
+  "HORIZON-BRIDGING-2027-04": "Działania przekrojowe: klimat",
   "HORIZON-CL2-2027-01": "Klaster 2: kultura, kreatywność i społeczeństwo włączające",
   "HORIZON-CL2-2027-02-TWO-STAGE": "Klaster 2: tematy otwarte – nabór dwuetapowy",
   "HORIZON-CL3-2027-01": "Klaster 3: bezpieczeństwo cywilne",
@@ -194,11 +194,14 @@
   },
   "CERV-2026-CITIZENS-VALUES": {
    "en": "CERV-2026-CITIZENS-VALUES",
-   "pl": "Obywatele i wartości Unii – wsparcie organizacji społeczeństwa obywatelskiego"
+   "pl": "Union Values (wsparcie organizacji społeczeństwa obywatelskiego)",
+   "nazwa": true,
+   "szukaj": "Obywatele i wartości Unii – wsparcie organizacji społeczeństwa obywatelskiego"
   },
   "CERV-2027-CITIZENS-TOWN-NT": {
    "en": "Networks of Towns",
-   "pl": "Sieci miast"
+   "pl": "Networks of Towns (sieci miast)",
+   "nazwa": true
   },
   "CERV-2027-EQUAL-DISA": {
    "en": "Promoting the rights of persons with disabilities.",
@@ -222,87 +225,119 @@
   },
   "CREA-CROSS-2027-INNOVLAB": {
    "en": "Creative Innovation Lab",
-   "pl": "Laboratorium innowacji kreatywnych"
+   "pl": "Creative Innovation Lab (innowacje łączące film i media z kulturą)",
+   "nazwa": true,
+   "szukaj": "Laboratorium innowacji kreatywnych"
   },
   "CREA-CROSS-2027-JOURPART-COLLABORATIONS": {
    "en": "NEWS - JOURNALISM PARTNERSHIPS - COLLABORATIONS",
-   "pl": "Partnerstwa dziennikarskie – współpraca mediów"
+   "pl": "Journalism Partnerships – Collaborations (współpraca mediów informacyjnych)",
+   "nazwa": true,
+   "szukaj": "Partnerstwa dziennikarskie – współpraca mediów"
   },
   "CREA-CROSS-2027-JOURPART-PLURALISM": {
    "en": "NEWS - JOURNALISM PARTNERSHIPS - PLURALISM",
-   "pl": "Partnerstwa dziennikarskie – pluralizm mediów"
+   "pl": "Journalism Partnerships – Pluralism (pluralizm mediów)",
+   "nazwa": true,
+   "szukaj": "Partnerstwa dziennikarskie – pluralizm mediów"
   },
   "CREA-CROSS-2027-MEDIALITERACY": {
    "en": "NEWS - Media Literacy",
-   "pl": "Edukacja medialna"
+   "pl": "Media Literacy (edukacja medialna)",
+   "nazwa": true
   },
   "CREA-CROSS-2027-MFP": {
    "en": "NEWS - Media Freedom Rapid Response Mechanism",
-   "pl": "Wolność mediów – mechanizm szybkiego reagowania"
+   "pl": "Media Freedom Rapid Response Mechanism (pomoc zagrożonym dziennikarzom)",
+   "nazwa": true,
+   "szukaj": "Wolność mediów – mechanizm szybkiego reagowania"
   },
   "CREA-CULT-2027-EUPPA": {
    "en": "European Union Prize for Performing Arts",
-   "pl": "Nagroda Unii Europejskiej w dziedzinie sztuk performatywnych"
+   "pl": "European Union Prize for Performing Arts (organizacja nagrody dla sztuk performatywnych)",
+   "nazwa": true,
+   "szukaj": "Nagroda Unii Europejskiej w dziedzinie sztuk performatywnych"
   },
   "CREA-CULT-2027-LIT": {
    "en": "Circulation of European literary works",
-   "pl": "Obieg europejskich dzieł literackich (przekłady i promocja)"
+   "pl": "Circulation of European Literary Works (przekłady, wydawanie i promocja literatury)",
+   "nazwa": true,
+   "szukaj": "Obieg europejskich dzieł literackich (przekłady i promocja)"
   },
   "CREA-MEDIA-2027-AUDFILMEDU": {
    "en": "Audience Development and Film Education",
-   "pl": "Rozwój publiczności i edukacja filmowa"
+   "pl": "Audience Development and Film Education (rozwój widowni i edukacja filmowa)",
+   "nazwa": true,
+   "szukaj": "Rozwój publiczności i edukacja filmowa"
   },
   "CREA-MEDIA-2027-CINNET": {
    "en": "Networks of European Cinemas",
-   "pl": "Sieci kin europejskich"
+   "pl": "Networks of European Cinemas (sieci kin)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-CODEV": {
    "en": "European co-development",
-   "pl": "Europejski wspólny rozwój projektów filmowych"
+   "pl": "European Co-development (wspólny rozwój projektów filmowych)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-DEVMINISLATE": {
    "en": "European mini-slate development",
-   "pl": "Rozwój małych pakietów projektów filmowych (mini-slate)"
+   "pl": "European Mini-slate Development (małe pakiety projektów filmowych)",
+   "nazwa": true,
+   "szukaj": "Rozwój małych pakietów projektów filmowych (mini-slate)"
   },
   "CREA-MEDIA-2027-DEVVGIM": {
    "en": "European video games and immersive content",
-   "pl": "Europejskie gry wideo i treści immersyjne"
+   "pl": "European Video Games and Immersive Content (gry wideo i treści immersyjne)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-FEST": {
    "en": "European Festivals",
-   "pl": "Europejskie festiwale filmowe"
+   "pl": "European Festivals (festiwale filmowe)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-FILMDIST": {
    "en": "European Film Distribution",
-   "pl": "Dystrybucja filmów europejskich"
+   "pl": "European Film Distribution (dystrybucja filmów)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-FILMOVE": {
    "en": "Films on the Move",
-   "pl": "Filmy w ruchu – dystrybucja filmów zagranicznych"
+   "pl": "Films on the Move (dystrybucja filmów zagranicznych)",
+   "nazwa": true,
+   "szukaj": "Filmy w ruchu – dystrybucja filmów zagranicznych"
   },
   "CREA-MEDIA-2027-FILMSALES": {
    "en": "European Film sales agent",
-   "pl": "Agenci sprzedaży filmów europejskich"
+   "pl": "European Film Sales (agenci sprzedaży filmów)",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-INNOVBUSMOD": {
    "en": "Innovative tools and business models",
-   "pl": "Innowacyjne narzędzia i modele biznesowe w sektorze audiowizualnym"
+   "pl": "Innovative Tools and Business Models (nowe narzędzia dla sektora audiowizualnego)",
+   "nazwa": true,
+   "szukaj": "Innowacyjne narzędzia i modele biznesowe w sektorze audiowizualnym"
   },
   "CREA-MEDIA-2027-TRAINING": {
    "en": "Skills and Talent Development",
-   "pl": "Rozwój umiejętności i talentów w sektorze audiowizualnym"
+   "pl": "Skills and Talent Development (szkolenia dla sektora audiowizualnego)",
+   "nazwa": true,
+   "szukaj": "Rozwój umiejętności i talentów w sektorze audiowizualnym"
   },
   "CREA-MEDIA-2027-TVONLINE-1": {
    "en": "TV and online content Animation projects",
-   "pl": "Treści telewizyjne i internetowe – animacja"
+   "pl": "TV and Online Content (treści telewizyjne i internetowe) – animacja",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-TVONLINE-2": {
    "en": "TV and online content Documentary projects",
-   "pl": "Treści telewizyjne i internetowe – dokument"
+   "pl": "TV and Online Content (treści telewizyjne i internetowe) – dokument",
+   "nazwa": true
   },
   "CREA-MEDIA-2027-TVONLINE-3": {
    "en": "TV and online content Fiction projects",
-   "pl": "Treści telewizyjne i internetowe – fabuła"
+   "pl": "TV and Online Content (treści telewizyjne i internetowe) – fabuła",
+   "nazwa": true
   },
   "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION": {
    "en": "Coordination and collaboration for deployment of proof of age attestations for minors across the EU",
@@ -334,15 +369,18 @@
   },
   "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH": {
    "en": "Regional Cable Hubs",
-   "pl": "Regionalne centra ochrony kabli"
+   "pl": "Regional Cable Hubs (regionalne centra ochrony kabli podmorskich)",
+   "nazwa": true
   },
   "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH": {
    "en": "Cross-border Cyber Hubs",
-   "pl": "Transgraniczne centra cyberbezpieczeństwa"
+   "pl": "Cross-border Cyber Hubs (transgraniczne centra cyberbezpieczeństwa)",
+   "nazwa": true
   },
   "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH": {
    "en": "National Cyber Hubs",
-   "pl": "Krajowe centra cyberbezpieczeństwa"
+   "pl": "National Cyber Hubs (krajowe centra cyberbezpieczeństwa)",
+   "nazwa": true
   },
   "ED-2026-CZECHIA-FPA": {
    "en": "Selection of partners to carry out EUROPE DIRECT activities in CZECHIA (2027-2030)",
@@ -386,111 +424,161 @@
   },
   "ERASMUS-EDU-2026-EUED": {
    "en": "European Degree Exploratory Action",
-   "pl": "Działania sondażowe dotyczące dyplomu europejskiego"
+   "pl": "European Degree Exploratory Action (wspólne programy studiów i dyplom europejski)",
+   "nazwa": true,
+   "szukaj": "Działania sondażowe dotyczące dyplomu europejskiego"
   },
   "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA": {
    "en": "European Higher Education Area (EHEA)",
-   "pl": "Europejski Obszar Szkolnictwa Wyższego – wsparcie reform"
+   "pl": "European Higher Education Area (wsparcie reform szkolnictwa wyższego)",
+   "nazwa": true,
+   "szukaj": "Europejski Obszar Szkolnictwa Wyższego – wsparcie reform"
   },
   "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC": {
    "en": "National Academic Recognition Information Centres (NARIC)",
-   "pl": "Krajowe ośrodki informacji o uznawaniu dyplomów (NARIC)"
+   "pl": "NARIC – National Academic Recognition Information Centres (uznawanie dyplomów)",
+   "nazwa": true,
+   "szukaj": "Krajowe ośrodki informacji o uznawaniu dyplomów (NARIC)"
   },
   "ERASMUS-EDU-2027-CB-VET-CA": {
    "en": "Capacity building in VET in Caribbean",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – Karaiby"
+   "pl": "Capacity Building in VET – Karaiby (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – Karaiby"
   },
   "ERASMUS-EDU-2027-CB-VET-LA": {
    "en": "Capacity building in VET in Latin America",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – Ameryka Łacińska"
+   "pl": "Capacity Building in VET – Ameryka Łacińska (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – Ameryka Łacińska"
   },
   "ERASMUS-EDU-2027-CB-VET-NE": {
    "en": "Capacity building in VET in Neighborhood East",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – sąsiedztwo wschodnie"
+   "pl": "Capacity Building in VET – sąsiedztwo wschodnie (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – sąsiedztwo wschodnie"
   },
   "ERASMUS-EDU-2027-CB-VET-SMC": {
    "en": "Capacity building in VET in South Mediterranean Countries",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – kraje południowego regionu Morza Śródziemnego"
+   "pl": "Capacity Building in VET – południowy region Morza Śródziemnego (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – kraje południowego regionu Morza Śródziemnego"
   },
   "ERASMUS-EDU-2027-CB-VET-SSA": {
    "en": "Capacity building in VET in Sub-Saharan Africa",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – Afryka Subsaharyjska"
+   "pl": "Capacity Building in VET – Afryka Subsaharyjska (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – Afryka Subsaharyjska"
   },
   "ERASMUS-EDU-2027-CB-VET-WB": {
    "en": "Capacity building in VET in Western Balkans",
-   "pl": "Budowanie potencjału w kształceniu zawodowym – Bałkany Zachodnie"
+   "pl": "Capacity Building in VET – Bałkany Zachodnie (kształcenie zawodowe)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w kształceniu zawodowym – Bałkany Zachodnie"
   },
   "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL": {
    "en": "Capacity Building in Higher Education: Cross-Regional",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – projekty międzyregionalne"
+   "pl": "Capacity Building in Higher Education – projekty międzyregionalne (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – projekty międzyregionalne"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-1": {
    "en": "Capacity Building in Higher Education: Western Balkans",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Bałkany Zachodnie"
+   "pl": "Capacity Building in Higher Education – Bałkany Zachodnie (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Bałkany Zachodnie"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-10": {
    "en": "Capacity Building in Higher Education: Latin America",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Ameryka Łacińska"
+   "pl": "Capacity Building in Higher Education – Ameryka Łacińska (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Ameryka Łacińska"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-11": {
    "en": "Capacity Building in Higher Education: Caribbean",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Karaiby"
+   "pl": "Capacity Building in Higher Education – Karaiby (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Karaiby"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-2": {
    "en": "Capacity Building in Higher Education: Neighbourhood East",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – sąsiedztwo wschodnie"
+   "pl": "Capacity Building in Higher Education – sąsiedztwo wschodnie (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – sąsiedztwo wschodnie"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-3": {
    "en": "Capacity Building in Higher Education: South Mediterranean",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – południowy region Morza Śródziemnego"
+   "pl": "Capacity Building in Higher Education – południowy region Morza Śródziemnego (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – południowy region Morza Śródziemnego"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-5A": {
    "en": "Capacity Building in Higher Education: Asia",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Azja"
+   "pl": "Capacity Building in Higher Education – Azja (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Azja"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-6": {
    "en": "Capacity Building in Higher Education: Central Asia",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Azja Środkowa"
+   "pl": "Capacity Building in Higher Education – Azja Środkowa (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Azja Środkowa"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-7A": {
    "en": "Capacity Building in Higher Education: Middle East",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Bliski Wschód"
+   "pl": "Capacity Building in Higher Education – Bliski Wschód (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Bliski Wschód"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-8A": {
    "en": "Capacity Building in Higher Education: Pacific",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – region Pacyfiku"
+   "pl": "Capacity Building in Higher Education – region Pacyfiku (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – region Pacyfiku"
   },
   "ERASMUS-EDU-2027-CBHE-REGION-9": {
    "en": "Capacity Building in Higher Education: Sub-Saharan Africa",
-   "pl": "Budowanie potencjału w szkolnictwie wyższym – Afryka Subsaharyjska"
+   "pl": "Capacity Building in Higher Education – Afryka Subsaharyjska (współpraca z uczelniami spoza UE)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w szkolnictwie wyższym – Afryka Subsaharyjska"
   },
   "ERASMUS-EDU-2027-EMJM-DESIGN": {
    "en": "Erasmus Mundus Design Measures",
-   "pl": "Erasmus Mundus – przygotowanie wspólnych studiów magisterskich"
+   "pl": "Erasmus Mundus Design Measures (przygotowanie wspólnych studiów magisterskich)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-EUR-UNIV": {
    "en": "European Universities",
-   "pl": "Uniwersytety Europejskie"
+   "pl": "European Universities (sojusze uniwersytetów europejskich)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-PCOOP-ENGO": {
    "en": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
-   "pl": "Partnerstwa współpracy w edukacji i szkoleniach – wnioski europejskich organizacji pozarządowych"
+   "pl": "Cooperation Partnerships – edukacja (wnioski europejskich organizacji pozarządowych)",
+   "nazwa": true,
+   "szukaj": "Partnerstwa współpracy w edukacji i szkoleniach – wnioski europejskich organizacji pozarządowych"
   },
   "ERASMUS-EDU-2027-PEX-COVE-TOP1": {
    "en": "Centres of Vocational Excellence",
-   "pl": "Centra doskonałości zawodowej"
+   "pl": "Centres of Vocational Excellence (centra doskonałości zawodowej)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-PEX-COVE-TOP2": {
    "en": "Community of practice",
-   "pl": "Centra doskonałości zawodowej – wspólnota praktyków"
+   "pl": "Centres of Vocational Excellence – Community of Practice (wspólnota praktyków)",
+   "nazwa": true,
+   "szukaj": "Centra doskonałości zawodowej – wspólnota praktyków"
   },
   "ERASMUS-EDU-2027-PEX-EMJM-MOB": {
    "en": "Erasmus Mundus Joint Masters",
-   "pl": "Erasmus Mundus – wspólne studia magisterskie"
+   "pl": "Erasmus Mundus Joint Masters (wspólne studia magisterskie)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-PEX-TEACH-ACA": {
    "en": "Erasmus + Teacher Academies",
-   "pl": "Akademie nauczycielskie Erasmus+"
+   "pl": "Erasmus+ Teacher Academies (międzynarodowe kształcenie nauczycieli)",
+   "nazwa": true,
+   "szukaj": "Akademie nauczycielskie Erasmus+"
   },
   "ERASMUS-EDU-2027-POL-EXP-CB": {
    "en": "Capacity building for advisory and support services on evidence-based school improvement",
@@ -506,63 +594,85 @@
   },
   "ERASMUS-EDU-2027-VIRT-EXCH-NE": {
    "en": "Erasmus+ Virtual Exchanges in Neighborhood East",
-   "pl": "Wirtualne wymiany Erasmus+ – sąsiedztwo wschodnie"
+   "pl": "Erasmus+ Virtual Exchanges – sąsiedztwo wschodnie (wymiany wirtualne)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-VIRT-EXCH-SMC": {
    "en": "Erasmus+ Virtual Exchanges in South Mediterranean Countries",
-   "pl": "Wirtualne wymiany Erasmus+ – kraje południowego regionu Morza Śródziemnego"
+   "pl": "Erasmus+ Virtual Exchanges – południowy region Morza Śródziemnego (wymiany wirtualne)",
+   "nazwa": true,
+   "szukaj": "Wirtualne wymiany Erasmus+ – kraje południowego regionu Morza Śródziemnego"
   },
   "ERASMUS-EDU-2027-VIRT-EXCH-SSA": {
    "en": "Erasmus+ Virtual Exchanges in Sub-Saharan Africa",
-   "pl": "Wirtualne wymiany Erasmus+ – Afryka Subsaharyjska"
+   "pl": "Erasmus+ Virtual Exchanges – Afryka Subsaharyjska (wymiany wirtualne)",
+   "nazwa": true
   },
   "ERASMUS-EDU-2027-VIRT-EXCH-WB": {
    "en": "Erasmus+ Virtual Exchanges in Western Balkans",
-   "pl": "Wirtualne wymiany Erasmus+ – Bałkany Zachodnie"
+   "pl": "Erasmus+ Virtual Exchanges – Bałkany Zachodnie (wymiany wirtualne)",
+   "nazwa": true
   },
   "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR": {
    "en": "ERASMUS-JMO-2027-CHAIR",
-   "pl": "Katedry Jeana Monneta – nauczanie i badania o Unii Europejskiej"
+   "pl": "Jean Monnet Chair (katedra: zajęcia i badania o Unii Europejskiej)",
+   "nazwa": true,
+   "szukaj": "Katedry Jeana Monneta – nauczanie i badania o Unii Europejskiej"
   },
   "ERASMUS-JMO-2027-HEI-TCH-RSCH-COE": {
    "en": "ERASMUS-JMO-2027-CoE",
-   "pl": "Centra Doskonałości Jeana Monneta – studia o Unii Europejskiej"
+   "pl": "Jean Monnet Centre of Excellence (centrum badań i wiedzy o Unii Europejskiej)",
+   "nazwa": true,
+   "szukaj": "Centra Doskonałości Jeana Monneta – studia o Unii Europejskiej"
   },
   "ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE": {
    "en": "ERASMUS-JMO-2027-MODULE",
-   "pl": "Moduły Jeana Monneta – zajęcia dydaktyczne o Unii Europejskiej"
+   "pl": "Jean Monnet Module (cykl zajęć o Unii Europejskiej)",
+   "nazwa": true,
+   "szukaj": "Moduły Jeana Monneta – zajęcia dydaktyczne o Unii Europejskiej"
   },
   "ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO": {
    "en": "Jean Monnet Networks on internal policy: Strategic autonomy of the European political area – digital and economic independence",
-   "pl": "Sieci Jeana Monneta, polityka wewnętrzna UE – strategiczna autonomia Europy, niezależność cyfrowa i gospodarcza"
+   "pl": "Jean Monnet Networks – strategiczna autonomia Europy: niezależność cyfrowa i gospodarcza",
+   "szukaj": "Sieci Jeana Monneta, polityka wewnętrzna UE – strategiczna autonomia Europy, niezależność cyfrowa i gospodarcza"
   },
   "ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL": {
    "en": "Jean Monnet Network on internal policy: The role of education and culture for integration and cooperation in Europe",
-   "pl": "Sieci Jeana Monneta, polityka wewnętrzna UE – rola edukacji i kultury w integracji i współpracy w Europie"
+   "pl": "Jean Monnet Networks – rola edukacji i kultury w integracji i współpracy w Europie",
+   "szukaj": "Sieci Jeana Monneta, polityka wewnętrzna UE – rola edukacji i kultury w integracji i współpracy w Europie"
   },
   "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA": {
    "en": "Jean Monnet Network on external policy: EU-Canada",
-   "pl": "Sieci Jeana Monneta, polityka zagraniczna UE – UE i Kanada"
+   "pl": "Jean Monnet Networks – Unia Europejska i Kanada",
+   "szukaj": "Sieci Jeana Monneta, polityka zagraniczna UE – UE i Kanada"
   },
   "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD": {
    "en": "Jean Monnet Network on external policy: EU-Ukraine-Moldova",
-   "pl": "Sieci Jeana Monneta, polityka zagraniczna UE – UE, Ukraina i Mołdawia"
+   "pl": "Jean Monnet Networks – Unia Europejska, Ukraina i Mołdawia",
+   "szukaj": "Sieci Jeana Monneta, polityka zagraniczna UE – UE, Ukraina i Mołdawia"
   },
   "ERASMUS-JMO-2027-NETWORKS-SCHOOLS": {
    "en": "Jean Monnet Networks in other fields of education and training",
-   "pl": "Sieci Jeana Monneta w innych obszarach edukacji i szkoleń"
+   "pl": "Jean Monnet Networks – sieci szkół i ośrodków kształcących nauczycieli",
+   "szukaj": "Sieci Jeana Monneta w innych obszarach edukacji i szkoleń"
   },
   "ERASMUS-JMO-2027-OFET-LEARNING-EU": {
    "en": "Jean Monnet Actions for other fields of Education and Training: Learning EU",
-   "pl": "Jean Monnet dla szkół – nauka o Unii Europejskiej"
+   "pl": "Jean Monnet – Learning EU (nauka o Unii Europejskiej w szkołach)",
+   "nazwa": true,
+   "szukaj": "Jean Monnet dla szkół – nauka o Unii Europejskiej"
   },
   "ERASMUS-JMO-2027-OFET-TT": {
    "en": "Jean Monnet Actions for other fields of Education and Training: Teacher Training",
-   "pl": "Jean Monnet dla szkół – kształcenie nauczycieli"
+   "pl": "Jean Monnet – Teacher Training (szkolenia nauczycieli o Unii Europejskiej)",
+   "nazwa": true,
+   "szukaj": "Jean Monnet dla szkół – kształcenie nauczycieli"
   },
   "ERASMUS-SPORT-2027-CB": {
    "en": "ERASMUS-SPORT-2027-CB - Capacity Building in the Field of Sport",
-   "pl": "Budowanie potencjału w dziedzinie sportu"
+   "pl": "Capacity Building in Sport (budowanie potencjału w sporcie)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w dziedzinie sportu"
   },
   "ERASMUS-SPORT-2027-LSSNCESE": {
    "en": "Large scale not-for-profit European sport event",
@@ -570,7 +680,8 @@
   },
   "ERASMUS-SPORT-2027-SCP": {
    "en": "Cooperation Partnerships",
-   "pl": "Partnerstwa współpracy w sporcie"
+   "pl": "Cooperation Partnerships in Sport (partnerstwa współpracy w sporcie)",
+   "nazwa": true
   },
   "ERASMUS-SPORT-2027-SNCESE": {
    "en": "Not-for-profit European sport events",
@@ -578,43 +689,63 @@
   },
   "ERASMUS-SPORT-2027-SSCP": {
    "en": "Small-scale Partnerships",
-   "pl": "Partnerstwa na małą skalę w sporcie"
+   "pl": "Small-scale Partnerships in Sport (małe partnerstwa w sporcie)",
+   "nazwa": true,
+   "szukaj": "Partnerstwa na małą skalę w sporcie"
   },
   "ERASMUS-YOUTH-2027-CB-NE": {
    "en": "Capacity Building in the field of Youth in Neighborhood East",
-   "pl": "Budowanie potencjału w dziedzinie młodzieży – sąsiedztwo wschodnie"
+   "pl": "Capacity Building in Youth – sąsiedztwo wschodnie (rozwój organizacji młodzieżowych)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w dziedzinie młodzieży – sąsiedztwo wschodnie"
   },
   "ERASMUS-YOUTH-2027-CB-SMC": {
    "en": "Capacity Building in the field of Youth in South Mediterranean Countries",
-   "pl": "Budowanie potencjału w dziedzinie młodzieży – kraje południowego regionu Morza Śródziemnego"
+   "pl": "Capacity Building in Youth – południowy region Morza Śródziemnego (rozwój organizacji młodzieżowych)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w dziedzinie młodzieży – kraje południowego regionu Morza Śródziemnego"
   },
   "ERASMUS-YOUTH-2027-CB-SSA": {
    "en": "Capacity Building in the field of Youth in Sub-Saharan Africa",
-   "pl": "Budowanie potencjału w dziedzinie młodzieży – Afryka Subsaharyjska"
+   "pl": "Capacity Building in Youth – Afryka Subsaharyjska (rozwój organizacji młodzieżowych)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w dziedzinie młodzieży – Afryka Subsaharyjska"
   },
   "ERASMUS-YOUTH-2027-CB-WB": {
    "en": "Capacity Building in the field of Youth in Western Balkans",
-   "pl": "Budowanie potencjału w dziedzinie młodzieży – Bałkany Zachodnie"
+   "pl": "Capacity Building in Youth – Bałkany Zachodnie (rozwój organizacji młodzieżowych)",
+   "nazwa": true,
+   "szukaj": "Budowanie potencjału w dziedzinie młodzieży – Bałkany Zachodnie"
   },
   "ERASMUS-YOUTH-2027-PCOOP-ENGO": {
    "en": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
-   "pl": "Partnerstwa współpracy w dziedzinie młodzieży – wnioski europejskich organizacji pozarządowych"
+   "pl": "Cooperation Partnerships – młodzież (wnioski europejskich organizacji pozarządowych)",
+   "nazwa": true,
+   "szukaj": "Partnerstwa współpracy w dziedzinie młodzieży – wnioski europejskich organizacji pozarządowych"
   },
   "ERASMUS-YOUTH-2027-YOUTH-TOG": {
    "en": "European Youth Together 2027",
-   "pl": "Europejska młodzież razem 2027"
+   "pl": "European Youth Together 2027 (projekty organizacji młodzieżowych)",
+   "nazwa": true,
+   "szukaj": "Europejska młodzież razem 2027"
   },
   "ERC-2027-COG": {
    "en": "ERC Consolidator Grant",
-   "pl": "Grant ERC dla badaczy umacniających niezależność (Consolidator Grant)"
+   "pl": "ERC Consolidator Grant (dla badaczy umacniających niezależność)",
+   "nazwa": true,
+   "szukaj": "grant konsolidacyjny, granty konsolidacyjne, Europejska Rada ds. Badań Naukowych"
   },
   "ERC-2027-POC": {
    "en": "Proof of Concept Grant",
-   "pl": "Grant ERC na sprawdzenie potencjału wyników badań (Proof of Concept)"
+   "pl": "ERC Proof of Concept Grant (dla laureatów ERC: wykorzystanie wyników w praktyce)",
+   "nazwa": true,
+   "szukaj": "dowód koncepcji, weryfikacja koncepcji, komercjalizacja, Europejska Rada ds. Badań Naukowych"
   },
   "ESC-HUMAID-2027-QUAL-LABEL": {
    "en": "Quality Label Humanitarian Aid Strand",
-   "pl": "Znak jakości dla organizacji – wolontariat w pomocy humanitarnej"
+   "pl": "Quality Label – Humanitarian Aid (znak jakości dla organizacji)",
+   "nazwa": true,
+   "szukaj": "Znak jakości dla organizacji – wolontariat w pomocy humanitarnej"
   },
   "ESC-HUMAID-2027-VOLUN": {
    "en": "Volunteering in support of humanitarian aid operations",
@@ -622,7 +753,9 @@
   },
   "ESC-SOLID-2027-VTHPA": {
    "en": "ESC-SOLID-2027-VTHPA",
-   "pl": "Wolontariat w obszarach o wysokim priorytecie"
+   "pl": "Volunteering Teams in High Priority Areas (wolontariat)",
+   "nazwa": true,
+   "szukaj": "Wolontariat w obszarach o wysokim priorytecie"
   },
   "EU4H-2027-SANTE-01-PJ-01": {
    "en": "Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09",
@@ -678,7 +811,8 @@
   },
   "EUBA-EFSA-2027-ENREL-01": {
    "en": "Selection of hosting sites and fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Programme",
-   "pl": "Wybór ośrodków i stypendystów programu EFSA w ocenie ryzyka żywności (EU-FORA)"
+   "pl": "EU-FORA – staże w ocenie ryzyka żywności (wybór ośrodków i stypendystów)",
+   "szukaj": "Wybór ośrodków i stypendystów programu EFSA w ocenie ryzyka żywności (EU-FORA)"
   },
   "EUBA-EFSA-2027-FIP-01": {
    "en": "Support to the re-evaluation of approved food additives under Regulation (EU) No 257/2010",
@@ -686,11 +820,13 @@
   },
   "HORIZON-BRIDGING-2027-01-09": {
    "en": "EU AI Media Platform – modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-   "pl": "Unijna platforma medialna AI – wielojęzyczna infrastruktura dla europejskich wiadomości i mediów audiowizualnych"
+   "pl": "EU AI Media Platform – wielojęzyczna infrastruktura dla europejskich wiadomości i mediów audiowizualnych",
+   "szukaj": "Unijna platforma medialna AI – wielojęzyczna infrastruktura dla europejskich wiadomości i mediów audiowizualnych"
   },
   "HORIZON-BRIDGING-2027-01-10": {
    "en": "Autonomous Drive Ambition Cities (IA) - Apply AI",
-   "pl": "Miasta pionierskie w autonomicznej mobilności"
+   "pl": "Autonomous Drive Ambition Cities – autonomiczny transport w miastach",
+   "szukaj": "Miasta pionierskie w autonomicznej mobilności"
   },
   "HORIZON-BRIDGING-2027-01-12": {
    "en": "Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI",
@@ -698,7 +834,8 @@
   },
   "HORIZON-BRIDGING-2027-01-13": {
    "en": "EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI",
-   "pl": "Europejska inicjatywa na rzecz przełomowej AI – skalowanie modeli o wysokiej wydajności"
+   "pl": "EU Frontier AI Initiative – skalowanie najbardziej zaawansowanych modeli AI",
+   "szukaj": "Europejska inicjatywa na rzecz przełomowej AI – skalowanie modeli o wysokiej wydajności"
   },
   "HORIZON-BRIDGING-2027-02-05": {
    "en": "Advancing promising results from Pillar II collaborative research through the innovation journey",
@@ -738,11 +875,13 @@
   },
   "HORIZON-CID-2027-01-01": {
    "en": "R&I in Support of the Clean Industrial Deal: Decarbonisation of energy intensive industries (IA) (Processes4Planet and Clean Steel partnerships)",
-   "pl": "Badania na rzecz czystego przemysłu – dekarbonizacja branż energochłonnych"
+   "pl": "Czysty Ład Przemysłowy – dekarbonizacja branż energochłonnych",
+   "szukaj": "Badania na rzecz czystego przemysłu – dekarbonizacja branż energochłonnych"
   },
   "HORIZON-CID-2027-01-02": {
    "en": "R&I in Support of the Clean Industrial Deal: Clean Technologies for Climate Action",
-   "pl": "Badania na rzecz czystego przemysłu – czyste technologie dla klimatu"
+   "pl": "Czysty Ład Przemysłowy – czyste technologie dla klimatu",
+   "szukaj": "Badania na rzecz czystego przemysłu – czyste technologie dla klimatu"
   },
   "HORIZON-CL2-2027-01-DEMOCRACY-01": {
    "en": "Advisory support and network for countering and preventing radicalisation, extremism, hate speech and polarisation",
@@ -782,7 +921,8 @@
   },
   "HORIZON-CL2-2027-01-HERITAGE-02": {
    "en": "AI4Creatives Support Platform: embracing a fair AI revolution",
-   "pl": "AI dla twórców – platforma wsparcia i uczciwa rewolucja sztucznej inteligencji"
+   "pl": "AI4Creatives – platforma wsparcia twórców i uczciwa rewolucja AI",
+   "szukaj": "AI dla twórców – platforma wsparcia i uczciwa rewolucja sztucznej inteligencji"
   },
   "HORIZON-CL2-2027-01-HERITAGE-03": {
    "en": "Crafting routes to a circular economy",
@@ -974,19 +1114,23 @@
   },
   "HORIZON-CL4-2027-01-MAT-PROD-49": {
    "en": "‘Proof of market’ to improve valorisation and commercialisation of Horizon generated R&I results (IA)",
-   "pl": "„Dowód rynku” – lepsza waloryzacja i komercjalizacja wyników badań Horyzontu"
+   "pl": "Proof of market – lepsze wykorzystanie i komercjalizacja wyników projektów Horyzontu",
+   "szukaj": "„Dowód rynku” – lepsza waloryzacja i komercjalizacja wyników badań Horyzontu"
   },
   "HORIZON-CL4-2027-01-MAT-PROD-50": {
    "en": "European network for upscaling venture builders’ roles in research performing organisations (CSA)",
-   "pl": "Europejska sieć wzmacniająca budowanie spółek w organizacjach badawczych"
+   "pl": "Tworzenie spółek w organizacjach badawczych – europejska sieć venture builderów",
+   "szukaj": "Europejska sieć wzmacniająca budowanie spółek w organizacjach badawczych"
   },
   "HORIZON-CL4-2027-01-MAT-PROD-61": {
    "en": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Research and Innovation Action)",
-   "pl": "Szybka ścieżka do badań i innowacji – przełomy w technologiach przemysłowych"
+   "pl": "Fast Track to Research and Innovation – przełomy w technologiach przemysłowych",
+   "szukaj": "Szybka ścieżka do badań i innowacji – przełomy w technologiach przemysłowych"
   },
   "HORIZON-CL4-2027-01-MAT-PROD-62": {
    "en": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan (Research and Innovation Action)",
-   "pl": "Szybka ścieżka do innowacji – przełomy w przemyśle chemicznym"
+   "pl": "Fast Track to Innovation – przełomy w przemyśle chemicznym",
+   "szukaj": "Szybka ścieżka do innowacji – przełomy w przemyśle chemicznym"
   },
   "HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-TWO-STAGE": {
    "en": "New approaches for Human/AI collaboration for the workforce of the future (RIA) (Made in Europe and AI, Data and Robotics partnerships)",
@@ -1002,7 +1146,8 @@
   },
   "HORIZON-CL4-2027-04-DATA-08": {
    "en": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
-   "pl": "Pilotaże połączonej infrastruktury telekomunikacyjno-brzegowo-chmurowej po stronie popytu"
+   "pl": "Pilotaże infrastruktury łączącej telekomunikację, przetwarzanie brzegowe i chmurę",
+   "szukaj": "Pilotaże połączonej infrastruktury telekomunikacyjno-brzegowo-chmurowej po stronie popytu"
   },
   "HORIZON-CL4-2027-04-DATA-09": {
    "en": "Energy efficiency and sustainability of AI data processing in Data Centres (IA)",
@@ -1010,11 +1155,13 @@
   },
   "HORIZON-CL4-2027-04-DIGITAL-EMERGING-04": {
    "en": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors (RIA) (Partnership in AI, Data and Robotics)",
-   "pl": "Wdrażanie AI – innowacje w sektorach priorytetowych oparte na wyzwaniach"
+   "pl": "Apply AI – innowacje w sektorach priorytetowych oparte na wyzwaniach",
+   "szukaj": "Wdrażanie AI – innowacje w sektorach priorytetowych oparte na wyzwaniach"
   },
   "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05": {
    "en": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
-   "pl": "Wdrażanie AI – robotyka oparta na sztucznej inteligencji w przemyśle"
+   "pl": "Apply AI – robotyka oparta na sztucznej inteligencji w przemyśle",
+   "szukaj": "Wdrażanie AI – robotyka oparta na sztucznej inteligencji w przemyśle"
   },
   "HORIZON-CL4-2027-04-DIGITAL-EMERGING-06": {
    "en": "International cooperation in AI (IA)",
@@ -1026,7 +1173,8 @@
   },
   "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11": {
    "en": "EU Frontier AI Initiative: Developing frontier AI solutions that are safe and computationally efficient within Apply AI (RIA)",
-   "pl": "Europejska inicjatywa na rzecz przełomowej AI – rozwiązania bezpieczne i wydajne obliczeniowo"
+   "pl": "EU Frontier AI Initiative – bezpieczne i wydajne obliczeniowo rozwiązania AI",
+   "szukaj": "Europejska inicjatywa na rzecz przełomowej AI – rozwiązania bezpieczne i wydajne obliczeniowo"
   },
   "HORIZON-CL4-2027-04-HUMAN-01": {
    "en": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
@@ -1090,7 +1238,8 @@
   },
   "HORIZON-CL5-2027-01-D1-11": {
    "en": "Africa-EU CO-FUND action on climate",
-   "pl": "Afrykańsko-europejski wspólny program badań klimatu"
+   "pl": "COFUND Afryka–UE – wspólne badania klimatu",
+   "szukaj": "Afrykańsko-europejski wspólny program badań klimatu"
   },
   "HORIZON-CL5-2027-01-D1-12": {
    "en": "Better understanding and attribution of land and ocean carbon sources and sinks",
@@ -1282,7 +1431,8 @@
   },
   "HORIZON-CL6-2027-01-BIODIV-04": {
    "en": "Living Labs for the eradication and/or management of invasive alien species",
-   "pl": "Żywe laboratoria – zwalczanie inwazyjnych gatunków obcych i zarządzanie nimi"
+   "pl": "Living labs – zwalczanie inwazyjnych gatunków obcych i zarządzanie nimi",
+   "szukaj": "Żywe laboratoria – zwalczanie inwazyjnych gatunków obcych i zarządzanie nimi"
   },
   "HORIZON-CL6-2027-01-BIODIV-05": {
    "en": "Accelerating the transition to a nature positive economy: Integrating biodiversity into the private sector",
@@ -1290,7 +1440,8 @@
   },
   "HORIZON-CL6-2027-01-BIODIV-06": {
    "en": "Living labs driving transformative change via knowledge integration and inclusive governance",
-   "pl": "Żywe laboratoria jako motor zmiany – integracja wiedzy i włączające zarządzanie"
+   "pl": "Living labs jako motor zmiany – integracja wiedzy i włączające zarządzanie",
+   "szukaj": "Żywe laboratoria jako motor zmiany – integracja wiedzy i włączające zarządzanie"
   },
   "HORIZON-CL6-2027-01-BIODIV-07": {
    "en": "Health of ecosystems and wild species, predictions and impacts on human health, in the face of existing and emerging stressors, from a One Health approach",
@@ -1310,7 +1461,8 @@
   },
   "HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE": {
    "en": "Deploying circular systemic solutions through living labs in cities and regions (Circular Cities and Regions Initiative topic)",
-   "pl": "Systemowe rozwiązania obiegu zamkniętego – żywe laboratoria w miastach i regionach"
+   "pl": "Systemowe rozwiązania obiegu zamkniętego – living labs w miastach i regionach",
+   "szukaj": "Systemowe rozwiązania obiegu zamkniętego – żywe laboratoria w miastach i regionach"
   },
   "HORIZON-CL6-2027-01-CIRCBIO-02": {
    "en": "Enhancing ecodesign and circularity of construction products",
@@ -1334,7 +1486,8 @@
   },
   "HORIZON-CL6-2027-01-CIRCBIO-06": {
    "en": "Towards a Europe of Bioeconomy Places",
-   "pl": "W stronę Europy miejsc biogospodarki"
+   "pl": "Bioeconomy Places – lokalne ośrodki biogospodarki w Europie",
+   "szukaj": "W stronę Europy miejsc biogospodarki"
   },
   "HORIZON-CL6-2027-01-CIRCBIO-07": {
    "en": "Improving biomass flows for a sustainable and circular bioeconomy",
@@ -1386,7 +1539,8 @@
   },
   "HORIZON-CL6-2027-02-CLIMATE-04": {
    "en": "Unlocking a safe operating space for Antarctica and the Southern Ocean",
-   "pl": "Bezpieczna przestrzeń działania dla Antarktyki i Oceanu Południowego"
+   "pl": "Bezpieczne granice zmian w Antarktyce i na Oceanie Południowym",
+   "szukaj": "Bezpieczna przestrzeń działania dla Antarktyki i Oceanu Południowego"
   },
   "HORIZON-CL6-2027-02-COMMUNITIES-01": {
    "en": "Strengthening rural communities' resilience to shocks",
@@ -1470,19 +1624,24 @@
   },
   "HORIZON-EIC-2027-ACCELERATOR-01": {
    "en": "Short proposal",
-   "pl": "EIC Accelerator – krótki wniosek (dla start-upów i MŚP)"
+   "pl": "EIC Accelerator (dla start-upów i MŚP – krótki wniosek)",
+   "nazwa": true
   },
   "HORIZON-EIC-2027-DEFENCE-01": {
    "en": "EIC STEP Defence",
-   "pl": "EIC STEP – inwestycje kapitałowe w obronność"
+   "pl": "EIC STEP Defence (inwestycje kapitałowe w obronność)",
+   "nazwa": true
   },
   "HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE": {
    "en": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
-   "pl": "EIC Pathfinder Open – przełomowe technologie na wczesnym etapie (nabór dwuetapowy)"
+   "pl": "EIC Pathfinder Open (przełomowe technologie na wczesnym etapie)",
+   "nazwa": true,
+   "szukaj": "EIC Pathfinder Open – przełomowe technologie na wczesnym etapie (nabór dwuetapowy)"
   },
   "HORIZON-EIC-2027-STEP": {
    "en": "EIC STEP Scale Up",
-   "pl": "EIC STEP – inwestycje kapitałowe w skalowanie firm"
+   "pl": "EIC STEP Scale Up (inwestycje kapitałowe w skalowanie firm)",
+   "nazwa": true
   },
   "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED": {
    "en": "Startup Europe - CANCELLED",
@@ -1498,7 +1657,9 @@
   },
   "HORIZON-EIE-2027-02-CONNECT-01": {
    "en": "European Startup and Scaleup Hubs pilot",
-   "pl": "Pilotaż europejskich centrów dla start-upów i scale-upów"
+   "pl": "European Startup and Scaleup Hubs (pilotażowa sieć ośrodków dla start-upów)",
+   "nazwa": true,
+   "szukaj": "Pilotaż europejskich centrów dla start-upów i scale-upów"
   },
   "HORIZON-EURATOM-2027-01-01": {
    "en": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
@@ -1578,7 +1739,8 @@
   },
   "HORIZON-HLTH-2027-03-TOOL-08": {
    "en": "Towards the next generation of frontier Artificial Intelligence models for healthcare",
-   "pl": "Modele przełomowej sztucznej inteligencji nowej generacji dla ochrony zdrowia"
+   "pl": "Najbardziej zaawansowane modele AI nowej generacji dla ochrony zdrowia",
+   "szukaj": "Modele przełomowej sztucznej inteligencji nowej generacji dla ochrony zdrowia"
   },
   "HORIZON-INFRA-2027-01-EOSC-01": {
    "en": "Expanding and deepening the EOSC Federation (EOSC Partnership)",
@@ -1630,7 +1792,8 @@
   },
   "HORIZON-JU-EUROHPC-2026-AIFSW-15": {
    "en": "Development of the Artificial Intelligence Factories software stack",
-   "pl": "Oprogramowanie dla fabryk sztucznej inteligencji"
+   "pl": "Oprogramowanie dla AI Factories – europejskich ośrodków obliczeń AI",
+   "szukaj": "Oprogramowanie dla fabryk sztucznej inteligencji"
   },
   "HORIZON-JU-EUROHPC-2026-QML-07-01": {
    "en": "Quantum Machine Learning",
@@ -1674,7 +1837,8 @@
   },
   "HORIZON-JU-SNS-2027-STREAM-C-01": {
    "en": "Front End Module (FEM) for 6G – Phase 3",
-   "pl": "Moduł czołowy (FEM) dla sieci 6G – faza 3"
+   "pl": "Moduł Front End (FEM) dla sieci 6G – faza 3",
+   "szukaj": "Moduł czołowy (FEM) dla sieci 6G – faza 3"
   },
   "HORIZON-JU-SNS-2027-STREAM-C-02": {
    "en": "Quantum Enhanced Connectivity",
@@ -1766,7 +1930,8 @@
   },
   "HORIZON-MISS-2027-03-OCEAN-05": {
    "en": "Large-scale demonstration of protection, restoration and management of blue forest ecosystems in European sea basins",
-   "pl": "Ochrona i odbudowa ekosystemów niebieskich lasów w morzach europejskich"
+   "pl": "Ochrona i odbudowa podwodnych łąk i lasów w morzach europejskich",
+   "szukaj": "Ochrona i odbudowa ekosystemów niebieskich lasów w morzach europejskich"
   },
   "HORIZON-MISS-2027-04-CIT-01": {
    "en": "Innovative microgrids for improved energy system integration and efficiency in urban contexts",
@@ -1786,11 +1951,13 @@
   },
   "HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE": {
    "en": "Living labs to enhance soil health in Continental, Black Sea, Pannonian and Steppic biogeographical regions",
-   "pl": "Żywe laboratoria na rzecz zdrowia gleby w regionach kontynentalnym, czarnomorskim, panońskim i stepowym"
+   "pl": "Living labs na rzecz zdrowia gleby w regionach kontynentalnym, czarnomorskim, panońskim i stepowym",
+   "szukaj": "Żywe laboratoria na rzecz zdrowia gleby w regionach kontynentalnym, czarnomorskim, panońskim i stepowym"
   },
   "HORIZON-MISS-2027-05-SOIL-02-TWO-STAGE": {
    "en": "Living Labs for co-creating solutions to reduce eutrophication from agriculture",
-   "pl": "Żywe laboratoria – ograniczanie eutrofizacji z rolnictwa"
+   "pl": "Living labs – ograniczanie eutrofizacji z rolnictwa",
+   "szukaj": "Żywe laboratoria – ograniczanie eutrofizacji z rolnictwa"
   },
   "HORIZON-MISS-2027-05-SOIL-03-TWO-STAGE": {
    "en": "Agroforestry for soil health at landscape level",
@@ -1810,7 +1977,8 @@
   },
   "HORIZON-MISS-2027-06-SOIL-CANCER": {
    "en": "Living labs to monitor and mitigate carcinogenic substances in and originating from soils: Evaluating their effects on human cancer risks",
-   "pl": "Żywe laboratoria – substancje rakotwórcze w glebie i ich wpływ na ryzyko nowotworów"
+   "pl": "Living labs – substancje rakotwórcze w glebie i ich wpływ na ryzyko nowotworów",
+   "szukaj": "Żywe laboratoria – substancje rakotwórcze w glebie i ich wpływ na ryzyko nowotworów"
   },
   "HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02": {
    "en": "Deploying innovative wastewater management, treatment and valorisation solutions in European cities and regions in the context of climate change",
@@ -1822,27 +1990,34 @@
   },
   "HORIZON-MSCA-2027-CITIZENS-01-01": {
    "en": "MSCA and Citizens 2027",
-   "pl": "MSCA i obywatele 2027 – popularyzacja nauki (m.in. Noc Naukowców)"
+   "pl": "MSCA and Citizens 2027 (popularyzacja nauki, m.in. Noc Naukowców)",
+   "nazwa": true,
+   "szukaj": "MSCA i obywatele 2027 – popularyzacja nauki (m.in. Noc Naukowców)"
   },
   "HORIZON-MSCA-2027-COFUND-01-01": {
    "en": "MSCA COFUND 2027",
-   "pl": "MSCA COFUND 2027 – współfinansowanie programów doktorskich i podoktorskich"
+   "pl": "MSCA COFUND 2027 (współfinansowanie programów doktorskich i podoktorskich)",
+   "nazwa": true
   },
   "HORIZON-MSCA-2027-COFUND-02-01": {
    "en": "MSCA Choose Europe for Science 2027",
-   "pl": "MSCA Choose Europe for Science 2027 – zatrudnianie badaczy po doktoracie"
+   "pl": "MSCA Choose Europe for Science 2027 (zatrudnianie badaczy po doktoracie)",
+   "nazwa": true
   },
   "HORIZON-MSCA-2027-DN-01-01": {
    "en": "MSCA Doctoral Networks 2027",
-   "pl": "MSCA Doctoral Networks 2027 – sieci doktoranckie"
+   "pl": "MSCA Doctoral Networks 2027 (sieci doktoranckie)",
+   "nazwa": true
   },
   "HORIZON-MSCA-2027-PF-01-01": {
    "en": "MSCA Postdoctoral Fellowships 2027",
-   "pl": "MSCA Postdoctoral Fellowships 2027 – stypendia podoktorskie"
+   "pl": "MSCA Postdoctoral Fellowships 2027 (stypendia podoktorskie)",
+   "nazwa": true
   },
   "HORIZON-MSCA-2027-SE-01-01": {
    "en": "MSCA Staff Exchanges 2027",
-   "pl": "MSCA Staff Exchanges 2027 – wymiana pracowników"
+   "pl": "MSCA Staff Exchanges 2027 (wymiana pracowników)",
+   "nazwa": true
   },
   "HORIZON-NATURE-2027-01-01": {
    "en": "Understanding the nature and the extent of the effects of PFAS on biodiversity and ecosystem services",
@@ -1862,11 +2037,13 @@
   },
   "HORIZON-NATURE-2027-02-02": {
    "en": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks",
-   "pl": "Żywe laboratoria – wspólne rozwiązania dla odbudowy ekosystemów"
+   "pl": "Living labs – wspólne rozwiązania dla odbudowy ekosystemów",
+   "szukaj": "Żywe laboratoria – wspólne rozwiązania dla odbudowy ekosystemów"
   },
   "HORIZON-NATURE-2027-02-03": {
    "en": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
-   "pl": "Sieć żywych laboratoriów na rzecz odbudowy przyrody"
+   "pl": "Sieć living labs na rzecz odbudowy przyrody",
+   "szukaj": "Sieć żywych laboratoriów na rzecz odbudowy przyrody"
   },
   "HORIZON-NATURE-2027-02-04": {
    "en": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species",
@@ -1942,23 +2119,31 @@
   },
   "HORIZON-WIDERA-2027-01-WIDENING-01": {
    "en": "EIC Pre-accelerator - Widening",
-   "pl": "Preakcelerator EIC dla krajów Widening"
+   "pl": "EIC Pre-accelerator – Widening (dla start-upów)",
+   "nazwa": true,
+   "szukaj": "Preakcelerator EIC dla krajów Widening"
   },
   "HORIZON-WIDERA-2027-02-WIDENING-01": {
    "en": "ERA Chairs",
-   "pl": "ERA Chairs – wybitni badacze w krajach Widening"
+   "pl": "ERA Chairs (zatrudnienie wybitnego badacza i jego zespołu)",
+   "nazwa": true,
+   "szukaj": "ERA Chairs – wybitni badacze w krajach Widening"
   },
   "HORIZON-WIDERA-2027-02-WIDENING-02": {
    "en": "ERA Research Managers",
-   "pl": "ERA Research Managers – menedżerowie badań"
+   "pl": "ERA Research Managers (zatrudnienie doświadczonych menedżerów badań)",
+   "nazwa": true
   },
   "HORIZON-WIDERA-2027-03-WIDENING-01": {
    "en": "ERA Fellowships",
-   "pl": "ERA Fellowships – stypendia podoktorskie w krajach Widening"
+   "pl": "ERA Fellowships (stypendia podoktorskie w krajach Widening)",
+   "nazwa": true
   },
   "HORIZON-WIDERA-2027-04-WIDENING-01": {
    "en": "Excellence Hubs",
-   "pl": "Excellence Hubs – regionalne ekosystemy doskonałości"
+   "pl": "Excellence Hubs (współpraca regionalnych ekosystemów innowacji)",
+   "nazwa": true,
+   "szukaj": "Excellence Hubs – regionalne ekosystemy doskonałości"
   },
   "HORIZON-WIDERA-2027-05-ERA-01": {
    "en": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
@@ -1970,7 +2155,9 @@
   },
   "HORIZON-WIDERA-2027-05-ERA-03": {
    "en": "Pillar III: Science comes to town 2029",
-   "pl": "Nauka przyjeżdża do miasta 2029"
+   "pl": "Science comes to town 2029 (popularyzacja nauki w miastach Europy)",
+   "nazwa": true,
+   "szukaj": "Nauka przyjeżdża do miasta 2029"
   },
   "HORIZON-WIDERA-2027-05-ERA-04": {
    "en": "Pillar III: Promoting public engagement in R&I and scientific literacy",
@@ -1982,11 +2169,12 @@
   },
   "HUMA-2028-2034-PARTNERSHIP-CERT": {
    "en": "EU Humanitarian Partnership Certificate 2028-2034",
-   "pl": "Certyfikat partnerstwa humanitarnego UE 2028–2034"
+   "pl": "EU Humanitarian Partnership Certificate 2028–2034 (certyfikat partnerstwa humanitarnego)",
+   "nazwa": true
   },
   "IMCAP-2027-INFOME": {
    "en": "Support for information measures relating to the common agricultural policy (IMCAP)",
-   "pl": "Działania informacyjne o wspólnej polityce rolnej"
+   "pl": "Działania informacyjne o wspólnej polityce rolnej (IMCAP)"
   },
   "IMREG-2026-INFOME": {
    "en": "Information measures for the EU Cohesion policy for 2026",
@@ -2058,11 +2246,15 @@
   },
   "LIFE-2027-CET-ENERCOMFACILITY": {
    "en": "European Energy Communities Facility",
-   "pl": "Europejski instrument dla społeczności energetycznych"
+   "pl": "European Energy Communities Facility (wsparcie społeczności energetycznych)",
+   "nazwa": true,
+   "szukaj": "Europejski instrument dla społeczności energetycznych"
   },
   "NDICI-2026-MOBAF": {
    "en": "Intra-Africa Academic Mobility Scheme",
-   "pl": "Mobilność akademicka wewnątrz Afryki"
+   "pl": "Intra-Africa Academic Mobility Scheme (wymiana akademicka w Afryce z partnerem z UE)",
+   "nazwa": true,
+   "szukaj": "Mobilność akademicka wewnątrz Afryki"
   },
   "PPPA-SPORT-2026-EMERGENCY-YOUTH": {
    "en": "Sport Supports - emergency sport actions for youth",
