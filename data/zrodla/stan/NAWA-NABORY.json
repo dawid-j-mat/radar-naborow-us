@@ -3,7 +3,7 @@
  "adres": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
  "adres_koncowy": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace",
  "status": 200,
- "sprawdzono": "2026-12-22",
+ "sprawdzono": "2026-12-23",
  "wersja_regul": 2,
  "linki": [
   {
@@ -125,10 +125,6 @@
   {
    "tekst": "Nabory zakończone",
    "url": "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone"
-  },
-  {
-   "tekst": "Polskie Powroty 2026",
-   "url": "https://nawa.gov.pl/trwajace-2/polskie-powroty-2026"
   },
   {
    "tekst": "Zawacka NAWA – nabór na wyjazdy w roku akademickim 2027/2028",

@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-22T21:02:15+00:00",
+ "aktualizacja": "2026-12-23T09:17:20+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 474,
  "wg_statusu": {
@@ -34,17 +34,17 @@
  "inne_wyniki": 194,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 38.4,
+ "czas_s": 51.0,
  "krajowe": {
-  "liczba": 95,
+  "liczba": 93,
   "zagraniczne": 24,
   "wg_instytucji": {
    "NCN": 16,
    "NCBR": 14,
-   "NAWA": 7,
    "FNP": 3,
-   "MNISW": 9,
+   "MNISW": 8,
    "VISEGRAD": 5,
+   "NAWA": 6,
    "EMBO": 4,
    "HUMBOLDT": 1,
    "FULBRIGHT": 3,
@@ -90,15 +90,19 @@
    {
     "data": "2026-12-17",
     "tresc": "Nabory partnerstw europejskich współfinansowanych z II filaru Horyzontu Europa, prowadzone w Polsce przez NCN lub NCBR (kolumna „partnerstwo” w data/krajowe.csv), traktujemy jako strategiczne – umowę podpisuje się z NCN lub NCBR, ale nabór jest częścią II filaru."
+   },
+   {
+    "data": "2026-12-23",
+    "tresc": "Konkursów sieci finansowanych z Horyzontu Europa, które nie są partnerstwami europejskimi (QuantERA, M-ERA.NET), nie oznaczamy jako strategiczne."
    }
   ],
   "ue": 293,
   "krajowe": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 314,
+  "kalendarz.ics": 312,
   "kalendarz-strategiczne.ics": 92
  },
- "strona_zlozona": "2026-12-22T21:02:15+00:00",
+ "strona_zlozona": "2026-12-23T09:17:20+00:00",
  "start_radaru": "2026-11-30"
 }

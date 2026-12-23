@@ -3,7 +3,7 @@
  "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "status": 200,
- "sprawdzono": "2026-12-22",
+ "sprawdzono": "2026-12-23",
  "wersja_regul": 2,
  "linki": [
   {
@@ -61,14 +61,6 @@
   {
    "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
    "url": "https://finansowanienauki.nauka.gov.pl/komponenty-badawcze-polskie-powroty-nawa-2025"
-  },
-  {
-   "tekst": "Polskie Powroty NAWA",
-   "url": "https://finansowanienauki.nauka.gov.pl/polskie-powroty-nawa"
-  },
-  {
-   "tekst": "Wsparcie oferty uczelni w zakresie rozwoju kompetencji osób dorosłych za pośrednictwem platformy NAVOICA – nabór II",
-   "url": "https://finansowanienauki.nauka.gov.pl/wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"
   }
  ],
  "archiwum": [

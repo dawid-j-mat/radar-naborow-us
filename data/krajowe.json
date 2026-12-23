@@ -336,41 +336,6 @@
   "pierwsze": "2026-11-18"
  },
  {
-  "id": "NAWA-POLSKIE-POWROTY-2026",
-  "tytul": "Polskie Powroty NAWA 2026",
-  "nabor": null,
-  "program": "NAWA",
-  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-09-29",
-  "terminy": [
-   "2026-12-22"
-  ],
-  "etapy": [],
-  "godzina": "15:00",
-  "budzet_tekst": null,
-  "opis": "Zatrudnienie w Polsce naukowca wracającego z zagranicy: Junior Fellow (doktorat nie wcześniej niż 7 lat przed wnioskiem) do 1,24 mln zł, Senior Fellow (min. 4 lata pracy naukowej za granicą) do 2,38 mln zł; wniosek składa uczelnia.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NAWA: ogłoszenie nr 30/2026 z 29.09.2026",
-  "sprawdzono": "2026-12-21",
-  "ogloszono": "2026-09-29",
-  "ciagly": false,
-  "partnerstwo": null,
-  "dla_kogo": [
-   "U"
-  ],
-  "pierwsze": "2026-09-29"
- },
- {
   "id": "FNP-BLUEOCEAN-2026",
   "tytul": "BlueOcean – projekty o przełomowym potencjale",
   "nabor": null,
@@ -1064,41 +1029,6 @@
    "B"
   ],
   "pierwsze": "2026-12-02"
- },
- {
-  "id": "MNISW-NAVOICA-II",
-  "tytul": "NAVOICA – kursy MOOC dla dorosłych przygotowane przez uczelnie (nabór II)",
-  "nabor": null,
-  "program": "MNISW",
-  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": null,
-  "terminy": [
-   "2026-12-22"
-  ],
-  "etapy": [],
-  "godzina": null,
-  "budzet_tekst": "3,37 mln zł",
-  "opis": "Uczelnie opracowują kursy e-learningowe typu MOOC rozwijające kompetencje osób dorosłych i udostępniają je na platformie NAVOICA: minister wybierze w tym naborze co najmniej 41 kursów, każdy kurs to osobna oferta (najwyżej 15 sfinansowanych ofert jednej uczelni), finansowanie do 100% wydatków kwalifikowanych, kurs trzeba opracować w 8 mies. od zawarcia umowy. Ofertę podpisaną elektronicznie składa się przez e-Doręczenia albo ePUAP.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-ofert-w-projekcie-wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "MNiSW: zaproszenie ministra do składania ofert z 5.11.2026 (oferty do 22.12.2026; godziny nie podano) i harmonogram aktualnych naborów w portalu MNiSW Fundusze (stan z 14.12.2026)",
-  "sprawdzono": "2026-12-21",
-  "ogloszono": "2026-11-05",
-  "ciagly": false,
-  "partnerstwo": null,
-  "dla_kogo": [
-   "U"
-  ],
-  "pierwsze": "2026-11-05"
  },
  {
   "id": "NCBR-IICS4ALL-2027",

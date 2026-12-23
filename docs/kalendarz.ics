@@ -3,52 +3,15 @@ VERSION:2.0
 PRODID:-//Uniwersytet Slaski//Radar naborow//PL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Radar naborów UŚ – wszystkie terminy
+X-WR-CALNAME:Radar grantowy UŚ – wszystkie terminy
 X-WR-CALDESC:Terminy naborów UE (tematy jednego naboru razem) i krajowych.
   https://dawid-j-mat.github.io/radar-naborow-us/
 X-WR-TIMEZONE:Europe/Warsaw
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:85c50dcdafbb7f5d7ff4@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:MNiSW: NAVOICA – kursy MOOC dla dorosłych przygotowane przez ucz
- elnie (nabór II) – termin
-DESCRIPTION:Uczelnie opracowują kursy e-learningowe typu MOOC rozwijające
-  kompetencje osób dorosłych i udostępniają je na platformie NAVOICA: m
- inister wybierze w tym naborze co najmniej 41 kursów\, każdy kurs to oso
- bna oferta (najwyżej 15 sfinansowanych ofert jednej uczelni)\, finansowan
- ie do 100% wydatków kwalifikowanych\, kurs trzeba opracować w 8 mies. od
-  zawarcia umowy. Ofertę podpisaną elektronicznie składa się przez e-Do
- ręczenia albo ePUAP.\nSzczegóły: https://www.gov.pl/web/nauka/zaproszen
- ie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-ofert-w-projekcie-ws
- parcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-pos
- rednictwem-platformy-navoica-nabor-ii
-URL:https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-w
- yzszego-do-skladania-ofert-w-projekcie-wsparcie-oferty-uczelni-w-zakresie-
- rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabo
- r-ii
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cbd4decceaec5852b332@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:NAWA: Polskie Powroty NAWA 2026 – termin
-DESCRIPTION:Zatrudnienie w Polsce naukowca wracającego z zagranicy: Junior
-  Fellow (doktorat nie wcześniej niż 7 lat przed wnioskiem) do 1\,24 mln 
- zł\, Senior Fellow (min. 4 lata pracy naukowej za granicą) do 2\,38 mln 
- zł\; wniosek składa uczelnia. Godzina: 15:00.\nSzczegóły: https://nawa
- .gov.pl/naukowcy/polskie-powroty/ogloszenie
-URL:https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2a1c0eba3d761179cd1b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MNiSW: Narodowy Program Rozwoju Humanistyki 2026 – termin
@@ -62,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4eb07b321f4914385b43@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MNiSW: Stypendia ministra dla wybitnych młodych naukowców 2026 (S
@@ -84,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4bad877d59db5839eaab@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:NCN: Weave-UNISONO – wspólne projekty z zespołami zagranicznymi
@@ -103,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ece4ac4c350a7801ee@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Grant kaskadowy: NLnet Restack – otwarte technologie internetowe 
@@ -120,23 +83,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac04722c8dda5b4fca7d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Horyzont Europa: Pilotaż europejskich centrów dla start-upów i s
- cale-upów – termin
+SUMMARY:Horyzont Europa: European Startup and Scaleup Hubs (pilotażowa sie
+ ć ośrodków dla start-upów) – termin
 DESCRIPTION:Nabór HORIZON-EIE-2027-02: Interconnected Innovation Ecosystem
- s (2027.2)\n• Pilotaż europejskich centrów dla start-upów i scale-up
- ów (HORIZON-EIE-2027-02-CONNECT-01)\nSzczegóły: https://ec.europa.eu/in
- fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
- /horizon-eie-2027-02-connect-01
+ s (2027.2)\n• European Startup and Scaleup Hubs (pilotażowa sieć ośro
+ dków dla start-upów) (HORIZON-EIE-2027-02-CONNECT-01)\nSzczegóły: http
+ s://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportun
+ ities/topic-details/horizon-eie-2027-02-connect-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-eie-2027-02-connect-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c46f9b9a728f629119be@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -152,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a68fe3f9c4077d6a1cb5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Europe Direct: Wybór partnerów prowadzących punkty EUROPE DIRECT
@@ -168,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:905cec2c828b2be8ed83@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Pilot Projects and Preparation Actions: Doraźne wsparcie sportu dl
@@ -184,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:efb078fb3d3e019ed345@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Fulbright: Fulbright Specialist Program 2027-28 – amerykański ek
@@ -201,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7ece0fd2e75cd791ac3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Grant kaskadowy: StandICT.eu – udział ekspertów w normalizacji 
@@ -217,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ec65a3d035ea1a5c41c0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:UW: Nauka Sprawdza – mikrogranty na projekty o dezinformacji nauk
@@ -236,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:408cf7e2a96d41bf1885@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -251,22 +214,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe6a93ea3d9ced52c51@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Horyzont Europa: Grant ERC dla badaczy umacniających niezależnoś
- ć (Consolidator Grant) – termin
+SUMMARY:Horyzont Europa: ERC Consolidator Grant (dla badaczy umacniających
+  niezależność) – termin
 DESCRIPTION:Nabór ERC-2027-COG: Call for Proposals for ERC Consolidator Gr
- ant\n• Grant ERC dla badaczy umacniających niezależność (Consolidato
- r Grant) (ERC-2027-COG)\nSzczegóły: https://ec.europa.eu/info/funding-te
- nders/opportunities/portal/screen/opportunities/topic-details/erc-2027-cog
+ ant\n• ERC Consolidator Grant (dla badaczy umacniających niezależnoś
+ ć) (ERC-2027-COG)\nSzczegóły: https://ec.europa.eu/info/funding-tenders
+ /opportunities/portal/screen/opportunities/topic-details/erc-2027-cog
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-cog
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8d0378bf59d32de569e4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:NCBR: PCP: innowacyjne gospodarstwo miejskie w Brwinowie – zamów
@@ -286,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca416e27b4622f66ace@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -302,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9950b91a98e9fbff2675@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:EIT: EIT Higher Education Initiative 2026 – uczelnie i innowacje 
@@ -319,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86c7c75a7944da4076da@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Horyzont Europa: Lokalne przestrzenie eksperymentowania i innowacji
@@ -335,7 +298,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fbe5907ab99fbc224c2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Information Measures for the EU Cohesion policy: Działania informa
@@ -351,7 +314,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b660c18a79a8bb8afe0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:NCBR: FutureFoodS 2026 – zrównoważone systemy żywnościowe (tr
@@ -368,7 +331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4eb3655f38af5fbb2977@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Cyfrowa Europa: Cyberbezpieczeństwo – technologie\, zdolności i
@@ -385,16 +348,16 @@ DESCRIPTION:Nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-11: Strengthening Europea
   UE w cyberbezpieczeństwie zgodnie z wymogami prawa (DIGITAL-ECCC-2027-DE
  PLOY-CYBER-11-EULEG)\n• Wzmocnienie sieci krajowych centrów koordynacji
   cyberbezpieczeństwa (NCC) (DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC)\n• R
- egionalne centra ochrony kabli (DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH)
- \nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-E
- CCC-2027-DEPLOY-CYBER-11
+ egional Cable Hubs (regionalne centra ochrony kabli podmorskich) (DIGITAL-
+ ECCC-2027-DEPLOY-CYBER-11-REGCABH)\nSzczegóły: https://dawid-j-mat.githu
+ b.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEPLOY-CYBER-11
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEP
  LOY-CYBER-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4989e0c81a50dfe75039@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Horyzont Europa: Zmiana na rzecz gospodarki i społeczeństwa przyj
@@ -413,44 +376,44 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a2f22d8a80df8b68c29@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Horyzont Europa: Zmiana na rzecz gospodarki i społeczeństwa przyj
  aznych przyrodzie – termin (5 tematów)
 DESCRIPTION:Nabór HORIZON-NATURE-2027-02: Transformative change towards a 
  nature-positive economy and society\n• Bezpośrednie i pośrednie przycz
- yny zaniku bezkręgowców (HORIZON-NATURE-2027-02-01)\n• Żywe laborator
- ia – wspólne rozwiązania dla odbudowy ekosystemów (HORIZON-NATURE-202
- 7-02-02)\n• Sieć żywych laboratoriów na rzecz odbudowy przyrody (HORI
- ZON-NATURE-2027-02-03)\n• Zwalczanie nielegalnego handlu dziką fauną i
-  florą oraz inwazji gatunków obcych (HORIZON-NATURE-2027-02-04)\n• Osz
- czędny monitoring różnorodności biologicznej dla polityk UE (HORIZON-N
- ATURE-2027-02-05)\nSzczegóły: https://dawid-j-mat.github.io/radar-naboro
- w-us/?q=HORIZON-NATURE-2027-02
+ yny zaniku bezkręgowców (HORIZON-NATURE-2027-02-01)\n• Living labs –
+  wspólne rozwiązania dla odbudowy ekosystemów (HORIZON-NATURE-2027-02-0
+ 2)\n• Sieć living labs na rzecz odbudowy przyrody (HORIZON-NATURE-2027-
+ 02-03)\n• Zwalczanie nielegalnego handlu dziką fauną i florą oraz inw
+ azji gatunków obcych (HORIZON-NATURE-2027-02-04)\n• Oszczędny monitori
+ ng różnorodności biologicznej dla polityk UE (HORIZON-NATURE-2027-02-05
+ )\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-
+ NATURE-2027-02
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-NATURE-2027-0
  2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:94305bb64f203810e835@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Kreatywna Europa: Innowacyjne narzędzia i modele biznesowe w sekto
- rze audiowizualnym – termin
+SUMMARY:Kreatywna Europa: Innovative Tools and Business Models (nowe narzę
+ dzia dla sektora audiowizualnego) – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-INNOVBUSMOD: Innovative tools and busine
- ss models\n• Innowacyjne narzędzia i modele biznesowe w sektorze audiow
- izualnym (CREA-MEDIA-2027-INNOVBUSMOD)\nSzczegóły: https://ec.europa.eu/
- info/funding-tenders/opportunities/portal/screen/opportunities/topic-detai
- ls/crea-media-2027-innovbusmod
+ ss models\n• Innovative Tools and Business Models (nowe narzędzia dla s
+ ektora audiowizualnego) (CREA-MEDIA-2027-INNOVBUSMOD)\nSzczegóły: https:
+ //ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunit
+ ies/topic-details/crea-media-2027-innovbusmod
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-innovbusmod
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88cda8ceb1f2a0e50bf2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:NCBR: IICS4all 2027 – międzynarodowe badania kliniczne inicjowan
@@ -469,7 +432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:193972e198fbe2d65d65@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:NCBR: PCP: Ciepłownia Przyszłości 2 (systemy 20–35 MW) – zam
@@ -490,7 +453,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a075a12a5dc331315041@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:EIT: FactoryX – sztuczna inteligencja i robotyka dla przemysłu 
@@ -507,7 +470,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5ec874ecec0863cd01@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:MKiDN: Programy Ministra Kultury 2027: straty wojenne\, miejsca pam
@@ -527,7 +490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8c34761f79e2984552f6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:EU4Health: Dotacje operacyjne na 2027 r. dla organizacji pozarządo
@@ -543,7 +506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a26d67beb9d97ba7dd2e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Erasmus+: Duże europejskie wydarzenia sportowe non profit – term
@@ -559,7 +522,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d460949419f612a894f8@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Erasmus+: Europejskie wydarzenia sportowe non profit – termin
@@ -573,7 +536,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3d79f1e4704b441537f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:NCBR: NanoDiagNCD 2027 – nanotechnologie w diagnostyce chorób ni
@@ -591,7 +554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc22f05f703edf0fad9f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -607,21 +570,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a102615653e3823f75e6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Kreatywna Europa: Edukacja medialna – termin
+SUMMARY:Kreatywna Europa: Media Literacy (edukacja medialna) – termin
 DESCRIPTION:Nabór CREA-CROSS-2027-MEDIALITERACY: NEWS - Media Literacy\n
- • Edukacja medialna (CREA-CROSS-2027-MEDIALITERACY)\nSzczegóły: https:
- //ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunit
- ies/topic-details/crea-cross-2027-medialiteracy
+ • Media Literacy (edukacja medialna) (CREA-CROSS-2027-MEDIALITERACY)\nSz
+ czegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/
+ screen/opportunities/topic-details/crea-cross-2027-medialiteracy
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-cross-2027-medialiteracy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7ce7c307ca4051b981@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:NCBR: EP PerMed JTC 2027 – terapie komórkowe i genowe w medycyni
@@ -639,38 +602,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:848e42a99c501dfff188@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Information Measures for the Common Agricultural Policy: Działania
-  informacyjne o wspólnej polityce rolnej – termin
+  informacyjne o wspólnej polityce rolnej (IMCAP) – termin
 DESCRIPTION:Nabór IMCAP-2027-INFOME: Support for Information Measures rela
  ting to the Common Agricultural Policy (IMCAP)\n• Działania informacyjn
- e o wspólnej polityce rolnej (IMCAP-2027-INFOME)\nSzczegóły: https://ec
- .europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/
- topic-details/imcap-2027-infome
+ e o wspólnej polityce rolnej (IMCAP) (IMCAP-2027-INFOME)\nSzczegóły: ht
+ tps://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opport
+ unities/topic-details/imcap-2027-infome
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/imcap-2027-infome
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fee0372231dbc45e816e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Kreatywna Europa: Filmy w ruchu – dystrybucja filmów zagraniczny
- ch – termin (etap 1)
-DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE: Films on the Move\n• Filmy w 
- ruchu – dystrybucja filmów zagranicznych (CREA-MEDIA-2027-FILMOVE)\nSzc
- zegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/s
- creen/opportunities/topic-details/crea-media-2027-filmove
+SUMMARY:Kreatywna Europa: Films on the Move (dystrybucja filmów zagraniczn
+ ych) – termin (etap 1)
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE: Films on the Move\n• Films on
+  the Move (dystrybucja filmów zagranicznych) (CREA-MEDIA-2027-FILMOVE)\nS
+ zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
+ /screen/opportunities/topic-details/crea-media-2027-filmove
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-filmove
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:810689ce4d22a37ce7a4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:NCBR: THCS JTC 2027 – kadry ochrony zdrowia i opieki – wniosek 
@@ -688,7 +651,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b89670d8461bcdbd7ae0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:EMBO: EMBO Postdoctoral Fellowships – wiosenna tura oceny – ter
@@ -707,7 +670,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:28a5c9044a27708d6805@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Grant kaskadowy: AGROBOOST – robotyka i rozszerzona rzeczywistoś
@@ -724,7 +687,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:653dd8e0cf11af795004@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:NAWA: Zawacka NAWA – wyjazdy w roku akademickim 2027/2028 – ter
@@ -742,7 +705,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6254ccb610025010aed5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -758,7 +721,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64003b60f4f7f86cb75a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Grant kaskadowy: COLOURS – cyfrowe narzędzia w konserwacji obiek
@@ -774,37 +737,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:79c26545f5e424b8c667@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Kreatywna Europa: Obieg europejskich dzieł literackich (przekłady
-  i promocja) – termin
+SUMMARY:Kreatywna Europa: Circulation of European Literary Works (przekład
+ y\, wydawanie i promocja literatury) – termin
 DESCRIPTION:Nabór CREA-CULT-2027-LIT: Circulation of European literary wor
- ks\n• Obieg europejskich dzieł literackich (przekłady i promocja) (CRE
- A-CULT-2027-LIT)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/o
- pportunities/portal/screen/opportunities/topic-details/crea-cult-2027-lit
+ ks\n• Circulation of European Literary Works (przekłady\, wydawanie i p
+ romocja literatury) (CREA-CULT-2027-LIT)\nSzczegóły: https://ec.europa.e
+ u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
+ ails/crea-cult-2027-lit
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-cult-2027-lit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d14d4bc9e60619f05a3d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Kreatywna Europa: Wolność mediów – mechanizm szybkiego reagowa
- nia – termin
+SUMMARY:Kreatywna Europa: Media Freedom Rapid Response Mechanism (pomoc zag
+ rożonym dziennikarzom) – termin
 DESCRIPTION:Nabór CREA-CROSS-2027-MFP: NEWS - Media Freedom Rapid Response
-  Mechanism\n• Wolność mediów – mechanizm szybkiego reagowania (CREA
- -CROSS-2027-MFP)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/o
- pportunities/portal/screen/opportunities/topic-details/crea-cross-2027-mfp
+  Mechanism\n• Media Freedom Rapid Response Mechanism (pomoc zagrożonym 
+ dziennikarzom) (CREA-CROSS-2027-MFP)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /crea-cross-2027-mfp
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-cross-2027-mfp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd90bfbd4aa117b8404@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:EIT: Strategic Innovation Open Call – mobilność w miastach (EIT
@@ -820,7 +785,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:692d97ff994b10421366@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:EU Bodies and Agencies: Wsparcie ponownej oceny zatwierdzonych doda
@@ -836,7 +801,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e3b2d97ddb327f9229b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Horyzont Europa: Kwantowe uczenie maszynowe – termin
@@ -850,7 +815,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b60fa1b918aee28e0b5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Horyzont Europa: Rozwijanie obiecujących wyników projektów II fi
@@ -866,7 +831,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c2789e650a33c5fe2353@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Centrum Mieroszewskiego: Konkurs otwarty Centrum Mieroszewskiego 
@@ -882,7 +847,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ae2623478cd6b09a2c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:NCBR: Ścieżka SMART – projekty w konsorcjach (FENG\, nabór 004
@@ -897,7 +862,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f996f6a4ff45fa63c74c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fulbright: Fulbright English Teaching Assistant 2027-28 – asysten
@@ -913,7 +878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e555bb919f80013c70a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:FNP: BlueOcean – projekty o przełomowym potencjale – termin
@@ -927,7 +892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c97075921ab69c282963@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Fulbright: Program BioLAB 2027-28 – roczne staże badawcze w labo
@@ -944,7 +909,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43a12814eb1611bf535b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Fundacja Thyssena: Projekty badawcze powiązane z nauką niemiecką
@@ -962,7 +927,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34b6fea1b03a5c0d4c33@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Fundusz Wyszehradzki: Visegrad Grants – runda lutowa 2027 – ter
@@ -978,7 +943,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0710e659ec9381e67db2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Fundusz Wyszehradzki: Visegrad Strategic Grants 2027 – termin
@@ -994,7 +959,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be22615e08ae472618c9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Fundusz Wyszehradzki: Visegrad+ Grants – runda lutowa 2027 – te
@@ -1013,7 +978,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f18a8a5c6df96a4f2b78@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:NCBR: ERDERA JTC 2027 – niedawno rozpoznane choroby rzadkie – w
@@ -1030,7 +995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20e0db628179dfb13a12@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -1045,7 +1010,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f1fa21c66886c93731a4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Europejski Fundusz Obronny: Dojrzewanie europejskich projektów obr
@@ -1063,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db369bb33c5ff4d44707@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:FNP: Proof of Concept FENG (nabór 2/2026) – termin
@@ -1081,21 +1046,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f2df1bc4ed99e1a06932@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Horyzont Europa: INDUSTRY-FTRI – termin (2 tematy)
-DESCRIPTION:Nabór HORIZON-CL4-2027-06: INDUSTRY-FTRI\n• Szybka ścieżka
-  do badań i innowacji – przełomy w technologiach przemysłowych (HORIZ
- ON-CL4-2027-01-MAT-PROD-61)\n• Szybka ścieżka do innowacji – przeło
- my w przemyśle chemicznym (HORIZON-CL4-2027-01-MAT-PROD-62)\nSzczegóły:
-  https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-06
+DESCRIPTION:Nabór HORIZON-CL4-2027-06: INDUSTRY-FTRI\n• Fast Track to Re
+ search and Innovation – przełomy w technologiach przemysłowych (HORIZO
+ N-CL4-2027-01-MAT-PROD-61)\n• Fast Track to Innovation – przełomy w p
+ rzemyśle chemicznym (HORIZON-CL4-2027-01-MAT-PROD-62)\nSzczegóły: https
+ ://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-06
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-06
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:22ec32438c8a0b9e45ca@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Horyzont Europa: INDUSTRY-two-stage – termin (2 tematy)
@@ -1111,7 +1076,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4b2372a371de7478928c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Horyzont Europa: Klaster 4: przemysł\, materiały i surowce – te
@@ -1129,18 +1094,18 @@ DESCRIPTION:Nabór HORIZON-CL4-2027-01: INDUSTRY\n• Zaawansowana produkcj
  h (HORIZON-CL4-2027-01-MAT-PROD-22)\n• Wykorzystanie własności intelek
  tualnej uczelni w przemyśle\, MŚP i start-upach (HORIZON-CL4-2027-01-MAT
  -PROD-42)\n• Pilotażowy dostęp do infrastruktur technologicznych dla s
- tart-upów i innowacyjnych MŚP (HORIZON-CL4-2027-01-MAT-PROD-47)\n• „
- Dowód rynku” – lepsza waloryzacja i komercjalizacja wyników badań H
- oryzontu (HORIZON-CL4-2027-01-MAT-PROD-49)\n• Europejska sieć wzmacniaj
- ąca budowanie spółek w organizacjach badawczych (HORIZON-CL4-2027-01-MA
- T-PROD-50)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q
- =HORIZON-CL4-2027-01
+ tart-upów i innowacyjnych MŚP (HORIZON-CL4-2027-01-MAT-PROD-47)\n• Pro
+ of of market – lepsze wykorzystanie i komercjalizacja wyników projektó
+ w Horyzontu (HORIZON-CL4-2027-01-MAT-PROD-49)\n• Tworzenie spółek w or
+ ganizacjach badawczych – europejska sieć venture builderów (HORIZON-CL
+ 4-2027-01-MAT-PROD-50)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-CL4-2027-01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6f14dd4678ecb6b5d4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Horyzont Europa: RAISE – sztuczna inteligencja w nauce – termin
@@ -1156,37 +1121,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:12b99c1b8245fc383c9d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Kreatywna Europa: Europejskie gry wideo i treści immersyjne – te
- rmin
+SUMMARY:Kreatywna Europa: European Video Games and Immersive Content (gry w
+ ideo i treści immersyjne) – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-DEVVGIM: European video games and immers
- ive content\n• Europejskie gry wideo i treści immersyjne (CREA-MEDIA-20
- 27-DEVVGIM)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opport
- unities/portal/screen/opportunities/topic-details/crea-media-2027-devvgim
+ ive content\n• European Video Games and Immersive Content (gry wideo i t
+ reści immersyjne) (CREA-MEDIA-2027-DEVVGIM)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/crea-media-2027-devvgim
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-devvgim
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6afede13c1838f28ed@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Neighbourhood\, Development and International Cooperation Instrumen
- t – Global Europe: Mobilność akademicka wewnątrz Afryki – termin
-DESCRIPTION:Nabór NDICI-2026-MOBAF: NDICI-2026-MOBAF\n• Mobilność akad
- emicka wewnątrz Afryki (NDICI-2026-MOBAF)\nSzczegóły: https://ec.europa
- .eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-d
- etails/ndici-2026-mobaf
+ t – Global Europe: Intra-Africa Academic Mobility Scheme (wymiana akadem
+ icka w Afryce z partnerem z UE) – termin
+DESCRIPTION:Nabór NDICI-2026-MOBAF: NDICI-2026-MOBAF\n• Intra-Africa Aca
+ demic Mobility Scheme (wymiana akademicka w Afryce z partnerem z UE) (NDIC
+ I-2026-MOBAF)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/oppo
+ rtunities/portal/screen/opportunities/topic-details/ndici-2026-mobaf
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/ndici-2026-mobaf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d360c19fd9afa76d4fd@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -1201,82 +1168,82 @@ URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c7c6435c68340da787ef@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Erasmus+: Jean Monnet dla szkół – kształcenie nauczycieli – 
- termin
-DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-TT: Jean Monnet Actions for other 
- fields of Education and Training: Teacher Training\n• Jean Monnet dla sz
- kół – kształcenie nauczycieli (ERASMUS-JMO-2027-OFET-TT)\nSzczegóły
- : https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/op
- portunities/topic-details/erasmus-jmo-2027-ofet-tt
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/erasmus-jmo-2027-ofet-tt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:66c3b7bb8eb2424a136e@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:Erasmus+: Jean Monnet dla szkół – nauka o Unii Europejskiej –
-  termin
-DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-LEARNING-EU: Jean Monnet Actions i
- n other fields of Education and Training: Learning EU\n• Jean Monnet dla
-  szkół – nauka o Unii Europejskiej (ERASMUS-JMO-2027-OFET-LEARNING-EU)
- \nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/por
- tal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fb9707d2763dccf39b46@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Erasmus+: Jean Monnet: nauczanie i badania o Unii Europejskiej w uc
- zelniach – termin (3 tematy)
+SUMMARY:Erasmus+: Jean Monnet Actions (nauczanie i badania o Unii Europejsk
+ iej) – termin (3 tematy)
 DESCRIPTION:Nabór ERASMUS-JMO-2027-HEI-TCH-RSCH: Jean Monnet Actions in th
- e field of Higher Education Teaching and Research\n• Katedry Jeana Monne
- ta – nauczanie i badania o Unii Europejskiej (ERASMUS-JMO-2027-HEI-TCH-R
- SCH-CHAIR)\n• Centra Doskonałości Jeana Monneta – studia o Unii Euro
- pejskiej (ERASMUS-JMO-2027-HEI-TCH-RSCH-COE)\n• Moduły Jeana Monneta 
- – zajęcia dydaktyczne o Unii Europejskiej (ERASMUS-JMO-2027-HEI-TCH-RSC
- H-MODULE)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=
- ERASMUS-JMO-2027-HEI-TCH-RSCH
+ e field of Higher Education Teaching and Research\n• Jean Monnet Chair (
+ katedra: zajęcia i badania o Unii Europejskiej) (ERASMUS-JMO-2027-HEI-TCH
+ -RSCH-CHAIR)\n• Jean Monnet Centre of Excellence (centrum badań i wiedz
+ y o Unii Europejskiej) (ERASMUS-JMO-2027-HEI-TCH-RSCH-COE)\n• Jean Monne
+ t Module (cykl zajęć o Unii Europejskiej) (ERASMUS-JMO-2027-HEI-TCH-RSCH
+ -MODULE)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=E
+ RASMUS-JMO-2027-HEI-TCH-RSCH
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-JMO-2027-HEI-
  TCH-RSCH
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e62a68699ae901046abb@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Erasmus+: Jean Monnet: sieci i debata o politykach UE – termin (5
-  tematów)
+SUMMARY:Erasmus+: Jean Monnet Networks (sieci i debata o politykach UE) –
+  termin (5 tematów)
 DESCRIPTION:Nabór ERASMUS-JMO-2027-NETWORKS: Jean Monnet Policy Debate\n
- • Sieci Jeana Monneta\, polityka wewnętrzna UE – strategiczna autonom
- ia Europy\, niezależność cyfrowa i gospodarcza (ERASMUS-JMO-2027-NETWOR
- KS-HEI-EU-DIG-ECO)\n• Sieci Jeana Monneta\, polityka wewnętrzna UE – 
- rola edukacji i kultury w integracji i współpracy w Europie (ERASMUS-JMO
- -2027-NETWORKS-HEI-EU-EDU-CUL)\n• Sieci Jeana Monneta\, polityka zagrani
- czna UE – UE i Kanada (ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA)\n•
-  Sieci Jeana Monneta\, polityka zagraniczna UE – UE\, Ukraina i Mołdawi
- a (ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD)\n• Sieci Jeana Monneta w
-  innych obszarach edukacji i szkoleń (ERASMUS-JMO-2027-NETWORKS-SCHOOLS)\
- nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-JM
- O-2027-NETWORKS
+ • Jean Monnet Networks – strategiczna autonomia Europy: niezależnoś
+ ć cyfrowa i gospodarcza (ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO)\n• J
+ ean Monnet Networks – rola edukacji i kultury w integracji i współprac
+ y w Europie (ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL)\n• Jean Monnet Ne
+ tworks – Unia Europejska i Kanada (ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-
+ CANADA)\n• Jean Monnet Networks – Unia Europejska\, Ukraina i Mołdawi
+ a (ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD)\n• Jean Monnet Networks 
+ – sieci szkół i ośrodków kształcących nauczycieli (ERASMUS-JMO-202
+ 7-NETWORKS-SCHOOLS)\nSzczegóły: https://dawid-j-mat.github.io/radar-nabo
+ row-us/?q=ERASMUS-JMO-2027-NETWORKS
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-JMO-2027-NETW
  ORKS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:66c3b7bb8eb2424a136e@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: Jean Monnet – Learning EU (nauka o Unii Europejskiej w 
+ szkołach) – termin
+DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-LEARNING-EU: Jean Monnet Actions i
+ n other fields of Education and Training: Learning EU\n• Jean Monnet –
+  Learning EU (nauka o Unii Europejskiej w szkołach) (ERASMUS-JMO-2027-OFE
+ T-LEARNING-EU)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opp
+ ortunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet
+ -learning-eu
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c6435c68340da787ef@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Erasmus+: Jean Monnet – Teacher Training (szkolenia nauczycieli o
+  Unii Europejskiej) – termin
+DESCRIPTION:Nabór ERASMUS-JMO-2027-OFET-TT: Jean Monnet Actions for other 
+ fields of Education and Training: Teacher Training\n• Jean Monnet – Te
+ acher Training (szkolenia nauczycieli o Unii Europejskiej) (ERASMUS-JMO-20
+ 27-OFET-TT)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opport
+ unities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-tt
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-jmo-2027-ofet-tt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cf412ba03dd042a74073@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Grant kaskadowy: NLnet CodeSupply – otwarte narzędzia do analizy
@@ -1293,7 +1260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abfef9be4052c79d0069@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:FNP: PRIME – wsparcie komercjalizacji wyników badań (nabór 1/2
@@ -1311,51 +1278,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56857e1c1422168a2a90@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Kreatywna Europa: JOURNALISM PARTNERSHIPS – termin (2 tematy)
-DESCRIPTION:Nabór CREA-CROSS-2027-JOURPART: JOURNALISM PARTNERSHIPS\n• P
- artnerstwa dziennikarskie – współpraca mediów (CREA-CROSS-2027-JOURPA
- RT-COLLABORATIONS)\n• Partnerstwa dziennikarskie – pluralizm mediów (
- CREA-CROSS-2027-JOURPART-PLURALISM)\nSzczegóły: https://dawid-j-mat.gith
- ub.io/radar-naborow-us/?q=CREA-CROSS-2027-JOURPART
+DESCRIPTION:Nabór CREA-CROSS-2027-JOURPART: JOURNALISM PARTNERSHIPS\n• J
+ ournalism Partnerships – Collaborations (współpraca mediów informacyj
+ nych) (CREA-CROSS-2027-JOURPART-COLLABORATIONS)\n• Journalism Partnershi
+ ps – Pluralism (pluralizm mediów) (CREA-CROSS-2027-JOURPART-PLURALISM)\
+ nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-CROSS
+ -2027-JOURPART
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-CROSS-2027-JOURP
  ART
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d811b308524aee140f0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Erasmus+: Budowanie potencjału w szkolnictwie wyższym (regiony ś
- wiata) – termin (11 tematów)
+SUMMARY:Erasmus+: Capacity Building in Higher Education (współpraca z ucz
+ elniami spoza UE) – termin (11 tematów)
 DESCRIPTION:Nabór ERASMUS-EDU-2027-CBHE: Capacity Building in Higher Educa
- tion\n• Budowanie potencjału w szkolnictwie wyższym – projekty międ
- zyregionalne (ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL)\n• Budowanie potencj
- ału w szkolnictwie wyższym – Bałkany Zachodnie (ERASMUS-EDU-2027-CBHE
- -REGION-1)\n• Budowanie potencjału w szkolnictwie wyższym – Ameryka 
- Łacińska (ERASMUS-EDU-2027-CBHE-REGION-10)\n• Budowanie potencjału w 
- szkolnictwie wyższym – Karaiby (ERASMUS-EDU-2027-CBHE-REGION-11)\n• B
- udowanie potencjału w szkolnictwie wyższym – sąsiedztwo wschodnie (ER
- ASMUS-EDU-2027-CBHE-REGION-2)\n• Budowanie potencjału w szkolnictwie wy
- ższym – południowy region Morza Śródziemnego (ERASMUS-EDU-2027-CBHE-
- REGION-3)\n• Budowanie potencjału w szkolnictwie wyższym – Azja (ERA
- SMUS-EDU-2027-CBHE-REGION-5A)\n• Budowanie potencjału w szkolnictwie wy
- ższym – Azja Środkowa (ERASMUS-EDU-2027-CBHE-REGION-6)\n• Budowanie 
- potencjału w szkolnictwie wyższym – Bliski Wschód (ERASMUS-EDU-2027-C
- BHE-REGION-7A)\n• Budowanie potencjału w szkolnictwie wyższym – regi
- on Pacyfiku (ERASMUS-EDU-2027-CBHE-REGION-8A)\n• Budowanie potencjału w
-  szkolnictwie wyższym – Afryka Subsaharyjska (ERASMUS-EDU-2027-CBHE-REG
- ION-9)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERA
- SMUS-EDU-2027-CBHE
+ tion\n• Capacity Building in Higher Education – projekty międzyregion
+ alne (współpraca z uczelniami spoza UE) (ERASMUS-EDU-2027-CBHE-CROSS-REG
+ IONAL)\n• Capacity Building in Higher Education – Bałkany Zachodnie (
+ współpraca z uczelniami spoza UE) (ERASMUS-EDU-2027-CBHE-REGION-1)\n• 
+ Capacity Building in Higher Education – Ameryka Łacińska (współpraca
+  z uczelniami spoza UE) (ERASMUS-EDU-2027-CBHE-REGION-10)\n• Capacity Bu
+ ilding in Higher Education – Karaiby (współpraca z uczelniami spoza UE
+ ) (ERASMUS-EDU-2027-CBHE-REGION-11)\n• Capacity Building in Higher Educa
+ tion – sąsiedztwo wschodnie (współpraca z uczelniami spoza UE) (ERASM
+ US-EDU-2027-CBHE-REGION-2)\n• Capacity Building in Higher Education – 
+ południowy region Morza Śródziemnego (współpraca z uczelniami spoza U
+ E) (ERASMUS-EDU-2027-CBHE-REGION-3)\n• Capacity Building in Higher Educa
+ tion – Azja (współpraca z uczelniami spoza UE) (ERASMUS-EDU-2027-CBHE-
+ REGION-5A)\n• Capacity Building in Higher Education – Azja Środkowa (
+ współpraca z uczelniami spoza UE) (ERASMUS-EDU-2027-CBHE-REGION-6)\n• 
+ Capacity Building in Higher Education – Bliski Wschód (współpraca z u
+ czelniami spoza UE) (ERASMUS-EDU-2027-CBHE-REGION-7A)\n• Capacity Buildi
+ ng in Higher Education – region Pacyfiku (współpraca z uczelniami spoz
+ a UE) (ERASMUS-EDU-2027-CBHE-REGION-8A)\n• Capacity Building in Higher E
+ ducation – Afryka Subsaharyjska (współpraca z uczelniami spoza UE) (ER
+ ASMUS-EDU-2027-CBHE-REGION-9)\nSzczegóły: https://dawid-j-mat.github.io/
+ radar-naborow-us/?q=ERASMUS-EDU-2027-CBHE
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-CBHE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:80dc297e2e3e0f8d16d0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -1371,24 +1343,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f3046e46068fb6e2207@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Kreatywna Europa: Treści telewizyjne i internetowe – termin (3 t
- ematy)
-DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE: TV and online content\n• Tre
- ści telewizyjne i internetowe – animacja (CREA-MEDIA-2027-TVONLINE-1)\n
- • Treści telewizyjne i internetowe – dokument (CREA-MEDIA-2027-TVONLI
- NE-2)\n• Treści telewizyjne i internetowe – fabuła (CREA-MEDIA-2027-
- TVONLINE-3)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?
- q=CREA-MEDIA-2027-TVONLINE
+SUMMARY:Kreatywna Europa: TV and Online Content (treści telewizyjne i inte
+ rnetowe) – termin (3 tematy)
+DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE: TV and online content\n• TV 
+ and Online Content (treści telewizyjne i internetowe) – animacja (CREA-
+ MEDIA-2027-TVONLINE-1)\n• TV and Online Content (treści telewizyjne i i
+ nternetowe) – dokument (CREA-MEDIA-2027-TVONLINE-2)\n• TV and Online C
+ ontent (treści telewizyjne i internetowe) – fabuła (CREA-MEDIA-2027-TV
+ ONLINE-3)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=
+ CREA-MEDIA-2027-TVONLINE
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONL
  INE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a3f7ed3499abc3835e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:NAWA: Partnerstwa strategiczne NAWA – nabór 2026 – termin
@@ -1404,7 +1377,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b0e20cec818a3d249d7b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:NCBR: INNOGLOBO AI – międzynarodowe projekty B+R w obszarze sztu
@@ -1423,39 +1396,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7addf00c4cc7fc51898@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Erasmus+: Erasmus Mundus – przygotowanie wspólnych studiów magi
- sterskich – termin
+SUMMARY:Erasmus+: Erasmus Mundus Design Measures (przygotowanie wspólnych 
+ studiów magisterskich) – termin
 DESCRIPTION:Nabór ERASMUS-EDU-2027-EMJM-DESIGN: Erasmus Mundus Design Meas
- ures\n• Erasmus Mundus – przygotowanie wspólnych studiów magisterski
- ch (ERASMUS-EDU-2027-EMJM-DESIGN)\nSzczegóły: https://ec.europa.eu/info/
- funding-tenders/opportunities/portal/screen/opportunities/topic-details/er
- asmus-edu-2027-emjm-design
+ ures\n• Erasmus Mundus Design Measures (przygotowanie wspólnych studió
+ w magisterskich) (ERASMUS-EDU-2027-EMJM-DESIGN)\nSzczegóły: https://ec.e
+ uropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/to
+ pic-details/erasmus-edu-2027-emjm-design
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-edu-2027-emjm-design
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5dca0f6bdf11f999f140@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Erasmus+: Erasmus Mundus – wspólne studia magisterskie – termi
- n
+SUMMARY:Erasmus+: Erasmus Mundus Joint Masters (wspólne studia magisterski
+ e) – termin
 DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-EMJM-MOB: Erasmus Mundus Joint Mast
- ers\n• Erasmus Mundus – wspólne studia magisterskie (ERASMUS-EDU-2027
- -PEX-EMJM-MOB)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opp
- ortunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-
- emjm-mob
+ ers\n• Erasmus Mundus Joint Masters (wspólne studia magisterskie) (ERAS
+ MUS-EDU-2027-PEX-EMJM-MOB)\nSzczegóły: https://ec.europa.eu/info/funding
+ -tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-e
+ du-2027-pex-emjm-mob
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-edu-2027-pex-emjm-mob
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e6d9520a4a6bc44d38d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Europejski Fundusz Obronny: 2nd call for proposals for common procu
@@ -1473,7 +1446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:413b4ecba3c768992590@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Europejski Fundusz Obronny: 2nd call for proposals for industrial r
@@ -1489,7 +1462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:63bf363f147b3b74b9e3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Europejski Fundusz Obronny: Systemy bezzałogowe i systemy do ich z
@@ -1505,7 +1478,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7373010c14ddc76f2ff2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Europejski Fundusz Obronny: Wsparcie działania struktur europejski
@@ -1523,10 +1496,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9e857b945548deba4360@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Horyzont Europa: Działania pomostowe: klimat – termin (3 tematy)
+SUMMARY:Horyzont Europa: Działania przekrojowe: klimat – termin (3 temat
+ y)
 DESCRIPTION:Nabór HORIZON-BRIDGING-2027-04: Bridging actions 2027\n• Inn
  owacyjne rozwiązania w przygotowaniu i odporności na zmiany klimatu bli
  żej rynku (HORIZON-BRIDGING-2027-04-03)\n• Trwałość projekcji klimat
@@ -1541,19 +1515,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0251b7fe290f52c5d929@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Horyzont Europa: Działania pomostowe: wdrażanie sztucznej intelig
- encji – termin (4 tematy)
-DESCRIPTION:Nabór HORIZON-BRIDGING-2027-01: Bridging actions 2027\n• Uni
- jna platforma medialna AI – wielojęzyczna infrastruktura dla europejski
- ch wiadomości i mediów audiowizualnych (HORIZON-BRIDGING-2027-01-09)\n
- • Miasta pionierskie w autonomicznej mobilności (HORIZON-BRIDGING-2027-
- 01-10)\n• Pilotaże platform cyfrowych opartych na AI dla tańszego\, be
- zpiecznego i zrównoważonego systemu energetycznego (HORIZON-BRIDGING-202
- 7-01-12)\n• Europejska inicjatywa na rzecz przełomowej AI – skalowani
- e modeli o wysokiej wydajności (HORIZON-BRIDGING-2027-01-13)\nSzczegóły
+SUMMARY:Horyzont Europa: Działania przekrojowe: wdrażanie sztucznej intel
+ igencji (Apply AI) – termin (4 tematy)
+DESCRIPTION:Nabór HORIZON-BRIDGING-2027-01: Bridging actions 2027\n• EU 
+ AI Media Platform – wielojęzyczna infrastruktura dla europejskich wiado
+ mości i mediów audiowizualnych (HORIZON-BRIDGING-2027-01-09)\n• Autono
+ mous Drive Ambition Cities – autonomiczny transport w miastach (HORIZON-
+ BRIDGING-2027-01-10)\n• Pilotaże platform cyfrowych opartych na AI dla 
+ tańszego\, bezpiecznego i zrównoważonego systemu energetycznego (HORIZO
+ N-BRIDGING-2027-01-12)\n• EU Frontier AI Initiative – skalowanie najba
+ rdziej zaawansowanych modeli AI (HORIZON-BRIDGING-2027-01-13)\nSzczegóły
  : https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027-
  01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-BRIDGING-2027
@@ -1562,7 +1536,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e6d9d18c1d89b0965e8@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Horyzont Europa: Waloryzacja wyników projektów Horyzontu przez ek
@@ -1578,7 +1552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:385bcba7e736f575d1aa@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Horyzont Europa: Światowy system obserwacji oceanów – autonomia
@@ -1595,7 +1569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1285b549544132721981@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -1611,7 +1585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7e42534cc905053891@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Horyzont Europa: Klaster 1: zdrowie – nabór dwuetapowy – termi
@@ -1631,7 +1605,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:77b78fc7554179c20e7c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Horyzont Europa: Klaster 1: zdrowie – nabór jednoetapowy – ter
@@ -1658,23 +1632,8 @@ URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2f35151f8eb773c9c4bf@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Erasmus+: Działania sondażowe dotyczące dyplomu europejskiego 
- – termin
-DESCRIPTION:Nabór ERASMUS-EDU-2026-EUED: European Degree Exploratory Actio
- n\n• Działania sondażowe dotyczące dyplomu europejskiego (ERASMUS-EDU
- -2026-EUED)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opport
- unities/portal/screen/opportunities/topic-details/erasmus-edu-2026-eued
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/erasmus-edu-2026-eued
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:883d5b42c51134612ef2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Erasmus+: Erasmus+: wyjazdy studentów i pracowników uczelni (KA13
@@ -1689,8 +1648,24 @@ URL:https://erasmusplus.org.pl/sektory/szkolnictwo-wyzsze/akcja-1-mobilnosc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2f35151f8eb773c9c4bf@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Erasmus+: European Degree Exploratory Action (wspólne programy stu
+ diów i dyplom europejski) – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2026-EUED: European Degree Exploratory Actio
+ n\n• European Degree Exploratory Action (wspólne programy studiów i dy
+ plom europejski) (ERASMUS-EDU-2026-EUED)\nSzczegóły: https://ec.europa.e
+ u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
+ ails/erasmus-edu-2026-eued
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2026-eued
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ccf704a44782e82796e1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Innovation Fund: Fundusz Innowacyjny: aukcje – ciepło przemysło
@@ -1708,7 +1683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cf66fed9555947402abe@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Innovation Fund: Innovation Fund 2026 Auction - Hydrogen – termin
@@ -1723,7 +1698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc9341256d71f2e5efb6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:EFMRA: Lepsza wiedza naukowa jako podstawa decyzji w ramach wspóln
@@ -1741,21 +1716,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89e02a7759c790394ad5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:Erasmus+: Akademie nauczycielskie Erasmus+ – termin
+SUMMARY:Erasmus+: Erasmus+ Teacher Academies (międzynarodowe kształcenie 
+ nauczycieli) – termin
 DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-TEACH-ACA: Erasmus+ Teacher Academi
- es\n• Akademie nauczycielskie Erasmus+ (ERASMUS-EDU-2027-PEX-TEACH-ACA)\
- nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/port
- al/screen/opportunities/topic-details/erasmus-edu-2027-pex-teach-aca
+ es\n• Erasmus+ Teacher Academies (międzynarodowe kształcenie nauczycie
+ li) (ERASMUS-EDU-2027-PEX-TEACH-ACA)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /erasmus-edu-2027-pex-teach-aca
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-edu-2027-pex-teach-aca
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d304c3a7d7f646c06ef7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -1771,11 +1748,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a4b89a1c49d0205169@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:CERV: Europejska pamięć – upamiętnianie i historia XX wieku 
- – termin (5 tematów)
+SUMMARY:CERV: European Remembrance (europejska pamięć – historia XX wie
+ ku) – termin (5 tematów)
 DESCRIPTION:Nabór CERV-2026-CITIZENS-REM: European Remembrance - 2026\n•
   Upamiętnianie romskich ofiar prześladowań (CERV-2026-CITIZENS-REM-GENC
  RIME-1)\n• Upamiętnianie ofiar LGBTIQ+ i innych ofiar prześladowań (C
@@ -1793,42 +1770,41 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef96bb6541bc06f82fda@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:CERV: Obywatele i wartości Unii – wsparcie organizacji społecze
- ństwa obywatelskiego – termin
+SUMMARY:CERV: Union Values (wsparcie organizacji społeczeństwa obywatelsk
+ iego) – termin
 DESCRIPTION:Nabór CERV-2026-CITIZENS-VALUES: Call for proposals for civil 
  society organisations active in protecting and promoting Union values: cal
- l to intermediaries (financial support to third parties)\n• Obywatele i 
- wartości Unii – wsparcie organizacji społeczeństwa obywatelskiego (CE
- RV-2026-CITIZENS-VALUES)\nSzczegóły: https://ec.europa.eu/info/funding-t
- enders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-c
- itizens-values
+ l to intermediaries (financial support to third parties)\n• Union Values
+  (wsparcie organizacji społeczeństwa obywatelskiego) (CERV-2026-CITIZENS
+ -VALUES)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportuni
+ ties/portal/screen/opportunities/topic-details/cerv-2026-citizens-values
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/cerv-2026-citizens-values
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8fb9d85eec1104e7d8ba@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:EU Bodies and Agencies: Wybór ośrodków i stypendystów programu 
- EFSA w ocenie ryzyka żywności (EU-FORA) – termin
+SUMMARY:EU Bodies and Agencies: EU-FORA – staże w ocenie ryzyka żywnoś
+ ci (wybór ośrodków i stypendystów) – termin
 DESCRIPTION:Nabór EUBA-EFSA-2027-ENREL-01: Selection of hosting sites and 
  fellows for EFSA's European Food Risk Assessment Fellowship (EU-FORA) Prog
- ramme\n• Wybór ośrodków i stypendystów programu EFSA w ocenie ryzyka
-  żywności (EU-FORA) (EUBA-EFSA-2027-ENREL-01)\nSzczegóły: https://ec.e
- uropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/to
- pic-details/euba-efsa-2027-enrel-01
+ ramme\n• EU-FORA – staże w ocenie ryzyka żywności (wybór ośrodkó
+ w i stypendystów) (EUBA-EFSA-2027-ENREL-01)\nSzczegóły: https://ec.euro
+ pa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic
+ -details/euba-efsa-2027-enrel-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/euba-efsa-2027-enrel-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca38cb75b5ef044873d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:EU4Health: EU4Health: projekty na rzecz zdrowia publicznego – ter
@@ -1859,23 +1835,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b564c6ee30666d2991@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:Horyzont Europa: EIC Pathfinder Open – przełomowe technologie na
-  wczesnym etapie (nabór dwuetapowy) – termin (etap 1)
+SUMMARY:Horyzont Europa: EIC Pathfinder Open (przełomowe technologie na wc
+ zesnym etapie) – termin (etap 1)
 DESCRIPTION:Nabór HORIZON-EIC-2027-PATHFINDEROPEN-two-stage: EIC PATHFINDE
- R 2027\n• EIC Pathfinder Open – przełomowe technologie na wczesnym et
- apie (nabór dwuetapowy) (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE)\nSzcz
- egóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/sc
- reen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
+ R 2027\n• EIC Pathfinder Open (przełomowe technologie na wczesnym etapi
+ e) (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE)\nSzczegóły: https://ec.eu
+ ropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/top
+ ic-details/horizon-eic-2027-pathfinderopen-two-stage
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4d032a22e89914f5ff91@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:NCBR: NUTRITECH – III konkurs: żywienie\, dobrostan społeczeńs
@@ -1893,7 +1869,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfee95764cdfc88e6ab2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Fundacja Thyssena: Konferencje naukowe – Fundacja Fritza Thyssena
@@ -1907,7 +1883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1881c39ea0887fceb642@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:NAWA: TOP200 im. Weigla – drugi nabór – termin
@@ -1924,103 +1900,106 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2ebf910621aac9dce7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Erasmus+: Budowanie potencjału w dziedzinie młodzieży (regiony 
- świata) – termin (4 tematy)
+SUMMARY:Erasmus+: Capacity Building in Youth (rozwój organizacji młodzie
+ żowych) – termin (4 tematy)
 DESCRIPTION:Nabór ERASMUS-YOUTH-2027-CB: Capacity Building in the field of
-  Youth\n• Budowanie potencjału w dziedzinie młodzieży – sąsiedztwo
-  wschodnie (ERASMUS-YOUTH-2027-CB-NE)\n• Budowanie potencjału w dziedzi
- nie młodzieży – kraje południowego regionu Morza Śródziemnego (ERAS
- MUS-YOUTH-2027-CB-SMC)\n• Budowanie potencjału w dziedzinie młodzieży
-  – Afryka Subsaharyjska (ERASMUS-YOUTH-2027-CB-SSA)\n• Budowanie poten
- cjału w dziedzinie młodzieży – Bałkany Zachodnie (ERASMUS-YOUTH-2027
- -CB-WB)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ER
- ASMUS-YOUTH-2027-CB
+  Youth\n• Capacity Building in Youth – sąsiedztwo wschodnie (rozwój 
+ organizacji młodzieżowych) (ERASMUS-YOUTH-2027-CB-NE)\n• Capacity Buil
+ ding in Youth – południowy region Morza Śródziemnego (rozwój organiz
+ acji młodzieżowych) (ERASMUS-YOUTH-2027-CB-SMC)\n• Capacity Building i
+ n Youth – Afryka Subsaharyjska (rozwój organizacji młodzieżowych) (ER
+ ASMUS-YOUTH-2027-CB-SSA)\n• Capacity Building in Youth – Bałkany Zach
+ odnie (rozwój organizacji młodzieżowych) (ERASMUS-YOUTH-2027-CB-WB)\nSz
+ czegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-YOUTH
+ -2027-CB
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-YOUTH-2027-CB
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0ccba20113a041abedc1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Erasmus+: Europejska młodzież razem 2027 – termin
+SUMMARY:Erasmus+: European Youth Together 2027 (projekty organizacji młodz
+ ieżowych) – termin
 DESCRIPTION:Nabór ERASMUS-YOUTH-2027-YOUTH-TOG: European Youth Together 20
- 27\n• Europejska młodzież razem 2027 (ERASMUS-YOUTH-2027-YOUTH-TOG)\nS
- zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
- /screen/opportunities/topic-details/erasmus-youth-2027-youth-tog
+ 27\n• European Youth Together 2027 (projekty organizacji młodzieżowych
+ ) (ERASMUS-YOUTH-2027-YOUTH-TOG)\nSzczegóły: https://ec.europa.eu/info/f
+ unding-tenders/opportunities/portal/screen/opportunities/topic-details/era
+ smus-youth-2027-youth-tog
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-youth-2027-youth-tog
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2fc0e6dc2edaa3fe6624@radar-naborow-us
-DTSTAMP:20261222T210215Z
+UID:f26cf7a83770e4aa23ef@radar-naborow-us
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Kreatywna Europa: Europejski wspólny rozwój projektów filmowych 
- – termin
+SUMMARY:Kreatywna Europa: Audience Development and Film Education (rozwój 
+ widowni i edukacja filmowa) – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-AUDFILMEDU: Audience Development and Fil
+ m Education\n• Audience Development and Film Education (rozwój widowni 
+ i edukacja filmowa) (CREA-MEDIA-2027-AUDFILMEDU)\nSzczegóły: https://ec.
+ europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/t
+ opic-details/crea-media-2027-audfilmedu
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/crea-media-2027-audfilmedu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc0e6dc2edaa3fe6624@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Kreatywna Europa: European Co-development (wspólny rozwój projekt
+ ów filmowych) – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-CODEV: European co-development\n• Euro
- pejski wspólny rozwój projektów filmowych (CREA-MEDIA-2027-CODEV)\nSzcz
- egóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/sc
- reen/opportunities/topic-details/crea-media-2027-codev
+ pean Co-development (wspólny rozwój projektów filmowych) (CREA-MEDIA-20
+ 27-CODEV)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
+ ities/portal/screen/opportunities/topic-details/crea-media-2027-codev
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-codev
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d3d3f3262fef136fd39a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Kreatywna Europa: Nagroda Unii Europejskiej w dziedzinie sztuk perf
- ormatywnych – termin
+SUMMARY:Kreatywna Europa: European Union Prize for Performing Arts (organiz
+ acja nagrody dla sztuk performatywnych) – termin
 DESCRIPTION:Nabór CREA-CULT-2027-EUPPA: European Union Prize for Performin
- g Arts\n• Nagroda Unii Europejskiej w dziedzinie sztuk performatywnych (
- CREA-CULT-2027-EUPPA)\nSzczegóły: https://ec.europa.eu/info/funding-tend
- ers/opportunities/portal/screen/opportunities/topic-details/crea-cult-2027
- -euppa
+ g Arts\n• European Union Prize for Performing Arts (organizacja nagrody 
+ dla sztuk performatywnych) (CREA-CULT-2027-EUPPA)\nSzczegóły: https://ec
+ .europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/
+ topic-details/crea-cult-2027-euppa
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-cult-2027-euppa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f26cf7a83770e4aa23ef@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
-SUMMARY:Kreatywna Europa: Rozwój publiczności i edukacja filmowa – term
- in
-DESCRIPTION:Nabór CREA-MEDIA-2027-AUDFILMEDU: Audience Development and Fil
- m Education\n• Rozwój publiczności i edukacja filmowa (CREA-MEDIA-2027
- -AUDFILMEDU)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/oppor
- tunities/portal/screen/opportunities/topic-details/crea-media-2027-audfilm
- edu
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/crea-media-2027-audfilmedu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e2f2dff872b9bee1da79@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:LIFE: Europejski instrument dla społeczności energetycznych – t
- ermin
+SUMMARY:LIFE: European Energy Communities Facility (wsparcie społeczności
+  energetycznych) – termin
 DESCRIPTION:Nabór LIFE-2027-CET-ENERCOMFACILITY: European Energy Communiti
- es Facility\n• Europejski instrument dla społeczności energetycznych (
- LIFE-2027-CET-ENERCOMFACILITY)\nSzczegóły: https://ec.europa.eu/info/fun
- ding-tenders/opportunities/portal/screen/opportunities/topic-details/life-
- 2027-cet-enercomfacility
+ es Facility\n• European Energy Communities Facility (wsparcie społeczno
+ ści energetycznych) (LIFE-2027-CET-ENERCOMFACILITY)\nSzczegóły: https:/
+ /ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportuniti
+ es/topic-details/life-2027-cet-enercomfacility
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/life-2027-cet-enercomfacility
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca0578190c14cd935580@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2036,7 +2015,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cff9a73bfa0b3f31e9a2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Horyzont Europa: Umiejętności dla innowacyjnych MŚP – termin
@@ -2050,21 +2029,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e573c97e23044e5e820a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Erasmus+: Uniwersytety Europejskie – termin
-DESCRIPTION:Nabór ERASMUS-EDU-2027-EUR-UNIV: European Universities\n• Un
- iwersytety Europejskie (ERASMUS-EDU-2027-EUR-UNIV)\nSzczegóły: https://e
- c.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities
- /topic-details/erasmus-edu-2027-eur-univ
+SUMMARY:Erasmus+: European Universities (sojusze uniwersytetów europejskic
+ h) – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-EUR-UNIV: European Universities\n• Eu
+ ropean Universities (sojusze uniwersytetów europejskich) (ERASMUS-EDU-202
+ 7-EUR-UNIV)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opport
+ unities/portal/screen/opportunities/topic-details/erasmus-edu-2027-eur-uni
+ v
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-edu-2027-eur-univ
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e08e2db32dd436d26aca@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Euratom: Kluczowe technologie dla elektrowni termojądrowych – te
@@ -2080,39 +2061,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d976d3631174038889a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Europejski Korpus Solidarności: Wolontariat w obszarach o wysokim 
- priorytecie – termin
+SUMMARY:Europejski Korpus Solidarności: Volunteering Teams in High Priorit
+ y Areas (wolontariat) – termin
 DESCRIPTION:Nabór ESC-SOLID-2027-VTHPA: Volunteering Teams in High Priorit
- y Areas (VTHPA) - 2027\n• Wolontariat w obszarach o wysokim priorytecie 
- (ESC-SOLID-2027-VTHPA)\nSzczegóły: https://ec.europa.eu/info/funding-ten
- ders/opportunities/portal/screen/opportunities/topic-details/esc-solid-202
- 7-vthpa
+ y Areas (VTHPA) - 2027\n• Volunteering Teams in High Priority Areas (wol
+ ontariat) (ESC-SOLID-2027-VTHPA)\nSzczegóły: https://ec.europa.eu/info/f
+ unding-tenders/opportunities/portal/screen/opportunities/topic-details/esc
+ -solid-2027-vthpa
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/esc-solid-2027-vthpa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:212f63fac0cb77dc7414@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Horyzont Europa: Excellence Hubs – regionalne ekosystemy doskona
- łości – termin
+SUMMARY:Horyzont Europa: Excellence Hubs (współpraca regionalnych ekosyst
+ emów innowacji) – termin
 DESCRIPTION:Nabór HORIZON-WIDERA-2027-04: Excellence Hubs\n• Excellence 
- Hubs – regionalne ekosystemy doskonałości (HORIZON-WIDERA-2027-04-WIDE
- NING-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportuni
- ties/portal/screen/opportunities/topic-details/horizon-widera-2027-04-wide
- ning-01
+ Hubs (współpraca regionalnych ekosystemów innowacji) (HORIZON-WIDERA-20
+ 27-04-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders
+ /opportunities/portal/screen/opportunities/topic-details/horizon-widera-20
+ 27-04-widening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-04-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d3ca0391654412be6d53@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Horyzont Europa: Klaster 5: nauka o klimacie – termin (7 tematów
@@ -2123,18 +2104,18 @@ DESCRIPTION:Nabór HORIZON-CL5-2027-01: CLIMATE\n• Lepsze rozumienie\, mo
  enia dynamiki systemu Ziemi (HORIZON-CL5-2027-01-D1-08)\n• Ocena skutecz
  ności instrumentów polityki łagodzenia zmian klimatu (HORIZON-CL5-2027-
  01-D1-09)\n• Rozumienie i unikanie błędnej adaptacji do zmian klimatu 
- (HORIZON-CL5-2027-01-D1-10)\n• Afrykańsko-europejski wspólny program b
- adań klimatu (HORIZON-CL5-2027-01-D1-11)\n• Lepsze rozumienie lądowych
-  i oceanicznych źródeł i pochłaniaczy węgla (HORIZON-CL5-2027-01-D1-1
- 2)\n• Scenariusze nowej generacji dla transformacji klimatycznej i zrów
- noważonego rozwoju (HORIZON-CL5-2027-01-D1-13)\nSzczegóły: https://dawi
- d-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-01
+ (HORIZON-CL5-2027-01-D1-10)\n• COFUND Afryka–UE – wspólne badania k
+ limatu (HORIZON-CL5-2027-01-D1-11)\n• Lepsze rozumienie lądowych i ocea
+ nicznych źródeł i pochłaniaczy węgla (HORIZON-CL5-2027-01-D1-12)\n•
+  Scenariusze nowej generacji dla transformacji klimatycznej i zrównoważo
+ nego rozwoju (HORIZON-CL5-2027-01-D1-13)\nSzczegóły: https://dawid-j-mat
+ .github.io/radar-naborow-us/?q=HORIZON-CL5-2027-01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL5-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c96fde3a440f9bf2cd1e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Sprawiedliwość: Ponadnarodowe szkolenia sądowe – prawo cywilne
@@ -2151,21 +2132,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d118242e2cc356f2ce37@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Erasmus+: Budowanie potencjału w dziedzinie sportu – termin
+SUMMARY:Erasmus+: Capacity Building in Sport (budowanie potencjału w sporc
+ ie) – termin
 DESCRIPTION:Nabór ERASMUS-SPORT-2027-CB: Capacity Building in the Field of
-  Sport\n• Budowanie potencjału w dziedzinie sportu (ERASMUS-SPORT-2027-
- CB)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/
- portal/screen/opportunities/topic-details/erasmus-sport-2027-cb
+  Sport\n• Capacity Building in Sport (budowanie potencjału w sporcie) (
+ ERASMUS-SPORT-2027-CB)\nSzczegóły: https://ec.europa.eu/info/funding-ten
+ ders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport
+ -2027-cb
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erasmus-sport-2027-cb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:be792e60ab3be28366e8@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: Cooperation Partnerships – edukacja (wnioski europejski
+ ch organizacji pozarządowych) – termin
+DESCRIPTION:Nabór ERASMUS-EDU-2027-PCOOP-ENGO: Partnerships for Cooperatio
+ n - Cooperation Partnerships in the field of education and training submit
+ ted by European NGOs\n• Cooperation Partnerships – edukacja (wnioski e
+ uropejskich organizacji pozarządowych) (ERASMUS-EDU-2027-PCOOP-ENGO)\nSzc
+ zegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/s
+ creen/opportunities/topic-details/erasmus-edu-2027-pcoop-engo
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-edu-2027-pcoop-engo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60de4bc082eedb128685@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Erasmus+: Cooperation Partnerships – młodzież (wnioski europejs
+ kich organizacji pozarządowych) – termin
+DESCRIPTION:Nabór ERASMUS-YOUTH-2027-PCOOP-ENGO: Partnerships for Cooperat
+ ion - Cooperation Partnerships in the field of Youth submitted by European
+  NGOs 2027\n• Cooperation Partnerships – młodzież (wnioski europejsk
+ ich organizacji pozarządowych) (ERASMUS-YOUTH-2027-PCOOP-ENGO)\nSzczegó
+ ły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen
+ /opportunities/topic-details/erasmus-youth-2027-pcoop-engo
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/erasmus-youth-2027-pcoop-engo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:dd8afbfa36117c221376@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Erasmus+: Erasmus+: partnerstwa współpracy w szkolnictwie wyższy
@@ -2181,56 +2198,22 @@ URL:https://erasmusplus.org.pl/sektory/szkolnictwo-wyzsze/akcja-2-wspolprac
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:60de4bc082eedb128685@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-SUMMARY:Erasmus+: Partnerstwa współpracy w dziedzinie młodzieży – wni
- oski europejskich organizacji pozarządowych – termin
-DESCRIPTION:Nabór ERASMUS-YOUTH-2027-PCOOP-ENGO: Partnerships for Cooperat
- ion - Cooperation Partnerships in the field of Youth submitted by European
-  NGOs 2027\n• Partnerstwa współpracy w dziedzinie młodzieży – wnio
- ski europejskich organizacji pozarządowych (ERASMUS-YOUTH-2027-PCOOP-ENGO
- )\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/po
- rtal/screen/opportunities/topic-details/erasmus-youth-2027-pcoop-engo
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/erasmus-youth-2027-pcoop-engo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:be792e60ab3be28366e8@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-SUMMARY:Erasmus+: Partnerstwa współpracy w edukacji i szkoleniach – wni
- oski europejskich organizacji pozarządowych – termin
-DESCRIPTION:Nabór ERASMUS-EDU-2027-PCOOP-ENGO: Partnerships for Cooperatio
- n - Cooperation Partnerships in the field of education and training submit
- ted by European NGOs\n• Partnerstwa współpracy w edukacji i szkoleniac
- h – wnioski europejskich organizacji pozarządowych (ERASMUS-EDU-2027-PC
- OOP-ENGO)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
- ities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pcoop-eng
- o
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/erasmus-edu-2027-pcoop-engo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:42d084a7e5efdbd05c91@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Erasmus+: SPORT 2027 – termin (2 tematy)
-DESCRIPTION:Nabór ERASMUS-SPORT-2027: SPORT 2027\n• Partnerstwa współp
- racy w sporcie (ERASMUS-SPORT-2027-SCP)\n• Partnerstwa na małą skalę 
- w sporcie (ERASMUS-SPORT-2027-SSCP)\nSzczegóły: https://dawid-j-mat.gith
- ub.io/radar-naborow-us/?q=ERASMUS-SPORT-2027
+DESCRIPTION:Nabór ERASMUS-SPORT-2027: SPORT 2027\n• Cooperation Partners
+ hips in Sport (partnerstwa współpracy w sporcie) (ERASMUS-SPORT-2027-SCP
+ )\n• Small-scale Partnerships in Sport (małe partnerstwa w sporcie) (ER
+ ASMUS-SPORT-2027-SSCP)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=ERASMUS-SPORT-2027
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-SPORT-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8204a537833af65b20b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:NCBR: EP BrainHealth JTC 2027\, konkurs 1 – łączone interwencje
@@ -2248,7 +2231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:44645da3ce9dff4377aa@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:NCBR: EP BrainHealth JTC 2027\, konkurs 2 – multimodalna stratyfi
@@ -2266,7 +2249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:199be9a5840e0b8ab0c3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2282,22 +2265,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:35489e1ec106d06cdc36@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Horyzont Europa: Grant ERC na sprawdzenie potencjału wyników bada
- ń (Proof of Concept) – termin (etap 1)
+SUMMARY:Horyzont Europa: ERC Proof of Concept Grant (dla laureatów ERC: wy
+ korzystanie wyników w praktyce) – termin (etap 1)
 DESCRIPTION:Nabór ERC-2027-POC: Call for proposals for ERC Proof of Concep
- t\n• Grant ERC na sprawdzenie potencjału wyników badań (Proof of Conc
- ept) (ERC-2027-POC)\nSzczegóły: https://ec.europa.eu/info/funding-tender
- s/opportunities/portal/screen/opportunities/topic-details/erc-2027-poc
+ t\n• ERC Proof of Concept Grant (dla laureatów ERC: wykorzystanie wynik
+ ów w praktyce) (ERC-2027-POC)\nSzczegóły: https://ec.europa.eu/info/fun
+ ding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2
+ 027-poc
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-poc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0920fe64315dbd02ecb9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Erasmus+: Budowanie potencjału doradztwa dla szkół opartego na d
@@ -2313,7 +2297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6cc9dd72f5f7bb58262e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Erasmus+: European policy experimentations - 2nd Call – termin (2
@@ -2331,7 +2315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3222f7e861f97b343c3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Horyzont Europa: Wzmacnianie europejskiego systemu badań (ERA) –
@@ -2339,49 +2323,50 @@ SUMMARY:Horyzont Europa: Wzmacnianie europejskiego systemu badań (ERA) –
 DESCRIPTION:Nabór HORIZON-WIDERA-2027-05: Enhancing the European R&I syste
  m\n• Instytucjonalne polityki otwartego dostępu – zachowanie praw aut
  orskich (HORIZON-WIDERA-2027-05-ERA-01)\n• Atrakcyjne początki kariery 
- naukowej – ekosystemy talentów (HORIZON-WIDERA-2027-05-ERA-02)\n• Nau
- ka przyjeżdża do miasta 2029 (HORIZON-WIDERA-2027-05-ERA-03)\n• Zaanga
- żowanie społeczne w badania i kompetencje naukowe obywateli (HORIZON-WID
- ERA-2027-05-ERA-04)\n• Niezależna wiedza UE o systemie nauki i innowacj
- i w Chinach (HORIZON-WIDERA-2027-05-ERA-05)\nSzczegóły: https://dawid-j-
- mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-05
+ naukowej – ekosystemy talentów (HORIZON-WIDERA-2027-05-ERA-02)\n• Sci
+ ence comes to town 2029 (popularyzacja nauki w miastach Europy) (HORIZON-W
+ IDERA-2027-05-ERA-03)\n• Zaangażowanie społeczne w badania i kompetenc
+ je naukowe obywateli (HORIZON-WIDERA-2027-05-ERA-04)\n• Niezależna wied
+ za UE o systemie nauki i innowacji w Chinach (HORIZON-WIDERA-2027-05-ERA-0
+ 5)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON
+ -WIDERA-2027-05
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
  5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7fde9fffb0e1422ea71a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Kreatywna Europa: Europejskie festiwale filmowe – termin
-DESCRIPTION:Nabór CREA-MEDIA-2027-FEST: European Festivals\n• Europejski
- e festiwale filmowe (CREA-MEDIA-2027-FEST)\nSzczegóły: https://ec.europa
- .eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-d
- etails/crea-media-2027-fest
+SUMMARY:Kreatywna Europa: European Festivals (festiwale filmowe) – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FEST: European Festivals\n• European F
+ estivals (festiwale filmowe) (CREA-MEDIA-2027-FEST)\nSzczegóły: https://
+ ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunitie
+ s/topic-details/crea-media-2027-fest
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-fest
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2514a6e5cd29b1b89b60@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Kreatywna Europa: Rozwój umiejętności i talentów w sektorze aud
- iowizualnym – termin
+SUMMARY:Kreatywna Europa: Skills and Talent Development (szkolenia dla sekt
+ ora audiowizualnego) – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-TRAINING: Skills and Talent Development\
- n• Rozwój umiejętności i talentów w sektorze audiowizualnym (CREA-ME
- DIA-2027-TRAINING)\nSzczegóły: https://ec.europa.eu/info/funding-tenders
- /opportunities/portal/screen/opportunities/topic-details/crea-media-2027-t
- raining
+ n• Skills and Talent Development (szkolenia dla sektora audiowizualnego)
+  (CREA-MEDIA-2027-TRAINING)\nSzczegóły: https://ec.europa.eu/info/fundin
+ g-tenders/opportunities/portal/screen/opportunities/topic-details/crea-med
+ ia-2027-training
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-training
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b194ef2d6355a7d33d3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:L’Oréal-UNESCO: Stypendia L’Oréal-UNESCO Dla Kobiet i Nauki 2
@@ -2398,7 +2383,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:07ab495a28fcf09e76d4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:NCN: SHENG 5 – polsko-chińskie projekty badawcze (NCN i NSFC) 
@@ -2417,7 +2402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dce9addd3404f02cd629@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:NCN: SONATINA 11 – termin
@@ -2431,24 +2416,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6f73c9df29e00d491eb3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Cyfrowa Europa: Deploying Strategic Cyber Capabilities Across Europ
  e - Cyber Hubs – termin (2 tematy)
 DESCRIPTION:Nabór DIGITAL-ECCC-2027-DEPLOY-CYBER-12: Deploying Strategic C
- yber Capabilities Across Europe - Cyber Hubs\n• Transgraniczne centra cy
- berbezpieczeństwa (DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH)\n• Krajowe c
- entra cyberbezpieczeństwa (DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH)\nSzcz
- egóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-ECCC-20
- 27-DEPLOY-CYBER-12
+ yber Capabilities Across Europe - Cyber Hubs\n• Cross-border Cyber Hubs 
+ (transgraniczne centra cyberbezpieczeństwa) (DIGITAL-ECCC-2027-DEPLOY-CYB
+ ER-12-CBCH)\n• National Cyber Hubs (krajowe centra cyberbezpieczeństwa)
+  (DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH)\nSzczegóły: https://dawid-j-m
+ at.github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEPLOY-CYBER-12
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=DIGITAL-ECCC-2027-DEP
  LOY-CYBER-12
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc66f969ace175e5f0a7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Cyfrowa Europa: Koordynacja wdrażania potwierdzeń wieku dla niepe
@@ -2465,7 +2450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cac8d8c1fad758a5d1b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Interreg: Interreg Czechy–Polska: ochrona środowiska na pogranic
@@ -2484,7 +2469,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d750b283eb9bbeafc50@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:NCN: LANGSPIL – badania interdyscyplinarne z partnerem z Norwegii
@@ -2502,7 +2487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3904793486d9353921be@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2518,51 +2503,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4715a70d80084ae459a5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:CERV: Sieci miast – termin
+SUMMARY:CERV: Networks of Towns (sieci miast) – termin
 DESCRIPTION:Nabór CERV-2027-CITIZENS-TOWN-NT: NETWORKS OF TOWNS 2027\n• 
- Sieci miast (CERV-2027-CITIZENS-TOWN-NT)\nSzczegóły: https://ec.europa.e
- u/info/funding-tenders/opportunities/portal/screen/opportunities/topic-det
- ails/cerv-2027-citizens-town-nt
+ Networks of Towns (sieci miast) (CERV-2027-CITIZENS-TOWN-NT)\nSzczegóły:
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
+ ortunities/topic-details/cerv-2027-citizens-town-nt
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/cerv-2027-citizens-town-nt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d08897d08d2d32b0f6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Horyzont Europa: Klaster 4: technologie cyfrowe i sztuczna intelige
  ncja – termin (11 tematów)
 DESCRIPTION:Nabór HORIZON-CL4-2027-04: DIGITAL\n• Zdecentralizowane\, fe
  deracyjne i zrównoważone przetwarzanie danych na potrzeby AI (HORIZON-CL
- 4-2027-04-DATA-03)\n• Pilotaże połączonej infrastruktury telekomunika
- cyjno-brzegowo-chmurowej po stronie popytu (HORIZON-CL4-2027-04-DATA-08)\n
- • Efektywność energetyczna przetwarzania danych AI w centrach danych (
- HORIZON-CL4-2027-04-DATA-09)\n• Wdrażanie AI – innowacje w sektorach 
- priorytetowych oparte na wyzwaniach (HORIZON-CL4-2027-04-DIGITAL-EMERGING-
- 04)\n• Wdrażanie AI – robotyka oparta na sztucznej inteligencji w prz
- emyśle (HORIZON-CL4-2027-04-DIGITAL-EMERGING-05)\n• Współpraca międz
- ynarodowa w dziedzinie sztucznej inteligencji (HORIZON-CL4-2027-04-DIGITAL
- -EMERGING-06)\n• Rozpoznawanie trendów i prognozowanie rozwoju przyszł
- ych technologii cyfrowych (HORIZON-CL4-2027-04-DIGITAL-EMERGING-10)\n• E
- uropejska inicjatywa na rzecz przełomowej AI – rozwiązania bezpieczne 
- i wydajne obliczeniowo (HORIZON-CL4-2027-04-DIGITAL-EMERGING-11)\n• Zaaw
- ansowane podzespoły sprzętowe dla światów wirtualnych (HORIZON-CL4-202
- 7-04-HUMAN-01)\n• Konkurencyjny ekosystem światów wirtualnych i sieci 
- Web 4.0 (HORIZON-CL4-2027-04-HUMAN-02)\n• Udział europejskich podmiotó
- w w międzynarodowej standaryzacji cyfrowej (HORIZON-CL4-2027-04-HUMAN-07)
- \nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-C
- L4-2027-04
+ 4-2027-04-DATA-03)\n• Pilotaże infrastruktury łączącej telekomunikac
+ ję\, przetwarzanie brzegowe i chmurę (HORIZON-CL4-2027-04-DATA-08)\n• 
+ Efektywność energetyczna przetwarzania danych AI w centrach danych (HORI
+ ZON-CL4-2027-04-DATA-09)\n• Apply AI – innowacje w sektorach priorytet
+ owych oparte na wyzwaniach (HORIZON-CL4-2027-04-DIGITAL-EMERGING-04)\n• 
+ Apply AI – robotyka oparta na sztucznej inteligencji w przemyśle (HORIZ
+ ON-CL4-2027-04-DIGITAL-EMERGING-05)\n• Współpraca międzynarodowa w dz
+ iedzinie sztucznej inteligencji (HORIZON-CL4-2027-04-DIGITAL-EMERGING-06)\
+ n• Rozpoznawanie trendów i prognozowanie rozwoju przyszłych technologi
+ i cyfrowych (HORIZON-CL4-2027-04-DIGITAL-EMERGING-10)\n• EU Frontier AI 
+ Initiative – bezpieczne i wydajne obliczeniowo rozwiązania AI (HORIZON-
+ CL4-2027-04-DIGITAL-EMERGING-11)\n• Zaawansowane podzespoły sprzętowe 
+ dla światów wirtualnych (HORIZON-CL4-2027-04-HUMAN-01)\n• Konkurencyjn
+ y ekosystem światów wirtualnych i sieci Web 4.0 (HORIZON-CL4-2027-04-HUM
+ AN-02)\n• Udział europejskich podmiotów w międzynarodowej standaryzac
+ ji cyfrowej (HORIZON-CL4-2027-04-HUMAN-07)\nSzczegóły: https://dawid-j-m
+ at.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-04
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL4-2027-04
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:725f16afb1f06c981ae4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Horyzont Europa: Zaawansowane zintegrowane układy fotoniczne o bar
@@ -2578,7 +2562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39fd2bb5c31f50d1078e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:PNFN: Konkurs uproszczony PNFN – edycja wiosenna 2027 – termin
@@ -2594,7 +2578,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d611d4b412eda61df8b5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Innovation Fund: Fundusz Innowacyjny 2026 – MŚP – termin (etap
@@ -2609,7 +2593,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0400139844bcbd3a79db@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2625,7 +2609,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a12d2ec19572f1c936@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:NCBR: AGROSTRATEG – II konkurs: innowacje dla rolnictwa – termi
@@ -2643,7 +2627,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c422f6664dd8c35f1ea7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Horyzont Europa: Ekosystem i narzędzia projektowania układów kwa
@@ -2659,7 +2643,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be043e75dc2026e5d803@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Horyzont Europa: Klaster 5: baterie i energia odnawialna – termin
@@ -2685,7 +2669,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c219c4466c806a975e9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Horyzont Europa: Układy kwantowe – technologie wspomagające –
@@ -2701,7 +2685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5af0bb66bca159d59051@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2717,7 +2701,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2965064ec9c7c41e8dde@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:WFOŚiGW: Nauka na rzecz zielonej transformacji regionu – konkurs
@@ -2731,7 +2715,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0326c627b252332f22f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:WFOŚiGW: Opracowania i ekspertyzy z zakresu zarządzania środowis
@@ -2746,7 +2730,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1dcdb3f8f38341d684b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:EMBO: EMBO Young Investigator Programme 2027 – wniosek wstępny (
@@ -2765,55 +2749,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6e242e786ce8b979a7d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:Horyzont Europa: MSCA COFUND 2027 – współfinansowanie programó
- w doktorskich i podoktorskich – termin
+SUMMARY:Horyzont Europa: MSCA COFUND 2027 (współfinansowanie programów d
+ oktorskich i podoktorskich) – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-01: MSCA COFUND 2027\n• MSCA 
- COFUND 2027 – współfinansowanie programów doktorskich i podoktorskich
-  (HORIZON-MSCA-2027-COFUND-01-01)\nSzczegóły: https://ec.europa.eu/info/
- funding-tenders/opportunities/portal/screen/opportunities/topic-details/ho
- rizon-msca-2027-cofund-01-01
+ COFUND 2027 (współfinansowanie programów doktorskich i podoktorskich) (
+ HORIZON-MSCA-2027-COFUND-01-01)\nSzczegóły: https://ec.europa.eu/info/fu
+ nding-tenders/opportunities/portal/screen/opportunities/topic-details/hori
+ zon-msca-2027-cofund-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-cofund-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a57b61f2c95283c578@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:Horyzont Europa: MSCA Choose Europe for Science 2027 – zatrudnian
- ie badaczy po doktoracie – termin
+SUMMARY:Horyzont Europa: MSCA Choose Europe for Science 2027 (zatrudnianie 
+ badaczy po doktoracie) – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-COFUND-02: MSCA Choose Europe for Scie
- nce 2027\n• MSCA Choose Europe for Science 2027 – zatrudnianie badaczy
-  po doktoracie (HORIZON-MSCA-2027-COFUND-02-01)\nSzczegóły: https://ec.e
- uropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/to
- pic-details/horizon-msca-2027-cofund-02-01
+ nce 2027\n• MSCA Choose Europe for Science 2027 (zatrudnianie badaczy po
+  doktoracie) (HORIZON-MSCA-2027-COFUND-02-01)\nSzczegóły: https://ec.eur
+ opa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topi
+ c-details/horizon-msca-2027-cofund-02-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-cofund-02-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b684ebe18b06e6d89296@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:Horyzont Europa: Oprogramowanie dla fabryk sztucznej inteligencji 
- – termin
+SUMMARY:Horyzont Europa: Oprogramowanie dla AI Factories – europejskich o
+ środków obliczeń AI – termin
 DESCRIPTION:Nabór HORIZON-JU-EUROHPC-2026-AIFSW-15: Development of the Art
- ificial Intelligence Factories software stack\n• Oprogramowanie dla fabr
- yk sztucznej inteligencji (HORIZON-JU-EUROHPC-2026-AIFSW-15)\nSzczegóły:
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
- ortunities/topic-details/horizon-ju-eurohpc-2026-aifsw-15
+ ificial Intelligence Factories software stack\n• Oprogramowanie dla AI F
+ actories – europejskich ośrodków obliczeń AI (HORIZON-JU-EUROHPC-2026
+ -AIFSW-15)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportu
+ nities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-a
+ ifsw-15
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-ju-eurohpc-2026-aifsw-15
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:afddbb78c879be754585@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2829,7 +2814,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:007af7d7917a3e9c30c1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Horyzont Europa: Klaster 6: nabór dwuetapowy – termin (3 tematy)
@@ -2847,62 +2832,62 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815cf3ffb4794c6368e5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Horyzont Europa: Misja UE: zdrowe gleby – termin (6 tematów)
 DESCRIPTION:Nabór HORIZON-MISS-2027-05-two-stage: Supporting the implement
- ation of the Soil Deal for Europe Mission\n• Żywe laboratoria na rzecz 
- zdrowia gleby w regionach kontynentalnym\, czarnomorskim\, panońskim i st
- epowym (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Żywe laboratoria –
-  ograniczanie eutrofizacji z rolnictwa (HORIZON-MISS-2027-05-SOIL-02-TWO-S
- TAGE)\n• Agroleśnictwo dla zdrowia gleby w skali krajobrazu (HORIZON-MI
- SS-2027-05-SOIL-03-TWO-STAGE)\n• Badania partycypacyjne nad zdrowiem spo
- łeczności żyjących przy zanieczyszczonych glebach (HORIZON-MISS-2027-0
- 5-SOIL-04-TWO-STAGE)\n• Biotechnologie odbudowujące zdrowie gleby i odp
- orność rolnictwa (HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Długofal
- owe przyczyny i skutki degradacji gleby – wnioski z przeszłości (HORIZ
- ON-MISS-2027-05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.githu
- b.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-two-stage
+ ation of the Soil Deal for Europe Mission\n• Living labs na rzecz zdrowi
+ a gleby w regionach kontynentalnym\, czarnomorskim\, panońskim i stepowym
+  (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Living labs – ograniczani
+ e eutrofizacji z rolnictwa (HORIZON-MISS-2027-05-SOIL-02-TWO-STAGE)\n• A
+ groleśnictwo dla zdrowia gleby w skali krajobrazu (HORIZON-MISS-2027-05-S
+ OIL-03-TWO-STAGE)\n• Badania partycypacyjne nad zdrowiem społeczności 
+ żyjących przy zanieczyszczonych glebach (HORIZON-MISS-2027-05-SOIL-04-TW
+ O-STAGE)\n• Biotechnologie odbudowujące zdrowie gleby i odporność rol
+ nictwa (HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Długofalowe przyczyn
+ y i skutki degradacji gleby – wnioski z przeszłości (HORIZON-MISS-2027
+ -05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-MISS-2027-05-two-stage
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-
  two-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:417c6ca3fb9e8ed2eb67@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-01-two-stage (Call 01 - tw
  o stage (2027)) – termin (2 tematy)
 DESCRIPTION:Nabór HORIZON-CL6-2027-01-two-stage: Call 01 - two stage (2027
- )\n• Systemowe rozwiązania obiegu zamkniętego – żywe laboratoria w 
- miastach i regionach (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)\n• Temat
-  otwarty – produkcja miejska w ramach inicjatywy miast i regionów o obi
- egu zamkniętym (HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: h
- ttps://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-s
- tage
+ )\n• Systemowe rozwiązania obiegu zamkniętego – living labs w miasta
+ ch i regionach (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)\n• Temat otwar
+ ty – produkcja miejska w ramach inicjatywy miast i regionów o obiegu za
+ mkniętym (HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: https:/
+ /dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-stage
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-t
  wo-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7b7318451703e5d5d887@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-SUMMARY:Kreatywna Europa: Dystrybucja filmów europejskich – termin
+SUMMARY:Kreatywna Europa: European Film Distribution (dystrybucja filmów) 
+ – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-FILMDIST: European Film Distribution\n
- • Dystrybucja filmów europejskich (CREA-MEDIA-2027-FILMDIST)\nSzczegó
- ły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen
- /opportunities/topic-details/crea-media-2027-filmdist
+ • European Film Distribution (dystrybucja filmów) (CREA-MEDIA-2027-FILM
+ DIST)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunitie
+ s/portal/screen/opportunities/topic-details/crea-media-2027-filmdist
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-filmdist
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd71cfe7023e61e987d8@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Horyzont Europa: Europejskie partnerstwo na rzecz gotowości na pan
@@ -2918,22 +2903,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9de0dcdc5e884a9667a0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
-SUMMARY:Horyzont Europa: MSCA Staff Exchanges 2027 – wymiana pracowników
-  – termin
+SUMMARY:Horyzont Europa: MSCA Staff Exchanges 2027 (wymiana pracowników) 
+ – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-SE-01: MSCA Staff Exchanges 2027\n• 
- MSCA Staff Exchanges 2027 – wymiana pracowników (HORIZON-MSCA-2027-SE-0
- 1-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunitie
- s/portal/screen/opportunities/topic-details/horizon-msca-2027-se-01-01
+ MSCA Staff Exchanges 2027 (wymiana pracowników) (HORIZON-MSCA-2027-SE-01-
+ 01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/
+ portal/screen/opportunities/topic-details/horizon-msca-2027-se-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-se-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d722b1d1c8a1e219045@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -2949,7 +2934,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a63425e95e05618294c1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Horyzont Europa: BATTERIES and MOBILITY – termin (2 tematy)
@@ -2965,7 +2950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5f277eb0e407d2ac1b63@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Horyzont Europa: Klaster 5: transport i mobilność – termin (11 
@@ -2993,7 +2978,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:08dc8ae9ed2b7ca859b1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:EMBO: EMBO Installation Grants 2027 – termin orientacyjny
@@ -3010,7 +2995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40eb2f6daab6c8beb9f3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Horyzont Europa: Partnerstwo SNS: sieci 6G i inteligentne usługi 
@@ -3026,21 +3011,21 @@ DESCRIPTION:Nabór HORIZON-JU-SNS-2027: HORIZON-JU-SNS-2027\n• Sieci i us
  7-STREAM-B-07)\n• Inteligentne sieci i usługi z wbudowaną sztuczną in
  teligencją (HORIZON-JU-SNS-2027-STREAM-B-08)\n• Współpraca UE–Tajwa
  n – architektury i technologie sieci radiowych wspomaganych AI (HORIZON-
- JU-SNS-2027-STREAM-B-09)\n• Moduł czołowy (FEM) dla sieci 6G – faza 
- 3 (HORIZON-JU-SNS-2027-STREAM-C-01)\n• Łączność wspomagana technolog
- iami kwantowymi (HORIZON-JU-SNS-2027-STREAM-C-02)\n• Partnerstwo SNS –
-  działanie koordynacyjne (HORIZON-JU-SNS-2027-STREAM-CSA-01)\n• Europej
- ska ocena standardu IMT-2030 (6G) dla ITU-R (HORIZON-JU-SNS-2027-STREAM-CS
- A-02)\n• Usługi medialne w sieci – komunikacja immersyjna w czasie rz
- eczywistym w 6G (HORIZON-JU-SNS-2027-STREAM-D-01)\n• Inteligentny przemy
- sł (HORIZON-JU-SNS-2027-STREAM-D-02)\n… i 4 innych\nSzczegóły: https:
- //dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-JU-SNS-2027
+ JU-SNS-2027-STREAM-B-09)\n• Moduł Front End (FEM) dla sieci 6G – faza
+  3 (HORIZON-JU-SNS-2027-STREAM-C-01)\n• Łączność wspomagana technolo
+ giami kwantowymi (HORIZON-JU-SNS-2027-STREAM-C-02)\n• Partnerstwo SNS 
+ – działanie koordynacyjne (HORIZON-JU-SNS-2027-STREAM-CSA-01)\n• Euro
+ pejska ocena standardu IMT-2030 (6G) dla ITU-R (HORIZON-JU-SNS-2027-STREAM
+ -CSA-02)\n• Usługi medialne w sieci – komunikacja immersyjna w czasie
+  rzeczywistym w 6G (HORIZON-JU-SNS-2027-STREAM-D-01)\n• Inteligentny prz
+ emysł (HORIZON-JU-SNS-2027-STREAM-D-02)\n… i 4 innych\nSzczegóły: htt
+ ps://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-JU-SNS-2027
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-JU-SNS-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1a8721301ea12b37342@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3056,7 +3041,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:55351a17090bcf7b519d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Sprawiedliwość: Call for proposals for action grants to promote j
@@ -3072,7 +3057,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6088a44990338fd3faba@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Europejski Korpus Solidarności: Wolontariat wspierający pomoc hum
@@ -3088,7 +3073,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d694c5349cf74f9231e5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Innovation Fund: Fundusz Innowacyjny 2026 – żegluga – termin
@@ -3102,7 +3087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f62a5d5f49c11e3778e4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:Innovation Fund: Fundusz Innowacyjny: technologie zeroemisyjne – 
@@ -3120,21 +3105,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82b55054b16a70ccef49@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:Kreatywna Europa: Laboratorium innowacji kreatywnych – termin
-DESCRIPTION:Nabór CREA-CROSS-2027-INNOVLAB: Creative Innovation Lab\n• L
- aboratorium innowacji kreatywnych (CREA-CROSS-2027-INNOVLAB)\nSzczegóły:
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opp
- ortunities/topic-details/crea-cross-2027-innovlab
+SUMMARY:Kreatywna Europa: Creative Innovation Lab (innowacje łączące fil
+ m i media z kulturą) – termin
+DESCRIPTION:Nabór CREA-CROSS-2027-INNOVLAB: Creative Innovation Lab\n• C
+ reative Innovation Lab (innowacje łączące film i media z kulturą) (CRE
+ A-CROSS-2027-INNOVLAB)\nSzczegóły: https://ec.europa.eu/info/funding-ten
+ ders/opportunities/portal/screen/opportunities/topic-details/crea-cross-20
+ 27-innovlab
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-cross-2027-innovlab
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f15c0ebc901a5281fcfe@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Fundusz Wyszehradzki: Granty badawcze w Archiwach Historycznych Uni
@@ -3153,7 +3140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:022122a18bb65f06cda9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3169,7 +3156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbb36a896b6b3d4739b2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:FE SL: FE SL 17.3: szkolenia podwójnego zastosowania – termin
@@ -3183,7 +3170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6002d2c532165d2a30f7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:FE SL: FE SL 17.4: szkolenia i studia podyplomowe dla samorządów 
@@ -3198,7 +3185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db7d269eea9194868fc3@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Fundacja Wenner-Gren: Post-Ph.D. Research Grant – antropologia (F
@@ -3214,7 +3201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b13f464ba0824a0943c2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Horyzont Europa: Klaster 2: tematy otwarte – nabór dwuetapowy 
@@ -3234,7 +3221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe08b3665167d9ace37@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3250,7 +3237,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15589ec1b11ed015229d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:FE SL: FE SL 10.23: edukacja zawodowa w transformacji regionu – t
@@ -3265,7 +3252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a31ce6e76e3fefdd76bc@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Horyzont Europa: Klaster 6: rolnictwo – odporność\, wiedza i do
@@ -3288,7 +3275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f402b1bfe25739e403@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3304,30 +3291,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:05385e5ffb6e7e6fd408@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
-SUMMARY:Erasmus+: Budowanie potencjału w kształceniu zawodowym (regiony 
- świata) – termin (6 tematów)
+SUMMARY:Erasmus+: Capacity Building in VET (kształcenie zawodowe w krajach
+  partnerskich) – termin (6 tematów)
 DESCRIPTION:Nabór ERASMUS-EDU-2027-CB-VET: Capacity building in the field 
- of Vocational Education and Training (VET)\n• Budowanie potencjału w ks
- ztałceniu zawodowym – Karaiby (ERASMUS-EDU-2027-CB-VET-CA)\n• Budowan
- ie potencjału w kształceniu zawodowym – Ameryka Łacińska (ERASMUS-ED
- U-2027-CB-VET-LA)\n• Budowanie potencjału w kształceniu zawodowym – 
- sąsiedztwo wschodnie (ERASMUS-EDU-2027-CB-VET-NE)\n• Budowanie potencja
- łu w kształceniu zawodowym – kraje południowego regionu Morza Śródz
- iemnego (ERASMUS-EDU-2027-CB-VET-SMC)\n• Budowanie potencjału w kształ
- ceniu zawodowym – Afryka Subsaharyjska (ERASMUS-EDU-2027-CB-VET-SSA)\n
- • Budowanie potencjału w kształceniu zawodowym – Bałkany Zachodnie 
- (ERASMUS-EDU-2027-CB-VET-WB)\nSzczegóły: https://dawid-j-mat.github.io/r
- adar-naborow-us/?q=ERASMUS-EDU-2027-CB-VET
+ of Vocational Education and Training (VET)\n• Capacity Building in VET 
+ – Karaiby (kształcenie zawodowe) (ERASMUS-EDU-2027-CB-VET-CA)\n• Capa
+ city Building in VET – Ameryka Łacińska (kształcenie zawodowe) (ERASM
+ US-EDU-2027-CB-VET-LA)\n• Capacity Building in VET – sąsiedztwo wscho
+ dnie (kształcenie zawodowe) (ERASMUS-EDU-2027-CB-VET-NE)\n• Capacity Bu
+ ilding in VET – południowy region Morza Śródziemnego (kształcenie za
+ wodowe) (ERASMUS-EDU-2027-CB-VET-SMC)\n• Capacity Building in VET – Af
+ ryka Subsaharyjska (kształcenie zawodowe) (ERASMUS-EDU-2027-CB-VET-SSA)\n
+ • Capacity Building in VET – Bałkany Zachodnie (kształcenie zawodowe
+ ) (ERASMUS-EDU-2027-CB-VET-WB)\nSzczegóły: https://dawid-j-mat.github.io
+ /radar-naborow-us/?q=ERASMUS-EDU-2027-CB-VET
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-CB-V
  ET
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:112dd2b27559bdc18a0c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:NCN: M-ERA.NET 4 Call 2027 – nauka o materiałach – wniosek wst
@@ -3345,7 +3332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0fb3dc1a8f21dcc104c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:PAU: Stypendia Fundacji Lanckorońskich na 2028 rok – badania w R
@@ -3361,7 +3348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:03692605ac9181d8984c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3377,7 +3364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60ce6e0400896054eeec@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:CERV: Równość i przeciwdziałanie dyskryminacji – termin (5 te
@@ -3400,7 +3387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5105296948d2b1dde19a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Fundacja Gerdy Henkel: Projekty badawcze z humanistyki historycznej
@@ -3417,7 +3404,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df283e257a4cceb26f4d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:NCBR: EP PerMed JTC 2027 – terapie komórkowe i genowe w medycyni
@@ -3435,7 +3422,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0357212944a734ecd673@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3451,7 +3438,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad28dff9d808e3306178@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Fundusz Wyszehradzki: Visegrad Fellowships – krótkie pobyty bada
@@ -3468,23 +3455,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0900b8e831afd9afc490@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:Horyzont Europa: EIC STEP – inwestycje kapitałowe w obronność 
- – termin
+SUMMARY:Horyzont Europa: EIC STEP Defence (inwestycje kapitałowe w obronno
+ ść) – termin
 DESCRIPTION:Nabór HORIZON-EIC-2027-DEFENCE-01: EIC STEP Scale Up Defence\n
- • EIC STEP – inwestycje kapitałowe w obronność (HORIZON-EIC-2027-DE
- FENCE-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
- ities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-0
- 1
+ • EIC STEP Defence (inwestycje kapitałowe w obronność) (HORIZON-EIC-2
+ 027-DEFENCE-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/op
+ portunities/portal/screen/opportunities/topic-details/horizon-eic-2027-def
+ ence-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-eic-2027-defence-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f77d21f5b5d10cb4b6c8@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Interreg: Interreg Czechy–Polska: ochrona środowiska na pogranic
@@ -3503,7 +3490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40b8d62b43879eeb376b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3519,7 +3506,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f9168729b79363bd98fa@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:EIT: Strategic Innovation Open Call – mobilność w miastach (EIT
@@ -3535,23 +3522,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e375fe58ea6840fdae9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
-SUMMARY:Horyzont Europa: MSCA i obywatele 2027 – popularyzacja nauki (m.i
- n. Noc Naukowców) – termin
+SUMMARY:Horyzont Europa: MSCA and Citizens 2027 (popularyzacja nauki\, m.in
+ . Noc Naukowców) – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-CITIZENS-01: MSCA and Citizens 2027\n
- • MSCA i obywatele 2027 – popularyzacja nauki (m.in. Noc Naukowców) (
- HORIZON-MSCA-2027-CITIZENS-01-01)\nSzczegóły: https://ec.europa.eu/info/
- funding-tenders/opportunities/portal/screen/opportunities/topic-details/ho
- rizon-msca-2027-citizens-01-01
+ • MSCA and Citizens 2027 (popularyzacja nauki\, m.in. Noc Naukowców) (H
+ ORIZON-MSCA-2027-CITIZENS-01-01)\nSzczegóły: https://ec.europa.eu/info/f
+ unding-tenders/opportunities/portal/screen/opportunities/topic-details/hor
+ izon-msca-2027-citizens-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-citizens-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81bc81cca92ef907c857@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3567,7 +3554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:352e372dd44fca4ef93d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:NCBR: NanoDiagNCD 2027 – nanotechnologie w diagnostyce chorób ni
@@ -3585,7 +3572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d62ea4573ce1cb6e083@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:MNiSW: Doktorat wdrożeniowy 2027 – termin orientacyjny
@@ -3600,7 +3587,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0412a359c4912456c749@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:NCBR: IICS4all 2027 – międzynarodowe badania kliniczne inicjowan
@@ -3619,11 +3606,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d162c16b67a3639972bb@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-SUMMARY:Horyzont Europa: Działania pomostowe: infrastruktury badawcze – 
- termin (3 tematy)
+SUMMARY:Horyzont Europa: Działania przekrojowe: infrastruktury badawcze 
+ – termin (3 tematy)
 DESCRIPTION:Nabór HORIZON-BRIDGING-2027-03: Bridging actions 2027\n• Trw
  ałość i suwerenność europejskich repozytoriów danych badawczych w na
  ukach o życiu (HORIZON-BRIDGING-2027-03-04)\n• Dostęp do infrastruktur
@@ -3638,7 +3625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7044c7c4788dbef061da@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Horyzont Europa: Infrastruktury badawcze – termin (10 tematów)
@@ -3665,7 +3652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c20b3e95f15b47b76430@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: OPUS 33 – termin
@@ -3679,7 +3666,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2494957c402b6196ba5e@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:NCN: PRELUDIUM 26 – termin
@@ -3692,7 +3679,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30a406afce363ba2defe@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3708,7 +3695,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d90dfc4ebaf24e1e3846@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -3723,21 +3710,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ded2923b54726c7674a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
-SUMMARY:Kreatywna Europa: Agenci sprzedaży filmów europejskich – termin
-DESCRIPTION:Nabór CREA-MEDIA-2027-FILMSALES: European Film Sales\n• Agen
- ci sprzedaży filmów europejskich (CREA-MEDIA-2027-FILMSALES)\nSzczegół
- y: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/crea-media-2027-filmsales
+SUMMARY:Kreatywna Europa: European Film Sales (agenci sprzedaży filmów) 
+ – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMSALES: European Film Sales\n• Euro
+ pean Film Sales (agenci sprzedaży filmów) (CREA-MEDIA-2027-FILMSALES)\nS
+ zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
+ /screen/opportunities/topic-details/crea-media-2027-filmsales
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-filmsales
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3695e3646d1019480b1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3753,7 +3741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:34f506f8f48a1af625e2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -3768,7 +3756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf83e9a287570ac6fec@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:NCN: RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu – w
@@ -3783,7 +3771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2cc6398d5bc9317735e6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:NCBR: EP BrainHealth JTC 2027\, konkurs 1 – łączone interwencje
@@ -3801,7 +3789,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:606fb7f7a4aa69f232b4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:NCBR: EP BrainHealth JTC 2027\, konkurs 2 – multimodalna stratyfi
@@ -3819,7 +3807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73259c0f4824547b81e9@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:NCBR: ERDERA JTC 2027 – niedawno rozpoznane choroby rzadkie – w
@@ -3836,7 +3824,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:655ab8539917f625186f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:NCBR: THCS JTC 2027 – kadry ochrony zdrowia i opieki – wniosek 
@@ -3854,7 +3842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c666017b8e82a6410c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3870,7 +3858,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c719ffb7f93d6fa34dc@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:NCBR: FutureFoodS 2026 – zrównoważone systemy żywnościowe (tr
@@ -3887,7 +3875,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f821ca48108009764499@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:NCN: OH AMR 2027 – oporność na środki przeciwdrobnoustrojowe 
@@ -3902,7 +3890,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b5800cc86cf1651d1ae6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:WFOŚiGW: Doposażenie laboratoriów uczelnianych: ochrona środowi
@@ -3917,7 +3905,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:38b4406c0c0707905309@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3933,21 +3921,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8a0925387f237b0630a1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
-SUMMARY:Kreatywna Europa: Sieci kin europejskich – termin
+SUMMARY:Kreatywna Europa: Networks of European Cinemas (sieci kin) – term
+ in
 DESCRIPTION:Nabór CREA-MEDIA-2027-CINNET: Networks of European Cinemas\n
- • Sieci kin europejskich (CREA-MEDIA-2027-CINNET)\nSzczegóły: https://
- ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunitie
- s/topic-details/crea-media-2027-cinnet
+ • Networks of European Cinemas (sieci kin) (CREA-MEDIA-2027-CINNET)\nSzc
+ zegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/s
+ creen/opportunities/topic-details/crea-media-2027-cinnet
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-cinnet
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:349a3417611a668de85f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -3963,7 +3952,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841f6b877f90798bfd0f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:EMBO: EMBO Young Investigator Programme 2027 – wniosek pełny (te
@@ -3982,7 +3971,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f364f6e93e91bb2f81a2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Erasmus+: Automatic recognition of qualifications and learning peri
@@ -3990,33 +3979,33 @@ SUMMARY:Erasmus+: Automatic recognition of qualifications and learning peri
  y)
 DESCRIPTION:Nabór ERASMUS-EDU-2026-NARIC-EHEA: Automatic recognition of qu
  alifications and learning periods abroad\, and European Higher Education A
- rea (EHEA)\n• Europejski Obszar Szkolnictwa Wyższego – wsparcie refor
- m (ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA)\n• Krajowe ośrodki informacj
- i o uznawaniu dyplomów (NARIC) (ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC)\
- nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-ED
- U-2026-NARIC-EHEA
+ rea (EHEA)\n• European Higher Education Area (wsparcie reform szkolnictw
+ a wyższego) (ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA)\n• NARIC – Natio
+ nal Academic Recognition Information Centres (uznawanie dyplomów) (ERASMU
+ S-EDU-2026-NARIC-EHEA-TOPIC-NARIC)\nSzczegóły: https://dawid-j-mat.githu
+ b.io/radar-naborow-us/?q=ERASMUS-EDU-2026-NARIC-EHEA
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2026-NARI
  C-EHEA
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0828850c9eca79a54130@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
-SUMMARY:Kreatywna Europa: Filmy w ruchu – dystrybucja filmów zagraniczny
- ch – termin
-DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE: Films on the Move\n• Filmy w 
- ruchu – dystrybucja filmów zagranicznych (CREA-MEDIA-2027-FILMOVE)\nSzc
- zegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/s
- creen/opportunities/topic-details/crea-media-2027-filmove
+SUMMARY:Kreatywna Europa: Films on the Move (dystrybucja filmów zagraniczn
+ ych) – termin
+DESCRIPTION:Nabór CREA-MEDIA-2027-FILMOVE: Films on the Move\n• Films on
+  the Move (dystrybucja filmów zagranicznych) (CREA-MEDIA-2027-FILMOVE)\nS
+ zczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal
+ /screen/opportunities/topic-details/crea-media-2027-filmove
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-filmove
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:86c08fa3f579cae22ef1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4032,7 +4021,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7016ee6dbf102b40f10b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4048,7 +4037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f74da37e0aca020849a4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4064,7 +4053,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d567e4b60165d567704c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4080,7 +4069,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a48103688adbe65de8e0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4096,7 +4085,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3faf93a82ee8d4b89213@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4112,7 +4101,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e7f75fb58b3c954eb4f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Horyzont Europa: INDUSTRY-two-stage – termin (2 tematy)
@@ -4128,7 +4117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b55f4828df75d71511d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Horyzont Europa: Klaster 4: przestrzeń kosmiczna – termin (5 tem
@@ -4148,55 +4137,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fdc0bb3a3e124faaf861@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
-SUMMARY:Horyzont Europa: ERA Fellowships – stypendia podoktorskie w kraja
- ch Widening – termin
+SUMMARY:Horyzont Europa: ERA Fellowships (stypendia podoktorskie w krajach 
+ Widening) – termin
 DESCRIPTION:Nabór HORIZON-WIDERA-2027-03: ERA Fellowships\n• ERA Fellows
- hips – stypendia podoktorskie w krajach Widening (HORIZON-WIDERA-2027-03
- -WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/oppo
- rtunities/portal/screen/opportunities/topic-details/horizon-widera-2027-03
- -widening-01
+ hips (stypendia podoktorskie w krajach Widening) (HORIZON-WIDERA-2027-03-W
+ IDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opport
+ unities/portal/screen/opportunities/topic-details/horizon-widera-2027-03-w
+ idening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-03-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:426e8d0fe4df359034d7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
-SUMMARY:Horyzont Europa: MSCA Postdoctoral Fellowships 2027 – stypendia p
- odoktorskie – termin
+SUMMARY:Horyzont Europa: MSCA Postdoctoral Fellowships 2027 (stypendia podo
+ ktorskie) – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-PF-01: MSCA Postdoctoral Fellowships 2
- 027\n• MSCA Postdoctoral Fellowships 2027 – stypendia podoktorskie (HO
- RIZON-MSCA-2027-PF-01-01)\nSzczegóły: https://ec.europa.eu/info/funding-
- tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ms
- ca-2027-pf-01-01
+ 027\n• MSCA Postdoctoral Fellowships 2027 (stypendia podoktorskie) (HORI
+ ZON-MSCA-2027-PF-01-01)\nSzczegóły: https://ec.europa.eu/info/funding-te
+ nders/opportunities/portal/screen/opportunities/topic-details/horizon-msca
+ -2027-pf-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-pf-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4ea73e8041f45168f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Horyzont Europa: ERA Chairs and Research Managers – termin (2 tem
  aty)
 DESCRIPTION:Nabór HORIZON-WIDERA-2027-02: ERA Chairs and Research Managers
- \n• ERA Chairs – wybitni badacze w krajach Widening (HORIZON-WIDERA-20
- 27-02-WIDENING-01)\n• ERA Research Managers – menedżerowie badań (HO
- RIZON-WIDERA-2027-02-WIDENING-02)\nSzczegóły: https://dawid-j-mat.github
- .io/radar-naborow-us/?q=HORIZON-WIDERA-2027-02
+ \n• ERA Chairs (zatrudnienie wybitnego badacza i jego zespołu) (HORIZON
+ -WIDERA-2027-02-WIDENING-01)\n• ERA Research Managers (zatrudnienie doś
+ wiadczonych menedżerów badań) (HORIZON-WIDERA-2027-02-WIDENING-02)\nSzc
+ zegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA
+ -2027-02
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-WIDERA-2027-0
  2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5befa11b48912d59ab49@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Horyzont Europa: Klaster 6: nabór dwuetapowy – termin (3 tematy)
@@ -4214,30 +4204,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d622daceffc8a44624c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Horyzont Europa: Misja UE: zdrowe gleby – termin (6 tematów)
 DESCRIPTION:Nabór HORIZON-MISS-2027-05-two-stage: Supporting the implement
- ation of the Soil Deal for Europe Mission\n• Żywe laboratoria na rzecz 
- zdrowia gleby w regionach kontynentalnym\, czarnomorskim\, panońskim i st
- epowym (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Żywe laboratoria –
-  ograniczanie eutrofizacji z rolnictwa (HORIZON-MISS-2027-05-SOIL-02-TWO-S
- TAGE)\n• Agroleśnictwo dla zdrowia gleby w skali krajobrazu (HORIZON-MI
- SS-2027-05-SOIL-03-TWO-STAGE)\n• Badania partycypacyjne nad zdrowiem spo
- łeczności żyjących przy zanieczyszczonych glebach (HORIZON-MISS-2027-0
- 5-SOIL-04-TWO-STAGE)\n• Biotechnologie odbudowujące zdrowie gleby i odp
- orność rolnictwa (HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Długofal
- owe przyczyny i skutki degradacji gleby – wnioski z przeszłości (HORIZ
- ON-MISS-2027-05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.githu
- b.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-two-stage
+ ation of the Soil Deal for Europe Mission\n• Living labs na rzecz zdrowi
+ a gleby w regionach kontynentalnym\, czarnomorskim\, panońskim i stepowym
+  (HORIZON-MISS-2027-05-SOIL-01-TWO-STAGE)\n• Living labs – ograniczani
+ e eutrofizacji z rolnictwa (HORIZON-MISS-2027-05-SOIL-02-TWO-STAGE)\n• A
+ groleśnictwo dla zdrowia gleby w skali krajobrazu (HORIZON-MISS-2027-05-S
+ OIL-03-TWO-STAGE)\n• Badania partycypacyjne nad zdrowiem społeczności 
+ żyjących przy zanieczyszczonych glebach (HORIZON-MISS-2027-05-SOIL-04-TW
+ O-STAGE)\n• Biotechnologie odbudowujące zdrowie gleby i odporność rol
+ nictwa (HORIZON-MISS-2027-05-SOIL-05-TWO-STAGE)\n• Długofalowe przyczyn
+ y i skutki degradacji gleby – wnioski z przeszłości (HORIZON-MISS-2027
+ -05-SOIL-06-TWO-STAGE)\nSzczegóły: https://dawid-j-mat.github.io/radar-n
+ aborow-us/?q=HORIZON-MISS-2027-05-two-stage
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-05-
  two-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e67a8ed1216431fd36c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270915
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4253,7 +4243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8555fe5cc87bb1185a84@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Horyzont Europa: Europejskie ekosystemy innowacji – termin (2 tem
@@ -4269,7 +4259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e98624f4dba4dc6cf929@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Horyzont Europa: Klaster 3: cyberbezpieczeństwo – termin (4 tema
@@ -4289,7 +4279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be6a0c380d349faf0e1b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Horyzont Europa: Klaster 5: energia w budynkach i przemyśle\, maga
@@ -4310,7 +4300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2091b835bcc309700e1b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Horyzont Europa: Ograniczanie uszczelniania gleby dzięki zrównowa
@@ -4327,56 +4317,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f4497cff50992dd8546c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Horyzont Europa: R&I in Support of the Clean Industrial Deal – te
  rmin (2 tematy)
 DESCRIPTION:Nabór HORIZON-CID-2027-01: R&I in Support of the Clean Industr
- ial Deal\n• Badania na rzecz czystego przemysłu – dekarbonizacja bran
- ż energochłonnych (HORIZON-CID-2027-01-01)\n• Badania na rzecz czysteg
- o przemysłu – czyste technologie dla klimatu (HORIZON-CID-2027-01-02)\n
- Szczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CID
- -2027-01
+ ial Deal\n• Czysty Ład Przemysłowy – dekarbonizacja branż energoch
+ łonnych (HORIZON-CID-2027-01-01)\n• Czysty Ład Przemysłowy – czyste
+  technologie dla klimatu (HORIZON-CID-2027-01-02)\nSzczegóły: https://da
+ wid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CID-2027-01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CID-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f60208ffa807b38bd1c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:Kreatywna Europa: Rozwój małych pakietów projektów filmowych (m
- ini-slate) – termin
+SUMMARY:Kreatywna Europa: European Mini-slate Development (małe pakiety pr
+ ojektów filmowych) – termin
 DESCRIPTION:Nabór CREA-MEDIA-2027-DEVMINISLATE: European mini-slate develo
- pment\n• Rozwój małych pakietów projektów filmowych (mini-slate) (CR
- EA-MEDIA-2027-DEVMINISLATE)\nSzczegóły: https://ec.europa.eu/info/fundin
- g-tenders/opportunities/portal/screen/opportunities/topic-details/crea-med
- ia-2027-devminislate
+ pment\n• European Mini-slate Development (małe pakiety projektów filmo
+ wych) (CREA-MEDIA-2027-DEVMINISLATE)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /crea-media-2027-devminislate
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/crea-media-2027-devminislate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:81fd9bcf76513070e9ae@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:Kreatywna Europa: Treści telewizyjne i internetowe – termin (3 t
- ematy)
-DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE: TV and online content\n• Tre
- ści telewizyjne i internetowe – animacja (CREA-MEDIA-2027-TVONLINE-1)\n
- • Treści telewizyjne i internetowe – dokument (CREA-MEDIA-2027-TVONLI
- NE-2)\n• Treści telewizyjne i internetowe – fabuła (CREA-MEDIA-2027-
- TVONLINE-3)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?
- q=CREA-MEDIA-2027-TVONLINE
+SUMMARY:Kreatywna Europa: TV and Online Content (treści telewizyjne i inte
+ rnetowe) – termin (3 tematy)
+DESCRIPTION:Nabór CREA-MEDIA-2027-TVONLINE: TV and online content\n• TV 
+ and Online Content (treści telewizyjne i internetowe) – animacja (CREA-
+ MEDIA-2027-TVONLINE-1)\n• TV and Online Content (treści telewizyjne i i
+ nternetowe) – dokument (CREA-MEDIA-2027-TVONLINE-2)\n• TV and Online C
+ ontent (treści telewizyjne i internetowe) – fabuła (CREA-MEDIA-2027-TV
+ ONLINE-3)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=
+ CREA-MEDIA-2027-TVONLINE
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=CREA-MEDIA-2027-TVONL
  INE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c5d524e1d8d15d7ac7c4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: MAESTRO 19 – termin
@@ -4390,7 +4380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f9fa675514fac31fef0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:NCN: SONATA BIS 17 – termin
@@ -4405,22 +4395,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:16268d100de3f9c6cb38@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Erasmus+: Centres of Vocational Excellence – termin (2 tematy)
 DESCRIPTION:Nabór ERASMUS-EDU-2027-PEX-COVE: Centres of Vocational Excelle
- nce\n• Centra doskonałości zawodowej (ERASMUS-EDU-2027-PEX-COVE-TOP1)\
- n• Centra doskonałości zawodowej – wspólnota praktyków (ERASMUS-ED
- U-2027-PEX-COVE-TOP2)\nSzczegóły: https://dawid-j-mat.github.io/radar-na
- borow-us/?q=ERASMUS-EDU-2027-PEX-COVE
+ nce\n• Centres of Vocational Excellence (centra doskonałości zawodowej
+ ) (ERASMUS-EDU-2027-PEX-COVE-TOP1)\n• Centres of Vocational Excellence 
+ – Community of Practice (wspólnota praktyków) (ERASMUS-EDU-2027-PEX-CO
+ VE-TOP2)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=E
+ RASMUS-EDU-2027-PEX-COVE
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-PEX-
  COVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4287203c3b9be7b57b3c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Badania na styku różnorodności biologicznej i z
@@ -4437,38 +4428,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f96443cfe0c53c5a1f51@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
-SUMMARY:Horyzont Europa: EIC Pathfinder Open – przełomowe technologie na
-  wczesnym etapie (nabór dwuetapowy) – termin
+SUMMARY:Horyzont Europa: EIC Pathfinder Open (przełomowe technologie na wc
+ zesnym etapie) – termin
 DESCRIPTION:Nabór HORIZON-EIC-2027-PATHFINDEROPEN-two-stage: EIC PATHFINDE
- R 2027\n• EIC Pathfinder Open – przełomowe technologie na wczesnym et
- apie (nabór dwuetapowy) (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE)\nSzcz
- egóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/sc
- reen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
+ R 2027\n• EIC Pathfinder Open (przełomowe technologie na wczesnym etapi
+ e) (HORIZON-EIC-2027-PATHFINDEROPEN-TWO-STAGE)\nSzczegóły: https://ec.eu
+ ropa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/top
+ ic-details/horizon-eic-2027-pathfinderopen-two-stage
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56e40c9ee9b444e1538b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
-SUMMARY:Horyzont Europa: Grant ERC na sprawdzenie potencjału wyników bada
- ń (Proof of Concept) – termin
+SUMMARY:Horyzont Europa: ERC Proof of Concept Grant (dla laureatów ERC: wy
+ korzystanie wyników w praktyce) – termin
 DESCRIPTION:Nabór ERC-2027-POC: Call for proposals for ERC Proof of Concep
- t\n• Grant ERC na sprawdzenie potencjału wyników badań (Proof of Conc
- ept) (ERC-2027-POC)\nSzczegóły: https://ec.europa.eu/info/funding-tender
- s/opportunities/portal/screen/opportunities/topic-details/erc-2027-poc
+ t\n• ERC Proof of Concept Grant (dla laureatów ERC: wykorzystanie wynik
+ ów w praktyce) (ERC-2027-POC)\nSzczegóły: https://ec.europa.eu/info/fun
+ ding-tenders/opportunities/portal/screen/opportunities/topic-details/erc-2
+ 027-poc
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/erc-2027-poc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d9e5aebe99d730848a31@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Klaster 1: zdrowie – nabór dwuetapowy – termi
@@ -4488,7 +4480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eebe0c0ab2627e4943b5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Klaster 1: zdrowie – technologie i sztuczna inte
@@ -4496,16 +4488,16 @@ SUMMARY:Horyzont Europa: Klaster 1: zdrowie – technologie i sztuczna inte
 DESCRIPTION:Nabór HORIZON-HLTH-2027-03: Cluster 1 - Health (Single stage -
   2027/2)\n• Biodruk żywych komórek w medycynie regeneracyjnej (HORIZON
  -HLTH-2027-03-TOOL-02)\n• Wirtualne bliźniaki człowieka we wspomaganiu
-  decyzji klinicznych (HORIZON-HLTH-2027-03-TOOL-04)\n• Modele przełomow
- ej sztucznej inteligencji nowej generacji dla ochrony zdrowia (HORIZON-HLT
- H-2027-03-TOOL-08)\nSzczegóły: https://dawid-j-mat.github.io/radar-nabor
- ow-us/?q=HORIZON-HLTH-2027-03
+  decyzji klinicznych (HORIZON-HLTH-2027-03-TOOL-04)\n• Najbardziej zaawa
+ nsowane modele AI nowej generacji dla ochrony zdrowia (HORIZON-HLTH-2027-0
+ 3-TOOL-08)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q
+ =HORIZON-HLTH-2027-03
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-HLTH-2027-03
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64620fbb903f1d53be6f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: Misja UE: walka z rakiem – termin (6 tematów)
@@ -4526,41 +4518,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b3460ec578a91aaeb0c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Horyzont Europa: nabór HORIZON-CL6-2027-01-two-stage (Call 01 - tw
  o stage (2027)) – termin (2 tematy)
 DESCRIPTION:Nabór HORIZON-CL6-2027-01-two-stage: Call 01 - two stage (2027
- )\n• Systemowe rozwiązania obiegu zamkniętego – żywe laboratoria w 
- miastach i regionach (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)\n• Temat
-  otwarty – produkcja miejska w ramach inicjatywy miast i regionów o obi
- egu zamkniętym (HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: h
- ttps://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-s
- tage
+ )\n• Systemowe rozwiązania obiegu zamkniętego – living labs w miasta
+ ch i regionach (HORIZON-CL6-2027-01-CIRCBIO-01-TWO-STAGE)\n• Temat otwar
+ ty – produkcja miejska w ramach inicjatywy miast i regionów o obiegu za
+ mkniętym (HORIZON-CL6-2027-01-CIRCBIO-02-TWO-STAGE)\nSzczegóły: https:/
+ /dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-two-stage
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01-t
  wo-stage
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7a1812181dd6f6fbd90f@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
-SUMMARY:Europejski Korpus Solidarności: Znak jakości dla organizacji – 
- wolontariat w pomocy humanitarnej – termin
+SUMMARY:Europejski Korpus Solidarności: Quality Label – Humanitarian Aid
+  (znak jakości dla organizacji) – termin
 DESCRIPTION:Nabór ESC-HUMAID-2027-QUAL-LABEL: Quality Label Humanitarian A
- id Strand\n• Znak jakości dla organizacji – wolontariat w pomocy huma
- nitarnej (ESC-HUMAID-2027-QUAL-LABEL)\nSzczegóły: https://ec.europa.eu/i
- nfo/funding-tenders/opportunities/portal/screen/opportunities/topic-detail
- s/esc-humaid-2027-qual-label
+ id Strand\n• Quality Label – Humanitarian Aid (znak jakości dla organ
+ izacji) (ESC-HUMAID-2027-QUAL-LABEL)\nSzczegóły: https://ec.europa.eu/in
+ fo/funding-tenders/opportunities/portal/screen/opportunities/topic-details
+ /esc-humaid-2027-qual-label
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/esc-humaid-2027-qual-label
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f5b9a26fe4edf5cd68f0@radar-naborow-us
+DTSTAMP:20261223T091720Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Horyzont Europa: Living labs – substancje rakotwórcze w glebie i
+  ich wpływ na ryzyko nowotworów – termin
+DESCRIPTION:Nabór HORIZON-MISS-2027-06: Joint Call between the Soil Deal f
+ or Europe Mission and the Cancer Mission\n• Living labs – substancje r
+ akotwórcze w glebie i ich wpływ na ryzyko nowotworów (HORIZON-MISS-2027
+ -06-SOIL-CANCER)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/o
+ pportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-0
+ 6-soil-cancer
+URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
+ pportunities/topic-details/horizon-miss-2027-06-soil-cancer
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:85f6c2c8e0e9861dce46@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Horyzont Europa: Misja UE: adaptacja do zmian klimatu – termin (2
@@ -4576,7 +4584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37a5c2a8dee49da05ddc@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Horyzont Europa: Misja UE: odnowa oceanów i wód – termin (5 tem
@@ -4588,32 +4596,15 @@ DESCRIPTION:Nabór HORIZON-MISS-2027-03: Supporting the implementation of t
  27-03-OCEAN-02)\n• Zielone\, obiegowe i odporne porty (HORIZON-MISS-2027
  -03-OCEAN-03)\n• Modele biznesowe społeczności lokalnych – zrównowa
  żona turystyka nad morzem i wodami słodkimi (HORIZON-MISS-2027-03-OCEAN-
- 04)\n• Ochrona i odbudowa ekosystemów niebieskich lasów w morzach euro
- pejskich (HORIZON-MISS-2027-03-OCEAN-05)\nSzczegóły: https://dawid-j-mat
- .github.io/radar-naborow-us/?q=HORIZON-MISS-2027-03
+ 04)\n• Ochrona i odbudowa podwodnych łąk i lasów w morzach europejski
+ ch (HORIZON-MISS-2027-03-OCEAN-05)\nSzczegóły: https://dawid-j-mat.githu
+ b.io/radar-naborow-us/?q=HORIZON-MISS-2027-03
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-MISS-2027-03
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f5b9a26fe4edf5cd68f0@radar-naborow-us
-DTSTAMP:20261222T210215Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
-SUMMARY:Horyzont Europa: Żywe laboratoria – substancje rakotwórcze w gl
- ebie i ich wpływ na ryzyko nowotworów – termin
-DESCRIPTION:Nabór HORIZON-MISS-2027-06: Joint Call between the Soil Deal f
- or Europe Mission and the Cancer Mission\n• Żywe laboratoria – substa
- ncje rakotwórcze w glebie i ich wpływ na ryzyko nowotworów (HORIZON-MIS
- S-2027-06-SOIL-CANCER)\nSzczegóły: https://ec.europa.eu/info/funding-ten
- ders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-
- 2027-06-soil-cancer
-URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
- pportunities/topic-details/horizon-miss-2027-06-soil-cancer
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:54cd858eb28529505be1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4629,7 +4620,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e60a538b688b642c98c1@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Horyzont Europa: Joint Call between the Climate-Neutral and Smart C
@@ -4647,7 +4638,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:41b7e6dd8f0942bb56e5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Horyzont Europa: Klaster 6: różnorodność biologiczna\, obieg za
@@ -4657,32 +4648,32 @@ DESCRIPTION:Nabór HORIZON-CL6-2027-01: Call 01 - single stage (2027)\n•
  nej (HORIZON-CL6-2027-01-BIODIV-01)\n• Wsparcie nauki dla unijnej i świ
  atowej polityki różnorodności biologicznej (HORIZON-CL6-2027-01-BIODIV-
  02)\n• Innowacje techniczne w ochronie i odbudowie ekosystemów (HORIZON
- -CL6-2027-01-BIODIV-03)\n• Żywe laboratoria – zwalczanie inwazyjnych 
- gatunków obcych i zarządzanie nimi (HORIZON-CL6-2027-01-BIODIV-04)\n• 
- Gospodarka przyjazna przyrodzie – różnorodność biologiczna w sektorz
- e prywatnym (HORIZON-CL6-2027-01-BIODIV-05)\n• Żywe laboratoria jako mo
- tor zmiany – integracja wiedzy i włączające zarządzanie (HORIZON-CL6
- -2027-01-BIODIV-06)\n• Zdrowie ekosystemów i dzikich gatunków a zdrowi
- e ludzi – podejście „Jedno zdrowie” (HORIZON-CL6-2027-01-BIODIV-07)
- \n• Pospolite ptaki i ssaki krajobrazu rolniczego a odporna produkcja ż
- ywności (HORIZON-CL6-2027-01-BIODIV-08)\n• Konkurencyjność hodowli ro
- ślin ekologicznych – odmiany do upraw współrzędnych (HORIZON-CL6-202
- 7-01-BIODIV-09)\n• Ekoprojekt i obieg zamknięty elektroniki użytkowej 
- (HORIZON-CL6-2027-01-CIRCBIO-01)\n• Ekoprojekt i obieg zamknięty wyrob
- ów budowlanych (HORIZON-CL6-2027-01-CIRCBIO-02)\n• Biotechnologiczny re
- cykling złożonych tworzyw sztucznych (HORIZON-CL6-2027-01-CIRCBIO-03)\n
- • Budowanie potencjału – przedłużanie życia produktów przez napra
- wę i odnawianie (HORIZON-CL6-2027-01-CIRCBIO-04)\n• Zbiórka\, sortowan
- ie i recykling zużytego obuwia (HORIZON-CL6-2027-01-CIRCBIO-05)\n• W st
- ronę Europy miejsc biogospodarki (HORIZON-CL6-2027-01-CIRCBIO-06)\n… i 
- 8 innych\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?q=H
- ORIZON-CL6-2027-01
+ -CL6-2027-01-BIODIV-03)\n• Living labs – zwalczanie inwazyjnych gatunk
+ ów obcych i zarządzanie nimi (HORIZON-CL6-2027-01-BIODIV-04)\n• Gospod
+ arka przyjazna przyrodzie – różnorodność biologiczna w sektorze pryw
+ atnym (HORIZON-CL6-2027-01-BIODIV-05)\n• Living labs jako motor zmiany 
+ – integracja wiedzy i włączające zarządzanie (HORIZON-CL6-2027-01-BI
+ ODIV-06)\n• Zdrowie ekosystemów i dzikich gatunków a zdrowie ludzi –
+  podejście „Jedno zdrowie” (HORIZON-CL6-2027-01-BIODIV-07)\n• Pospo
+ lite ptaki i ssaki krajobrazu rolniczego a odporna produkcja żywności (H
+ ORIZON-CL6-2027-01-BIODIV-08)\n• Konkurencyjność hodowli roślin ekolo
+ gicznych – odmiany do upraw współrzędnych (HORIZON-CL6-2027-01-BIODIV
+ -09)\n• Ekoprojekt i obieg zamknięty elektroniki użytkowej (HORIZON-CL
+ 6-2027-01-CIRCBIO-01)\n• Ekoprojekt i obieg zamknięty wyrobów budowlan
+ ych (HORIZON-CL6-2027-01-CIRCBIO-02)\n• Biotechnologiczny recykling zło
+ żonych tworzyw sztucznych (HORIZON-CL6-2027-01-CIRCBIO-03)\n• Budowanie
+  potencjału – przedłużanie życia produktów przez naprawę i odnawia
+ nie (HORIZON-CL6-2027-01-CIRCBIO-04)\n• Zbiórka\, sortowanie i recyklin
+ g zużytego obuwia (HORIZON-CL6-2027-01-CIRCBIO-05)\n• Bioeconomy Places
+  – lokalne ośrodki biogospodarki w Europie (HORIZON-CL6-2027-01-CIRCBIO
+ -06)\n… i 8 innych\nSzczegóły: https://dawid-j-mat.github.io/radar-nab
+ orow-us/?q=HORIZON-CL6-2027-01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7cf78f39622850763755@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Just Transition Mechanism: PUBLIC SECTOR LOAN FACILITY (PSLF) – t
@@ -4697,7 +4688,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:acdb66670139dd0cd796@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Horyzont Europa: Klaster 2: kultura\, kreatywność i społeczeńst
@@ -4717,23 +4708,23 @@ DESCRIPTION:Nabór HORIZON-CL2-2027-01: Culture\, Creativity and Inclusive
  )\n• Rola prywatnych przedsiębiorstw w demokracji (HORIZON-CL2-2027-01-
  DEMOCRACY-07)\n• Prawa człowieka na świecie i wartości UE (HORIZON-CL
  2-2027-01-DEMOCRACY-08)\n• Europejski ekosystem innowacji oparty na kult
- urze i kreatywności (HORIZON-CL2-2027-01-HERITAGE-01)\n• AI dla twórc
- ów – platforma wsparcia i uczciwa rewolucja sztucznej inteligencji (HOR
- IZON-CL2-2027-01-HERITAGE-02)\n• Rzemiosło jako droga do gospodarki o o
- biegu zamkniętym (HORIZON-CL2-2027-01-HERITAGE-03)\n• Kultura\, dziedzi
- ctwo i przemysły kreatywne dla zdrowia i dobrostanu (HORIZON-CL2-2027-01-
- HERITAGE-04)\n• Gospodarka kreatywna na nowo – związki sektora kultur
- y i przemysłów kreatywnych z ekonomią społeczną (HORIZON-CL2-2027-01-
- HERITAGE-05)\n• Zrównoważona turystyka kulturowa przyszłości (HORIZO
- N-CL2-2027-01-HERITAGE-06)\n• Społeczny wpływ dziedzictwa kulturowego 
- (HORIZON-CL2-2027-01-HERITAGE-07)\n… i 9 innych\nSzczegóły: https://da
- wid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL2-2027-01
+ urze i kreatywności (HORIZON-CL2-2027-01-HERITAGE-01)\n• AI4Creatives 
+ – platforma wsparcia twórców i uczciwa rewolucja AI (HORIZON-CL2-2027-
+ 01-HERITAGE-02)\n• Rzemiosło jako droga do gospodarki o obiegu zamknię
+ tym (HORIZON-CL2-2027-01-HERITAGE-03)\n• Kultura\, dziedzictwo i przemys
+ ły kreatywne dla zdrowia i dobrostanu (HORIZON-CL2-2027-01-HERITAGE-04)\n
+ • Gospodarka kreatywna na nowo – związki sektora kultury i przemysł
+ ów kreatywnych z ekonomią społeczną (HORIZON-CL2-2027-01-HERITAGE-05)\
+ n• Zrównoważona turystyka kulturowa przyszłości (HORIZON-CL2-2027-01
+ -HERITAGE-06)\n• Społeczny wpływ dziedzictwa kulturowego (HORIZON-CL2-
+ 2027-01-HERITAGE-07)\n… i 9 innych\nSzczegóły: https://dawid-j-mat.git
+ hub.io/radar-naborow-us/?q=HORIZON-CL2-2027-01
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL2-2027-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b515ccc4956aa26362d6@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Horyzont Europa: Klaster 6: klimat\, żywność i społeczności wi
@@ -4743,34 +4734,33 @@ DESCRIPTION:Nabór HORIZON-CL6-2027-02: Call 02 - single stage (2027)\n•
  ez lodu (HORIZON-CL6-2027-02-CLIMATE-01)\n• Polityka oparta na dowodach 
  – odporność rolnictwa\, leśnictwa i łańcuchów dostaw na kryzysy (H
  ORIZON-CL6-2027-02-CLIMATE-02)\n• Innowacje w rolnictwie węglowym i ich
-  skalowanie (HORIZON-CL6-2027-02-CLIMATE-03)\n• Bezpieczna przestrzeń d
- ziałania dla Antarktyki i Oceanu Południowego (HORIZON-CL6-2027-02-CLIMA
- TE-04)\n• Odporność społeczności wiejskich na wstrząsy (HORIZON-CL6
- -2027-02-COMMUNITIES-01)\n• Przedsiębiorczość i innowacje w miejskich
-  systemach żywnościowych (HORIZON-CL6-2027-02-COMMUNITIES-02)\n• Cyfro
- we innowacje dla rolnictwa na obszarach ubogich w wodę i składniki odży
- wcze (HORIZON-CL6-2027-02-FARM2FORK-01)\n• Dodatki paszowe – mniejsze 
- emisje gazów cieplarnianych i lepsze wykorzystanie paszy (HORIZON-CL6-202
- 7-02-FARM2FORK-02)\n• Mikrobiom a zrównoważona hodowla i zdrowie zwier
- ząt – podejście „Jedno zdrowie” (HORIZON-CL6-2027-02-FARM2FORK-03)
- \n• Wkład rolnictwa ekologicznego w zrównoważony rozwój (HORIZON-CL6
- -2027-02-FARM2FORK-04)\n• Opłacalność i odporność gospodarstw – z
- różnicowane uprawy i łańcuchy wartości (HORIZON-CL6-2027-02-FARM2FORK
- -05)\n• Zrównoważona drobna akwakultura i rybołówstwo rekreacyjne dl
- a lokalnych społeczności (HORIZON-CL6-2027-02-FARM2FORK-06)\n• Komercj
- alizacja rozwiązań opartych na mikrobiomie systemów żywnościowych (HO
- RIZON-CL6-2027-02-FARM2FORK-07)\n• Charakterystyka składu żywności (f
- oodomu) z użyciem sztucznej inteligencji (HORIZON-CL6-2027-02-FARM2FORK-0
- 8)\n• Partnerstwo Unii Afrykańskiej i UE – bezpieczeństwo żywności
- owe i zrównoważone rolnictwo (HORIZON-CL6-2027-02-FARM2FORK-09)\nSzczeg
- óły: https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-
- 02
+  skalowanie (HORIZON-CL6-2027-02-CLIMATE-03)\n• Bezpieczne granice zmian
+  w Antarktyce i na Oceanie Południowym (HORIZON-CL6-2027-02-CLIMATE-04)\n
+ • Odporność społeczności wiejskich na wstrząsy (HORIZON-CL6-2027-02
+ -COMMUNITIES-01)\n• Przedsiębiorczość i innowacje w miejskich systema
+ ch żywnościowych (HORIZON-CL6-2027-02-COMMUNITIES-02)\n• Cyfrowe innow
+ acje dla rolnictwa na obszarach ubogich w wodę i składniki odżywcze (HO
+ RIZON-CL6-2027-02-FARM2FORK-01)\n• Dodatki paszowe – mniejsze emisje g
+ azów cieplarnianych i lepsze wykorzystanie paszy (HORIZON-CL6-2027-02-FAR
+ M2FORK-02)\n• Mikrobiom a zrównoważona hodowla i zdrowie zwierząt –
+  podejście „Jedno zdrowie” (HORIZON-CL6-2027-02-FARM2FORK-03)\n• Wk
+ ład rolnictwa ekologicznego w zrównoważony rozwój (HORIZON-CL6-2027-02
+ -FARM2FORK-04)\n• Opłacalność i odporność gospodarstw – zróżnic
+ owane uprawy i łańcuchy wartości (HORIZON-CL6-2027-02-FARM2FORK-05)\n
+ • Zrównoważona drobna akwakultura i rybołówstwo rekreacyjne dla loka
+ lnych społeczności (HORIZON-CL6-2027-02-FARM2FORK-06)\n• Komercjalizac
+ ja rozwiązań opartych na mikrobiomie systemów żywnościowych (HORIZON-
+ CL6-2027-02-FARM2FORK-07)\n• Charakterystyka składu żywności (foodomu
+ ) z użyciem sztucznej inteligencji (HORIZON-CL6-2027-02-FARM2FORK-08)\n
+ • Partnerstwo Unii Afrykańskiej i UE – bezpieczeństwo żywnościowe 
+ i zrównoważone rolnictwo (HORIZON-CL6-2027-02-FARM2FORK-09)\nSzczegóły
+ : https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-02
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=HORIZON-CL6-2027-02
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:61ef61cc5ac721cb6ad5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Innovation Fund: Fundusz Innowacyjny 2026 – MŚP – termin
@@ -4784,7 +4774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bd156b5d53eaca1fccca@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:NCN: QuantERA Call 2027 – technologie kwantowe – termin
@@ -4800,7 +4790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e2cc15c7731ad6aa2ea@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Europejski Fundusz Obronny: Wsparcie działania struktur europejski
@@ -4818,7 +4808,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43a1ae75100f490cd1e0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270928
 DTEND;VALUE=DATE:20270929
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4834,7 +4824,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:49877bf9b2ee34324dbd@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Horyzont Europa: Klaster 2: tematy otwarte – nabór dwuetapowy 
@@ -4854,7 +4844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad88e45959dc53cf1425@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:NAWA: Granty Interwencyjne NAWA 2026 – koniec naboru
@@ -4872,7 +4862,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db06d6ccd8cd5d63251d@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4888,7 +4878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5bfd8068112e1213c3ae@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Horyzont Europa: BATTERIES and MOBILITY – termin (2 tematy)
@@ -4904,7 +4894,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:314cd3959638d3364a6c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Horyzont Europa: Klaster 5: mobilność zautomatyzowana i dostępna
@@ -4924,7 +4914,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae277932f5e36c9fba9c@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
 SUMMARY:Horyzont Europa: Misja UE: miasta neutralne klimatycznie i intelige
@@ -4942,26 +4932,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96efa6016965a446c4c7@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
-SUMMARY:Erasmus+: Wirtualne wymiany w szkolnictwie wyższym i dla młodzie
- ży – termin (4 tematy)
+SUMMARY:Erasmus+: Erasmus+ Virtual Exchanges (wymiany wirtualne) – termin
+  (4 tematy)
 DESCRIPTION:Nabór ERASMUS-EDU-2027-VIRT-EXCH: Erasmus+ Virtual Exchanges\n
- • Wirtualne wymiany Erasmus+ – sąsiedztwo wschodnie (ERASMUS-EDU-2027
- -VIRT-EXCH-NE)\n• Wirtualne wymiany Erasmus+ – kraje południowego reg
- ionu Morza Śródziemnego (ERASMUS-EDU-2027-VIRT-EXCH-SMC)\n• Wirtualne 
- wymiany Erasmus+ – Afryka Subsaharyjska (ERASMUS-EDU-2027-VIRT-EXCH-SSA)
- \n• Wirtualne wymiany Erasmus+ – Bałkany Zachodnie (ERASMUS-EDU-2027-
- VIRT-EXCH-WB)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us
- /?q=ERASMUS-EDU-2027-VIRT-EXCH
+ • Erasmus+ Virtual Exchanges – sąsiedztwo wschodnie (wymiany wirtualn
+ e) (ERASMUS-EDU-2027-VIRT-EXCH-NE)\n• Erasmus+ Virtual Exchanges – po
+ łudniowy region Morza Śródziemnego (wymiany wirtualne) (ERASMUS-EDU-202
+ 7-VIRT-EXCH-SMC)\n• Erasmus+ Virtual Exchanges – Afryka Subsaharyjska 
+ (wymiany wirtualne) (ERASMUS-EDU-2027-VIRT-EXCH-SSA)\n• Erasmus+ Virtual
+  Exchanges – Bałkany Zachodnie (wymiany wirtualne) (ERASMUS-EDU-2027-VI
+ RT-EXCH-WB)\nSzczegóły: https://dawid-j-mat.github.io/radar-naborow-us/?
+ q=ERASMUS-EDU-2027-VIRT-EXCH
 URL:https://dawid-j-mat.github.io/radar-naborow-us/?q=ERASMUS-EDU-2027-VIRT
  -EXCH
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6392a7dc7b9b7186123b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271013
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4977,7 +4968,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5b2eaa9b991ebfc93e01@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -4993,7 +4984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ad002356caa854f04412@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271027
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5009,7 +5000,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:758212a155d5227ca481@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5025,7 +5016,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6d39fd8406c4825f935a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Euratom: Kluczowe technologie dla elektrowni termojądrowych – te
@@ -5041,7 +5032,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:047862cd3df3039ea016@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:Horyzont Europa: Klaster 3: bezpieczeństwo cywilne – termin (17 
@@ -5077,7 +5068,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:167c7d51d255dc8514af@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:PNFN: Konkurs uproszczony PNFN – edycja jesienna 2027 – termin
@@ -5092,7 +5083,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e377380557084348be5@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5108,7 +5099,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c4036f64ff3bf7f0b293@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5124,22 +5115,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71f8d5596ee96e253913@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
-SUMMARY:Horyzont Europa: Preakcelerator EIC dla krajów Widening – termin
+SUMMARY:Horyzont Europa: EIC Pre-accelerator – Widening (dla start-upów)
+  – termin
 DESCRIPTION:Nabór HORIZON-WIDERA-2027-01: EIC Pre-accelerator - Widening\n
- • Preakcelerator EIC dla krajów Widening (HORIZON-WIDERA-2027-01-WIDENI
- NG-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportuniti
- es/portal/screen/opportunities/topic-details/horizon-widera-2027-01-wideni
- ng-01
+ • EIC Pre-accelerator – Widening (dla start-upów) (HORIZON-WIDERA-202
+ 7-01-WIDENING-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/
+ opportunities/portal/screen/opportunities/topic-details/horizon-widera-202
+ 7-01-widening-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-widera-2027-01-widening-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57bdf620bcf94701ee92@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:NCN: M-ERA.NET 4 Call 2027 – nauka o materiałach – wniosek pe
@@ -5157,22 +5149,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10d0e1c26d793ae69226@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
-SUMMARY:Horyzont Europa: MSCA Doctoral Networks 2027 – sieci doktoranckie
-  – termin
+SUMMARY:Horyzont Europa: MSCA Doctoral Networks 2027 (sieci doktoranckie) 
+ – termin
 DESCRIPTION:Nabór HORIZON-MSCA-2027-DN-01: MSCA Doctoral Networks 2027\n
- • MSCA Doctoral Networks 2027 – sieci doktoranckie (HORIZON-MSCA-2027-
- DN-01-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportun
- ities/portal/screen/opportunities/topic-details/horizon-msca-2027-dn-01-01
+ • MSCA Doctoral Networks 2027 (sieci doktoranckie) (HORIZON-MSCA-2027-DN
+ -01-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunit
+ ies/portal/screen/opportunities/topic-details/horizon-msca-2027-dn-01-01
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-msca-2027-dn-01-01
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:174de23de455aff791bb@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5188,22 +5180,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9ef480105a8e09c41936@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
-SUMMARY:Horyzont Europa: EIC STEP – inwestycje kapitałowe w skalowanie f
- irm – termin
-DESCRIPTION:Nabór HORIZON-EIC-2027-STEP: EIC STEP Scale Up\n• EIC STEP 
- – inwestycje kapitałowe w skalowanie firm (HORIZON-EIC-2027-STEP)\nSzcz
- egóły: https://ec.europa.eu/info/funding-tenders/opportunities/portal/sc
- reen/opportunities/topic-details/horizon-eic-2027-step
+SUMMARY:Horyzont Europa: EIC STEP Scale Up (inwestycje kapitałowe w skalow
+ anie firm) – termin
+DESCRIPTION:Nabór HORIZON-EIC-2027-STEP: EIC STEP Scale Up\n• EIC STEP S
+ cale Up (inwestycje kapitałowe w skalowanie firm) (HORIZON-EIC-2027-STEP)
+ \nSzczegóły: https://ec.europa.eu/info/funding-tenders/opportunities/por
+ tal/screen/opportunities/topic-details/horizon-eic-2027-step
 URL:https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/o
  pportunities/topic-details/horizon-eic-2027-step
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:71ab361e6e5f54454723@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Horyzont Europa: Klaster 5: energia – sieci\, fotowoltaika\, woda
@@ -5227,7 +5219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:187b6f3d4a090aec2dee@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Horyzont Europa: Nowy Europejski Bauhaus: zrównoważone\, piękne 
@@ -5254,7 +5246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0cf30041d52c396df5a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5270,7 +5262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02e8fcb94e376a57cd3b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271207
 DTEND;VALUE=DATE:20271208
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5286,7 +5278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba299324b068325092a2@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:NAWA: PRELUDIUM BIS 4 NAWA – zagraniczne staże doktorantów – 
@@ -5302,7 +5294,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3398b6816eaf53d37b0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271215
 SUMMARY:Union Civil Protection Mechanism: Doraźne działania reagowania w 
@@ -5318,7 +5310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7fb81ebded7f3e343d0@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:NCN: OPUS 34 (także OPUS LAP/Weave) – termin
@@ -5332,7 +5324,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:642b4db965b016c31db4@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:NCN: SONATA 23 – termin
@@ -5346,13 +5338,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fbfa26dc515ecf464811@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271217
-SUMMARY:Horyzont Europa: EIC Accelerator – krótki wniosek (dla start-up
- ów i MŚP) – termin
+SUMMARY:Horyzont Europa: EIC Accelerator (dla start-upów i MŚP – krótk
+ i wniosek) – termin
 DESCRIPTION:Nabór HORIZON-EIC-2027-ACCELERATOR-01: Short proposal\n• EIC
-  Accelerator – krótki wniosek (dla start-upów i MŚP) (HORIZON-EIC-202
+  Accelerator (dla start-upów i MŚP – krótki wniosek) (HORIZON-EIC-202
  7-ACCELERATOR-01)\nSzczegóły: https://ec.europa.eu/info/funding-tenders/
  opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-a
  ccelerator-01
@@ -5362,7 +5354,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:90109dde025d031a6d0a@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:FE SL: FE SL 6.2: edukacja włączająca w kształceniu ogólnym 
@@ -5377,7 +5369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:199449d6d2920340f432@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:NCN: Weave-UNISONO – wspólne projekty z zespołami zagranicznymi
@@ -5394,7 +5386,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:03cef6e0dfb22b28a666@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20280120
 DTEND;VALUE=DATE:20280121
 SUMMARY:Horyzont Europa: SPACE – termin (2 tematy)
@@ -5408,7 +5400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ec903ceed0d207070e85@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20280127
 DTEND;VALUE=DATE:20280128
 SUMMARY:Europejski Fundusz Obronny: Wsparcie działania struktur europejski
@@ -5426,7 +5418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:124191e76d069e03d67b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20280315
 DTEND;VALUE=DATE:20280316
 SUMMARY:NCN: SONATINA 12 – termin
@@ -5441,7 +5433,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4f2d8a3fdc4b38aba7b@radar-naborow-us
-DTSTAMP:20261222T210215Z
+DTSTAMP:20261223T091720Z
 DTSTART;VALUE=DATE:20280530
 DTEND;VALUE=DATE:20280531
 SUMMARY:Europejski Fundusz Obronny: Wsparcie działania struktur europejski

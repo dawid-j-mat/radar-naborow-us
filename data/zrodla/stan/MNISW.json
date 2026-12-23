@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/nauka/wiadomosci",
  "adres_koncowy": "https://www.gov.pl/web/nauka/wiadomosci",
  "status": 200,
- "sprawdzono": "2026-12-22",
+ "sprawdzono": "2026-12-23",
  "wersja_regul": 2,
  "linki": [
   {
@@ -25,6 +25,10 @@
   {
    "tekst": "Zapowiedzi prasowe",
    "url": "https://www.gov.pl/web/nauka/media"
+  },
+  {
+   "tekst": "Spotkanie wiceministra Andrzeja Szeptyckiego z ambasadorem Węgier",
+   "url": "https://www.gov.pl/web/nauka/spotkanie-wiceministra-andrzeja-szeptyckiego-z-ambasadorem-wegier"
   },
   {
    "tekst": "Nowi członkowie Rady Narodowego Centrum Nauki",
@@ -61,10 +65,6 @@
   {
    "tekst": "Rusza Centrum Obsługi Studentów w Krakowie",
    "url": "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie"
-  },
-  {
-   "tekst": "Edukacja i nauka na rzecz bezpieczeństwa i odporności społecznej",
-   "url": "https://www.gov.pl/web/nauka/edukacja-i-nauka-na-rzecz-bezpieczenstwa-i-odpornosci-spolecznej"
   }
  ],
  "archiwum": [
@@ -104,6 +104,7 @@
   "https://www.gov.pl/web/nauka/rozpoczynamy-tydzien-walki-z-dezinformacja-naukowa",
   "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/ruszyl-nabor-wnioskow-o-dofinansowanie-w-ramach-oxford-poland-hub",
+  "https://www.gov.pl/web/nauka/spotkanie-wiceministra-andrzeja-szeptyckiego-z-ambasadorem-wegier",
   "https://www.gov.pl/web/nauka/uczelnia-dla-was",
   "https://www.gov.pl/web/nauka/wiadomosci-archiwalne",
   "https://www.gov.pl/web/nauka/zmiany-w-nauce-i-szkolnictwie-wyzszym",

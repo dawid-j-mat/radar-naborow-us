@@ -3,9 +3,13 @@
  "adres": "https://www.gov.pl/web/nauka",
  "adres_koncowy": "https://www.gov.pl/web/nauka",
  "status": 200,
- "sprawdzono": "2026-12-22",
+ "sprawdzono": "2026-12-23",
  "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Spotkanie wiceministra Andrzeja Szeptyckiego z ambasadorem Węgier",
+   "url": "https://www.gov.pl/web/nauka/spotkanie-wiceministra-andrzeja-szeptyckiego-z-ambasadorem-wegier"
+  },
   {
    "tekst": "Nowi członkowie Rady Narodowego Centrum Nauki",
    "url": "https://www.gov.pl/web/nauka/nowi-czlonkowie-rady-narodowego-centrum-nauki"
@@ -29,10 +33,6 @@
   {
    "tekst": "Licencjat daje przewagę na rynku pracy. Potwierdzają to dane ELA",
    "url": "https://www.gov.pl/web/nauka/licencjat-daje-przewage-na-rynku-pracy-potwierdzaja-to-dane-ela"
-  },
-  {
-   "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
-   "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych"
   },
   {
    "tekst": "Studenci",
@@ -128,6 +128,7 @@
   "https://www.gov.pl/web/nauka/program-fundusze-europejskie-dla-rozwoju-spolecznego-2021-2027",
   "https://www.gov.pl/web/nauka/rusza-centrum-obslugi-studentow-w-krakowie",
   "https://www.gov.pl/web/nauka/ruszyl-nabor-wnioskow-o-dofinansowanie-w-ramach-oxford-poland-hub",
+  "https://www.gov.pl/web/nauka/spotkanie-wiceministra-andrzeja-szeptyckiego-z-ambasadorem-wegier",
   "https://www.gov.pl/web/nauka/studenci",
   "https://www.gov.pl/web/nauka/zmiany-w-nauce-i-szkolnictwie-wyzszym",
   "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
