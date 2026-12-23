@@ -7,6 +7,18 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Wydarzenia 23.12.2026 r. Pierwsze posiedzenie Komitetu Sterującego w projekcie „Edukacja Klimatyczna dla Zmiany”",
+   "url": "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany"
+  },
+  {
+   "tekst": "Wydarzenia 23.12.2026 r. Za nami konferencja inaugurująca projekt „Edukacja Klimatyczna dla Zmiany”",
+   "url": "https://www.frse.org.pl/aktualnosci/za-nami-konferencja-inaugurujaca-projekt-edukacja-klimatyczna-dla-zmiany"
+  },
+  {
+   "tekst": "22.12.2026 r. Wesołych Świąt ✨",
+   "url": "https://www.frse.org.pl/aktualnosci/wesolych-swiat-"
+  },
+  {
    "tekst": "Konkursy 40 lat Erasmus+ 22.12.2026 r. 40 lat Erasmus+. 4 konkursy, miliony historii!",
    "url": "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii"
   },
@@ -41,23 +53,12 @@
   {
    "tekst": "Wydarzenia 11.12.2026 r. Study in Europe zaprasza na kolejne wydarzenia!",
    "url": "https://www.frse.org.pl/aktualnosci/study-in-europe-zaprasza-na-kolejne-wydarzenia"
-  },
-  {
-   "tekst": "Publicystyka Inspiracje 10.12.2026 r. Wspomnienia jednego z pierwszych studentów Erasmusa",
-   "url": "https://www.frse.org.pl/aktualnosci/wspomnienia-jednego-z-pierwszych-studentow-erasmusa"
-  },
-  {
-   "tekst": "Bieżące Wydarzenia 09.12.2026 r. Umiejętności dziś i jutro – spotkanie w Warszawie",
-   "url": "https://www.frse.org.pl/aktualnosci/umiejetnosci-dzis-i-jutro-spotkanie-w-warszawie"
-  },
-  {
-   "tekst": "Bieżące Wydarzenia 09.12.2026 r. Rozmowy o przyszłości umiędzynarodowienia polskich uczelni",
-   "url": "https://www.frse.org.pl/aktualnosci/rozmowy-o-przyszlosci-umiedzynarodowienia-polskich-uczelni"
   }
  ],
  "archiwum": [
   "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
   "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
+  "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany",
   "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow",
   "https://www.frse.org.pl/aktualnosci/przerwa-w-dzialaniu-systemow-erasmus-i-eks-od-23-grudnia-do-4-stycznia",
   "https://www.frse.org.pl/aktualnosci/rozmowy-o-przyszlosci-umiedzynarodowienia-polskich-uczelni",
@@ -66,8 +67,10 @@
   "https://www.frse.org.pl/aktualnosci/umiejetnosci-dzis-i-jutro-spotkanie-w-warszawie",
   "https://www.frse.org.pl/aktualnosci/webinaria-erasmus-edukacja-szkolna-akcja-2-konkurs-2027",
   "https://www.frse.org.pl/aktualnosci/webinarium-erasmus-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka2",
+  "https://www.frse.org.pl/aktualnosci/wesolych-swiat-",
   "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke",
   "https://www.frse.org.pl/aktualnosci/wspomnienia-jednego-z-pierwszych-studentow-erasmusa",
+  "https://www.frse.org.pl/aktualnosci/za-nami-konferencja-inaugurujaca-projekt-edukacja-klimatyczna-dla-zmiany",
   "https://www.frse.org.pl/aktualnosci/zapraszamy-na-forum-programu-erasmus-i-eks"
  ]
 }

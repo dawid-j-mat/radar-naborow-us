@@ -11,6 +11,18 @@
    "url": "https://www.presseportal.de/pm/59097/6414769"
   },
   {
+   "tekst": "Geförderte des DAAD",
+   "url": "https://www.daad-interim.de/de/faq-uebersicht/frequently-asked-questions-individualfoerderung"
+  },
+  {
+   "tekst": "geförderte Hochschulen",
+   "url": "https://www.daad-interim.de/de/faq-uebersicht/faqs-fuer-die-daad-projektfoerderung"
+  },
+  {
+   "tekst": "Erasmus+",
+   "url": "https://www.daad-interim.de/de/faq-uebersicht/faqs-der-abteilung-eu"
+  },
+  {
    "tekst": "Alternativ finden sie hier weitere Informationen",
    "url": "https://www.daad-interim.de/de/monitoringtool-de"
   },
@@ -19,12 +31,15 @@
    "url": "https://www.daad-interim.de/de/moodle-de"
   },
   {
-   "tekst": "https://www.bsi.bund.de",
+   "tekst": "www.bsi.bund.de",
    "url": "https://www.bsi.bund.de"
   }
  ],
  "archiwum": [
   "https://www.bsi.bund.de",
+  "https://www.daad-interim.de/de/faq-uebersicht/faqs-der-abteilung-eu",
+  "https://www.daad-interim.de/de/faq-uebersicht/faqs-fuer-die-daad-projektfoerderung",
+  "https://www.daad-interim.de/de/faq-uebersicht/frequently-asked-questions-individualfoerderung",
   "https://www.daad-interim.de/de/monitoringtool-de",
   "https://www.daad-interim.de/de/moodle-de",
   "https://www.daad-ukraine.org/en",
@@ -56,6 +71,5 @@
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915",
   "https://www.presseportal.de/pm/59097/6414769"
- ],
- "ostatni_blad": "HTTP 403"
+ ]
 }

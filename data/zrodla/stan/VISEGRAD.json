@@ -7,15 +7,23 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Dec 23, 2026 Together, we shine brighter Just as many little lights make a Christmas tree shine, so every act of kindness, understanding and solidarity can brighâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/together-we-shine-brighter"
+  },
+  {
+   "tekst": "Dec 23, 2026 Seasonâs Greetings from the Executive Director Dear friends,Â The International Visegrad Fund has successfully fulfilled its mission in 2026. I see the Fund as an imporâ¦ Read more",
+   "url": "https://www.visegradfund.org/news/seasons-greetings-from-the-executive-director"
+  },
+  {
    "tekst": "Dec 22, 2026 The first call for the Visegrad Grants 2027 opens on 1 January We are launching our first call for Visegrad Grants in 2027, supporting innovative projects that strengthen collaboratioâ¦ Read more",
    "url": "https://www.visegradfund.org/news/the-first-call-for-the-visegrad-grants-2027-opens-on-1-january"
   },
   {
-   "tekst": "Dec 21, 2026 Updated Grant Guidelines: Whatâs new in 2027? The Visegrad Fund has updated its Grant Guidelines, which will apply to all grant applications submitted after January 1â¦ Read more",
+   "tekst": "Dec 21, 2026 Updated Grant Guidelines: Whatâs new in 2027? The Visegrad Fund has updated its Grant Guidelines, which will apply to all grant applications submitted after January 1, 2027. The updates introduceâ¦ Read more",
    "url": "https://www.visegradfund.org/news/updated-grant-guidelines-whats-new-in-2027"
   },
   {
-   "tekst": "Nov 20, 2026 Your V4 Gen project has a story to tell. Mini Project of the Year Award 2026 is calling! Get your videos ready! The Visegrad Fund invites coordinators of projects supported by the V4 Gen Mini Grants in 2026 toâ¦ Read more",
+   "tekst": "Nov 20, 2026 Your V4 Gen project has a story to tell. Mini Project of the Year Award 2026 is calling! Get your videos ready! The Visegrad Fund invites coordinators of projects supported by the V4 Gen Mini Grants in 2026 to showcase their ac",
    "url": "https://www.visegradfund.org/news/your-v4-gen-project-has-a-story-to-tell-mini-project-of-the-year-award-2026-is-calling"
   },
   {
@@ -45,14 +53,6 @@
   {
    "tekst": "Aug 31, 2026 Third call for Visegrad Grants opens on 1 Sep Turn your idea into a project with regional impact. The third call for Visegrad Grants, Visegrad+ Grants and Strategic Grants this year is now open. Aâ¦ Read more",
    "url": "https://www.visegradfund.org/news/third-call-for-visegrad-grants-applications-opens-on-1-september"
-  },
-  {
-   "tekst": "Aug 24, 2026 Autumn Info week is back! If youâre developing a great idea into a project and planning to bring it to life, youâll need more than a good concept â youâll need the right fundinâ¦ Read more",
-   "url": "https://www.visegradfund.org/news/autumn-info-week-is-back"
-  },
-  {
-   "tekst": "Jul 31, 2026 Welcome Our New Intern Jan This summer, the Visegrad Fund is pleased to welcome JÃ¡n Jakub KolÃ¡r to the team as our summer intern.JÃ¡n is a Slovak student with a strong interest iâ¦ Read more",
-   "url": "https://www.visegradfund.org/news/welcome-our-new-intern-jan"
   }
  ],
  "archiwum": [
@@ -60,11 +60,13 @@
   "https://www.visegradfund.org/news/central-european-cooperation-and-its-contribution-to-eu-enlargement",
   "https://www.visegradfund.org/news/discover-hidden-stories-through-the-visegrad-scholarships-at-osa",
   "https://www.visegradfund.org/news/korea-and-the-visegrad-fund-strengthen-their-long-standing-partnership",
+  "https://www.visegradfund.org/news/seasons-greetings-from-the-executive-director",
   "https://www.visegradfund.org/news/take-your-art-across-borders-artist-residency-calls-are-open",
   "https://www.visegradfund.org/news/the-first-call-for-the-visegrad-grants-2027-opens-on-1-january",
   "https://www.visegradfund.org/news/the-second-call-for-v4-gen-mini-grants-this-year-is-open",
   "https://www.visegradfund.org/news/the-visegrad-fund-took-part-in-the-v4-presidential-summit-in-trencin",
   "https://www.visegradfund.org/news/third-call-for-visegrad-grants-applications-opens-on-1-september",
+  "https://www.visegradfund.org/news/together-we-shine-brighter",
   "https://www.visegradfund.org/news/updated-grant-guidelines-whats-new-in-2027",
   "https://www.visegradfund.org/news/visegrad-fashion-residency-2026-comes-to-a-successful-close",
   "https://www.visegradfund.org/news/visegrad-taiwan-scholarships-open-for-applications",
