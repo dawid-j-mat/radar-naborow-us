@@ -40,14 +40,6 @@
   "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 21.12.2026: bez zmian."
  },
  {
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "tekst": "Centrum Oxford–Polska otworzyło pierwszy nabór grantowy",
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/centrum-oxford-polska-otworzylo-pierwszy-nabor-grantowy",
-  "wykryto": "2026-12-17",
-  "uwaga": "Czeka na odpowiedź Dawida (pytanie 2026-12-21-oxford-poland-hub w pytania.json): wniosek składa tylko badacz z Uniwersytetu Oksfordzkiego, ale musi wskazać głównego partnera z polskiej instytucji. Wiadomo (NAWA, MNiSW i ogłoszenie TORCH): granty do 5 tys. GBP na wspólny projekt albo wizytę studyjną i do 10 tys. GBP na warsztat, nauki humanistyczne i społeczne oraz biblioteki, muzea i ogrody; termin 8.02.2027, 18:00 czasu polskiego (17:00 GMT), działania i wydatki do 14.07.2027. Po odpowiedzi „tak” dopisać wiersz z uwagą, kto składa wniosek."
- },
- {
   "zrodlo": "NCN-WIELOSTRONNE",
   "instytucja": "NCN",
   "tekst": "NCN – harmonogram konkursów wielostronnych na 2027 r. (tabela)",

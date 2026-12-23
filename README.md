@@ -1,10 +1,10 @@
-# Radar naborów UŚ
+# Radar grantowy UŚ
 
-Automat, który dwa razy dziennie pobiera z Portalu Funding & Tenders Komisji Europejskiej otwarte i zapowiedziane tematy konkursowe, dokłada do nich nabory krajowe (NCN, NCBR, NAWA i inne) i buduje z tego publiczny kalendarz naborów. Z tych danych korzysta też narzędzie grantowe Uniwersytetu Śląskiego w Katowicach (prototyp).
+Automat, który dwa razy dziennie pobiera z Portalu Funding & Tenders Komisji Europejskiej otwarte i zapowiedziane tematy konkursowe, dokłada do nich nabory krajowe (NCN, NCBR, NAWA i inne) i buduje z tego stronę z aktualnymi konkursami dla badaczy i jednostek uczelni. Z tych danych korzysta też narzędzie grantowe Uniwersytetu Śląskiego w Katowicach (prototyp).
 
 **W repozytorium są wyłącznie dane publiczne.** Nie umieszczamy tu żadnych danych osobowych pracowników UŚ – te zostają w Claude i w folderze uczelni.
 
-Kalendarz: **https://dawid-j-mat.github.io/radar-naborow-us/**
+Strona: **https://dawid-j-mat.github.io/radar-naborow-us/**
 
 ## Jak to działa
 
@@ -15,7 +15,7 @@ Kalendarz: **https://dawid-j-mat.github.io/radar-naborow-us/**
 | `scripts/straznik_zrodel.py` | codziennie sprawdza strony instytucji z `zrodla/zrodla.csv` i odkłada nowe ogłoszenia do sprawdzenia |
 | `agent/INSTRUKCJA.md` | instrukcja dla asystenta AI, który dopisuje nabory krajowe i zagraniczne |
 | `scripts/kalendarz.py` | łączy tematy UE z naborami krajowymi z `data/krajowe.csv` i zapisuje stronę (`docs/nabory.json`, `docs/meta.json`) oraz kalendarze do subskrypcji (`docs/*.ics`) |
-| `docs/index.html` | strona z kalendarzem naborów (GitHub Pages z katalogu `docs/`) |
+| `docs/index.html`, `docs/zapis.js` | strona z konkursami (GitHub Pages z katalogu `docs/`) i zapis wybranych konkursów do Worda i Excela – pliki powstają w przeglądarce |
 | `tests/` | testy bez dostępu do sieci; `tests/sprawdz_dane.py` to kontrola danych przed zapisem (niczego nie blokuje, wypisuje uwagi) |
 
 ## Nabory krajowe i zagraniczne – jak trafiają na radar
@@ -51,11 +51,11 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 
 - **Dziedziny.** Tematy UE dostają dziedziny z reguł (program, klaster, oznaczenie SSH – `dziedziny_ue` w `scripts/kalendarz.py`); konkursy otwarte dla wszystkich (ERC, MSCA, NCN) pokazują się przy każdej dziedzinie. Przypisanie jest orientacyjne.
 - **Dla kogo.** Nabory z `data/krajowe.csv` mają kolumnę `dla_kogo`, a tematy UE dostają ją z reguł według rodzaju działania (`dla_kogo_ue`).
-- **Polskie tytuły.** Tematy UE mają na stronie polski tytuł (tłumaczenie robocze) i pod nim oryginalny. Źródłem jest `data/tytuly_pl.json`; gdy Komisja zmieni tytuł, strona pokaże oryginał, a temat trafi do `data/tytuly_do_tlumaczenia.json`.
+- **Polskie tytuły.** Tematy UE mają na stronie polski tytuł (tłumaczenie robocze) i pod nim oryginalny. Nazwy własne programów i konkursów, np. ERC Consolidator Grant, zostają po angielsku z krótkim wyjaśnieniem w nawiasie (`"nazwa": true`), a pole `szukaj` zawiera polskie słowa, po których też mają się znaleźć. Źródłem jest `data/tytuly_pl.json`; gdy Komisja zmieni tytuł, strona pokaże oryginał, a temat trafi do `data/tytuly_do_tlumaczenia.json`.
 - **Duże nabory.** Co najmniej 4 tematy jednego naboru UE z tym samym terminem strona zwija w jedną pozycję z polską nazwą naboru; przy wyszukiwaniu hasłem pokazuje tematy osobno.
-- **Pominięte.** Tematy odwołane nie trafiają na stronę. Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (np. dla firm, producentów filmów, państw – `NIE_DLA_UCZELNI`), są domyślnie ukryte; pokazuje je opcja w „Więcej filtrów”.
+- **Pominięte.** Tematy odwołane nie trafiają na stronę. Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (np. dla firm, producentów filmów, państw – `NIE_DLA_UCZELNI` w `scripts/kalendarz.py`, a pojedyncze tematy z powodem w `data/nie_dla_uczelni.json`), są domyślnie ukryte; pokazuje je opcja w „Więcej filtrów”. Naborów, w których wniosek składa tylko partner zagraniczny, radar nie obejmuje.
 - **Nowości.** `data/historia.json` zapamiętuje, kiedy konkurs pojawił się na radarze; przez 7 dni ma znacznik „nowość”.
-- **Wybrane.** Gwiazdka zapisuje konkurs w przeglądarce; wybrane można dodać razem do kalendarza (jeden plik .ics) albo wysłać jako link `?wybrane=KOD1,KOD2`.
+- **Wybrane.** Gwiazdka zapisuje konkurs w pamięci przeglądarki. Okno „Zapisz lub wyślij” robi z wybranych dokument Word, tabelę Excel, PDF lub wydruk, plik .ics do kalendarza, listę do wklejenia albo link `?wybrane=KOD1,KOD2`. Gdy wybrany konkurs się skończy, zakładka „Wybrane” powie, co zniknęło.
 - **Linki do widoków.** Filtry zapisują się w adresie strony (np. `?dziedzina=H&konkursy=krajowe`), więc widok można wysłać.
 - **Programy strategiczne.** Zakładka „Strategiczne” pokazuje konkursy z wykazu programów wpisujących się w strategię Uczelni – załącznik nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.: ERC, II i III filar Horyzontu Europa (klastry, misje, wspólne przedsięwzięcia, EIC, ekosystemy innowacji) oraz programy FNP Międzynarodowe Agendy Badawcze i TEAM-NET. Wykaz zapisany jako reguły jest w `data/programy_strategiczne.json` – po zmianie zarządzenia wystarczy poprawić ten plik. Filar tematu UE automat odczytuje z opisu programu w Portalu F&T (`obszary` w `data/szczegoly/`); nabory FNP rozpoznaje po nazwie.
 - **Subskrypcja.** `https://dawid-j-mat.github.io/radar-naborow-us/kalendarz-strategiczne.ics` – konkursy z programów strategicznych; kalendarz odświeża się sam (Outlook, Google, Apple). Dawny adres `kalendarz-najwazniejsze.ics` działa dalej i pokazuje to samo. Plik `kalendarz.ics` ze wszystkimi terminami powstaje nadal, ale nie jest pokazywany na stronie.
@@ -70,6 +70,7 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/programy_strategiczne.json` | wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113 Rektora UŚ) zapisany jako reguły dla zakładki „Strategiczne” |
 | `data/kaskadowe.json`, `data/zrodla/kaskadowe_przejrzane.json` | trwające nabory kaskadowe (małe granty z projektów UE i EIT) i decyzje, które z nich trafiły na radar |
 | `data/tytuly_pl.json`, `data/tytuly_do_tlumaczenia.json` | polskie tytuły tematów UE, nazwy naborów i obszarów oraz lista tematów, którym brakuje tłumaczenia |
+| `data/nie_dla_uczelni.json` | tematy UE, w których uczelnia nie może złożyć wniosku, z powodem – strona je ukrywa |
 | `data/inne.json` | pozostałe wyniki wyszukiwarki |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
@@ -86,15 +87,25 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 
 Przeniesienie repozytorium i asystenta AI na konta uczelni, krok po kroku, opisuje `agent/PRZENOSINY.md` (razem z treścią polecenia dla asystenta).
 
-## Przeniesienie na serwer uczelni
+## Serwer uczelni i dostęp po zalogowaniu
 
-Strona to katalog `docs/`: zwykłe pliki (HTML, JSON, ICS, czcionki, logo), bez bazy danych, bez plików cookie i bez danych osobowych. Wystarczy go kopiować na serwer po każdym przebiegu automatu; wszystkie adresy w środku są względne. Jeśli strona ma być dostępna po zalogowaniu, pliki `kalendarz-*.ics` muszą zostać dostępne bez logowania – Outlook i Google pobierają subskrybowany kalendarz same i nie potrafią się zalogować. Adres strony wpisany jest w jednym miejscu: `ADRES_STRONY` w `scripts/kalendarz.py`.
+Strona to katalog `docs/`: zwykłe pliki (HTML, JS, JSON, ICS, czcionki, logo), bez bazy danych, bez plików cookie i bez danych osobowych. Wystarczy go kopiować na serwer po każdym przebiegu automatu; wszystkie adresy w środku są względne. Adres strony wpisany jest w jednym miejscu: `ADRES_STRONY` w `scripts/kalendarz.py`.
+
+Samo logowanie na serwerze uczelni nie zamyka dostępu, dopóki działa publiczna strona na GitHubie i publiczne jest to repozytorium. Kolejność ma znaczenie:
+
+1. Postaw kopię `docs/` na serwerze uczelni za logowaniem i ustaw jej odświeżanie (dwa razy dziennie, po przebiegach automatu).
+2. Zmień repozytorium na prywatne (Settings → General → Change repository visibility), a serwerowi uczelni daj klucz tylko do odczytu (deploy key). W darmowym planie GitHuba prywatne repozytorium nie może mieć GitHub Pages, więc publiczna strona zniknie wtedy sama; w planie płatnym trzeba ją wyłączyć w Settings → Pages.
+3. Automat działa dalej: darmowy plan daje prywatnym repozytoriom 2000 minut miesięcznie, a radar zużywa kilkaset.
+4. Kalendarz strategiczny do subskrypcji nie zadziała za logowaniem – Outlook i Google pobierają go same i nie potrafią się zalogować. Można zostawić publicznie same pliki `kalendarz-*.ics` albo usunąć ten sposób z instrukcji na stronie. Pobieranie terminów do kalendarza z okna „Zapisz lub wyślij” działa bez zmian.
+
+Do tego czasu strona prosi wyszukiwarki, żeby jej nie pokazywały (`noindex` w `docs/index.html`).
 
 ## Uruchomienie lokalne
 
 ```
 python3 -m venv .venv && .venv/bin/pip install requests
 .venv/bin/python tests/test_pobierz_nabory.py && .venv/bin/python tests/test_kalendarz.py && .venv/bin/python tests/test_straznik.py
+.venv/bin/python tests/test_zapis.py      # zapis wybranych do Worda i Excela (potrzebuje programu node)
 .venv/bin/python scripts/pobierz_nabory.py && .venv/bin/python scripts/kalendarz.py
 ```
 

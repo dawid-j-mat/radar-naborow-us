@@ -28,6 +28,10 @@
   {
    "data": "2026-12-17",
    "tresc": "Nabory partnerstw europejskich współfinansowanych z II filaru Horyzontu Europa, prowadzone w Polsce przez NCN lub NCBR (kolumna „partnerstwo” w data/krajowe.csv), traktujemy jako strategiczne – umowę podpisuje się z NCN lub NCBR, ale nabór jest częścią II filaru."
+  },
+  {
+   "data": "2026-12-23",
+   "tresc": "Konkursów sieci finansowanych z Horyzontu Europa, które nie są partnerstwami europejskimi (QuantERA, M-ERA.NET), nie oznaczamy jako strategiczne."
   }
  ]
 }

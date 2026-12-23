@@ -1534,5 +1534,16 @@
   "decyzja": "dodano",
   "uzasadnienie": "MKIDN-PROGRAMY-2027 – programy, w których wnioskodawcą może być uczelnia publiczna (5.22, 5.23, 5.27).",
   "przejrzano": "2026-12-22"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Centrum Oxford–Polska otworzyło pierwszy nabór grantowy",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/centrum-oxford-polska-otworzylo-pierwszy-nabor-grantowy",
+  "wykryto": "2026-12-17",
+  "uwaga": "Czeka na odpowiedź Dawida (pytanie 2026-12-21-oxford-poland-hub w pytania.json): wniosek składa tylko badacz z Uniwersytetu Oksfordzkiego, ale musi wskazać głównego partnera z polskiej instytucji. Wiadomo (NAWA, MNiSW i ogłoszenie TORCH): granty do 5 tys. GBP na wspólny projekt albo wizytę studyjną i do 10 tys. GBP na warsztat, nauki humanistyczne i społeczne oraz biblioteki, muzea i ogrody; termin 8.02.2027, 18:00 czasu polskiego (17:00 GMT), działania i wydatki do 14.07.2027. Po odpowiedzi „tak” dopisać wiersz z uwagą, kto składa wniosek.",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wniosek składa tylko badacz z Uniwersytetu Oksfordzkiego – decyzja Dawida z 23.12.2026: radar pokazuje konkursy, w których wniosek może złożyć UŚ lub jego pracownik.",
+  "przejrzano": "2026-12-23"
  }
 ]
