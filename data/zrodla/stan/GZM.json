@@ -3,7 +3,7 @@
  "adres": "https://metropoliagzm.pl/metropolia-nauki/",
  "adres_koncowy": "https://metropoliagzm.pl/metropolia-nauki/",
  "status": 200,
- "sprawdzono": "2026-12-23",
+ "sprawdzono": "2026-12-24",
  "wersja_regul": 2,
  "linki": [
   {
@@ -100,7 +100,7 @@
   },
   {
    "tekst": "Deklaracja dostępności",
-   "url": "https://metropoliagzm.pl/deklaracja-dostepnosci-audyt-2025"
+   "url": "https://metropoliagzm.pl/deklaracja-dostepnosci"
   }
  ],
  "archiwum": [

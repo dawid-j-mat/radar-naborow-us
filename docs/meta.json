@@ -36,7 +36,7 @@
  "bledy": 0,
  "czas_s": 38.5,
  "krajowe": {
-  "liczba": 93,
+  "liczba": 96,
   "zagraniczne": 24,
   "wg_instytucji": {
    "NCN": 16,
@@ -44,7 +44,7 @@
    "FNP": 3,
    "MNISW": 8,
    "VISEGRAD": 5,
-   "NAWA": 6,
+   "NAWA": 9,
    "EMBO": 4,
    "HUMBOLDT": 1,
    "FULBRIGHT": 3,
@@ -67,14 +67,14 @@
    "KASKADOWE": 5,
    "MKIDN": 1
   },
-  "orientacyjne": 11,
-  "sprawdzono": "2026-12-22"
+  "orientacyjne": 14,
+  "sprawdzono": "2026-12-24"
  },
  "przeglad": {
-  "data": "2026-12-21",
-  "dodano": 13,
-  "zaktualizowano": 5,
-  "pominieto": 24
+  "data": "2026-12-24",
+  "dodano": 3,
+  "zaktualizowano": 4,
+  "pominieto": 25
  },
  "strategiczne": {
   "nazwa": "Programy strategiczne Uczelni",
@@ -100,9 +100,9 @@
   "krajowe": 10
  },
  "kalendarze": {
-  "kalendarz.ics": 312,
+  "kalendarz.ics": 315,
   "kalendarz-strategiczne.ics": 92
  },
- "strona_zlozona": "2026-12-23T20:59:53+00:00",
+ "strona_zlozona": "2026-12-24T10:48:58+00:00",
  "start_radaru": "2026-11-30"
 }

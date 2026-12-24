@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-23 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-24 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- Skąd wiemy, że dinozaury nie żyły w czasach ludzi? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-dinozaury-nie-zyly-w-czasach-ludzi/
+- Kiedyś „globalne ocieplenie”, teraz „zmiana klimatu” – weryfikujemy – https://naukasprawdza.uw.edu.pl/kiedys-globalne-ocieplenie-teraz-zmiana-klimatu-weryfikujemy/
+- Elektrownie jądrowe są niebezpieczne dla ludzi i środowiska? Sprawdzamy – https://naukasprawdza.uw.edu.pl/elektrownie-jadrowe/
 - „CO₂ to tylko śladowy gaz w atmosferze – stanowi ułamek procenta, więc nie może mieć dużego wpływu na klimat” – dementujemy – https://naukasprawdza.uw.edu.pl/co%e2%82%82-to-tylko-sladowy-gaz-w-atmosferze-stanowi-ulamek-procenta-wiec-nie-moze-miec-duzego-wplywu-na-klimat-dementujemy/
-- „Lato 2025 było takie zimne w Polsce – więc jak można mówić o globalnym ociepleniu, skoro za oknem jest chłodno?” – odpowiadamy – https://naukasprawdza.uw.edu.pl/lato-2025-bylo-takie-zimne-w-polsce-wiec-jak-mozna-mowic-o-globalnym-ociepleniu-skoro-za-oknem-jest-chlodno-odpowiadamy/
-- Witamina D – ile to za dużo? Granice bezpiecznej suplementacji – https://naukasprawdza.uw.edu.pl/witamina-d-ile-to-za-duzo-granice-bezpiecznej-suplementacji/
-- Smartwatche, słuchawki bezprzewodowe i Bluetooth. Czy jest się czego bać? – https://naukasprawdza.uw.edu.pl/smartwatche-sluchawki-bezprzewodowe-i-bluetooth-czy-jest-sie-czego-bac/
+- Uniwersytet Warszawski, eksperci i twórcy internetowi łączą siły, by przeciwdziałać dezinformacji naukowej – https://naukasprawdza.uw.edu.pl/uniwersytet-warszawski-eksperci-i-tworcy-internetowi-lacza-sily-by-przeciwdzialac-dezinformacji-naukowej/
+- Mikrofalówka niszczy wartości odżywcze i powoduje raka? Sprawdzamy – https://naukasprawdza.uw.edu.pl/mikrofalowka-niszczy-wartosci-odzywcze-i-powoduje-raka-sprawdzamy/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/

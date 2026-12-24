@@ -1,30 +1,30 @@
-start: 2026-12-23T20:54:01+00:00
-wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
+start: 2026-12-24T10:45:06+00:00
+wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
-wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
+wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 BŁĄD: wyszukiwarka nie odpowiedziała (strona 1)
-krajowe: 93 aktualnych; po terminie: 7; odrzucone: 0
+krajowe: 96 aktualnych; po terminie: 7; odrzucone: 0
 UE: 474 tematów z automatu
 UE: pominięte tematy odwołane: HORIZON-EIE-2027-01-CONNECT-01-CANCELLED, HORIZON-NEB-2027-01-REGEN-03-CANCELLED
-kalendarz: 565 pozycji na stronie; wydarzenia: 312 (strategiczne: 92); konkursy strategiczne: UE 293, krajowe 10
+kalendarz: 568 pozycji na stronie; wydarzenia: 315 (strategiczne: 92); konkursy strategiczne: UE 293, krajowe 10
 strażnik: 44 źródeł
   NCN: HTTP 200, linków 24; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 27; nowych linków: 0
-  NCBR: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/ncbr (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  NCBR-HARMONOGRAM: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/ncbr/harmonogram-konkursow-2026 (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  NCBR-ZAPOWIEDZI: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/ncbr/zapowiedzi (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  NCBR-EOG: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/ncbr/iv-edycja-funduszy-eog (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  NCBR-SZWAJCARIA: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/ncbr/aktualnosci-szwajcaria-polska (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+  NCBR: BŁĄD BrakPolaczenia: brak połączenia z serwerem www.gov.pl: ConnectionError
+  NCBR-HARMONOGRAM: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  NCBR-ZAPOWIEDZI: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  NCBR-EOG: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  NCBR-SZWAJCARIA: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   NAWA: HTTP 200, linków 37; nowych linków: 0
   NAWA-NABORY: HTTP 200, linków 35; nowych linków: 0
   FNP: HTTP 200, linków 83; nowych linków: 0
-  MNISW: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/nauka/wiadomosci (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  MNISW-START: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/nauka (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  MNISW-NPRH: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/nauka/narodowy-program-rozwoju-humanistyki (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+  MNISW: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  MNISW-START: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  MNISW-NPRH: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   MNISW-FUNDUSZE: HTTP 200, linków 14; nowych linków: 0
-  MNISW-PROGRAMY: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/nauka/programy-aktywne (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  MNISW-STYPENDIA: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/nauka/stypendia-dla-mlodych-naukowcow (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+  MNISW-PROGRAMY: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  MNISW-STYPENDIA: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   OSF: HTTP 200, linków 38; nowych linków: 0
   ABM: HTTP 200, linków 9; nowych linków: 0
   PNFN: HTTP 200, linków 14; nowych linków: 0
@@ -32,15 +32,15 @@ strażnik: 44 źródeł
   COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 200, linków 7; nowych linków: 0 (przekierowanie: https://www.daad-interim.de/de/)
+  DAAD: HTTP 403 – bez zmian w stanie
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
-  MKIDN: BŁĄD ConnectionError: HTTPSConnectionPool(host='www.gov.pl', port=443): Max retries exceeded with url: /web/kultura/programy-mkidn (Caused by NewConnectionError("HTTPSConnection(host='www.gov.pl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+  MKIDN: BŁĄD BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   NCK: HTTP 200, linków 12; nowych linków: 0
-  FRSE: HTTP 200, linków 12; nowych linków: 1
+  FRSE: HTTP 200, linków 12; nowych linków: 0
   ERASMUS-UCZELNIE: HTTP 200, linków 30; nowych linków: 0
-  GZM: BŁĄD ConnectTimeout: HTTPSConnectionPool(host='metropoliagzm.pl', port=443): Max retries exceeded with url: /metropolia-nauki/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='metropoliagzm.pl', port=443) at 0x7f2148e3ad50>, 'Connection to metropoliagzm.pl timed out. (connect timeout=40)'))
+  GZM: HTTP 200, linków 24; nowych linków: 0
   MIEROSZEWSKI-KONKURS: HTTP 200, linków 6; nowych linków: 0
   NAWA-HARMONOGRAM: HTTP 200, linków 29; nowych linków: 0
   FESL-HARMONOGRAM: HTTP 200, linków 21; nowych linków: 0
@@ -53,6 +53,17 @@ strażnik: 44 źródeł
   ESA-OSIP: HTTP 200, linków 96; nowych linków: 0 (przekierowanie: https://www.esa.int/articles/the-open-space-innovation-platform-osip)
   HENKEL: HTTP 200, linków 14; nowych linków: 0
   FWPN-ZASADY: HTTP 200, linków 1; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 1 (razem w kolejce: 34)
-fiszki: 61 adresów; pobrano teraz: 1; błędy: 0; spoza źródeł: 0
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 8)
+strażnik: brak połączenia, ponowi następny przebieg: www.gov.pl
+fiszki: 36 adresów; pobrano teraz: 25; błędy: 11; spoza źródeł: 0
+  fiszka https://www.gov.pl/web/ncbr/konkurs-sgs-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/ncbr/konkurs-valorise: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/ncbr/era4health--konkurs-iics4all-jtc9-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/ncbr/innowacyjne-gospodarstwo-miejskie-rusza-nowe-przedsiewziecie-pcp: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
+  fiszka https://www.gov.pl/web/nauka/projekt-doktorat-wdrozeniowy: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich: SSLError: HTTPSConnectionPool(host='pau.krakow.pl', port=443): Max retries exceeded with url: /index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificat
+  fiszka https://www.gov.pl/web/kultura/ogloszenie-ministra-kultury-i-dziedzictwa-narodowego-w-sprawie-naboru-do-programow-rzadowych-z-zakresu-kultury-i-ochrony-dziedzictwa-narodowego-na-rok-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
