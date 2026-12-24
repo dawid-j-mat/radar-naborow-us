@@ -1,8 +1,8 @@
-start: 2026-12-24T10:45:06+00:00
-wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
-wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
+start: 2026-12-24T10:54:09+00:00
 wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
-wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
+wyszukiwarka: strona 1, HTTP 404: {"code":"404","type":"Status report","message":"Not Found","description":"The requested resource is not available."}
+wyszukiwarka: strona 1, HTTP 404: {"code":"404","type":"Status report","message":"Not Found","description":"The requested resource is not available."}
+wyszukiwarka: strona 1, HTTP 404: {"code":"404","type":"Status report","message":"Not Found","description":"The requested resource is not available."}
 BŁĄD: wyszukiwarka nie odpowiedziała (strona 1)
 krajowe: 96 aktualnych; po terminie: 7; odrzucone: 0
 UE: 474 tematów z automatu
@@ -32,7 +32,7 @@ strażnik: 44 źródeł
   COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: HTTP 403 – bez zmian w stanie
+  DAAD: HTTP 200, linków 7; nowych linków: 0 (przekierowanie: https://www.daad-interim.de/de/)
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
@@ -53,9 +53,9 @@ strażnik: 44 źródeł
   ESA-OSIP: HTTP 200, linków 96; nowych linków: 0 (przekierowanie: https://www.esa.int/articles/the-open-space-innovation-platform-osip)
   HENKEL: HTTP 200, linków 14; nowych linków: 0
   FWPN-ZASADY: HTTP 200, linków 1; nowych linków: 0
-strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 8)
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 7)
 strażnik: brak połączenia, ponowi następny przebieg: www.gov.pl
-fiszki: 36 adresów; pobrano teraz: 25; błędy: 11; spoza źródeł: 0
+fiszki: 35 adresów; pobrano teraz: 0; błędy: 10; spoza źródeł: 0
   fiszka https://www.gov.pl/web/ncbr/konkurs-sgs-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/ncbr/konkurs-valorise: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
