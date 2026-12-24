@@ -1,10 +1,10 @@
-start: 2026-12-24T11:34:43+00:00
+start: 2026-12-24T20:51:49+00:00
 wyszukiwarka: totalResults = 1260
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1064; inne wyniki wyszukiwarki: 195
 aktualne tematy: 474; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
 nabory kaskadowe z terminem w przyszłości: 65
-meta: {"aktualizacja": "2026-12-24T11:35:33+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 474, "wg_statusu": {"otwarty": 247, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "ESC2027": 3, "JUST2027": 3, "EUBA": 2, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 195, "nieaktualne": 589, "bledy": 0, "czas_s": 50.4}
+meta: {"aktualizacja": "2026-12-24T20:52:43+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 474, "wg_statusu": {"otwarty": 247, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "ESC2027": 3, "JUST2027": 3, "EUBA": 2, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 195, "nieaktualne": 589, "bledy": 0, "czas_s": 54.1}
 krajowe: 96 aktualnych; po terminie: 7; odrzucone: 0
 UE: 474 tematów z automatu
 UE: pominięte tematy odwołane: HORIZON-EIE-2027-01-CONNECT-01-CANCELLED, HORIZON-NEB-2027-01-REGEN-03-CANCELLED
@@ -33,7 +33,7 @@ strażnik: 44 źródeł
   COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 52; nowych linków: 0
-  DAAD: BŁĄD BrakPolaczenia: brak połączenia z serwerem www.daad.pl: ConnectTimeout
+  DAAD: HTTP 200, linków 7; nowych linków: 0 (przekierowanie: https://www.daad-interim.de/de/)
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
@@ -41,7 +41,7 @@ strażnik: 44 źródeł
   NCK: HTTP 200, linków 12; nowych linków: 0
   FRSE: HTTP 200, linków 12; nowych linków: 0
   ERASMUS-UCZELNIE: HTTP 200, linków 30; nowych linków: 0
-  GZM: HTTP 200, linków 24; nowych linków: 0
+  GZM: BŁĄD BrakPolaczenia: brak połączenia z serwerem metropoliagzm.pl: ConnectTimeout
   MIEROSZEWSKI-KONKURS: HTTP 200, linków 6; nowych linków: 0
   NAWA-HARMONOGRAM: HTTP 200, linków 29; nowych linków: 0
   FESL-HARMONOGRAM: HTTP 200, linków 21; nowych linków: 0
@@ -55,7 +55,7 @@ strażnik: 44 źródeł
   HENKEL: HTTP 200, linków 14; nowych linków: 0
   FWPN-ZASADY: HTTP 200, linków 1; nowych linków: 0
 strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 7)
-strażnik: brak połączenia, ponowi następny przebieg: www.daad.pl, www.gov.pl
+strażnik: brak połączenia, ponowi następny przebieg: metropoliagzm.pl, www.gov.pl
 fiszki: 35 adresów; pobrano teraz: 0; błędy: 10; spoza źródeł: 0
   fiszka https://www.gov.pl/web/ncbr/konkurs-sgs-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/ncbr/konkurs-valorise: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
