@@ -1545,5 +1545,275 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Wniosek składa tylko badacz z Uniwersytetu Oksfordzkiego – decyzja Dawida z 23.12.2026: radar pokazuje konkursy, w których wniosek może złożyć UŚ lub jego pracownik.",
   "przejrzano": "2026-12-23"
+ },
+ {
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "tekst": "Wygraj nagrody z okazji 35-lecia Fundacji na rzecz Nauki Polskiej [KONKURS]",
+  "url": "https://www.fnp.org.pl/aktualnosci/wygraj-nagrody-z-okazji-35-lecia-fundacji-na-rzecz-nauki-polskiej-konkurs",
+  "wykryto": "2026-12-21",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Quiz FNP na Facebooku z okazji 35-lecia (nagrody książkowe, zgłoszenia do 23.12.2026) – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Spotkanie informacyjne poświęcone naborowi wniosków w konkursie NUTRITECH III",
+  "url": "https://www.gov.pl/web/ncbr/spotkanie-informacyjne-poswiecone-naborowi-wnioskow-w-konkursie-nutritech-iii",
+  "wykryto": "2026-12-21",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Spotkanie informacyjne NCBR 21.01.2027 o III konkursie NUTRITECH (wiersz NCBR-NUTRITECH-III) – wydarzenie, nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "NCBR-ZAPOWIEDZI",
+  "instytucja": "NCBR",
+  "tekst": "Spotkanie informacyjne poświęcone naborowi wniosków w konkursie NUTRITECH III",
+  "url": "https://www.gov.pl/web/ncbr/spotkanie-informacyjne-poswiecone-naborowi-wnioskow-w-konkursie-nutritech-iii2",
+  "wykryto": "2026-12-21",
+  "decyzja": "pominięto",
+  "uzasadnienie": "To samo spotkanie informacyjne NUTRITECH III (21.01.2027) w zapowiedziach NCBR – wydarzenie, nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "COST in review 2026",
+  "url": "https://www.cost.eu/cost-in-review-2026",
+  "wykryto": "2026-12-21",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Podsumowanie roku 2026 w COST – wiadomość, nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 21, 2026 Updated Grant Guidelines: Whatâs new in 2027? The Visegrad Fund has updated its Grant Guidelines, which will apply to all grant applications submitted after January 1â¦ Read more",
+  "url": "https://www.visegradfund.org/news/updated-grant-guidelines-whats-new-in-2027",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Nowe wytyczne Funduszu Wyszehradzkiego dla wniosków od 1.01.2027 (m.in. rok działalności wnioskodawcy, zasady dla wydziałów i instytutów uczelni) – terminy bez zmian; uwzględnione przy sprawdzeniu wierszy VISEGRAD-*.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "COST",
+  "instytucja": "COST",
+  "tekst": "COST Newsletter December 2026",
+  "url": "https://www.cost.eu/cost-newsletter-december-2026",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Grudniowy newsletter COST – wiadomość, nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Opfer eines Cyberangriffs",
+  "url": "https://www.presseportal.de/pm/59097/6414769",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Komunikat DAAD o cyberataku z 17.12.2026 (odnośnik ze strony zastępczej) – nie nabór; dopisek przy źródle DAAD w zrodla.csv.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "hier weitere Informationen.",
+  "url": "https://www.daad-interim.de/de/moodle-de",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Informacja DAAD o wycieku danych z platformy Moodle po cyberataku – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "https://www.bsi.bund.de",
+  "url": "https://www.bsi.bund.de",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Strona główna niemieckiego urzędu ds. bezpieczeństwa IT (BSI), odnośnik ze strony zastępczej DAAD – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 22, 2026 The first call for the Visegrad Grants 2027 opens on 1 January We are opening the very first call in 2027 for Visegrad Grants schemes and sharing how to apply:You can apply for Visegrâ¦ Read more",
+  "url": "https://www.visegradfund.org/news/the-first-call-for-the-visegrad-grants-2027-opens-on-1-january",
+  "wykryto": "2026-12-22",
+  "decyzja": "zaktualizowano",
+  "uzasadnienie": "VISEGRAD-GRANTS-2027-02, VISEGRAD-PLUS-GRANTS-2027-02, VISEGRAD-STRATEGIC-GRANTS-2027 – aktualność z 22.12.2026 potwierdza nabór od 1.01.2027 i termin 1.02.2027, 12:00; uzupełniono źródło.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "NAWA",
+  "instytucja": "NAWA",
+  "tekst": "Wspólne projekty badawcze Polska – Niemcy 2026",
+  "url": "https://nawa.gov.pl/nawa/aktualnosci/wspolne-projekty-badawcze-polska-niemcy-2026",
+  "wykryto": "2026-12-22",
+  "decyzja": "dodano",
+  "uzasadnienie": "Wyniki naboru 2026 i zapowiedź kolejnych: dopisano przewidywane NAWA-WPB-NIEMCY-2027 (start w kwietniu 2027 r.), NAWA-WPB-FRANCJA-2027 i NAWA-WPB-SLOWACJA-2027 (wiosna 2027 r.) z terminami według poprzednich edycji.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Nowi członkowie Rady Narodowego Centrum Nauki",
+  "url": "https://www.gov.pl/web/nauka/nowi-czlonkowie-rady-narodowego-centrum-nauki",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW o powołaniu członków Rady NCN – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Alternativ finden sie hier weitere Informationen",
+  "url": "https://www.daad-interim.de/de/monitoringtool-de",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Informacja DAAD o dostępie do danych w narzędziu do sprawozdań po cyberataku – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FULBRIGHT",
+  "instytucja": "Fulbright",
+  "tekst": "Dni wolne i święta w 2027",
+  "url": "https://fulbright.edu.pl/biuro-zamkniete",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Dni wolne biura Komisji Fulbrighta w 2027 r. – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "Konkursy 40 lat Erasmus+ 22.12.2026 r. 40 lat Erasmus+. 4 konkursy, miliony historii!",
+  "url": "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Konkursy jubileuszowe FRSE dla uczestników Erasmus+ (teksty, filmy, życzenia) – nie nabór na projekty.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "GZM",
+  "instytucja": "GZM",
+  "tekst": "Deklaracja dostępności",
+  "url": "https://metropoliagzm.pl/deklaracja-dostepnosci-audyt-2025",
+  "wykryto": "2026-12-22",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Deklaracja dostępności strony GZM – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Spotkanie wiceministra Andrzeja Szeptyckiego z ambasadorem Węgier",
+  "url": "https://www.gov.pl/web/nauka/spotkanie-wiceministra-andrzeja-szeptyckiego-z-ambasadorem-wegier",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Wiadomość MNiSW o spotkaniu wiceministra z ambasadorem Węgier – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "tekst": "Życzenia świąteczne",
+  "url": "https://www.gov.pl/web/nauka/zyczenia-swiateczne-2026",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Życzenia świąteczne MNiSW – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 23, 2026 Together, we shine brighter Just as many little lights make a Christmas tree shine, so every act of kindness, understanding and solidarity can brighâ¦ Read more",
+  "url": "https://www.visegradfund.org/news/together-we-shine-brighter",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Świąteczny wpis Funduszu Wyszehradzkiego – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "VISEGRAD",
+  "instytucja": "VISEGRAD",
+  "tekst": "Dec 23, 2026 Seasonâs Greetings from the Executive Director Dear friends,Â The International Visegrad Fund has successfully fulfilled its mission in 2026. I see the Fund as an imporâ¦ Read more",
+  "url": "https://www.visegradfund.org/news/seasons-greetings-from-the-executive-director",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Życzenia dyrektora Funduszu Wyszehradzkiego – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Geförderte des DAAD",
+  "url": "https://www.daad-interim.de/de/faq-uebersicht/frequently-asked-questions-individualfoerderung",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "FAQ DAAD po cyberataku: portal wyłączony co najmniej do 4.01.2027, terminy wniosków o stypendia zostaną przedłużone; w krajowe.csv nie ma naborów DAAD.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "geförderte Hochschulen",
+  "url": "https://www.daad-interim.de/de/faq-uebersicht/faqs-fuer-die-daad-projektfoerderung",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "FAQ DAAD dla uczelni niemieckich (projekty, wypłaty) po cyberataku – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "DAAD",
+  "instytucja": "DAAD",
+  "tekst": "Erasmus+",
+  "url": "https://www.daad-interim.de/de/faq-uebersicht/faqs-der-abteilung-eu",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "FAQ niemieckiej agencji Erasmus+ (NA DAAD) po cyberataku – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "Wydarzenia 23.12.2026 r. Pierwsze posiedzenie Komitetu Sterującego w projekcie „Edukacja Klimatyczna dla Zmiany”",
+  "url": "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Posiedzenie komitetu sterującego projektu FRSE „Edukacja Klimatyczna dla Zmiany” – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "Wydarzenia 23.12.2026 r. Za nami konferencja inaugurująca projekt „Edukacja Klimatyczna dla Zmiany”",
+  "url": "https://www.frse.org.pl/aktualnosci/za-nami-konferencja-inaugurujaca-projekt-edukacja-klimatyczna-dla-zmiany",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Konferencja inaugurująca projekt FRSE z Funduszy EOG dla szkół podstawowych (edukacja klimatyczna) – nie nabór dla uczelni.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "22.12.2026 r. Wesołych Świąt ✨",
+  "url": "https://www.frse.org.pl/aktualnosci/wesolych-swiat-",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Życzenia świąteczne FRSE – nie nabór.",
+  "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "tekst": "Porady Wydarzenia 23.12.2026 r. Konferencja: Otwórz drzwi do Europy – opolski dzień z Erasmus+ i FRSE",
+  "url": "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse",
+  "wykryto": "2026-12-23",
+  "decyzja": "pominięto",
+  "uzasadnienie": "Konferencja informacyjna o Erasmus+ (Opole, 19.01.2027) – wydarzenie, nie nabór.",
+  "przejrzano": "2026-12-24"
  }
 ]

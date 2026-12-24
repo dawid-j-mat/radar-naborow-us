@@ -43,5 +43,19 @@
   "odpowiedz": "nie",
   "rozstrzygnieto": "2026-12-23",
   "zastosowano": "oba konkursy zostają bez oznaczenia; zasada w polu „ustalenia” w data/programy_strategiczne.json i w agent/INSTRUKCJA.md (krok 4)"
+ },
+ {
+  "id": "2026-12-24-limit-czasu-automatu",
+  "data": "2026-12-24",
+  "pytanie": "Czy wydłużyć limit czasu automatu (timeout-minutes w .github/workflows/radar.yml, dziś 40 min) albo skrócić próby strażnika dla stron, które nie odpowiadają?",
+  "kontekst": "Od wieczora 23.12.2026 automat na GitHubie nie łączy się z www.gov.pl (11 źródeł NCBR, MNiSW i MKiDN – „Network is unreachable”) ani z metropoliagzm.pl (dziennik data/ostatnie_uruchomienie.txt z 23.12, 20:54 UTC); na każdą taką stronę strażnik czeka do 3 razy po 40 s. Przebieg z 23.12 trwał przez to 35 min (strażnik 29 min), a przebieg z 24.12 (start 05:47 UTC, po zmianie kolejki) przerwano po przekroczeniu limitu 40 min, zanim cokolwiek zapisał – w pierwszym przebiegu dnia strażnik pobiera też od nowa fiszki, w tym kilkanaście stron gov.pl. Dopóki gov.pl nie odpowiada, kolejne przebiegi mogą kończyć się tak samo: bez nowej wersji strony, fiszek i kolejki. W obu przebiegach nie odpowiadała też wyszukiwarka Portalu F&T (tematy UE są z 23.12, 11:33 UTC).",
+  "opcje": [
+   "wydłużyć limit (np. do 90 min)",
+   "skrócić próby dla niedostępnych adresów (zmiana w scripts/straznik_zrodel.py)",
+   "obie zmiany",
+   "poczekać – to może być przejściowe"
+  ],
+  "na_razie": "kodu nie zmieniono; przegląd z 24.12.2026 oparto na fiszkach z 23.12.2026, a regulamin Nauka Sprawdza II czeka w kolejce na fiszkę",
+  "status": "otwarte"
  }
 ]
