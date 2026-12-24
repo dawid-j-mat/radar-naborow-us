@@ -97,16 +97,42 @@ def wyciagnij_linki(html, adres):
     return wynik[:MAKS_LINKOW]
 
 
-def pobierz(adres):
+# Serwer, z którym nie dało się połączyć mimo kilku prób, jest w tym przebiegu pomijany. Bez tego jeden niedostępny
+# serwis z wieloma stronami (np. www.gov.pl 23.12.2026) zabierał automatowi cały limit czasu i nic się nie zapisywało.
+CZAS = (15, 40)              # sekundy: na połączenie, na odpowiedź
+NIEDOSTEPNE = {}             # serwer -> opis błędu połączenia
+
+
+class BrakPolaczenia(requests.ConnectionError):
+    """Serwer nie przyjmuje połączeń – strona jest do ponowienia w następnym przebiegu."""
+
+
+def serwer(adres):
+    return re.sub(r"^https?://([^/?#]+).*$", r"\1", adres or "").lower()
+
+
+def z_ponawianiem(adres, proby, przerwa, zapytanie):
+    if serwer(adres) in NIEDOSTEPNE:
+        raise BrakPolaczenia(f"serwer {serwer(adres)} nie odpowiada w tym przebiegu – strona pominięta")
     ostatni = None
-    for proba in range(3):
+    for proba in range(proby):
         try:
-            odp = requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"}, timeout=40)
-            return odp.status_code, odp.url, odp.text if odp.ok else ""
+            return zapytanie()
         except requests.RequestException as blad:
             ostatni = blad
-            time.sleep(2 + 3 * proba)
+            time.sleep(przerwa + 3 * proba)
+    # Błąd certyfikatu to też ConnectionError, ale dotyczy jednej strony, a nie braku połączenia.
+    if isinstance(ostatni, requests.ConnectionError) and not isinstance(ostatni, requests.exceptions.SSLError):
+        NIEDOSTEPNE[serwer(adres)] = str(ostatni)[:200]
+        raise BrakPolaczenia(f"brak połączenia z serwerem {serwer(adres)}: {type(ostatni).__name__}") from ostatni
     raise ostatni
+
+
+def pobierz(adres):
+    def zapytanie():
+        odp = requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"}, timeout=CZAS)
+        return odp.status_code, odp.url, odp.text if odp.ok else ""
+    return z_ponawianiem(adres, 3, 2, zapytanie)
 
 
 def wczytaj(sciezka, domyslnie):
@@ -198,21 +224,16 @@ def klucz_fiszki(adres):
 
 def pobierz_plik(adres, limit=MAKS_DOKUMENT):
     """Zwraca (status, adres końcowy, Content-Type, bajty); większe pliki przerywa."""
-    ostatni = None
-    for proba in range(2):
-        try:
-            with requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"},
-                              timeout=40, stream=True) as odp:
-                dane = bytearray()
-                for kawalek in odp.iter_content(65536):
-                    dane += kawalek
-                    if len(dane) > limit:
-                        raise ValueError(f"plik większy niż {limit // 1_000_000} MB")
-                return odp.status_code, odp.url, odp.headers.get("Content-Type", ""), bytes(dane)
-        except requests.RequestException as blad:
-            ostatni = blad
-            time.sleep(3 + 3 * proba)
-    raise ostatni
+    def zapytanie():
+        with requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"},
+                          timeout=CZAS, stream=True) as odp:
+            dane = bytearray()
+            for kawalek in odp.iter_content(65536):
+                dane += kawalek
+                if len(dane) > limit:
+                    raise ValueError(f"plik większy niż {limit // 1_000_000} MB")
+            return odp.status_code, odp.url, odp.headers.get("Content-Type", ""), bytes(dane)
+    return z_ponawianiem(adres, 2, 3, zapytanie)
 
 
 class Tresc(HTMLParser):
@@ -555,6 +576,7 @@ def fiszki(dzis, kolejka, pobieranie_pliku=pobierz_plik, odstep=1):
             nowy_spis.append(wpis)
             continue
         if (poprzedni.get("sprawdzono") == dzis and (poprzedni.get("plik") or poprzedni.get("blad"))
+                and not poprzedni.get("ponowic")    # brak połączenia: następny przebieg tego dnia próbuje znowu
                 and poprzedni.get("szukaj") == wpis.get("szukaj")):
             nowy_spis.append(dict(poprzedni, **wpis))   # sprawdzone dziś w poprzednim przebiegu
             continue
@@ -579,6 +601,8 @@ def fiszki(dzis, kolejka, pobieranie_pliku=pobierz_plik, odstep=1):
             stary_plik = poprzedni.get("plik") if poprzedni.get("plik") and os.path.exists(os.path.join(KATALOG, poprzedni["plik"])) else None
             wpis.update({k: poprzedni[k] for k in ("zmieniono", "skrot", "status", "dokumenty") if k in poprzedni})
             wpis.update({"plik": stary_plik, "poziom": poziom, "sprawdzono": dzis, "blad": f"{type(blad).__name__}: {blad}"[:300]})
+            if isinstance(blad, BrakPolaczenia):
+                wpis["ponowic"] = True
             bledy += 1
         nowy_spis.append(wpis)
         time.sleep(odstep)
@@ -606,6 +630,7 @@ def main(dzis=None, pobieranie=pobierz, pobieranie_pliku=pobierz_plik):
     w_kolejce = {k["url"] for k in kolejka}
     dodane = 0
     for zrodlo in zrodla:
+        przed = dodane
         try:
             for l in sprawdz_zrodlo(zrodlo, dzis, pobieranie):
                 if l["url"] not in w_kolejce:
@@ -615,10 +640,14 @@ def main(dzis=None, pobieranie=pobierz, pobieranie_pliku=pobierz_plik):
                     dodane += 1
         except Exception as blad:  # jedno źródło nie może zatrzymać pozostałych
             log(f"  {zrodlo['id']}: BŁĄD {type(blad).__name__}: {blad}")
+        if dodane > przed:   # od razu, żeby przerwany przebieg nie zgubił linków zapisanych już w stanie źródła
+            zapisz(KOLEJKA, kolejka[-MAKS_KOLEJKA:])
         time.sleep(1)
     kolejka = kolejka[-MAKS_KOLEJKA:]
     zapisz(KOLEJKA, kolejka)
     log(f"strażnik: nowe pozycje w kolejce do sprawdzenia: {dodane} (razem w kolejce: {len(kolejka)})")
+    if NIEDOSTEPNE:
+        log("strażnik: brak połączenia, ponowi następny przebieg: " + ", ".join(sorted(NIEDOSTEPNE)))
     try:
         fiszki(dzis, kolejka, pobieranie_pliku)
     except Exception as blad:  # noqa: BLE001 – kolejka jest już zapisana; fiszki dorobi następny przebieg

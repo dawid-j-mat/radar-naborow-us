@@ -243,9 +243,64 @@ def test_szukanie_w_dokumencie():
     assert st.DOKUMENT.search("https://urzad.example.org/documents/1/Harmonogram.pdf/8c83-05?t=1")   # adresy Liferay
 
 
+def test_niedostepny_serwer():
+    """Serwer, z którym nie ma połączenia, jest pomijany po pierwszej stronie; błąd jednej strony nie skreśla serwera."""
+    proby, bledy = [], {"gov.example.org": st.requests.ConnectTimeout("limit czasu"),
+                        "ssl.example.org": st.requests.exceptions.SSLError("certyfikat"),
+                        "wolny.example.org": st.requests.ReadTimeout("brak odpowiedzi")}
+
+    def get(adres, **_):
+        proby.append(adres)
+        raise bledy[st.serwer(adres)]
+    stare = st.requests.get, st.time.sleep
+    st.requests.get, st.time.sleep = get, lambda s: None
+    try:
+        for host in bledy:
+            for strona in ("a", "b"):
+                try:
+                    st.pobierz(f"https://{host}/{strona}")
+                    raise AssertionError("powinien być błąd")
+                except st.requests.RequestException as blad:
+                    assert isinstance(blad, st.BrakPolaczenia) == (host == "gov.example.org"), (host, blad)
+        assert sum("gov.example.org" in p for p in proby) == 3, proby          # druga strona bez prób
+        assert sum("ssl.example.org" in p for p in proby) == 6 and sum("wolny.example.org" in p for p in proby) == 6
+        try:
+            st.pobierz_plik("https://gov.example.org/regulamin.pdf")
+            raise AssertionError("powinien być błąd")
+        except st.BrakPolaczenia:
+            pass
+        assert list(st.NIEDOSTEPNE) == ["gov.example.org"] and len(proby) == 15, proby
+    finally:
+        st.requests.get, st.time.sleep = stare
+        st.NIEDOSTEPNE.clear()
+
+
+def test_fiszka_do_ponowienia():
+    """Fiszka, której nie pobrano z braku połączenia, jest ponawiana jeszcze tego samego dnia."""
+    kat, stare = tempfile.mkdtemp(), (st.KATALOG, st.STAN, st.REJESTR)
+    st.KATALOG, st.STAN, st.REJESTR = kat, os.path.join(kat, "data", "zrodla", "stan"), os.path.join(kat, "zrodla.csv")
+    try:
+        with open(st.REJESTR, "w", encoding="utf-8") as f:
+            f.write("id,adres\nX,https://instytucja.example.org/nabor\n")
+        kolejka = [{"url": "https://instytucja.example.org/nabor", "tekst": "Nabór", "zrodlo": "X"}]
+
+        def brak(adres, limit=0):
+            raise st.BrakPolaczenia("brak połączenia")
+        spis = st.fiszki("2026-12-24", kolejka, brak, odstep=0)
+        assert spis[0]["ponowic"] and spis[0]["blad"], spis
+        html = "<html><body><main><p>Nabór wniosków trwa do 31 stycznia 2027 r.</p></main></body></html>".encode("utf-8")
+        spis = st.fiszki("2026-12-24", kolejka, lambda a, limit=0: (200, a, "text/html; charset=utf-8", html), odstep=0)
+        assert spis[0].get("plik") and "ponowic" not in spis[0] and "blad" not in spis[0], spis
+    finally:
+        st.KATALOG, st.STAN, st.REJESTR = stare
+        shutil.rmtree(kat)
+
+
 if __name__ == "__main__":
     test_wyciaganie_linkow()
     test_przebieg()
     test_fiszki()
     test_szukanie_w_dokumencie()
+    test_niedostepny_serwer()
+    test_fiszka_do_ponowienia()
     print("testy strażnika OK")

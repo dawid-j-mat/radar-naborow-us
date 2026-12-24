@@ -46,7 +46,10 @@ jobs:
           .venv/bin/python tests/test_kalendarz.py
           .venv/bin/python tests/test_straznik.py
 
+      # Gdy portal KE chwilowo nie odpowiada, zostają ostatnie dane UE, a przebieg idzie dalej. Czerwony wynik
+      # i mail od GitHuba są dopiero wtedy, gdy przerwa trwa ponad dwie doby (ostatni krok).
       - name: Pobierz nabory z Portalu F&T
+        continue-on-error: true
         run: .venv/bin/python scripts/pobierz_nabory.py
 
       # Strona i pliki .ics powstają także wtedy, gdy portal KE nie odpowie – z ostatnich danych UE i z naborów krajowych.
@@ -60,6 +63,7 @@ jobs:
       - name: Strażnik źródeł krajowych i zagranicznych
         if: always() && steps.testy.outcome == 'success'
         continue-on-error: true
+        timeout-minutes: 25       # zostaje czas na zapis, nawet gdy strony instytucji odpowiadają bardzo wolno
         run: .venv/bin/python scripts/straznik_zrodel.py
 
       - name: Zapisz zmiany w repozytorium
@@ -85,3 +89,16 @@ jobs:
             sleep 15
           done
           exit 1
+
+      - name: Alarm, gdy dane z Portalu F&T są starsze niż 48 godzin
+        if: always() && steps.testy.outcome == 'success'
+        run: |
+          python3 - <<'KONIEC'
+          import datetime as dt, json, sys
+          stan = dt.datetime.fromisoformat(json.load(open("data/meta.json", encoding="utf-8"))["aktualizacja"])
+          godziny = (dt.datetime.now(dt.timezone.utc) - stan).total_seconds() / 3600
+          print(f"Dane z Portalu F&T: {stan:%Y-%m-%d %H:%M} UTC, {godziny:.0f} godz. temu")
+          if godziny > 48:
+              print("::error::Portal Funding & Tenders nie odpowiada od ponad dwóch dób – dane UE na radarze są nieaktualne.")
+              sys.exit(1)
+          KONIEC

@@ -10,9 +10,9 @@ Strona: **https://dawid-j-mat.github.io/radar-naborow-us/**
 
 | Element | Co robi |
 | --- | --- |
-| `.github/workflows/radar.yml` | codziennie ok. 5:17 i 16:47 (albo ręcznie: Actions → Radar naborów → Run workflow, albo po zmianie naborów krajowych) uruchamia testy i oba skrypty, a zmiany zapisuje w repozytorium |
+| `.github/workflows/radar.yml` | codziennie ok. 5:17 i 16:47 (albo ręcznie: Actions → Radar naborów → Run workflow, albo po zmianie naborów krajowych) uruchamia testy i oba skrypty, a zmiany zapisuje w repozytorium; gdy Portal F&T nie odpowiada, zostają ostatnie dane UE, a przebieg kończy się błędem (i mailem od GitHuba) dopiero, gdy są starsze niż 48 godzin |
 | `scripts/pobierz_nabory.py` | pyta wyszukiwarkę portalu KE o otwarte i zapowiedziane tematy, pobiera szczegóły każdego tematu i zapisuje je w `data/` |
-| `scripts/straznik_zrodel.py` | codziennie sprawdza strony instytucji z `zrodla/zrodla.csv` i odkłada nowe ogłoszenia do sprawdzenia |
+| `scripts/straznik_zrodel.py` | codziennie sprawdza strony instytucji z `zrodla/zrodla.csv` i odkłada nowe ogłoszenia do sprawdzenia; serwer, z którym nie ma połączenia, pomija do następnego przebiegu |
 | `agent/INSTRUKCJA.md` | instrukcja dla asystenta AI, który dopisuje nabory krajowe i zagraniczne |
 | `scripts/kalendarz.py` | łączy tematy UE z naborami krajowymi z `data/krajowe.csv` i zapisuje stronę (`docs/nabory.json`, `docs/meta.json`) oraz kalendarze do subskrypcji (`docs/*.ics`) |
 | `docs/index.html`, `docs/zapis.js` | strona z konkursami (GitHub Pages z katalogu `docs/`) i zapis wybranych konkursów do Worda i Excela – pliki powstają w przeglądarce |

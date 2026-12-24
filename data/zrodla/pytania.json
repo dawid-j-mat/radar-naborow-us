@@ -56,6 +56,9 @@
    "poczekać – to może być przejściowe"
   ],
   "na_razie": "kodu nie zmieniono; przegląd z 24.12.2026 oparto na fiszkach z 23.12.2026, a regulamin Nauka Sprawdza II czeka w kolejce na fiszkę",
-  "status": "otwarte"
+  "status": "rozstrzygnięte",
+  "odpowiedz": "skrócić próby dla niedostępnych serwerów i nie wysyłać maila po każdej przerwie Portalu F&T, dopiero gdy dane UE są starsze niż 48 godzin",
+  "rozstrzygnieto": "2026-12-24",
+  "zastosowano": "scripts/straznik_zrodel.py (serwer bez połączenia pomijany w danym przebiegu), .github/workflows/radar.yml (limit 25 min na strażnika, przerwa portalu nie kończy przebiegu błędem, alarm po 48 godzinach), agent/INSTRUKCJA.md (kroki 7, 14 i 15)"
  }
 ]
