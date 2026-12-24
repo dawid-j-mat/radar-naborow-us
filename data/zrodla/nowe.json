@@ -243,5 +243,14 @@
   "tekst": "Porady Wydarzenia 23.12.2026 r. Konferencja: Otwórz drzwi do Europy – opolski dzień z Erasmus+ i FRSE",
   "url": "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse",
   "wykryto": "2026-12-23"
+ },
+ {
+  "zrodlo": "UW",
+  "instytucja": "UW",
+  "tekst": "Regulamin konkursu mikrograntów „Nauka Sprawdza” – II edycja (PDF)",
+  "url": "https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf",
+  "wykryto": "2026-12-24",
+  "uwaga": "strona pomocnicza do: Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja), wiersz UW-NAUKA-SPRAWDZA-II – sprawdzić warunki udziału (§ 4), czyli czy zgłoszenie mogą złożyć doktoranci (kolumna dla_kogo).",
+  "szukaj": "doktorant|stopni|zatrudnion|warunki udziału"
  }
 ]
