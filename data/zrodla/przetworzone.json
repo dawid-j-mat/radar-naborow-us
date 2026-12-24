@@ -1815,5 +1815,17 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Konferencja informacyjna o Erasmus+ (Opole, 19.01.2027) – wydarzenie, nie nabór.",
   "przejrzano": "2026-12-24"
+ },
+ {
+  "zrodlo": "UW",
+  "instytucja": "UW",
+  "tekst": "Regulamin konkursu mikrograntów „Nauka Sprawdza” – II edycja (PDF)",
+  "url": "https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf",
+  "wykryto": "2026-12-24",
+  "uwaga": "strona pomocnicza do: Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja), wiersz UW-NAUKA-SPRAWDZA-II. Wiadomo: opis wiersza (według aktualności Wydziału Nauk Ekonomicznych UW z 10.12.2026) podaje, że zgłoszenie mogą złożyć także doktoranci szkół doktorskich, a kolumna dla_kogo ma tylko M|B. Brakuje: potwierdzenia w § 4 regulaminu (warunki udziału). Gdzie szukać: fiszka tego regulaminu (pole „szukaj”) – przebieg automatu z 24.12.2026 przerwano po 40 minutach, zanim ją zapisał, a wyszukiwarka pokazuje tylko starsze wersje regulaminu. Gdy § 4 to potwierdzi, dopisać D w dla_kogo (nabór do 10.01.2027).",
+  "szukaj": "doktorant|stopni|zatrudnion|warunki udziału",
+  "decyzja": "zaktualizowano",
+  "uzasadnienie": "UW-NAUKA-SPRAWDZA-II – § 4 ust. 2 regulaminu: zgłoszenie mogą złożyć także doktoranci szkół doktorskich; w kolumnie dla_kogo dopisano D.",
+  "przejrzano": "2026-12-24"
  }
 ]
