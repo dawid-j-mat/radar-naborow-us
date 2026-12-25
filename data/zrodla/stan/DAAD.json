@@ -3,7 +3,7 @@
  "adres": "https://www.daad.pl/pl/",
  "adres_koncowy": "https://www.daad-interim.de/de/",
  "status": 200,
- "sprawdzono": "2026-12-24",
+ "sprawdzono": "2026-12-25",
  "wersja_regul": 2,
  "linki": [
   {
@@ -71,5 +71,6 @@
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915",
   "https://www.presseportal.de/pm/59097/6414769"
- ]
+ ],
+ "ostatni_blad": "HTTP 403"
 }
