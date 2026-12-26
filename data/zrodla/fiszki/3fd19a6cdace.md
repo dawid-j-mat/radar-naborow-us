@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-25 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-26 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -55,10 +55,10 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
 - Kiedyś „globalne ocieplenie”, teraz „zmiana klimatu” – weryfikujemy – https://naukasprawdza.uw.edu.pl/kiedys-globalne-ocieplenie-teraz-zmiana-klimatu-weryfikujemy/
-- Skąd wiemy, że dinozaury nie żyły w czasach ludzi? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-dinozaury-nie-zyly-w-czasach-ludzi/
-- Jak nie dać się nabrać na dezinformację w nauce? Rozmowa z prof. Andrzejem Szeptyckim w „Rzeczpospolitej” – https://naukasprawdza.uw.edu.pl/jak-nie-dac-sie-nabrac-na-dezinformacje-w-nauce-rozmowa-z-prof-andrzejem-szeptyckim-w-rzeczpospolitej/
-- Mikrofalówka niszczy wartości odżywcze i powoduje raka? Sprawdzamy – https://naukasprawdza.uw.edu.pl/mikrofalowka-niszczy-wartosci-odzywcze-i-powoduje-raka-sprawdzamy/
-- Skąd wiemy, że ocieplenie klimatu to efekt działań człowieka? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-ocieplenie-klimatu-to-efekt-dzialan-czlowieka/
+- W jaki sposób dieta wpływa na nasze zdrowie psychiczne? Sprawdzamy, co mówi nauka – https://naukasprawdza.uw.edu.pl/w-jaki-sposob-dieta-wplywa-na-nasze-zdrowie-psychiczne-sprawdzamy-co-mowi-nauka/
+- Uniwersytet Warszawski, eksperci i twórcy internetowi łączą siły, by przeciwdziałać dezinformacji naukowej – https://naukasprawdza.uw.edu.pl/uniwersytet-warszawski-eksperci-i-tworcy-internetowi-lacza-sily-by-przeciwdzialac-dezinformacji-naukowej/
+- Ogłaszamy laureatów konkursu grantowego „Nauka Sprawdza” – https://naukasprawdza.uw.edu.pl/oglaszamy-laureatow-konkursu-grantowego-nauka-sprawdza/
+- Granty Nauka Sprawdza – https://naukasprawdza.uw.edu.pl/granty-nauka-sprawdza/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/
