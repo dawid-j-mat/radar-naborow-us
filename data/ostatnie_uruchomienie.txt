@@ -1,6 +1,6 @@
-start: 2026-12-26T19:42:34+00:00
-wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
-wyszukiwarka: strona 1, błąd: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=90)
+start: 2026-12-27T11:12:20+00:00
+wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
+wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 wyszukiwarka: strona 1, HTTP 504: Gateway Timeout
 BŁĄD: wyszukiwarka nie odpowiedziała (strona 1)
@@ -40,7 +40,7 @@ strażnik: 44 źródeł
   NCK: HTTP 200, linków 12; nowych linków: 0
   FRSE: HTTP 200, linków 12; nowych linków: 0
   ERASMUS-UCZELNIE: HTTP 200, linków 30; nowych linków: 0
-  GZM: HTTP 200, linków 24; nowych linków: 0
+  GZM: BŁĄD BrakPolaczenia: brak połączenia z serwerem metropoliagzm.pl: ConnectTimeout
   MIEROSZEWSKI-KONKURS: HTTP 200, linków 6; nowych linków: 0
   NAWA-HARMONOGRAM: HTTP 200, linków 29; nowych linków: 0
   FESL-HARMONOGRAM: HTTP 200, linków 21; nowych linków: 0
@@ -54,8 +54,8 @@ strażnik: 44 źródeł
   HENKEL: HTTP 200, linków 14; nowych linków: 0
   FWPN-ZASADY: HTTP 200, linków 1; nowych linków: 0
 strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 7)
-strażnik: brak połączenia, ponowi następny przebieg: www.gov.pl
-fiszki: 37 adresów; pobrano teraz: 0; błędy: 10; spoza źródeł: 0
+strażnik: brak połączenia, ponowi następny przebieg: metropoliagzm.pl, www.gov.pl
+fiszki: 37 adresów; pobrano teraz: 26; błędy: 11; spoza źródeł: 0
   fiszka https://www.gov.pl/web/ncbr/konkurs-sgs-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/ncbr/konkurs-valorise: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
