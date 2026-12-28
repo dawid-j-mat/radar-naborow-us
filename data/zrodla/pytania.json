@@ -72,6 +72,9 @@
    "nie – bez oznaczenia"
   ],
   "na_razie": "nabory EIT i granty kaskadowe bez oznaczenia, jak dotąd (także nowy KASKADOWE-NLNET-GEOCOMMONS)",
-  "status": "otwarte"
+  "status": "rozstrzygnięte",
+  "odpowiedz": "o oznaczeniu decyduje kryterium: jeśli nabór je spełnia – tak, jeśli nie – nie",
+  "rozstrzygnieto": "2026-12-28",
+  "zastosowano": "nabory EIT oznaczone jako strategiczne (reguła krajowe, objaśnienie i wpis w polu „ustalenia” w data/programy_strategiczne.json): EIT to III filar HE (art. 4 ust. 1 lit. c rozporządzenia 2021/695), a wspólnoty EIT są partnerstwami europejskimi (art. 10 ust. 1 lit. c); granty kaskadowe z pojedynczych projektów HE bez oznaczenia – tak jak sieci QuantERA i M-ERA.NET (ustalenie z 23.12.2026)"
  }
 ]

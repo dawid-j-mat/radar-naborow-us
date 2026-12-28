@@ -7,7 +7,7 @@
   "Projekty finansowane w ramach II i III filaru programu ramowego UE w zakresie badań i innowacji (Horyzont Europa).",
   "Programy Fundacji na rzecz Nauki Polskiej: Międzynarodowe Agendy Badawcze, TEAM-NET."
  ],
- "objasnienie": "II filar Horyzontu Europa to klastry tematyczne (zdrowie; kultura, kreatywność i społeczeństwo włączające; bezpieczeństwo cywilne; cyfryzacja, przemysł i przestrzeń kosmiczna; klimat, energia i mobilność; żywność, biogospodarka i środowisko) oraz misje UE, wspólne przedsięwzięcia (JU) i partnerstwa europejskie – także ich nabory prowadzone w Polsce przez NCN i NCBR; III filar to Europejska Rada ds. Innowacji (EIC) i europejskie ekosystemy innowacji. MSCA, infrastruktury badawcze i działania Widening należą do innych części programu, więc wykaz ich nie obejmuje.",
+ "objasnienie": "II filar Horyzontu Europa to klastry tematyczne (zdrowie; kultura, kreatywność i społeczeństwo włączające; bezpieczeństwo cywilne; cyfryzacja, przemysł i przestrzeń kosmiczna; klimat, energia i mobilność; żywność, biogospodarka i środowisko) oraz misje UE, wspólne przedsięwzięcia (JU) i partnerstwa europejskie – także ich nabory prowadzone w Polsce przez NCN i NCBR; III filar to Europejska Rada ds. Innowacji (EIC), europejskie ekosystemy innowacji i Europejski Instytut Innowacji i Technologii (EIT) – także nabory jego wspólnot wiedzy i innowacji. MSCA, infrastruktury badawcze i działania Widening należą do innych części programu, więc wykaz ich nie obejmuje.",
  "reguly": {
   "ue_flagi": [
    "ERC"
@@ -20,6 +20,10 @@
    {
     "instytucja": "FNP",
     "nazwa": "(?i)\\bMAB\\b|Międzynarodow\\w* Agend\\w* Badawcz\\w*|International Research Agendas|\\bIRAP\\b|\\bTEAM[- ]?NET\\b"
+   },
+   {
+    "instytucja": "EIT",
+    "nazwa": "."
    }
   ],
   "krajowe_partnerstwa": true
@@ -32,6 +36,10 @@
   {
    "data": "2026-12-23",
    "tresc": "Konkursów sieci finansowanych z Horyzontu Europa, które nie są partnerstwami europejskimi (QuantERA, M-ERA.NET), nie oznaczamy jako strategiczne."
+  },
+  {
+   "data": "2026-12-28",
+   "tresc": "Nabory wspólnot EIT (instytucja EIT w data/krajowe.csv) traktujemy jako strategiczne, bo spełniają kryterium wykazu: EIT jest częścią III filaru Horyzontu Europa (art. 4 rozporządzenia 2021/695)."
   }
  ]
 }
