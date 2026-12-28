@@ -19,15 +19,13 @@
   "rodzaj": "kolejka",
   "zrodlo": "NCBR-EOG",
   "instytucja": "NCBR",
-  "zmieniono": "2026-12-15",
-  "skrot": "66099759a252fee9",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/d73e7484713f.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-15",
+  "skrot": "66099759a252fee9",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
@@ -35,15 +33,13 @@
   "rodzaj": "kolejka",
   "zrodlo": "NCBR-EOG",
   "instytucja": "NCBR",
-  "zmieniono": "2026-12-14",
-  "skrot": "6ae0935eea9026a3",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/b3b404bdf815.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-14",
+  "skrot": "6ae0935eea9026a3",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
@@ -65,15 +61,13 @@
   "rodzaj": "kolejka",
   "zrodlo": "MNISW-NPRH",
   "instytucja": "MNISW",
-  "zmieniono": "2026-12-17",
-  "skrot": "cc6e652b9e6e8297",
-  "status": 200,
-  "dokumenty": 1,
   "plik": "data/zrodla/fiszki/ebdb1b008cf6.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-17",
+  "skrot": "cc6e652b9e6e8297",
+  "status": 200,
+  "dokumenty": 1
  },
  {
   "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
@@ -104,6 +98,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku",
+  "tekst": "Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku!",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "plik": "data/zrodla/fiszki/e1c5d2ae2049.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-28",
+  "zmieniono": "2026-12-28",
+  "skrot": "1214f38cb0400d2a",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
@@ -123,15 +131,13 @@
   "rodzaj": "wiersz",
   "id": "MNISW-NPRH-2026",
   "instytucja": "MNISW",
-  "zmieniono": "2026-12-14",
-  "skrot": "2cd9e99af46a7d47",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/4ca8ef58d8ba.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-14",
+  "skrot": "2cd9e99af46a7d47",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono",
@@ -223,15 +229,13 @@
   "rodzaj": "wiersz",
   "id": "NCBR-IICS4ALL-2027",
   "instytucja": "NCBR",
-  "zmieniono": "2026-12-15",
-  "skrot": "dbad1cc8d836b8e9",
-  "status": 200,
-  "dokumenty": 2,
   "plik": "data/zrodla/fiszki/e4304043a064.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-15",
+  "skrot": "dbad1cc8d836b8e9",
+  "status": 200,
+  "dokumenty": 2
  },
  {
   "url": "https://fulbright.edu.pl/specialist/",
@@ -253,15 +257,13 @@
   "rodzaj": "wiersz",
   "id": "MNISW-STYPENDIA-MLODZI-SMN22",
   "instytucja": "MNISW",
-  "zmieniono": "2026-12-17",
-  "skrot": "99a7c09f93c2feea",
-  "status": 200,
-  "dokumenty": 1,
   "plik": "data/zrodla/fiszki/df43aa1e86fa.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-17",
+  "skrot": "99a7c09f93c2feea",
+  "status": 200,
+  "dokumenty": 1
  },
  {
   "url": "https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/",
@@ -283,15 +285,13 @@
   "rodzaj": "wiersz",
   "id": "NCBR-PCP-GOSPODARSTWO-MIEJSKIE",
   "instytucja": "NCBR",
-  "zmieniono": "2026-12-14",
-  "skrot": "b3477ff4ae07a50f",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/a528b61bb00e.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-14",
+  "skrot": "b3477ff4ae07a50f",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw",
@@ -299,15 +299,13 @@
   "rodzaj": "wiersz",
   "id": "NCBR-PCP-CIEPLOWNIA-PRZYSZLOSCI-2",
   "instytucja": "NCBR",
-  "zmieniono": "2026-12-14",
-  "skrot": "b6a8039e67e5dee1",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/82901086bfcb.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-14",
+  "skrot": "b6a8039e67e5dee1",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://www.futurefoodspartnership.eu/news/announcement-third-call",
@@ -343,15 +341,13 @@
   "rodzaj": "wiersz",
   "id": "MNISW-DOKTORAT-WDROZENIOWY-2027",
   "instytucja": "MNISW",
-  "zmieniono": "2026-12-17",
-  "skrot": "3d18c3a03b1eb25a",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/9a0a55e17865.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-17",
+  "skrot": "3d18c3a03b1eb25a",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/young-investigator-programme/",
@@ -524,15 +520,13 @@
   "rodzaj": "wiersz",
   "id": "MKIDN-PROGRAMY-2027",
   "instytucja": "MKIDN",
-  "zmieniono": "2026-12-22",
-  "skrot": "b07eb247c3ea0037",
-  "status": 200,
-  "dokumenty": 0,
   "plik": "data/zrodla/fiszki/188c0b92c2a3.md",
   "poziom": 0,
   "sprawdzono": "2026-12-28",
-  "blad": "BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta",
-  "ponowic": true
+  "zmieniono": "2026-12-22",
+  "skrot": "b07eb247c3ea0037",
+  "status": 200,
+  "dokumenty": 0
  },
  {
   "url": "https://www.nawa.gov.pl/en/international-cooperation-and-exchange/joint-research-projects",

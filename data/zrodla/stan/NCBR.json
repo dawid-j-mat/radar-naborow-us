@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/ncbr",
  "adres_koncowy": "https://www.gov.pl/web/ncbr",
  "status": 200,
- "sprawdzono": "2026-12-23",
+ "sprawdzono": "2026-12-28",
  "wersja_regul": 2,
  "linki": [
   {
@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
+   "tekst": "Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku!",
+   "url": "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku"
+  },
+  {
    "tekst": "Spotkanie informacyjne poświęcone naborowi wniosków w konkursie NUTRITECH III",
    "url": "https://www.gov.pl/web/ncbr/spotkanie-informacyjne-poswiecone-naborowi-wnioskow-w-konkursie-nutritech-iii"
   },
   {
    "tekst": "Jak skutecznie wdrażać strategię B+R w polskim przemyśle?",
    "url": "https://www.gov.pl/web/ncbr/jak-skutecznie-wdrazac-strategie-br-w-polskim-przemysle"
-  },
-  {
-   "tekst": "NCBR poszukuje wykonawców, którzy opracują rozwiązanie dla przedsięwzięcia \"Ciepłowni Przyszłości 2 – systemy ciepłownicze od 20 MW do 35 MW\"",
-   "url": "https://www.gov.pl/web/ncbr/ncbr-poszukuje-wykonawcow-ktorzy-opracuja-rozwiazanie-dla-przedsiewziecia-cieplowni-przyszlosci-2--systemy-cieplownicze-od-20-mw-do-35-mw"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -141,6 +141,7 @@
   "https://www.gov.pl/web/ncbr/strategiczne",
   "https://www.gov.pl/web/ncbr/stratujemy-z-badaniem-o-wykorzystaniu-ai-w-projektach-br",
   "https://www.gov.pl/web/ncbr/uruchomienie-naboru-wnioskow-feng0101-ip01-00426-sciezka-smart---projekty-realizowane-w-konsorcjach",
+  "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku",
   "https://www.gov.pl/web/ncbr/wiedza",
   "https://www.gov.pl/web/ncbr/wiedze-nalezy-chronic",
   "https://www.gov.pl/web/ncbr/wirtualny-ekspert",

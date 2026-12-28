@@ -54,5 +54,12 @@
   "url": "https://fulbright.edu.pl/category/trwa-nabor",
   "wykryto": "2026-12-21",
   "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 28.12.2026: bez zmian – ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28, wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku!",
+  "url": "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku",
+  "wykryto": "2026-12-28"
  }
 ]
