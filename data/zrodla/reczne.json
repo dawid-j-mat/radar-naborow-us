@@ -1,0 +1,57 @@
+{
+ "MKIDN": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-28",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "MNISW": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-28",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "MNISW-NPRH": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-13",
+  "wynik": "tylko kopia starsza niż ostatni odczyt automatu (2026-12-23) – nie liczy się jako sprawdzenie"
+ },
+ "MNISW-PROGRAMY": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-11-09",
+  "wynik": "tylko kopia starsza niż ostatni odczyt automatu (2026-12-23) – nie liczy się jako sprawdzenie"
+ },
+ "MNISW-START": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "strona bez oznaczenia kopii",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "MNISW-STYPENDIA": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "strona bez oznaczenia kopii",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "NCBR": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "strona bez oznaczenia kopii",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "NCBR-EOG": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-21",
+  "wynik": "tylko kopia starsza niż ostatni odczyt automatu (2026-12-23) – nie liczy się jako sprawdzenie"
+ },
+ "NCBR-HARMONOGRAM": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-28",
+  "wynik": "bez nowych ogłoszeń"
+ },
+ "NCBR-SZWAJCARIA": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "2026-12-07",
+  "wynik": "tylko kopia starsza niż ostatni odczyt automatu (2026-12-23) – nie liczy się jako sprawdzenie"
+ },
+ "NCBR-ZAPOWIEDZI": {
+  "sprawdzono": "2026-12-28",
+  "tresc_z": "strona bez oznaczenia kopii",
+  "wynik": "bez nowych ogłoszeń"
+ }
+}
