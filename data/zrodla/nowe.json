@@ -5,7 +5,7 @@
   "tekst": "Strategiczna Czwórka NAWA",
   "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
   "wykryto": "2026-12-07",
-  "uwaga": "Wiadomo: program NAWA dla polskich uczelni – współpraca z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); aktualność NAWA z 30.09.2026 zapowiadała ogłoszenie na grudzień 2026 r., plan działania NAWA na 2026 r. – 9 beneficjentów i 12 mln zł, a harmonogram portalu MNiSW podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Brakuje: ogłoszenia NAWA (otwarcie, termin, godzina, kwoty na projekt). Gdzie szukać: listy NAWA i NAWA-NABORY – ogłoszenie pojawi się jako nowy link. Sprawdzono 24.12.2026: na stronie portalu MNiSW zmienił się tylko pasek boczny; ogłoszenia nadal nie ma na liście naborów trwających NAWA ani w wyszukiwarce."
+  "uwaga": "Wiadomo: program NAWA dla polskich uczelni – współpraca z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); aktualność NAWA z 30.09.2026 zapowiadała ogłoszenie na grudzień 2026 r., plan działania NAWA na 2026 r. – 9 beneficjentów i 12 mln zł, a harmonogram portalu MNiSW podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Brakuje: ogłoszenia NAWA (otwarcie, termin, godzina, kwoty na projekt). Gdzie szukać: listy NAWA i NAWA-NABORY – ogłoszenie pojawi się jako nowy link. Sprawdzono 28.12.2026: fiszka bez zmian od 23.12.2026; ogłoszenia nadal nie ma na liście naborów trwających NAWA (stan z 27.12.2026) ani w wyszukiwarce."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -13,7 +13,7 @@
   "tekst": "Konkurs EEA SGS 2027",
   "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
   "wykryto": "2026-12-10",
-  "uwaga": "Wiadomo: Fundusze EOG, program Badania stosowane i innowacje – wsparcie naukowczyń na wczesnym etapie kariery (młody naukowiec w rozumieniu ustawy) w naukach inżynieryjno-technicznych; wnioskuje organizacja badawcza z Polski, 200–400 tys. EUR na projekt, 24 miesiące, budżet 15 mln EUR; „nabór planowany w I kwartale 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json). Sprawdzono 24.12.2026: bez zmian od 15.12.2026; angielska wersja strony NCBR też podaje tylko „Call launch planned for Q1 2027”."
+  "uwaga": "Wiadomo: Fundusze EOG, program Badania stosowane i innowacje – wsparcie naukowczyń na wczesnym etapie kariery (młody naukowiec w rozumieniu ustawy) w naukach inżynieryjno-technicznych; wnioskuje organizacja badawcza z Polski, 200–400 tys. EUR na projekt, 24 miesiące, budżet 15 mln EUR; „nabór planowany w I kwartale 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json). Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026, więc fiszka jest z 15.12.2026; angielska wersja strony NCBR (z wyszukiwarki) nadal podaje tylko „Call launch planned for Q1 2027”."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -21,7 +21,7 @@
   "tekst": "Konkurs EEA ValoRISE",
   "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
   "wykryto": "2026-12-10",
-  "uwaga": "Wiadomo: Fundusze EOG – waloryzacja wiedzy, umiędzynarodowienie i transfer wyników badań (dla naukowców, administracji badań, centrów transferu technologii); wnioskuje organizacja badawcza z Polski, do 100 tys. EUR na projekt, do 24 miesięcy, budżet ok. 3,09 mln EUR; „nabór planowany w 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony. Sprawdzono 24.12.2026: bez zmian; angielska wersja strony NCBR podaje „Call launch planned for 2027”."
+  "uwaga": "Wiadomo: Fundusze EOG – waloryzacja wiedzy, umiędzynarodowienie i transfer wyników badań (dla naukowców, administracji badań, centrów transferu technologii); wnioskuje organizacja badawcza z Polski, do 100 tys. EUR na projekt, do 24 miesięcy, budżet ok. 3,09 mln EUR; „nabór planowany w 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony. Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026; angielska wersja strony NCBR (z wyszukiwarki) nadal podaje „Call launch planned for 2027”."
  },
  {
   "zrodlo": "ABM",
@@ -29,7 +29,7 @@
   "tekst": "ABM/2027/1 – otwarty konkurs na niekomercyjne badania kliniczne",
   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
   "wykryto": "2026-12-17",
-  "uwaga": "Wiadomo: strona „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”; plan ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane od I do IV kwartału. Brakuje: dat i wnioskodawców. Gdzie szukać: fiszka tej strony i źródło ABM. Sprawdzono 24.12.2026: bez zmian, w wyszukiwarce brak ogłoszenia ABM/2027/1."
+  "uwaga": "Wiadomo: strona „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”; plan ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane od I do IV kwartału. Brakuje: dat i wnioskodawców. Gdzie szukać: fiszka tej strony i źródło ABM. Sprawdzono 28.12.2026: bez zmian (fiszka z 17.12.2026, automat sprawdził stronę 27.12.2026), w wyszukiwarce brak ogłoszenia ABM/2027/1."
  },
  {
   "zrodlo": "MNISW-NPRH",
@@ -37,7 +37,7 @@
   "tekst": "Nauka dla Rozwoju Społeczeństwa – strona programu MNiSW",
   "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
   "wykryto": "2026-12-17",
-  "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 24.12.2026: bez zmian, w wyszukiwarce brak komunikatu o wznowieniu naboru."
+  "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026 (fiszka z 17.12.2026); w wyszukiwarce brak komunikatu o wznowieniu naboru."
  },
  {
   "zrodlo": "NCN-WIELOSTRONNE",
@@ -45,7 +45,7 @@
   "tekst": "NCN – harmonogram konkursów wielostronnych na 2027 r. (tabela)",
   "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
   "wykryto": "2026-12-21",
-  "uwaga": "Dopisano z tej strony QuantERA Call 2027 (dokładne daty) i M-ERA.NET 4 Call 2027 (tylko miesiące – dni według 2026 r.). Czekają na dokładne daty: STAR Call 2027 (partnerstwo Social Transformations and Resilience: ogłoszenie w październiku 2027 r., wnioski wstępne w styczniu, pełne w czerwcu 2028 r.) oraz RCH Call 2028 i OHAMR Call 2028 (miesiące w fiszce częściowo nieczytelne, bo powtórzone komórki tabeli są pominięte). Gdy NCN poda dni, dopisać te konkursy i poprawić M-ERA.NET 4. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json) i strony sieci. Sprawdzono 24.12.2026: tabela bez zmian od 21.12.2026, w wyszukiwarce brak dat STAR Call 2027."
+  "uwaga": "Dopisano z tej strony QuantERA Call 2027 (dokładne daty) i M-ERA.NET 4 Call 2027 (tylko miesiące – dni według 2026 r.). Czekają na dokładne daty: STAR Call 2027 (partnerstwo Social Transformations and Resilience: ogłoszenie w październiku 2027 r., wnioski wstępne w styczniu, pełne w czerwcu 2028 r.) oraz RCH Call 2028 i OHAMR Call 2028 (miesiące w fiszce częściowo nieczytelne, bo powtórzone komórki tabeli są pominięte). Gdy NCN poda dni, dopisać te konkursy i poprawić M-ERA.NET 4. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json) i strony sieci. Sprawdzono 28.12.2026: tabela bez zmian od 21.12.2026; strona konkursu M-ERA.NET 2027 podaje tylko zakończone konsultacje tematów, a w wyszukiwarce brak dat STAR Call 2027."
  },
  {
   "zrodlo": "FULBRIGHT",
@@ -53,6 +53,6 @@
   "tekst": "Komisja Fulbrighta – programy z trwającym naborem",
   "url": "https://fulbright.edu.pl/category/trwa-nabor",
   "wykryto": "2026-12-21",
-  "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 24.12.2026: bez zmian – ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28, wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
+  "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 28.12.2026: bez zmian – ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28, wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
  }
 ]

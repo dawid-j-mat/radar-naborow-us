@@ -60,5 +60,18 @@
   "odpowiedz": "skrócić próby dla niedostępnych serwerów i nie wysyłać maila po każdej przerwie Portalu F&T, dopiero gdy dane UE są starsze niż 48 godzin",
   "rozstrzygnieto": "2026-12-24",
   "zastosowano": "scripts/straznik_zrodel.py (serwer bez połączenia pomijany w danym przebiegu), .github/workflows/radar.yml (limit 25 min na strażnika, przerwa portalu nie kończy przebiegu błędem, alarm po 48 godzinach), agent/INSTRUKCJA.md (kroki 7, 14 i 15)"
+ },
+ {
+  "id": "2026-12-28-eit-i-kaskadowe",
+  "data": "2026-12-28",
+  "pytanie": "Czy nabory wspólnot EIT dopisywane do krajowe.csv (EIT HEI, FactoryX, EIT Urban Mobility), a może także granty kaskadowe z projektów Horyzontu Europa (np. NLnet GeoCommons), oznaczać jako strategiczne?",
+  "kontekst": "Zał. nr 11 do zarządzenia nr 113 Rektora UŚ wymienia projekty finansowane w ramach II i III filaru HE, a EIT należy do III filaru. Reguła strony zalicza tematy HORIZON-EIT z Portalu F&T do III filaru (strategiczne), ale nabory EIT dopisane do data/krajowe.csv (EIT-HEI-2026, EIT-FACTORYX-2026, EIT-URBAN-MOBILITY-2026) nie są oznaczone, a objaśnienie w data/programy_strategiczne.json wymienia w III filarze tylko EIC i ekosystemy innowacji. Granty kaskadowe (instytucja KASKADOWE) rozdzielają uczestnicy projektów HE, np. GeoCommons – projekt 101343848 z tematu HORIZON-CL6-2026-03-GOVERNANCE-06 (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/50134652) – albo NLnet Restack i CodeSupply; ustalenie z 23.12.2026 wyłącza sieci finansowane z HE, które nie są partnerstwami (QuantERA, M-ERA.NET).",
+  "opcje": [
+   "tak – nabory EIT",
+   "tak – nabory EIT i granty kaskadowe z projektów II i III filaru HE",
+   "nie – bez oznaczenia"
+  ],
+  "na_razie": "nabory EIT i granty kaskadowe bez oznaczenia, jak dotąd (także nowy KASKADOWE-NLNET-GEOCOMMONS)",
+  "status": "otwarte"
  }
 ]
