@@ -112,6 +112,34 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.gov.pl/web/ncbr/nawozy-mikrobiologiczne-produkowane-lokalnie-ruszyl-dodatkowy-nabor-w-przedsiewzieciu-pcp2",
+  "tekst": "Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "plik": "data/zrodla/fiszki/3419c8658cfd.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-29",
+  "zmieniono": "2026-12-29",
+  "skrot": "6fa52734aae104db",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.gov.pl/web/ncbr/addbiomas---ncbr-oglasza-dodatkowy-nabor-wnioskow-na-opracowanie-innowacyjnego-systemu-fermentacji-biomasy-niestandardowej2",
+  "tekst": "ADD biomas - NCBR ogłasza dodatkowy nabór wniosków na opracowanie innowacyjnego systemu fermentacji biomasy niestandardowej",
+  "rodzaj": "kolejka",
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "plik": "data/zrodla/fiszki/1790482af344.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-29",
+  "zmieniono": "2026-12-29",
+  "skrot": "28d3a3ec4bd19986",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
