@@ -7,6 +7,26 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Publicystyka Wywiady 29.12.2026 r. Dlaczego nie wpisać wszystkim szóstek?",
+   "url": "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Estoński sen, czyli kopalnia talentów",
+   "url": "https://www.frse.org.pl/aktualnosci/estonski-sen-czyli-kopalnia-talentow"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Jubileusz ludzi i idei",
+   "url": "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Sojusze z korzyścią dla edukacji",
+   "url": "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. To nie powrót, to nowy początek",
+   "url": "https://www.frse.org.pl/aktualnosci/to-nie-powrot-to-nowy-poczatek"
+  },
+  {
    "tekst": "Porady Wydarzenia 23.12.2026 r. Konferencja: Otwórz drzwi do Europy – opolski dzień z Erasmus+ i FRSE",
    "url": "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse"
   },
@@ -33,38 +53,23 @@
   {
    "tekst": "Wydarzenia 18.12.2026 r. Konferencja: Tu wykuwa się Erasmus+ 2027",
    "url": "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027"
-  },
-  {
-   "tekst": "Wydarzenia 17.12.2026 r. Zapraszamy na Forum Programu Erasmus+ i EKS!",
-   "url": "https://www.frse.org.pl/aktualnosci/zapraszamy-na-forum-programu-erasmus-i-eks"
-  },
-  {
-   "tekst": "Porady Wydarzenia 17.12.2026 r. Webinarium: Erasmus+ Edukacja szkolna, Akcja 2 – Europejskie partnerstwa na rzecz rozwoju szkół (KA240), konkurs 2027",
-   "url": "https://www.frse.org.pl/aktualnosci/webinarium-erasmus-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka2"
-  },
-  {
-   "tekst": "Porady Wydarzenia 16.12.2026 r. Webinaria Erasmus+: Edukacja szkolna, Akcja 2, konkurs 2027",
-   "url": "https://www.frse.org.pl/aktualnosci/webinaria-erasmus-edukacja-szkolna-akcja-2-konkurs-2027"
-  },
-  {
-   "tekst": "Wydarzenia 15.12.2026 r. Targi Study in Europe w Kanadzie – rejestracja dla uczelni otwarta",
-   "url": "https://www.frse.org.pl/aktualnosci/targi-study-in-europe-w-kanadzie-rejestracja-dla-uczelni-otwarta"
-  },
-  {
-   "tekst": "Bieżące Komunikaty 11.12.2026 r. Przerwa w działaniu systemów Erasmus+ i EKS od 23 grudnia do 4 stycznia",
-   "url": "https://www.frse.org.pl/aktualnosci/przerwa-w-dzialaniu-systemow-erasmus-i-eks-od-23-grudnia-do-4-stycznia"
   }
  ],
  "archiwum": [
   "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
+  "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek",
+  "https://www.frse.org.pl/aktualnosci/estonski-sen-czyli-kopalnia-talentow",
+  "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei",
   "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse",
   "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
   "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany",
   "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow",
   "https://www.frse.org.pl/aktualnosci/przerwa-w-dzialaniu-systemow-erasmus-i-eks-od-23-grudnia-do-4-stycznia",
   "https://www.frse.org.pl/aktualnosci/rozmowy-o-przyszlosci-umiedzynarodowienia-polskich-uczelni",
+  "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji",
   "https://www.frse.org.pl/aktualnosci/study-in-europe-zaprasza-na-kolejne-wydarzenia",
   "https://www.frse.org.pl/aktualnosci/targi-study-in-europe-w-kanadzie-rejestracja-dla-uczelni-otwarta",
+  "https://www.frse.org.pl/aktualnosci/to-nie-powrot-to-nowy-poczatek",
   "https://www.frse.org.pl/aktualnosci/umiejetnosci-dzis-i-jutro-spotkanie-w-warszawie",
   "https://www.frse.org.pl/aktualnosci/webinaria-erasmus-edukacja-szkolna-akcja-2-konkurs-2027",
   "https://www.frse.org.pl/aktualnosci/webinarium-erasmus-edukacja-szkolna-akcja-2-europejskie-partnerstwa-na-rzecz-rozwoju-szkol-ka2",

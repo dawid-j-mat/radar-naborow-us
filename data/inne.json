@@ -97,6 +97,14 @@
  },
  {
   "typ": "8",
+  "id": "CREA-CULT-2024-MME",
+  "tytul": "Music Moves Europe",
+  "status": "otwarty",
+  "termin": "2027-02-15T16:00:00.000+0000",
+  "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46255060"
+ },
+ {
+  "typ": "8",
   "id": "CERV-2024-CITIZENS-VALUES",
   "tytul": "Call for proposals for civil society organisations active on protecting and promoting Union values: call to intermediaries (giving financial support to third parties)",
   "status": "otwarty",
