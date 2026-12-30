@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/nauka/wiadomosci",
  "adres_koncowy": "https://www.gov.pl/web/nauka/wiadomosci",
  "status": 200,
- "sprawdzono": "2026-12-29",
+ "sprawdzono": "2026-12-30",
  "wersja_regul": 2,
  "linki": [
   {
@@ -25,6 +25,10 @@
   {
    "tekst": "Zapowiedzi prasowe",
    "url": "https://www.gov.pl/web/nauka/media"
+  },
+  {
+   "tekst": "Ponad 160 mln zł dodatkowego wsparcia dla polskiej nauki i szkolnictwa wyższego",
+   "url": "https://www.gov.pl/web/nauka/ponad-160-mln-zl-dodatkowego-wsparcia-dla-polskiej-nauki-i-szkolnictwa-wyzszego"
   },
   {
    "tekst": "Życzenia świąteczne",
@@ -61,10 +65,6 @@
   {
    "tekst": "Ponad 61 mln zł na rozwój polskich technologii półprzewodnikowych",
    "url": "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych"
-  },
-  {
-   "tekst": "Zwiększenie dotacji na stypendia i świadczenia dla studentów na rok 2026",
-   "url": "https://www.gov.pl/web/nauka/zwiekszenie-dotacji-na-stypendia-i-swiadczenia-dla-studentow-na-rok-2026"
   }
  ],
  "archiwum": [
@@ -96,6 +96,7 @@
   "https://www.gov.pl/web/nauka/polska-i-kanada-o-wspolpracy-naukowej-i-akademickiej",
   "https://www.gov.pl/web/nauka/polska-nauka-dla-innowacyjnej-gospodarki",
   "https://www.gov.pl/web/nauka/polska-nauka-w-dolinie-krzemowej-nowe-mozliwosci-wspolpracy-i-rozwoju-technologii",
+  "https://www.gov.pl/web/nauka/ponad-160-mln-zl-dodatkowego-wsparcia-dla-polskiej-nauki-i-szkolnictwa-wyzszego",
   "https://www.gov.pl/web/nauka/ponad-61-mln-zl-na-rozwoj-polskich-technologii-polprzewodnikowych",
   "https://www.gov.pl/web/nauka/powolania-nowych-czlonkow-rady-narodowego-centrum-nauki",
   "https://www.gov.pl/web/nauka/praca-w-mnisw",

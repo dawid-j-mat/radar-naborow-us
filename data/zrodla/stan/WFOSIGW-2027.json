@@ -3,7 +3,7 @@
  "adres": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
  "adres_koncowy": "https://wfosigw.katowice.pl/harmonogram-naborow-2027/",
  "status": 200,
- "sprawdzono": "2026-12-29",
+ "sprawdzono": "2026-12-30",
  "wersja_regul": 2,
  "linki": [
   {
@@ -267,10 +267,6 @@
    "url": "https://wfosigw.katowice.pl/nabory/ee-41"
   },
   {
-   "tekst": "Jednorazowe publikacje propagujące ochronę środowiska i gospodarkę wodną.",
-   "url": "https://wfosigw.katowice.pl/nabory/ee-52"
-  },
-  {
    "tekst": "Działania związane z realizacją celów ochrony oraz zachowaniem przedmiotów ochrony obowiązujących w rezerwatach przyrody, parkach krajobrazowych, obszarach chronionego krajobrazu, użytkach ekologicznych, stanowiskach dokumentacyjnych, zespo",
    "url": "https://wfosigw.katowice.pl/nabory/op-11"
   },
@@ -309,10 +305,6 @@
   {
    "tekst": "Zapobieganie wprowadzaniu do środowiska i przeciwdziałanie rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych.",
    "url": "https://wfosigw.katowice.pl/nabory/op-42"
-  },
-  {
-   "tekst": "Zakładanie mini ogrodów botanicznych, mini arboretów przy placówkach, w których prowadzona jest edukacja ekologiczna.",
-   "url": "https://wfosigw.katowice.pl/nabory/op-51"
   },
   {
    "tekst": "Profilaktyka dzieci chorych lub zagrożonych schorzeniami związanymi z zanieczyszczeniem środowiska, realizowana w trakcie wyjazdów.",

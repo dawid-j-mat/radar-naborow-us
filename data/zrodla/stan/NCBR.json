@@ -3,7 +3,7 @@
  "adres": "https://www.gov.pl/web/ncbr",
  "adres_koncowy": "https://www.gov.pl/web/ncbr",
  "status": 200,
- "sprawdzono": "2026-12-29",
+ "sprawdzono": "2026-12-30",
  "wersja_regul": 2,
  "linki": [
   {
@@ -51,16 +51,16 @@
    "url": "https://asystentprojektu.ncbr.gov.pl"
   },
   {
-   "tekst": "Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP",
-   "url": "https://www.gov.pl/web/ncbr/nawozy-mikrobiologiczne-produkowane-lokalnie-ruszyl-dodatkowy-nabor-w-przedsiewzieciu-pcp2"
-  },
-  {
-   "tekst": "ADD biomass - NCBR ogłasza dodatkowy nabór wniosków na opracowanie innowacyjnego systemu fermentacji biomasy niestandardowej",
-   "url": "https://www.gov.pl/web/ncbr/addbiomas---ncbr-oglasza-dodatkowy-nabor-wnioskow-na-opracowanie-innowacyjnego-systemu-fermentacji-biomasy-niestandardowej2"
+   "tekst": "Aktualizacja dokumentacji konkursowej AGROSTRATEG II – wydłużenie naboru wniosków",
+   "url": "https://www.gov.pl/web/ncbr/aktualizacja-dokumentacji-konkursowej-agrostrateg-ii--wydluzenie-naboru-wnioskow2"
   },
   {
    "tekst": "Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku!",
    "url": "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku"
+  },
+  {
+   "tekst": "Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP",
+   "url": "https://www.gov.pl/web/ncbr/nawozy-mikrobiologiczne-produkowane-lokalnie-ruszyl-dodatkowy-nabor-w-przedsiewzieciu-pcp2"
   },
   {
    "tekst": "Wiedza Rozwijaj swoją wiedzę i twórz nowe rozwiązania. Poznaj raporty, analizy oraz komentarze ekspertów na temat innowacji w Polsce.",
@@ -114,6 +114,7 @@
   "https://kontakt.ncbr.gov.pl",
   "https://www.gov.pl/web/ncbr/200-mln-zl-na-innowacje-dla-polskiego-rolnictwa-ncbr-oglasza-nowy-konkurs-w-programie-agrostrateg",
   "https://www.gov.pl/web/ncbr/addbiomas---ncbr-oglasza-dodatkowy-nabor-wnioskow-na-opracowanie-innowacyjnego-systemu-fermentacji-biomasy-niestandardowej2",
+  "https://www.gov.pl/web/ncbr/aktualizacja-dokumentacji-konkursowej-agrostrateg-ii--wydluzenie-naboru-wnioskow2",
   "https://www.gov.pl/web/ncbr/eksperci-ncbr-zaprezentowali-oferte-dla-start-upow",
   "https://www.gov.pl/web/ncbr/fundusze-europejskie",
   "https://www.gov.pl/web/ncbr/fundusze-europejskie-w-nowych-formulach-br",

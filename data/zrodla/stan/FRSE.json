@@ -3,9 +3,33 @@
  "adres": "https://www.frse.org.pl/aktualnosci",
  "adres_koncowy": "https://www.frse.org.pl/aktualnosci",
  "status": 200,
- "sprawdzono": "2026-12-29",
+ "sprawdzono": "2026-12-30",
  "wersja_regul": 2,
  "linki": [
+  {
+   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Nauczyciele zapalają latarnie",
+   "url": "https://www.frse.org.pl/aktualnosci/nauczyciele-zapalaja-latarnie"
+  },
+  {
+   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Kto dźwiga Erasmusa?",
+   "url": "https://www.frse.org.pl/aktualnosci/kto-dzwiga-erasmusa"
+  },
+  {
+   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Polsko-litewskie źródła sztuki",
+   "url": "https://www.frse.org.pl/aktualnosci/polsko-litewskie-zrodla-sztuki"
+  },
+  {
+   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Drony nad polem",
+   "url": "https://www.frse.org.pl/aktualnosci/drony-nad-polem"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Siła wsparcia rówieśniczego",
+   "url": "https://www.frse.org.pl/aktualnosci/sila-wsparcia-rowiesniczego"
+  },
+  {
+   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Fach na miarę świata",
+   "url": "https://www.frse.org.pl/aktualnosci/fach-na-miare-swiata"
+  },
   {
    "tekst": "Publicystyka Wywiady 29.12.2026 r. Dlaczego nie wpisać wszystkim szóstek?",
    "url": "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek"
@@ -29,43 +53,25 @@
   {
    "tekst": "Porady Wydarzenia 23.12.2026 r. Konferencja: Otwórz drzwi do Europy – opolski dzień z Erasmus+ i FRSE",
    "url": "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse"
-  },
-  {
-   "tekst": "Wydarzenia 23.12.2026 r. Pierwsze posiedzenie Komitetu Sterującego w projekcie „Edukacja Klimatyczna dla Zmiany”",
-   "url": "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany"
-  },
-  {
-   "tekst": "Wydarzenia 23.12.2026 r. Za nami konferencja inaugurująca projekt „Edukacja Klimatyczna dla Zmiany”",
-   "url": "https://www.frse.org.pl/aktualnosci/za-nami-konferencja-inaugurujaca-projekt-edukacja-klimatyczna-dla-zmiany"
-  },
-  {
-   "tekst": "22.12.2026 r. Wesołych Świąt ✨",
-   "url": "https://www.frse.org.pl/aktualnosci/wesolych-swiat-"
-  },
-  {
-   "tekst": "Konkursy 40 lat Erasmus+ 22.12.2026 r. 40 lat Erasmus+. 4 konkursy, miliony historii!",
-   "url": "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii"
-  },
-  {
-   "tekst": "Komunikaty 18.12.2026 r. Wsparcie dla dzieci w trudnej sytuacji – nabór do nowej inicjatywy KE",
-   "url": "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke"
-  },
-  {
-   "tekst": "Wydarzenia 18.12.2026 r. Konferencja: Tu wykuwa się Erasmus+ 2027",
-   "url": "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027"
   }
  ],
  "archiwum": [
   "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
   "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek",
+  "https://www.frse.org.pl/aktualnosci/drony-nad-polem",
   "https://www.frse.org.pl/aktualnosci/estonski-sen-czyli-kopalnia-talentow",
+  "https://www.frse.org.pl/aktualnosci/fach-na-miare-swiata",
   "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei",
   "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse",
   "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
+  "https://www.frse.org.pl/aktualnosci/kto-dzwiga-erasmusa",
+  "https://www.frse.org.pl/aktualnosci/nauczyciele-zapalaja-latarnie",
   "https://www.frse.org.pl/aktualnosci/pierwsze-posiedzenie-komitetu-sterujacego-w-projekcie-edukacja-klimatyczna-dla-zmiany",
   "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow",
+  "https://www.frse.org.pl/aktualnosci/polsko-litewskie-zrodla-sztuki",
   "https://www.frse.org.pl/aktualnosci/przerwa-w-dzialaniu-systemow-erasmus-i-eks-od-23-grudnia-do-4-stycznia",
   "https://www.frse.org.pl/aktualnosci/rozmowy-o-przyszlosci-umiedzynarodowienia-polskich-uczelni",
+  "https://www.frse.org.pl/aktualnosci/sila-wsparcia-rowiesniczego",
   "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji",
   "https://www.frse.org.pl/aktualnosci/study-in-europe-zaprasza-na-kolejne-wydarzenia",
   "https://www.frse.org.pl/aktualnosci/targi-study-in-europe-w-kanadzie-rejestracja-dla-uczelni-otwarta",
