@@ -7,6 +7,14 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Publicystyka Porady 30.12.2026 r. Jak dogadać się w zespole",
+   "url": "https://www.frse.org.pl/aktualnosci/jak-dogadac-sie-w-zespole"
+  },
+  {
+   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Człowiek nie działa w próźni",
+   "url": "https://www.frse.org.pl/aktualnosci/czlowiek-nie-dziala-w-prozni"
+  },
+  {
    "tekst": "Publicystyka Inspiracje 30.12.2026 r. Nauczyciele zapalają latarnie",
    "url": "https://www.frse.org.pl/aktualnosci/nauczyciele-zapalaja-latarnie"
   },
@@ -45,22 +53,16 @@
   {
    "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Sojusze z korzyścią dla edukacji",
    "url": "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji"
-  },
-  {
-   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. To nie powrót, to nowy początek",
-   "url": "https://www.frse.org.pl/aktualnosci/to-nie-powrot-to-nowy-poczatek"
-  },
-  {
-   "tekst": "Porady Wydarzenia 23.12.2026 r. Konferencja: Otwórz drzwi do Europy – opolski dzień z Erasmus+ i FRSE",
-   "url": "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse"
   }
  ],
  "archiwum": [
   "https://www.frse.org.pl/aktualnosci/40-lat-erasmus-4-konkursy-miliony-historii",
+  "https://www.frse.org.pl/aktualnosci/czlowiek-nie-dziala-w-prozni",
   "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek",
   "https://www.frse.org.pl/aktualnosci/drony-nad-polem",
   "https://www.frse.org.pl/aktualnosci/estonski-sen-czyli-kopalnia-talentow",
   "https://www.frse.org.pl/aktualnosci/fach-na-miare-swiata",
+  "https://www.frse.org.pl/aktualnosci/jak-dogadac-sie-w-zespole",
   "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei",
   "https://www.frse.org.pl/aktualnosci/konferencja-otworz-drzwi-do-europy-opolski-dzien-z-erasmus-i-frse",
   "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",

@@ -167,6 +167,14 @@
    "url": "https://educationUSA.pl"
   },
   {
+   "tekst": "Patronaty i partnerstwa",
+   "url": "https://fulbright.edu.pl/category/wspolpraca"
+  },
+  {
+   "tekst": "Erasmus Bez Tajemnic – Beyond Limits",
+   "url": "https://fulbright.edu.pl/erasmus-bez-tajemnic-beyond-limits"
+  },
+  {
    "tekst": "Aktualności",
    "url": "https://fulbright.edu.pl/category/aktualnosci"
   },
@@ -181,10 +189,6 @@
   {
    "tekst": "Trwa nabór",
    "url": "https://fulbright.edu.pl/category/trwa-nabor"
-  },
-  {
-   "tekst": "Patronaty i partnerstwa",
-   "url": "https://fulbright.edu.pl/category/wspolpraca"
   },
   {
    "tekst": "TEDxSGH – TABOO: Beyond The Obvious",
@@ -205,14 +209,6 @@
   {
    "tekst": "Maria Narożna",
    "url": "https://fulbright.edu.pl/maria-narozna"
-  },
-  {
-   "tekst": "Wydarzenia",
-   "url": "https://fulbright.edu.pl/category/wydarzenia"
-  },
-  {
-   "tekst": "Fulbright na Śląskim Festiwalu Nauki",
-   "url": "https://fulbright.edu.pl/slaski-festiwal-nauki-2026"
   }
  ],
  "archiwum": [
@@ -237,6 +233,7 @@
   "https://fulbright.edu.pl/category/wydarzenia",
   "https://fulbright.edu.pl/dla-instytucji",
   "https://fulbright.edu.pl/dokumenty",
+  "https://fulbright.edu.pl/erasmus-bez-tajemnic-beyond-limits",
   "https://fulbright.edu.pl/eta",
   "https://fulbright.edu.pl/fulbright-buddies",
   "https://fulbright.edu.pl/fulbright-talks",

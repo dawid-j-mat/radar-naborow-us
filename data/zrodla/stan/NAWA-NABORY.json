@@ -127,24 +127,52 @@
    "url": "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone"
   },
   {
-   "tekst": "Zawacka NAWA – nabór na wyjazdy w roku akademickim 2027/2028",
-   "url": "https://nawa.gov.pl/trwajace-2/zawacka-nawa-nabor-na-wyjazdy-w-roku-akademickim-2027-2028"
+   "tekst": "Lektorzy NAWA - nabór otwarty",
+   "url": "https://nawa.gov.pl/trwajace-2/lektorzy-nawa-nabor-otwarty"
   },
   {
-   "tekst": "Partnerstwa strategiczne – nabór 2026",
-   "url": "https://nawa.gov.pl/trwajace-2/partnerstwa-strategiczne-nabor-2026"
+   "tekst": "Sieć NAWA-EURAXESS – nabór uzupełniający",
+   "url": "https://nawa.gov.pl/trwajace-2/siec-nawa-euraxess-nabor-uzupelniajacy"
   },
   {
-   "tekst": "Ogłoszenie nr 33/2026 z dnia 18 listopada 2026 r. o naborze – Partnerstwa strategiczne – nabór 2026",
-   "url": "https://nawa.gov.pl/images/2026/Partnerstwa-Strategiczne-11.2026/Ogloszenie-PST-2026.pdf"
+   "tekst": "Program Lektorzy",
+   "url": "https://nawa.gov.pl/trwajace-2/program-lektorzy"
   },
   {
-   "tekst": "TOP200 im. Weigla – drugi nabór",
-   "url": "https://nawa.gov.pl/trwajace-2/top200-im-weigla-drugi-nabor"
+   "tekst": "Program stypendialny dla Polonii",
+   "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-dla-polonii"
   },
   {
-   "tekst": "NAWA PRELUDIUM BIS 2-5",
-   "url": "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5"
+   "tekst": "Program Nowoczesna Promocja Zagraniczna",
+   "url": "https://nawa.gov.pl/trwajace-2/program-nowoczesna-promocja-zagraniczna"
+  },
+  {
+   "tekst": "Program Stypendialny im. Stefana Banacha",
+   "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-stefana-banacha"
+  },
+  {
+   "tekst": "Polskie Powroty",
+   "url": "https://nawa.gov.pl/trwajace-2/polskie-powroty"
+  },
+  {
+   "tekst": "Program stypendialny im. Ignacego Łukasiewicza",
+   "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-ignacego-lukasiewicza"
+  },
+  {
+   "tekst": "Letnie kursy języka i kultury polskiej",
+   "url": "https://nawa.gov.pl/trwajace-2/letnie-kursy-jezyka-i-kultury-polskiej"
+  },
+  {
+   "tekst": "Program imienia Bekkera",
+   "url": "https://nawa.gov.pl/trwajace-2/program-imienia-bekkera"
+  },
+  {
+   "tekst": "Następny",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=10"
+  },
+  {
+   "tekst": "Koniec",
+   "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=230"
   }
  ],
  "archiwum": [
@@ -154,6 +182,8 @@
   "https://nawa.gov.pl/bip/informacja-o-skargach-i-wnioskach",
   "https://nawa.gov.pl/bip/instrukcja-korzystania-z-bip-nawa",
   "https://nawa.gov.pl/bip/majatek-nawa",
+  "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=10",
+  "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=230",
   "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone",
   "https://nawa.gov.pl/bip/nabory-do-programow/ogloszenia-wynikow-naborow",
   "https://nawa.gov.pl/bip/nabory-do-programow/zmiana-ogloszenia-18-24",
@@ -178,10 +208,20 @@
   "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/harmonogram-naborow",
   "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/programy",
   "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/trwajace",
+  "https://nawa.gov.pl/trwajace-2/lektorzy-nawa-nabor-otwarty",
+  "https://nawa.gov.pl/trwajace-2/letnie-kursy-jezyka-i-kultury-polskiej",
   "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5",
   "https://nawa.gov.pl/trwajace-2/partnerstwa-strategiczne-nabor-2026",
+  "https://nawa.gov.pl/trwajace-2/polskie-powroty",
   "https://nawa.gov.pl/trwajace-2/polskie-powroty-2026",
+  "https://nawa.gov.pl/trwajace-2/program-imienia-bekkera",
+  "https://nawa.gov.pl/trwajace-2/program-lektorzy",
+  "https://nawa.gov.pl/trwajace-2/program-nowoczesna-promocja-zagraniczna",
+  "https://nawa.gov.pl/trwajace-2/program-stypendialny-dla-polonii",
+  "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-ignacego-lukasiewicza",
+  "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-stefana-banacha",
   "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone",
+  "https://nawa.gov.pl/trwajace-2/siec-nawa-euraxess-nabor-uzupelniajacy",
   "https://nawa.gov.pl/trwajace-2/top200-im-weigla-drugi-nabor",
   "https://nawa.gov.pl/trwajace-2/zawacka-nawa-nabor-na-wyjazdy-w-roku-akademickim-2027-2028"
  ]
