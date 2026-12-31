@@ -5,7 +5,7 @@
   "tekst": "Strategiczna Czwórka NAWA",
   "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
   "wykryto": "2026-12-07",
-  "uwaga": "Wiadomo: program NAWA dla polskich uczelni – współpraca z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); aktualność NAWA z 30.09.2026 zapowiadała ogłoszenie na grudzień 2026 r., plan działania NAWA na 2026 r. – 9 beneficjentów i 12 mln zł, a harmonogram portalu MNiSW podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Brakuje: ogłoszenia NAWA (otwarcie, termin, godzina, kwoty na projekt). Gdzie szukać: listy NAWA i NAWA-NABORY – ogłoszenie pojawi się jako nowy link. Sprawdzono 28.12.2026: fiszka bez zmian od 23.12.2026; ogłoszenia nadal nie ma na liście naborów trwających NAWA (stan z 27.12.2026) ani w wyszukiwarce."
+  "uwaga": "Wiadomo: program NAWA dla polskich uczelni – współpraca z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); aktualność NAWA z 30.09.2026 zapowiadała ogłoszenie na grudzień 2026 r., plan działania NAWA na 2026 r. – 9 beneficjentów i 12 mln zł, a harmonogram portalu MNiSW podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Brakuje: ogłoszenia NAWA (otwarcie, termin, godzina, kwoty na projekt). Gdzie szukać: listy NAWA i NAWA-NABORY – ogłoszenie pojawi się jako nowy link. Sprawdzono 31.12.2026: fiszka bez zmian od 23.12.2026 (automat sprawdził ją 30.12.2026); ogłoszenia nadal nie ma wśród naborów trwających NAWA (lista w serwisie programów NAWA z 31.12.2026 i ostatnia strona listy w BIP z 30.12.2026), w aktualnościach NAWA ani w wyszukiwarce."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -13,7 +13,7 @@
   "tekst": "Konkurs EEA SGS 2027",
   "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
   "wykryto": "2026-12-10",
-  "uwaga": "Wiadomo: Fundusze EOG, program Badania stosowane i innowacje – wsparcie naukowczyń na wczesnym etapie kariery (młody naukowiec w rozumieniu ustawy) w naukach inżynieryjno-technicznych; wnioskuje organizacja badawcza z Polski, 200–400 tys. EUR na projekt, 24 miesiące, budżet 15 mln EUR; „nabór planowany w I kwartale 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json). Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026, więc fiszka jest z 15.12.2026; angielska wersja strony NCBR (z wyszukiwarki) nadal podaje tylko „Call launch planned for Q1 2027”."
+  "uwaga": "Wiadomo: Fundusze EOG, program Badania stosowane i innowacje – wsparcie naukowczyń na wczesnym etapie kariery (młody naukowiec w rozumieniu ustawy) w naukach inżynieryjno-technicznych; wnioskuje organizacja badawcza z Polski, 200–400 tys. EUR na projekt, 24 miesiące, budżet 15 mln EUR; „nabór planowany w I kwartale 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json). Sprawdzono 31.12.2026: automat znów łączy się z gov.pl i odczytał stronę 30.12.2026 – treść bez zmian od 15.12.2026 („nabór planowany w I kwartale 2027 r.”); źródło NCBR-EOG bez nowych linków."
  },
  {
   "zrodlo": "NCBR-EOG",
@@ -21,7 +21,7 @@
   "tekst": "Konkurs EEA ValoRISE",
   "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
   "wykryto": "2026-12-10",
-  "uwaga": "Wiadomo: Fundusze EOG – waloryzacja wiedzy, umiędzynarodowienie i transfer wyników badań (dla naukowców, administracji badań, centrów transferu technologii); wnioskuje organizacja badawcza z Polski, do 100 tys. EUR na projekt, do 24 miesięcy, budżet ok. 3,09 mln EUR; „nabór planowany w 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony. Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026; angielska wersja strony NCBR (z wyszukiwarki) nadal podaje „Call launch planned for 2027”."
+  "uwaga": "Wiadomo: Fundusze EOG – waloryzacja wiedzy, umiędzynarodowienie i transfer wyników badań (dla naukowców, administracji badań, centrów transferu technologii); wnioskuje organizacja badawcza z Polski, do 100 tys. EUR na projekt, do 24 miesięcy, budżet ok. 3,09 mln EUR; „nabór planowany w 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony. Sprawdzono 31.12.2026: automat odczytał stronę 30.12.2026 – treść bez zmian od 14.12.2026 („nabór planowany w 2027 r.”); źródło NCBR-EOG bez nowych linków."
  },
  {
   "zrodlo": "ABM",
@@ -29,7 +29,7 @@
   "tekst": "ABM/2027/1 – otwarty konkurs na niekomercyjne badania kliniczne",
   "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
   "wykryto": "2026-12-17",
-  "uwaga": "Wiadomo: strona „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”; plan ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane od I do IV kwartału. Brakuje: dat i wnioskodawców. Gdzie szukać: fiszka tej strony i źródło ABM. Sprawdzono 28.12.2026: bez zmian (fiszka z 17.12.2026, automat sprawdził stronę 27.12.2026), w wyszukiwarce brak ogłoszenia ABM/2027/1."
+  "uwaga": "Wiadomo: strona „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”; plan ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane od I do IV kwartału. Brakuje: dat i wnioskodawców. Gdzie szukać: fiszka tej strony i źródło ABM. Sprawdzono 31.12.2026: bez zmian (fiszka z 17.12.2026, automat sprawdził stronę 30.12.2026 – nadal „Więcej informacji wkrótce”), w wyszukiwarce brak ogłoszenia ABM/2027/1."
  },
  {
   "zrodlo": "MNISW-NPRH",
@@ -37,7 +37,7 @@
   "tekst": "Nauka dla Rozwoju Społeczeństwa – strona programu MNiSW",
   "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
   "wykryto": "2026-12-17",
-  "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 28.12.2026: automat nie łączy się z gov.pl od 23.12.2026 (fiszka z 17.12.2026); w wyszukiwarce brak komunikatu o wznowieniu naboru."
+  "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 31.12.2026: automat znów łączy się z gov.pl i odczytał stronę 30.12.2026 – bez zmian od 17.12.2026; w wyszukiwarce brak komunikatu o wznowieniu naboru."
  },
  {
   "zrodlo": "NCN-WIELOSTRONNE",
@@ -45,7 +45,7 @@
   "tekst": "NCN – harmonogram konkursów wielostronnych na 2027 r. (tabela)",
   "url": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
   "wykryto": "2026-12-21",
-  "uwaga": "Dopisano z tej strony QuantERA Call 2027 (dokładne daty) i M-ERA.NET 4 Call 2027 (tylko miesiące – dni według 2026 r.). Czekają na dokładne daty: STAR Call 2027 (partnerstwo Social Transformations and Resilience: ogłoszenie w październiku 2027 r., wnioski wstępne w styczniu, pełne w czerwcu 2028 r.) oraz RCH Call 2028 i OHAMR Call 2028 (miesiące w fiszce częściowo nieczytelne, bo powtórzone komórki tabeli są pominięte). Gdy NCN poda dni, dopisać te konkursy i poprawić M-ERA.NET 4. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json) i strony sieci. Sprawdzono 28.12.2026: tabela bez zmian od 21.12.2026; strona konkursu M-ERA.NET 2027 podaje tylko zakończone konsultacje tematów, a w wyszukiwarce brak dat STAR Call 2027."
+  "uwaga": "Dopisano z tej strony QuantERA Call 2027 (dokładne daty) i M-ERA.NET 4 Call 2027 (tylko miesiące – dni według 2026 r.). Czekają na dokładne daty: STAR Call 2027 (partnerstwo Social Transformations and Resilience: ogłoszenie w październiku 2027 r., wnioski wstępne w styczniu, pełne w czerwcu 2028 r.) oraz RCH Call 2028 i OHAMR Call 2028 (miesiące w fiszce częściowo nieczytelne, bo powtórzone komórki tabeli są pominięte). Gdy NCN poda dni, dopisać te konkursy i poprawić M-ERA.NET 4. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json) i strony sieci. Sprawdzono 31.12.2026: tabela bez zmian od 21.12.2026 (automat sprawdził ją 30.12.2026)."
  },
  {
   "zrodlo": "FULBRIGHT",
@@ -53,264 +53,14 @@
   "tekst": "Komisja Fulbrighta – programy z trwającym naborem",
   "url": "https://fulbright.edu.pl/category/trwa-nabor",
   "wykryto": "2026-12-21",
-  "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 28.12.2026: bez zmian – ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28, wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Wesołych Świąt Bożego Narodzenia i Szczęśliwego Nowego Roku!",
-  "url": "https://www.gov.pl/web/ncbr/wesolych-swiat-bozego-narodzenia-i-szczesliwego-nowego-roku",
-  "wykryto": "2026-12-28"
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP",
-  "url": "https://www.gov.pl/web/ncbr/nawozy-mikrobiologiczne-produkowane-lokalnie-ruszyl-dodatkowy-nabor-w-przedsiewzieciu-pcp2",
-  "wykryto": "2026-12-29"
+  "uwaga": "Stały podgląd zamiast źródła: strony programów Fulbrighta mają stałe adresy i są w menu, więc strażnik nie zgłasza otwarcia naboru – pokazuje je ta lista (pole „zmieniono” w spis.json). Stan z 31.12.2026 (fiszka sprawdzona 30.12.2026): bez zmian – ETA 2027-28, Specialist 2027-28 i BioLAB 2027-28, wszystkie są w krajowe.csv. Przy każdym przeglądzie porównać listę z krajowe.csv i dopisać nowe programy, np. nabory na wyjazdy do USA."
  },
  {
   "zrodlo": "NCBR",
   "instytucja": "NCBR",
   "tekst": "ADD biomas - NCBR ogłasza dodatkowy nabór wniosków na opracowanie innowacyjnego systemu fermentacji biomasy niestandardowej",
   "url": "https://www.gov.pl/web/ncbr/addbiomas---ncbr-oglasza-dodatkowy-nabor-wnioskow-na-opracowanie-innowacyjnego-systemu-fermentacji-biomasy-niestandardowej2",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wywiady 29.12.2026 r. Dlaczego nie wpisać wszystkim szóstek?",
-  "url": "https://www.frse.org.pl/aktualnosci/dlaczego-nie-wpisac-wszystkim-szostek",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Estoński sen, czyli kopalnia talentów",
-  "url": "https://www.frse.org.pl/aktualnosci/estonski-sen-czyli-kopalnia-talentow",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Jubileusz ludzi i idei",
-  "url": "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Sojusze z korzyścią dla edukacji",
-  "url": "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. To nie powrót, to nowy początek",
-  "url": "https://www.frse.org.pl/aktualnosci/to-nie-powrot-to-nowy-poczatek",
-  "wykryto": "2026-12-29"
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "Aktualizacja dokumentacji konkursowej AGROSTRATEG II – wydłużenie naboru wniosków",
-  "url": "https://www.gov.pl/web/ncbr/aktualizacja-dokumentacji-konkursowej-agrostrateg-ii--wydluzenie-naboru-wnioskow2",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "MNISW",
-  "instytucja": "MNISW",
-  "tekst": "Ponad 160 mln zł dodatkowego wsparcia dla polskiej nauki i szkolnictwa wyższego",
-  "url": "https://www.gov.pl/web/nauka/ponad-160-mln-zl-dodatkowego-wsparcia-dla-polskiej-nauki-i-szkolnictwa-wyzszego",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Inspiracje 30.12.2026 r. Nauczyciele zapalają latarnie",
-  "url": "https://www.frse.org.pl/aktualnosci/nauczyciele-zapalaja-latarnie",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Inspiracje 30.12.2026 r. Kto dźwiga Erasmusa?",
-  "url": "https://www.frse.org.pl/aktualnosci/kto-dzwiga-erasmusa",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Inspiracje 30.12.2026 r. Polsko-litewskie źródła sztuki",
-  "url": "https://www.frse.org.pl/aktualnosci/polsko-litewskie-zrodla-sztuki",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Inspiracje 30.12.2026 r. Drony nad polem",
-  "url": "https://www.frse.org.pl/aktualnosci/drony-nad-polem",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Siła wsparcia rówieśniczego",
-  "url": "https://www.frse.org.pl/aktualnosci/sila-wsparcia-rowiesniczego",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Fach na miarę świata",
-  "url": "https://www.frse.org.pl/aktualnosci/fach-na-miare-swiata",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA",
-  "instytucja": "NAWA",
-  "tekst": "Partnerstwa Strategiczne NAWA – nabór 2026",
-  "url": "https://nawa.gov.pl/nawa/aktualnosci/partnerstwa-strategiczne-nawa-nabor-2026",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Lektorzy NAWA - nabór otwarty",
-  "url": "https://nawa.gov.pl/trwajace-2/lektorzy-nawa-nabor-otwarty",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Sieć NAWA-EURAXESS – nabór uzupełniający",
-  "url": "https://nawa.gov.pl/trwajace-2/siec-nawa-euraxess-nabor-uzupelniajacy",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program Lektorzy",
-  "url": "https://nawa.gov.pl/trwajace-2/program-lektorzy",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program stypendialny dla Polonii",
-  "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-dla-polonii",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program Nowoczesna Promocja Zagraniczna",
-  "url": "https://nawa.gov.pl/trwajace-2/program-nowoczesna-promocja-zagraniczna",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program Stypendialny im. Stefana Banacha",
-  "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-stefana-banacha",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Polskie Powroty",
-  "url": "https://nawa.gov.pl/trwajace-2/polskie-powroty",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program stypendialny im. Ignacego Łukasiewicza",
-  "url": "https://nawa.gov.pl/trwajace-2/program-stypendialny-im-ignacego-lukasiewicza",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Letnie kursy języka i kultury polskiej",
-  "url": "https://nawa.gov.pl/trwajace-2/letnie-kursy-jezyka-i-kultury-polskiej",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Program imienia Bekkera",
-  "url": "https://nawa.gov.pl/trwajace-2/program-imienia-bekkera",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Następny",
-  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=10",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "Koniec",
-  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace?start=230",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FULBRIGHT",
-  "instytucja": "Fulbright",
-  "tekst": "Erasmus Bez Tajemnic – Beyond Limits",
-  "url": "https://fulbright.edu.pl/erasmus-bez-tajemnic-beyond-limits",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Porady 30.12.2026 r. Jak dogadać się w zespole",
-  "url": "https://www.frse.org.pl/aktualnosci/jak-dogadac-sie-w-zespole",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "FRSE",
-  "instytucja": "FRSE",
-  "tekst": "Publicystyka Inspiracje 30.12.2026 r. Człowiek nie działa w próźni",
-  "url": "https://www.frse.org.pl/aktualnosci/czlowiek-nie-dziala-w-prozni",
-  "wykryto": "2026-12-30"
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "NAWA – nabory trwające (strona w serwisie programów NAWA)",
-  "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/trwajace",
-  "wykryto": "2026-12-31",
-  "uwaga": "strona pomocnicza do: NAWA – nabory trwające (BIP). Od 30.12.2026 lista w BIP zaczyna się od naborów z 2018 r., a bieżące (Partnerstwa strategiczne, Zawacka, TOP200) są dopiero na ostatniej stronie (?start=230) – sprawdzić, czy ta strona pokazuje bieżące nabory na początku i może zastąpić adres źródła NAWA-NABORY w zrodla.csv."
- },
- {
-  "zrodlo": "NAWA-NABORY",
-  "instytucja": "NAWA",
-  "tekst": "NAWA – programy (druga strona z menu „Nabory trwające”)",
-  "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/programy",
-  "wykryto": "2026-12-31",
-  "uwaga": "strona pomocnicza do: NAWA – nabory trwające (BIP) – jak wyżej: kandydat na nowy adres źródła NAWA-NABORY."
- },
- {
-  "zrodlo": "WFOSIGW-2027",
-  "instytucja": "WFOSIGW",
-  "tekst": "WFOŚiGW w Katowicach – harmonogram naborów 2027 (terminy programów dla uczelni)",
-  "url": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
-  "wykryto": "2026-12-31",
-  "szukaj": "laborator|ekspertyz|magistersk|rozpraw|ciągły od",
-  "uwaga": "strona pomocnicza do: wiersze WFOSIGW-LABORATORIA-2027, WFOSIGW-EKSPERTYZY-2027 i WFOSIGW-PRACE-2027 – w fiszce z 30.12.2026 pojawił się wpis „nabór ciągły od 1.03.2027”, a wyciąg nie pokazuje, którego programu dotyczą daty z tabeli."
- },
- {
-  "zrodlo": "NCBR",
-  "instytucja": "NCBR",
-  "tekst": "PCP „Modułowa stacja do produkcji nawozów mikrobiologicznych” – dodatkowy nabór na Platformie Zakupowej NCBR",
-  "url": "https://platformazakupowa.pl/transakcja/1432103",
-  "wykryto": "2026-12-31",
-  "szukaj": "uczeln|organizacj\\w* badawcz|konsorcj|15\\.01\\.2027|15 stycznia 2027",
-  "uwaga": "strona pomocnicza do: Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP (odnośnik z fiszki) – potwierdzić w regulaminie termin i to, że wykonawcą może być uczelnia."
+  "wykryto": "2026-12-29",
+  "uwaga": "Wiadomo: tytuł aktualności NCBR z 29.12.2026 zapowiada dodatkowy nabór wniosków na opracowanie innowacyjnego systemu fermentacji biomasy niestandardowej – to zamówienie przedkomercyjne (PCP) „Anaerobic Digestion of Difficult Biomass (ADDBiomass)” z projektu „Innowacyjne zamówienia publiczne” (w czerwcu 2026 r. NCBR szukało do niego partnera publicznego). Brakuje: treści ogłoszenia – adres z kolejki przekierowuje na stronę główną gov.pl (fiszka z 29.12.2026, ponownie sprawdzona przez automat 31.12.2026), aktualności nie ma już na stronie głównej NCBR (stan z 31.12.2026), a wyszukiwarka jej nie zna; nie wiadomo, do kiedy przyjmowane są wnioski. Gdzie szukać: strona główna i aktualności NCBR (nowy adres trafi do kolejki sam) oraz postępowania NCBR na Platformie Zakupowej. Sprawdzono 31.12.2026."
  }
 ]
