@@ -140,6 +140,20 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.frse.org.pl/aktualnosci/wyniki-erasmus-mlodziez-akcja-1-konkurs-2026-runda-ii",
+  "tekst": "Komunikaty 31.12.2026 r. Wyniki: Erasmus+ Młodzież, Akcja 1, konkurs 2026 – runda II",
+  "rodzaj": "kolejka",
+  "zrodlo": "FRSE",
+  "instytucja": "FRSE",
+  "plik": "data/zrodla/fiszki/091f58ba0f23.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-31",
+  "zmieniono": "2026-12-31",
+  "skrot": "23d83a936fd25314",
+  "status": 200,
+  "dokumenty": 1
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",

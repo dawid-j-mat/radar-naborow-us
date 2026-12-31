@@ -7,6 +7,10 @@
  "wersja_regul": 2,
  "linki": [
   {
+   "tekst": "Komunikaty 31.12.2026 r. Wyniki: Erasmus+ Młodzież, Akcja 1, konkurs 2026 – runda II",
+   "url": "https://www.frse.org.pl/aktualnosci/wyniki-erasmus-mlodziez-akcja-1-konkurs-2026-runda-ii"
+  },
+  {
    "tekst": "Publicystyka Porady 30.12.2026 r. Jak dogadać się w zespole",
    "url": "https://www.frse.org.pl/aktualnosci/jak-dogadac-sie-w-zespole"
   },
@@ -49,10 +53,6 @@
   {
    "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Jubileusz ludzi i idei",
    "url": "https://www.frse.org.pl/aktualnosci/jubileusz-ludzi-i-idei"
-  },
-  {
-   "tekst": "Publicystyka Wydarzenia 29.12.2026 r. Sojusze z korzyścią dla edukacji",
-   "url": "https://www.frse.org.pl/aktualnosci/sojusze-z-korzyscia-dla-edukacji"
   }
  ],
  "archiwum": [
@@ -84,6 +84,7 @@
   "https://www.frse.org.pl/aktualnosci/wesolych-swiat-",
   "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke",
   "https://www.frse.org.pl/aktualnosci/wspomnienia-jednego-z-pierwszych-studentow-erasmusa",
+  "https://www.frse.org.pl/aktualnosci/wyniki-erasmus-mlodziez-akcja-1-konkurs-2026-runda-ii",
   "https://www.frse.org.pl/aktualnosci/za-nami-konferencja-inaugurujaca-projekt-edukacja-klimatyczna-dla-zmiany",
   "https://www.frse.org.pl/aktualnosci/zapraszamy-na-forum-programu-erasmus-i-eks"
  ]
