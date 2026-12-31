@@ -278,5 +278,39 @@
   "tekst": "Publicystyka Inspiracje 30.12.2026 r. Człowiek nie działa w próźni",
   "url": "https://www.frse.org.pl/aktualnosci/czlowiek-nie-dziala-w-prozni",
   "wykryto": "2026-12-30"
+ },
+ {
+  "zrodlo": "NAWA-NABORY",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory trwające (strona w serwisie programów NAWA)",
+  "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/trwajace",
+  "wykryto": "2026-12-31",
+  "uwaga": "strona pomocnicza do: NAWA – nabory trwające (BIP). Od 30.12.2026 lista w BIP zaczyna się od naborów z 2018 r., a bieżące (Partnerstwa strategiczne, Zawacka, TOP200) są dopiero na ostatniej stronie (?start=230) – sprawdzić, czy ta strona pokazuje bieżące nabory na początku i może zastąpić adres źródła NAWA-NABORY w zrodla.csv."
+ },
+ {
+  "zrodlo": "NAWA-NABORY",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – programy (druga strona z menu „Nabory trwające”)",
+  "url": "https://nawa.gov.pl/programy-nawa/programy-nawa-alias/programy",
+  "wykryto": "2026-12-31",
+  "uwaga": "strona pomocnicza do: NAWA – nabory trwające (BIP) – jak wyżej: kandydat na nowy adres źródła NAWA-NABORY."
+ },
+ {
+  "zrodlo": "WFOSIGW-2027",
+  "instytucja": "WFOSIGW",
+  "tekst": "WFOŚiGW w Katowicach – harmonogram naborów 2027 (terminy programów dla uczelni)",
+  "url": "https://wfosigw.katowice.pl/harmonogram-naborow-2027",
+  "wykryto": "2026-12-31",
+  "szukaj": "laborator|ekspertyz|magistersk|rozpraw|ciągły od",
+  "uwaga": "strona pomocnicza do: wiersze WFOSIGW-LABORATORIA-2027, WFOSIGW-EKSPERTYZY-2027 i WFOSIGW-PRACE-2027 – w fiszce z 30.12.2026 pojawił się wpis „nabór ciągły od 1.03.2027”, a wyciąg nie pokazuje, którego programu dotyczą daty z tabeli."
+ },
+ {
+  "zrodlo": "NCBR",
+  "instytucja": "NCBR",
+  "tekst": "PCP „Modułowa stacja do produkcji nawozów mikrobiologicznych” – dodatkowy nabór na Platformie Zakupowej NCBR",
+  "url": "https://platformazakupowa.pl/transakcja/1432103",
+  "wykryto": "2026-12-31",
+  "szukaj": "uczeln|organizacj\\w* badawcz|konsorcj|15\\.01\\.2027|15 stycznia 2027",
+  "uwaga": "strona pomocnicza do: Nawozy mikrobiologiczne produkowane lokalnie? Ruszył dodatkowy nabór w przedsięwzięciu PCP (odnośnik z fiszki) – potwierdzić w regulaminie termin i to, że wykonawcą może być uczelnia."
  }
 ]
