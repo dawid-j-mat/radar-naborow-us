@@ -112,6 +112,34 @@
   "dokumenty": 0
  },
  {
+  "url": "https://www.fnp.org.pl/aktualnosci/zmarl-prof-dr-hab-jerzy-strzelczyk-laureat-nagrody-fnp",
+  "tekst": "Zmarł prof. dr hab. Jerzy Strzelczyk, laureat Nagrody FNP",
+  "rodzaj": "kolejka",
+  "zrodlo": "FNP",
+  "instytucja": "FNP",
+  "plik": "data/zrodla/fiszki/5cd1f45d26d4.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-31",
+  "zmieniono": "2026-12-31",
+  "skrot": "7d7c6491837fa012",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
+  "url": "https://www.gov.pl/web/nauka/w-strone-spoleczenstwa-opartego-na-wiedzy--podsumowujemy-rok-popularyzacji-nauki",
+  "tekst": "W stronę społeczeństwa opartego na wiedzy – podsumowujemy Rok Popularyzacji Nauki",
+  "rodzaj": "kolejka",
+  "zrodlo": "MNISW",
+  "instytucja": "MNISW",
+  "plik": "data/zrodla/fiszki/a2bf5ebe9e9d.md",
+  "poziom": 0,
+  "sprawdzono": "2026-12-31",
+  "zmieniono": "2026-12-31",
+  "skrot": "04fad39184380929",
+  "status": 200,
+  "dokumenty": 0
+ },
+ {
   "url": "https://ncn.gov.pl/ogloszenia/konkursy/rch-call-2027",
   "tekst": "RCH Call 2027 – dziedzictwo kulturowe a zmiany klimatu",
   "rodzaj": "wiersz",
