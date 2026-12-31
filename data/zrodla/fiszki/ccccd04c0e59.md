@@ -2,7 +2,7 @@
 
 - adres: https://www.gov.pl/web/ncbr/aktualizacja-dokumentacji-konkursowej-agrostrateg-ii--wydluzenie-naboru-wnioskow2
 - dla: pozycja kolejki ze źródła NCBR (NCBR)
-- treść pobrana: 2026-12-30 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-31 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: Aktualizacja dokumentacji konkursowej AGROSTRATEG II – wydłużenie naboru wniosków - Narodowe Centrum Badań i Rozwoju - Portal Gov.pl (przekierowanie: https://www.gov.pl/web/ncbr/aktualizacja-dokumentacji-konkursowej-agrostrateg-ii--wydluzenie-naboru-wnioskow)
 
@@ -19,3 +19,4 @@ Zachęcamy do zapoznania się z aktualną treścią dokumentów.
 ## Odnośniki na stronie
 
 - Powrót – https://www.gov.pl/web/ncbr/agrostrateg-ii-aktualnosci
+- aktualną treścią dokumentów – https://www.gov.pl/web/ncbr/agrostrateg-ii

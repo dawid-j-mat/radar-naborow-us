@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2026-12-30 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2026-12-31 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- „CO₂ to tylko śladowy gaz w atmosferze – stanowi ułamek procenta, więc nie może mieć dużego wpływu na klimat” – dementujemy – https://naukasprawdza.uw.edu.pl/co%e2%82%82-to-tylko-sladowy-gaz-w-atmosferze-stanowi-ulamek-procenta-wiec-nie-moze-miec-duzego-wplywu-na-klimat-dementujemy/
-- Uniwersytet Warszawski, eksperci i twórcy internetowi łączą siły, by przeciwdziałać dezinformacji naukowej – https://naukasprawdza.uw.edu.pl/uniwersytet-warszawski-eksperci-i-tworcy-internetowi-lacza-sily-by-przeciwdzialac-dezinformacji-naukowej/
-- Czy turbiny wiatrowe szkodzą zdrowiu? Sprawdzamy – https://naukasprawdza.uw.edu.pl/czy-turbiny-wiatrowe-szkodza-zdrowiu-sprawdzamy/
-- Biały wywiad przeciwko dezinformacji – https://naukasprawdza.uw.edu.pl/bialy-wywiad-przeciwko-dezinformacji/
-- „Lato 2025 było takie zimne w Polsce – więc jak można mówić o globalnym ociepleniu, skoro za oknem jest chłodno?” – odpowiadamy – https://naukasprawdza.uw.edu.pl/lato-2025-bylo-takie-zimne-w-polsce-wiec-jak-mozna-mowic-o-globalnym-ociepleniu-skoro-za-oknem-jest-chlodno-odpowiadamy/
+- Mleko UHT pod lupą. Czy wysoka temperatura pozbawia mleko wartości odżywczych? – https://naukasprawdza.uw.edu.pl/mleko-uht-pod-lupa-czy-wysoka-temperatura-pozbawia-mleko-wartosci-odzywczych/
+- Jak nie dać się nabrać na dezinformację w nauce? Rozmowa z prof. Andrzejem Szeptyckim w „Rzeczpospolitej” – https://naukasprawdza.uw.edu.pl/jak-nie-dac-sie-nabrac-na-dezinformacje-w-nauce-rozmowa-z-prof-andrzejem-szeptyckim-w-rzeczpospolitej/
+- Elektrownie jądrowe są niebezpieczne dla ludzi i środowiska? Sprawdzamy – https://naukasprawdza.uw.edu.pl/elektrownie-jadrowe/
+- Kiedyś „globalne ocieplenie”, teraz „zmiana klimatu” – weryfikujemy – https://naukasprawdza.uw.edu.pl/kiedys-globalne-ocieplenie-teraz-zmiana-klimatu-weryfikujemy/
+- HAARP i LOFAR nie są tajną bronią służącą do wywoływania zmian pogodowych i kontrolowania umysłów – https://naukasprawdza.uw.edu.pl/haarp-i-lofar-nie-sa-tajna-bronia-sluzaca-do-wywolywania-zmian-pogodowych-i-kontrolowania-umyslow/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/
