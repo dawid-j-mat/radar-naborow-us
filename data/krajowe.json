@@ -372,42 +372,6 @@
   "pierwsze": "2026-11-05"
  },
  {
-  "id": "MNISW-NPRH-2026",
-  "tytul": "Narodowy Program Rozwoju Humanistyki 2026",
-  "nabor": null,
-  "program": "MNISW",
-  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-11-02",
-  "terminy": [
-   "2026-12-31"
-  ],
-  "etapy": [],
-  "godzina": "16:00",
-  "budzet_tekst": "do 1,5 mln zł na projekt",
-  "opis": "Cztery moduły: Dziedzictwo oraz Nowe Wyzwania Humanistyki (do 36 mies., do 1,5 mln zł), Uniwersalia (do 24 mies., do 350 tys. zł) i Sokrates – publikacja popularnonaukowa (do 18 mies., do 40 tys. zł). Wnioskodawcą jest instytucja, np. uczelnia.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "H"
-  ],
-  "flagi": [],
-  "link": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "MNiSW: strona NPRH 2026 (komunikat z 25.09.2026)",
-  "sprawdzono": "2026-12-31",
-  "ogloszono": null,
-  "ciagly": false,
-  "partnerstwo": null,
-  "dla_kogo": [
-   "M",
-   "B"
-  ],
-  "pierwsze": "2026-11-02"
- },
- {
   "id": "VISEGRAD-GRANTS-2027-02",
   "tytul": "Visegrad Grants – runda lutowa 2027",
   "nabor": null,
@@ -415,7 +379,7 @@
   "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2027-01-01",
   "terminy": [
    "2027-02-01"
@@ -478,42 +442,6 @@
    "U"
   ],
   "pierwsze": "2026-11-18"
- },
- {
-  "id": "NCN-WEAVE-UNISONO",
-  "tytul": "Weave-UNISONO – wspólne projekty z zespołami zagranicznymi (wnioski z 2026 r.)",
-  "nabor": null,
-  "program": "NCN",
-  "program_nazwa": "Narodowe Centrum Nauki",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": null,
-  "terminy": [
-   "2026-12-31"
-  ],
-  "etapy": [],
-  "godzina": null,
-  "budzet_tekst": "50 mln zł (wnioski z 2026 r.)",
-  "opis": "Polska część dwu- lub trójstronnych projektów badań podstawowych z zespołami z Austrii, Czech, Słowenii, Szwajcarii, Niemiec, Luksemburga lub Flandrii. Wniosek wspólny składa się w agencji wiodącej (FWF, GAČR, ARIS, SNSF, DFG, FNR lub FWO) w terminie, który ona ustala (tabela terminów na stronie NCN), a wniosek krajowy w NCN – do 7 dni później. Budżet NCN liczony jest za rok kalendarzowy: na wnioski złożone w 2026 r. – 50 mln zł; wnioski składane od 1 stycznia 2027 r. obejmuje nowy regulamin i budżet (osobna pozycja).",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "NCN: ogłoszenie Weave-UNISONO (budżet na wnioski złożone do 31.12.2026)",
-  "sprawdzono": "2026-12-31",
-  "ogloszono": "2021-01-04",
-  "ciagly": true,
-  "partnerstwo": null,
-  "dla_kogo": [
-   "B",
-   "K"
-  ],
-  "pierwsze": "2021-01-04"
  },
  {
   "id": "NCBR-NUTRITECH-III",
@@ -750,7 +678,7 @@
   "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2027-01-01",
   "terminy": [
    "2027-05-31"
@@ -1251,42 +1179,6 @@
   "pierwsze": "2026-12-11"
  },
  {
-  "id": "MNISW-STYPENDIA-MLODZI-SMN22",
-  "tytul": "Stypendia ministra dla wybitnych młodych naukowców 2026 (SMN22)",
-  "nabor": null,
-  "program": "MNISW",
-  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
-  "obszar": null,
-  "dzialanie": null,
-  "status": "otwarty",
-  "otwarcie": "2026-12-01",
-  "terminy": [
-   "2026-12-31"
-  ],
-  "etapy": [],
-  "godzina": null,
-  "budzet_tekst": "do 5390 zł miesięcznie na osobę",
-  "opis": "Stypendium do 5390 zł miesięcznie na okres do 3 lat dla doktorantów, nauczycieli akademickich bez doktoratu i naukowców mniej niż 7 lat po doktoracie zatrudnionych na umowę o pracę; potrzebne są co najmniej 3 publikacje, w których kandydat jest jedynym lub wiodącym autorem (dorobek do 30.11.2026). Najwyżej 230 stypendiów, w tym co najmniej 30 dla doktorantów. Wniosek w systemie OSF składa uczelnia lub inny zatrudniający podmiot, nie sam kandydat.",
-  "orientacyjny": false,
-  "dziedziny": [
-   "*"
-  ],
-  "flagi": [],
-  "link": "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22",
-  "zrodlo": "krajowe",
-  "zasieg": "krajowy",
-  "zrodlo_opis": "MNiSW: informacja o konkursie SMN22 z 4.11.2026 (wnioski od 1 do 31.12.2026, bez podanej godziny) i komunikat OSF z 1.12.2026",
-  "sprawdzono": "2026-12-31",
-  "ogloszono": "2026-11-04",
-  "ciagly": false,
-  "partnerstwo": null,
-  "dla_kogo": [
-   "D",
-   "M"
-  ],
-  "pierwsze": "2026-11-04"
- },
- {
   "id": "UW-NAUKA-SPRAWDZA-II",
   "tytul": "Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja)",
   "nabor": null,
@@ -1648,7 +1540,7 @@
   "program_nazwa": "Narodowe Centrum Nauki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2027-01-01",
   "terminy": [
    "2027-12-31"
@@ -2260,7 +2152,7 @@
   "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2027-01-01",
   "terminy": [
    "2027-02-01"
@@ -2296,7 +2188,7 @@
   "program_nazwa": "Międzynarodowy Fundusz Wyszehradzki",
   "obszar": null,
   "dzialanie": null,
-  "status": "zapowiedziany",
+  "status": "otwarty",
   "otwarcie": "2027-01-01",
   "terminy": [
    "2027-02-01"

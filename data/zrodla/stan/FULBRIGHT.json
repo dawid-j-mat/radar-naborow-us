@@ -3,7 +3,7 @@
  "adres": "https://fulbright.edu.pl/",
  "adres_koncowy": "https://fulbright.edu.pl/",
  "status": 200,
- "sprawdzono": "2026-12-31",
+ "sprawdzono": "2027-01-01",
  "wersja_regul": 2,
  "linki": [
   {
@@ -167,6 +167,18 @@
    "url": "https://educationUSA.pl"
   },
   {
+   "tekst": "Junior Award",
+   "url": "https://fulbright.edu.pl/category/testimoniale/junior-award"
+  },
+  {
+   "tekst": "Relacje absolwentów",
+   "url": "https://fulbright.edu.pl/category/testimoniale"
+  },
+  {
+   "tekst": "Maria Mirucka",
+   "url": "https://fulbright.edu.pl/maria-mirucka"
+  },
+  {
    "tekst": "Patronaty i partnerstwa",
    "url": "https://fulbright.edu.pl/category/wspolpraca"
   },
@@ -197,18 +209,6 @@
   {
    "tekst": "Alumni meeting w Chicago",
    "url": "https://fulbright.edu.pl/alumni-meeting-w-chicago"
-  },
-  {
-   "tekst": "BioLAB",
-   "url": "https://fulbright.edu.pl/category/testimoniale/biolab"
-  },
-  {
-   "tekst": "Relacje absolwentów",
-   "url": "https://fulbright.edu.pl/category/testimoniale"
-  },
-  {
-   "tekst": "Maria Narożna",
-   "url": "https://fulbright.edu.pl/maria-narozna"
   }
  ],
  "archiwum": [
@@ -228,6 +228,7 @@
   "https://fulbright.edu.pl/category/programy/programy-do-polski-pl",
   "https://fulbright.edu.pl/category/testimoniale",
   "https://fulbright.edu.pl/category/testimoniale/biolab",
+  "https://fulbright.edu.pl/category/testimoniale/junior-award",
   "https://fulbright.edu.pl/category/trwa-nabor",
   "https://fulbright.edu.pl/category/wspolpraca",
   "https://fulbright.edu.pl/category/wydarzenia",
@@ -243,6 +244,7 @@
   "https://fulbright.edu.pl/inter-country",
   "https://fulbright.edu.pl/junior-research",
   "https://fulbright.edu.pl/kim-jestesmy",
+  "https://fulbright.edu.pl/maria-mirucka",
   "https://fulbright.edu.pl/maria-narozna",
   "https://fulbright.edu.pl/newsletter",
   "https://fulbright.edu.pl/notre-dame-llm",

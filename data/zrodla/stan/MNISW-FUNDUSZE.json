@@ -3,7 +3,7 @@
  "adres": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "adres_koncowy": "https://finansowanienauki.nauka.gov.pl/harmonogram-aktualnych-naborow/",
  "status": 200,
- "sprawdzono": "2026-12-31",
+ "sprawdzono": "2027-01-01",
  "wersja_regul": 2,
  "linki": [
   {
@@ -57,10 +57,6 @@
   {
    "tekst": "RCH Call 2027: „Foundations for climate-resilient cultural heritage: Assessing and managing impact and risk, dealing with damage and loss”",
    "url": "https://finansowanienauki.nauka.gov.pl/rch-call-2027-foundations-for-climate-resilient-cultural-heritage-assessing-and-managing-impact-and-risk-dealing-with-damage-and-loss"
-  },
-  {
-   "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
-   "url": "https://finansowanienauki.nauka.gov.pl/komponenty-badawcze-polskie-powroty-nawa-2025"
   }
  ],
  "archiwum": [
