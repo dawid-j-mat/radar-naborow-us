@@ -2,7 +2,7 @@
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
 - dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
-- treść pobrana: 2027-01-01 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- treść pobrana: 2027-01-02 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
 
@@ -54,11 +54,11 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- W jaki sposób dieta wpływa na nasze zdrowie psychiczne? Sprawdzamy, co mówi nauka – https://naukasprawdza.uw.edu.pl/w-jaki-sposob-dieta-wplywa-na-nasze-zdrowie-psychiczne-sprawdzamy-co-mowi-nauka/
 - Biały wywiad przeciwko dezinformacji – https://naukasprawdza.uw.edu.pl/bialy-wywiad-przeciwko-dezinformacji/
-- Osteopatia – status naukowy i prawny – https://naukasprawdza.uw.edu.pl/osteopatia-status-naukowy-i-prawny/
-- Jak nie dać się nabrać na dezinformację w nauce? Rozmowa z prof. Andrzejem Szeptyckim w „Rzeczpospolitej” – https://naukasprawdza.uw.edu.pl/jak-nie-dac-sie-nabrac-na-dezinformacje-w-nauce-rozmowa-z-prof-andrzejem-szeptyckim-w-rzeczpospolitej/
-- Ogłaszamy laureatów konkursu grantowego „Nauka Sprawdza” – https://naukasprawdza.uw.edu.pl/oglaszamy-laureatow-konkursu-grantowego-nauka-sprawdza/
+- Nauka Sprawdza przeciwko dezinformacji – https://naukasprawdza.uw.edu.pl/nauka-sprawdza-przeciwko-dezinformacji/
+- „CO₂ to tylko śladowy gaz w atmosferze – stanowi ułamek procenta, więc nie może mieć dużego wpływu na klimat” – dementujemy – https://naukasprawdza.uw.edu.pl/co%e2%82%82-to-tylko-sladowy-gaz-w-atmosferze-stanowi-ulamek-procenta-wiec-nie-moze-miec-duzego-wplywu-na-klimat-dementujemy/
+- Czy turbiny wiatrowe szkodzą zdrowiu? Sprawdzamy – https://naukasprawdza.uw.edu.pl/czy-turbiny-wiatrowe-szkodza-zdrowiu-sprawdzamy/
+- Mikrofalówka niszczy wartości odżywcze i powoduje raka? Sprawdzamy – https://naukasprawdza.uw.edu.pl/mikrofalowka-niszczy-wartosci-odzywcze-i-powoduje-raka-sprawdzamy/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/

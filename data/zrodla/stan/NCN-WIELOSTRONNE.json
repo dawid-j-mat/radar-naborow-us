@@ -3,17 +3,9 @@
  "adres": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
  "adres_koncowy": "https://www.ncn.gov.pl/wspolpraca-zagraniczna/harmonogram-konkursow",
  "status": 200,
- "sprawdzono": "2027-01-01",
+ "sprawdzono": "2027-01-02",
  "wersja_regul": 2,
  "linki": [
-  {
-   "tekst": "Komponenty Badawcze Polskie Powroty NAWA 2025",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/polskiepowroty-2025"
-  },
-  {
-   "tekst": "Komponenty Badawcze TOP 200 im. Weigla",
-   "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/top200-nawa-2025"
-  },
   {
    "tekst": "RCH Call 2027",
    "url": "https://www.ncn.gov.pl/ogloszenia/konkursy/rch-call-2027"
