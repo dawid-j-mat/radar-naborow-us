@@ -671,7 +671,7 @@
   function bezNawiasu(s) { return String(s || "").replace(/ \([^)]*\)$/, ""); }
   // twarde spacje: „w”, „i”, „z” nie zostają na końcu wiersza, a kwota nie rozdziela się od jednostki
   function lamanie(s) {
-    return String(s).replace(/(^|[\s(„])([AaIiOoUuWwZz]) (?=\S)/g, "$1$2\u00a0").replace(/(\d) (?=mln|tys\.|EUR|USD|zł|dni|mies)/g, "$1\u00a0").replace(/(mln|tys\.) (?=zł|EUR|USD)/g, "$1\u00a0");
+    return String(s).replace(/(^|[\s(„])([AaIiOoUuWwZz]) (?=\S)/g, "$1$2\u00a0").replace(/(\d) (?=mln|tys\.|EUR|USD|zł|dni|mies|stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)/g, "$1\u00a0").replace(/(mln|tys\.) (?=zł|EUR|USD)/g, "$1\u00a0");
   }
   // Programy strategiczne Uczelni – znacznik ustawia automat według data/programy_strategiczne.json.
   function strategiczny(r) { return !!r.strategiczny; }
@@ -1158,7 +1158,7 @@
   function blokSledzonych(trafione) {
     var s = nowyEl("section", "sledzone"), ul = nowyEl("ul");
     s.appendChild(nowyEl("h2", "", "Śledzimy, ale teraz bez naboru"));
-    trafione.slice(0, MAKS_SLEDZONYCH).forEach(function (w) {
+    trafione.forEach(function (w, nr) {
       var li = nowyEl("li"), a = nowyEl("a", "", "Zobacz u źródła"), stan = nowyEl("span", "stan-programu"), instytucja = w.rodzaj === "instytucja";
       li.appendChild(nowyEl("strong", "", w.kto));
       if (!instytucja) li.appendChild(nowyEl("span", "czyj", " · " + nazwaProgramu(w)));
@@ -1166,10 +1166,17 @@
       stan.appendChild(document.createTextNode(lamanie((w.stan || "Nie ma teraz naboru dla uczelni ani jej pracowników. Gdy się pojawi, dopiszemy go do radaru.") + " ")));
       stan.appendChild(a);
       if (w.stan && w.sprawdzono) stan.appendChild(nowyEl("span", "czyj", " (stan\u00a0na\u00a0" + dataKrotko(w.sprawdzono).replace(/ /g, "\u00a0") + ")"));
-      li.appendChild(stan); ul.appendChild(li);
+      li.appendChild(stan); li.hidden = trafione.length > MAKS_SLEDZONYCH + 1 && nr >= MAKS_SLEDZONYCH; ul.appendChild(li);
     });
     s.appendChild(ul);
-    if (trafione.length > MAKS_SLEDZONYCH) s.appendChild(przyciskListy("zobacz, kogo jeszcze śledzimy"));
+    if (ul.lastChild.hidden) {
+      var b = nowyEl("button", "tekstowy", "pokaż wszystkie (" + trafione.length + ")"); b.type = "button";
+      b.addEventListener("click", function () {
+        [].forEach.call(ul.children, function (li) { li.hidden = false; });
+        b.remove(); ul.children[MAKS_SLEDZONYCH].querySelector("a").focus({ preventScroll: true });
+      });
+      s.appendChild(b);
+    }
     return s;
   }
   function przyciskListy(tekst) {

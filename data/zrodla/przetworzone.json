@@ -2183,5 +2183,60 @@
   "decyzja": "pominięto",
   "uzasadnienie": "Strona pomocnicza: ogłoszenie z 23.12.2026 o dodatkowym naborze w postępowaniu 145/26/PU/P44 – wszczęcie 28.12.2026, wnioski do 15.01.2027, godz. 12:00 (otwarcie 12:30); mogą je składać wszyscy spełniający warunki regulaminu – uzupełniono wiersz NCBR-PCP-NAWOZY-MIKROBIOLOGICZNE.",
   "przejrzano": "2026-12-31"
+ },
+ {
+  "zrodlo": "MNISW-FUNDUSZE",
+  "instytucja": "NAWA",
+  "tekst": "Strategiczna Czwórka NAWA",
+  "url": "https://finansowanienauki.nauka.gov.pl/strategiczna-czworka-nawa/",
+  "wykryto": "2026-12-07",
+  "uwaga": "Wiadomo: program NAWA dla polskich uczelni – współpraca z Republiką Korei, Turcją, Uzbekistanem i Wietnamem (m.in. wymiana studentów, doktorantów i kadry, kierunki z podwójnym lub wspólnym dyplomem); aktualność NAWA z 30.09.2026 zapowiadała ogłoszenie na grudzień 2026 r., plan działania NAWA na 2026 r. – 9 beneficjentów i 12 mln zł, a harmonogram portalu MNiSW podaje koniec naboru 8.03.2027 (niepotwierdzone u NAWA). Brakuje: ogłoszenia NAWA (otwarcie, termin, godzina, kwoty na projekt). Gdzie szukać: listy NAWA i NAWA-NABORY – ogłoszenie pojawi się jako nowy link. Sprawdzono 31.12.2026: fiszka bez zmian od 23.12.2026 (automat sprawdził ją 30.12.2026); ogłoszenia nadal nie ma wśród naborów trwających NAWA (lista w serwisie programów NAWA z 31.12.2026 i ostatnia strona listy w BIP z 30.12.2026), w aktualnościach NAWA ani w wyszukiwarce.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Od 2.01.2027 wiersz NAWA-STRATEGICZNA-CZWORKA ze statusem „oczekiwany” (nabór zapowiedziany bez dat); stronę sprawdza dalej fiszka wiersza – gdy pojawią się daty, zmień status i uzupełnij partnerzy oraz limit.",
+  "przejrzano": "2027-01-02"
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "Konkurs EEA SGS 2027",
+  "url": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
+  "wykryto": "2026-12-10",
+  "uwaga": "Wiadomo: Fundusze EOG, program Badania stosowane i innowacje – wsparcie naukowczyń na wczesnym etapie kariery (młody naukowiec w rozumieniu ustawy) w naukach inżynieryjno-technicznych; wnioskuje organizacja badawcza z Polski, 200–400 tys. EUR na projekt, 24 miesiące, budżet 15 mln EUR; „nabór planowany w I kwartale 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony (pole „zmieniono” w spis.json). Sprawdzono 31.12.2026: automat znów łączy się z gov.pl i odczytał stronę 30.12.2026 – treść bez zmian od 15.12.2026 („nabór planowany w I kwartale 2027 r.”); źródło NCBR-EOG bez nowych linków.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Od 2.01.2027 wiersz NCBR-EEA-SGS-2027 ze statusem „oczekiwany” (nabór zapowiedziany bez dat); stronę sprawdza dalej fiszka wiersza – gdy pojawią się daty, zmień status i uzupełnij partnerzy oraz limit.",
+  "przejrzano": "2027-01-02"
+ },
+ {
+  "zrodlo": "NCBR-EOG",
+  "instytucja": "NCBR",
+  "tekst": "Konkurs EEA ValoRISE",
+  "url": "https://www.gov.pl/web/ncbr/konkurs-valorise",
+  "wykryto": "2026-12-10",
+  "uwaga": "Wiadomo: Fundusze EOG – waloryzacja wiedzy, umiędzynarodowienie i transfer wyników badań (dla naukowców, administracji badań, centrów transferu technologii); wnioskuje organizacja badawcza z Polski, do 100 tys. EUR na projekt, do 24 miesięcy, budżet ok. 3,09 mln EUR; „nabór planowany w 2027 r.”. Brakuje: dat naboru. Gdzie szukać: fiszka tej strony. Sprawdzono 31.12.2026: automat odczytał stronę 30.12.2026 – treść bez zmian od 14.12.2026 („nabór planowany w 2027 r.”); źródło NCBR-EOG bez nowych linków.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Od 2.01.2027 wiersz NCBR-EEA-VALORISE-2027 ze statusem „oczekiwany” (nabór zapowiedziany bez dat); stronę sprawdza dalej fiszka wiersza – gdy pojawią się daty, zmień status i uzupełnij partnerzy oraz limit.",
+  "przejrzano": "2027-01-02"
+ },
+ {
+  "zrodlo": "ABM",
+  "instytucja": "ABM",
+  "tekst": "ABM/2027/1 – otwarty konkurs na niekomercyjne badania kliniczne",
+  "url": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
+  "wykryto": "2026-12-17",
+  "uwaga": "Wiadomo: strona „Aktualne nabory 2027” prowadzi do zapowiedzi konkursu ABM/2027/1 z treścią „Więcej informacji wkrótce”; plan ABM na 2027 r. (aktualność z 27.11.2026) przewiduje cztery konkursy za 840 mln zł (niekomercyjne badania kliniczne 400 mln, międzynarodowe 200 mln, eksperymenty badawcze 150 mln, leki krytyczne 90 mln), uruchamiane od I do IV kwartału. Brakuje: dat i wnioskodawców. Gdzie szukać: fiszka tej strony i źródło ABM. Sprawdzono 31.12.2026: bez zmian (fiszka z 17.12.2026, automat sprawdził stronę 30.12.2026 – nadal „Więcej informacji wkrótce”), w wyszukiwarce brak ogłoszenia ABM/2027/1.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Od 2.01.2027 wiersz ABM-2027-1 ze statusem „oczekiwany” (nabór zapowiedziany bez dat); stronę sprawdza dalej fiszka wiersza – gdy pojawią się daty, zmień status i uzupełnij partnerzy oraz limit.",
+  "przejrzano": "2027-01-02"
+ },
+ {
+  "zrodlo": "MNISW-NPRH",
+  "instytucja": "MNISW",
+  "tekst": "Nauka dla Rozwoju Społeczeństwa – strona programu MNiSW",
+  "url": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
+  "wykryto": "2026-12-17",
+  "uwaga": "Wiadomo: program MNiSW na projekty badawcze uczelni i instytutów (do 2 mln zł), nabór ciągły wstrzymany od 1.01.2026 z powodu zmian w formularzu; „informacja o terminie wznowienia naboru wniosków do programu zostanie podana odrębnym komunikatem”. Brakuje: daty wznowienia. Gdzie szukać: fiszka tej strony i wiadomości MNiSW. Sprawdzono 31.12.2026: automat znów łączy się z gov.pl i odczytał stronę 30.12.2026 – bez zmian od 17.12.2026; w wyszukiwarce brak komunikatu o wznowieniu naboru.",
+  "decyzja": "dodano",
+  "uzasadnienie": "Od 2.01.2027 wiersz MNISW-NAUKA-DLA-ROZWOJU-SPOLECZENSTWA ze statusem „oczekiwany” (nabór zapowiedziany bez dat); stronę sprawdza dalej fiszka wiersza – gdy pojawią się daty, zmień status i uzupełnij partnerzy oraz limit.",
+  "przejrzano": "2027-01-02"
  }
 ]

@@ -140,6 +140,18 @@
    "sprawdzono": "2027-01-02"
   },
   {
+   "wzor": "^ERASMUS-EDU-2027-EMJM-DESIGN$",
+   "partnerzy": "nie",
+   "zrodlo": "przewodnik Erasmus+ 2027, Erasmus Mundus Design Measures: jeden beneficjent",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-JMO-2027-(HEI-TCH-RSCH-(MODULE|CHAIR)|OFET-TT|OFET-LEARNING-EU)$",
+   "partnerzy": "nie",
+   "zrodlo": "przewodnik Erasmus+ 2027, akcje Jean Monnet: tylko wnioski pojedynczych wnioskodawców",
+   "sprawdzono": "2027-01-02"
+  },
+  {
    "wzor": "^ERASMUS-JMO-2027-NETWORKS-",
    "partnerzy": "tak",
    "zrodlo": "przewodnik Erasmus+ 2027, sieci Jean Monnet",
@@ -166,7 +178,13 @@
    "sprawdzono": "2027-01-02"
   },
   {
-   "wzor": "^EU4H-2027-SANTE-01-PJ-0[1-5]$",
+   "wzor": "^EU4H-2027-SANTE-01-PJ-11$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru EU4H-2027-SANTE-01-PJ (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^EU4H-2027-SANTE-01-PJ-(0[1-9]|10)$",
    "partnerzy": "tak",
    "zrodlo": "dokument naboru EU4H-2027-SANTE-01-PJ (Portal F&T)",
    "sprawdzono": "2027-01-02"
@@ -225,6 +243,12 @@
    "wzor": "^HORIZON-(WIDERA-2027-05-ERA-0[1-4]|WIDERA-2027-04-WIDENING-01|CL3-2027-01-SSRI-02|EIE-2027-01-CONNECT-03|CL6-2027-02-FARM2FORK-09|CL6-2027-03-GOVERNANCE-05|BRIDGING-2027-03-07)$",
    "partnerzy": "tak",
    "zrodlo": "opis tematu w Portalu F&T (działanie wspierające, które wymaga konsorcjum)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^IMREG-2026-INFOME$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru IMREG-2026-INFOME (Portal F&T): bez wymogu co do składu konsorcjum",
    "sprawdzono": "2027-01-02"
   }
  ],
