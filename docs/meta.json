@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2027-01-02T12:45:04+00:00",
+ "aktualizacja": "2027-01-02T12:59:33+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 474,
  "wg_statusu": {
@@ -34,16 +34,16 @@
  "inne_wyniki": 189,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 50.8,
+ "czas_s": 49.7,
  "krajowe": {
-  "liczba": 116,
+  "liczba": 119,
   "zagraniczne": 31,
   "wg_instytucji": {
    "NCN": 15,
    "NCBR": 17,
    "FNP": 4,
    "VISEGRAD": 5,
-   "NAWA": 10,
+   "NAWA": 12,
    "EMBO": 4,
    "HUMBOLDT": 1,
    "FULBRIGHT": 7,
@@ -67,14 +67,14 @@
    "KASKADOWE": 7,
    "MKIDN": 1,
    "GZM": 1,
-   "EOG": 3,
+   "EOG": 4,
    "ABM": 1,
    "COST": 1,
    "TEMPLETON": 1,
    "FIAS": 1,
    "HORIZON": 3
   },
-  "orientacyjne": 21,
+  "orientacyjne": 23,
   "sprawdzono": "2027-01-02"
  },
  "przeglad": {
@@ -136,7 +136,7 @@
    "kto": "Narodowa Agencja Wymiany Akademickiej",
    "program": "NAWA",
    "zasieg": "krajowy",
-   "teraz": 10,
+   "teraz": 12,
    "link": "https://nawa.gov.pl/nawa/aktualnosci"
   },
   {
@@ -347,7 +347,7 @@
    "kto": "Fundusze EOG i norweskie",
    "program": "EOG",
    "zasieg": "krajowy",
-   "teraz": 3,
+   "teraz": 4,
    "link": "https://eeagrants.org/pl/poland/calls"
   },
   {
@@ -448,6 +448,90 @@
    "szukaj": "MAB",
    "stan": "Nabór 4/2025 rozstrzygnięto w styczniu 2026 r.; kolejnego FNP jeszcze nie ogłosiła.",
    "link": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=4",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Ulam NAWA",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "Stanisław Ulam przyjazd naukowca z zagranicy",
+   "stan": "Wniosek składa naukowiec z zagranicy, który chce przyjechać do polskiej uczelni, dlatego nie ma tego konkursu na liście. Ostatni nabór trwał od 13 lutego do 15 maja 2026 r.",
+   "link": "https://nawa.gov.pl/trwajace-2/ulam-nawa-2026-1",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "STER NAWA – umiędzynarodowienie szkół doktorskich",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "szkoła doktorska doktoranci",
+   "stan": "Ostatni nabór trwał od 14 kwietnia do 16 czerwca 2026 r., a poprzedni odbył się w 2024 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/ster-umiedzynarodowienie-szkol-doktorskich-nawa",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Katamaran NAWA – międzynarodowe programy studiów",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "wspólne studia podwójny dyplom",
+   "stan": "Ostatni nabór trwał od 27 maja do 6 sierpnia 2026 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/nabor-w-programie-katamaran-2026",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Welcome to Poland",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "NAWA obsługa osób z zagranicy",
+   "stan": "Ostatni nabór trwał od 10 marca do 14 maja 2026 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/welcome-to-poland-2026",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "PROM – krótkookresowa wymiana akademicka",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "NAWA wyjazdy przyjazdy doktoranci",
+   "stan": "Ostatni nabór trwał od 18 marca do 8 maja 2025 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/prom-krotkookresowa-wymiana-akademicka-2",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Walczak NAWA",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "Franciszek Walczak nauki medyczne staż",
+   "stan": "Ostatni nabór trwał od 5 grudnia 2024 r. do 28 lutego 2025 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/walczak-nawa",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Wsparcie Uniwersytetów Europejskich",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "sojusz uniwersytet europejski Transform4Europe",
+   "stan": "Ostatni nabór trwał od 25 marca do 15 maja 2025 r.; kolejnego NAWA jeszcze nie ogłosiła.",
+   "link": "https://nawa.gov.pl/trwajace-2/wsparcie-uniwersytetow-europejskich-2",
    "sprawdzono": "2027-01-02"
   },
   {
@@ -610,9 +694,9 @@
   }
  },
  "kalendarze": {
-  "kalendarz.ics": 330,
+  "kalendarz.ics": 333,
   "kalendarz-strategiczne.ics": 99
  },
- "strona_zlozona": "2027-01-02T12:47:32+00:00",
+ "strona_zlozona": "2027-01-02T12:59:33+00:00",
  "start_radaru": "2026-11-30"
 }

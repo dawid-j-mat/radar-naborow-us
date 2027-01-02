@@ -1937,7 +1937,7 @@
   "dla_kogo": [
    "U"
   ],
-  "partnerzy": null,
+  "partnerzy": "nie",
   "limit": null,
   "slowa": null,
   "pierwsze": "2021-07-02"
@@ -4125,6 +4125,128 @@
   "limit": null,
   "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein cyrkularna recykling NFOŚiGW",
   "pierwsze": "2026-12-16"
+ },
+ {
+  "id": "EOG-CCUS-2027",
+  "tytul": "Przygotowanie projektów CCUS – wychwyt, transport, składowanie i wykorzystanie CO₂ (program Zielona Transformacja)",
+  "nabor": null,
+  "program": "EOG",
+  "program_nazwa": "Fundusze EOG i norweskie",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-01",
+  "terminy": [
+   "2027-05-04"
+  ],
+  "etapy": [],
+  "godzina": "23:59",
+  "budzet_tekst": "20 mln EUR",
+  "opis": "Studia wykonalności, koncepcje i projekty wstępne dla przyszłych inwestycji w wychwytywanie i składowanie CO₂. Nabór jest przede wszystkim dla przemysłowych emitentów CO₂ oraz operatorów transportu i składowisk, ale wnioskodawcą może być też instytucja badawcza, a uczelnia może być partnerem. Od 500 tys. do 4 mln EUR na projekt. Wniosek składa się w systemie NFOŚiGW.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/funding-ccus-projects-development-poland",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Ministerstwo Klimatu i Środowiska: ogłoszenie naboru 4 (eeagrants.org)",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-30",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "U"
+  ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein dwutlenek węgla NFOŚiGW",
+  "pierwsze": "2026-12-30"
+ },
+ {
+  "id": "NAWA-BEKKER-2027",
+  "tytul": "Bekker NAWA 2027 – pobyty badawcze za granicą",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-03-13",
+  "terminy": [
+   "2027-05-29"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Pobyt od 3 do 24 miesięcy w wybranym zagranicznym ośrodku naukowym, w każdej dziedzinie. Dla doktorantów szkół doktorskich i osób ze stopniem co najmniej doktora, zatrudnionych na podstawowym etacie w polskiej instytucji; w 2026 r. wymagano trzech osiągnięć z ostatnich pięciu lat (od doktorantów jednego) i zaproszenia z ośrodka goszczącego. Miesięcznie 7500 zł (doktoranci 3750 zł) oraz 4–12 tys. zł na utrzymanie, zależnie od kraju. Terminy są orientacyjne, według 2026 r. (13 marca – 29 maja).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/trwajace-2/bekker-nawa-program-im-mieczyslawa-bekkera-2",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: ogłoszenie naboru nr 12/2026 i lista zakończonych naborów",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Mieczysław Bekker stypendium wyjazd staż podoktorski",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "NAWA-PROMOCJA-JEZYKA-POLSKIEGO-2027",
+  "tytul": "Promocja języka polskiego 2027",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-05-05",
+  "terminy": [
+   "2027-07-31"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Projekty polskich uczelni i instytucji naukowych, które budują prestiż języka polskiego jako obcego i wizerunek Polski na świecie przez edukację i kulturę. Terminy są orientacyjne, według 2025 i 2026 r. (5 maja – 31 lipca).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/trwajace-2/promocja-jezyka-polskiego-edycja-2026",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: lista zakończonych naborów",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "U"
+  ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": "język polski jako obcy polonistyka",
+  "pierwsze": "2027-01-02"
  },
  {
   "id": "NCBR-EEA-SGS-2027",
