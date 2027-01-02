@@ -65,6 +65,48 @@ def test_nabory_kaskadowe():
     assert "es_SortDate" not in kaskadowe[0]["pola"]
 
 
+DOKUMENT = """Table of contents 6. Eligibility ........ 14 Consortium composition ....... 15 Eligible activities ....... 15
+6. Eligibility Eligible participants (eligible countries) In order to be eligible, the applicants must be legal entities. Consortium
+composition Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies
+with the following conditions: minimum 2 entities from 2 different eligible countries. Eligible activities Eligible activities are the ones set
+out in section 2 above. 12. Important Multiple proposals — Applicants may submit only one proposal under this call. Resubmission — Proposals may be
+changed and re-submitted until the deadline for submission."""
+
+
+def test_dokumenty_naborow():
+    """Z dokumentu naboru UE zostają: skład konsorcjum i zasada dla kilku wniosków; każdy dokument czytamy raz."""
+    dok = pn.dokumenty_naborow
+    warunki = ('<p>Call document and annexes:</p><ul><li><a href="https://ec.example.eu/docs/call-fiche_cerv-2026_en.pdf?a=1&amp;b=2" '
+               'target="_blank">Call document</a></li><li><a href="https://ec.example.eu/docs/mga.pdf">CERV MGA</a></li></ul>')
+    assert dok.odnosniki(warunki) == ["https://ec.example.eu/docs/call-fiche_cerv-2026_en.pdf?a=1&b=2"], dok.odnosniki(warunki)
+    assert dok.odnosniki(None) == []
+    wyciag = dok.wyciag_warunkow(DOKUMENT)
+    assert wyciag["konsorcjum"].startswith("Proposals must be submitted") and wyciag["konsorcjum"].endswith("2 different eligible countries"), wyciag
+    assert wyciag["kilka_wnioskow"] == "Applicants may submit only one proposal under this call", wyciag
+    assert dok.wyciag_warunkow("bez tych rozdziałów") == {"konsorcjum": None, "kilka_wnioskow": None}
+    tmp, pobrania, oryginal = tempfile.mkdtemp(), [], dok.st.tekst_pdf
+    dok.st.tekst_pdf, dok.time.sleep = lambda dane, maks: (DOKUMENT, 30), lambda s: None
+
+    def pobieranie(adres, limit):
+        pobrania.append(adres)
+        return (200, adres, "application/pdf", b"%PDF") if "dobry" in adres else (503, adres, "", b"")
+    try:
+        sciezka = os.path.join(tmp, "dokumenty_ue.json")
+        tematy = [{"id": "A", "dokumenty": ["https://ec.example.eu/dobry.pdf"]}, {"id": "B", "dokumenty": ["https://ec.example.eu/dobry.pdf"]},
+                  {"id": "C", "dokumenty": ["https://ec.example.eu/zly.pdf"]}, {"id": "D", "dokumenty": []}]
+        dok.uzupelnij(tematy, sciezka, "2027-01-02", pobieranie, log=lambda *a: None)
+        wynik = json.load(open(sciezka, encoding="utf-8"))
+        assert wynik["https://ec.example.eu/dobry.pdf"]["tematy"] == ["A", "B"] and "only one proposal" in wynik["https://ec.example.eu/dobry.pdf"]["kilka_wnioskow"]
+        assert "HTTP 503" in wynik["https://ec.example.eu/zly.pdf"]["blad"]
+        dok.uzupelnij(tematy, sciezka, "2027-01-02", pobieranie, log=lambda *a: None)
+        assert len(pobrania) == 2, pobrania                                     # tego samego dnia niczego nie pobieramy ponownie
+        dok.uzupelnij(tematy, sciezka, "2027-01-03", pobieranie, log=lambda *a: None)
+        assert pobrania[2:] == ["https://ec.example.eu/zly.pdf"], pobrania       # następnego dnia tylko to, co się nie udało
+    finally:
+        dok.st.tekst_pdf = oryginal
+        shutil.rmtree(tmp)
+
+
 def test_przebieg_bez_sieci():
     tmp = tempfile.mkdtemp()
     try:
@@ -100,5 +142,6 @@ if __name__ == "__main__":
     test_normalizacja()
     test_budzet_bez_podwojnego_liczenia()
     test_nabory_kaskadowe()
+    test_dokumenty_naborow()
     test_przebieg_bez_sieci()
     print("testy OK")

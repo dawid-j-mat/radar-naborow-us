@@ -1,10 +1,15 @@
 """Testy bez sieci: strażnik źródeł wykrywa nowe ogłoszenia, nie myli ich z menu strony i zapisuje fiszki."""
+import functools
+import http.server
 import importlib.util
 import io
 import json
 import os
 import shutil
+import ssl
+import subprocess
 import tempfile
+import threading
 import zipfile
 
 KAT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -296,6 +301,71 @@ def test_fiszka_do_ponowienia():
         shutil.rmtree(kat)
 
 
+def wystaw_certyfikaty(katalog, port_http):
+    """Mały urząd certyfikacji na potrzeby testu: główny → pośredni → strona (localhost); „obcy” – spoza listy zaufanych."""
+    def openssl(*argumenty):
+        subprocess.run(["openssl", *argumenty], cwd=katalog, check=True, capture_output=True)
+    for nazwa in ("glowny", "obcy"):
+        openssl("req", "-x509", "-newkey", "rsa:2048", "-nodes", "-keyout", f"{nazwa}.key", "-out", f"{nazwa}.pem", "-days", "2",
+                "-subj", f"/CN=Urzad {nazwa}")
+    for nazwa, wystawca, cechy in (
+            ("posredni", "glowny", "basicConstraints=critical,CA:TRUE\nkeyUsage=critical,keyCertSign,cRLSign\n"),
+            ("strona", "posredni", "subjectAltName=DNS:localhost\nauthorityInfoAccess=caIssuers;URI:http://localhost:%d/posredni.cer\n" % port_http),
+            ("bez-zaufania", "obcy", "subjectAltName=DNS:localhost\nauthorityInfoAccess=caIssuers;URI:http://localhost:%d/obcy.cer\n" % port_http)):
+        with open(os.path.join(katalog, nazwa + ".cnf"), "w") as f:
+            f.write(cechy)
+        openssl("req", "-newkey", "rsa:2048", "-nodes", "-keyout", f"{nazwa}.key", "-out", f"{nazwa}.csr", "-subj", f"/CN={nazwa}")
+        openssl("x509", "-req", "-in", f"{nazwa}.csr", "-CA", f"{wystawca}.pem", "-CAkey", f"{wystawca}.key", "-CAcreateserial",
+                "-days", "2", "-extfile", f"{nazwa}.cnf", "-out", f"{nazwa}.pem")
+    for nazwa in ("posredni", "obcy"):
+        openssl("x509", "-in", f"{nazwa}.pem", "-outform", "DER", "-out", f"{nazwa}.cer")
+
+
+def test_niepelny_lancuch_certyfikatow():
+    """Serwer bez certyfikatu pośredniego: strażnik dociąga go i sprawdza cały łańcuch; nieznanego urzędu nie przyjmuje."""
+    if not shutil.which("openssl"):
+        print("test łańcucha certyfikatów pominięty – brak programu openssl")
+        return
+    katalog, serwery = tempfile.mkdtemp(), []
+    cicho = type("Cicho", (http.server.SimpleHTTPRequestHandler,), {"log_message": lambda *a: None})
+    stare = st.certifi.where, st.time.sleep, {k: os.environ.pop(k) for k in list(os.environ) if k.lower() in ("http_proxy", "https_proxy", "all_proxy")}
+    try:
+        def uruchom(certyfikat=None):
+            s = http.server.ThreadingHTTPServer(("localhost", 0), functools.partial(cicho, directory=katalog))
+            if certyfikat:
+                k = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+                k.load_cert_chain(os.path.join(katalog, certyfikat + ".pem"), os.path.join(katalog, certyfikat + ".key"))
+                s.socket = k.wrap_socket(s.socket, server_side=True)
+            s.handle_error = lambda *a: None                                 # zerwane połączenia są tu zamierzone
+            threading.Thread(target=s.serve_forever, daemon=True).start()
+            serwery.append(s)
+            return s.server_address[1]
+        wystaw_certyfikaty(katalog, uruchom())
+        with open(os.path.join(katalog, "nabor.html"), "w", encoding="utf-8") as f:
+            f.write("<p>Nabór trwa</p>")
+        st.certifi.where, st.time.sleep = lambda: os.path.join(katalog, "glowny.pem"), lambda s: None
+        st.LOG.clear()
+        adres = f"https://localhost:{uruchom('strona')}/nabor.html"
+        status, _, tresc = st.pobierz(adres)
+        assert status == 200 and "Nabór trwa" in tresc, (status, tresc)
+        assert any("dołączono go i sprawdzono" in l for l in st.LOG), st.LOG
+        assert st.pobierz_plik(adres)[0] == 200                                # kolejne strony korzystają z tego samego łańcucha
+        obcy = f"https://localhost:{uruchom('bez-zaufania')}/nabor.html"
+        try:
+            st.pobierz(obcy)
+            raise AssertionError("certyfikat nieznanego urzędu nie może przejść")
+        except st.requests.exceptions.SSLError:
+            pass
+        assert any("nie udało się uzupełnić" in l for l in st.LOG), st.LOG
+    finally:
+        st.certifi.where, st.time.sleep = stare[:2]
+        os.environ.update(stare[2])
+        for s in serwery:
+            s.shutdown()
+        st.LANCUCHY.clear()
+        shutil.rmtree(katalog)
+
+
 if __name__ == "__main__":
     test_wyciaganie_linkow()
     test_przebieg()
@@ -303,4 +373,5 @@ if __name__ == "__main__":
     test_szukanie_w_dokumencie()
     test_niedostepny_serwer()
     test_fiszka_do_ponowienia()
+    test_niepelny_lancuch_certyfikatow()
     print("testy strażnika OK")

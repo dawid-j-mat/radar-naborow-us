@@ -5,7 +5,8 @@ Tylko dane publiczne. Uruchamiany codziennie przez GitHub Actions (.github/workf
 
 Wynik:
   data/nabory.json                – lista tematów (lekka: kalendarz i radar)
-  data/szczegoly/<ID>.json        – opis tematu, słowa kluczowe, tagi, warunki
+  data/szczegoly/<ID>.json        – opis tematu, słowa kluczowe, tagi, warunki, adresy dokumentów naboru
+  data/dokumenty_ue.json          – wyciągi z dokumentów naborów: skład konsorcjum i limit wniosków (dokumenty_naborow.py)
   data/inne.json                  – pozostałe wyniki wyszukiwarki (np. finansowanie kaskadowe)
   data/kaskadowe.json             – trwające nabory kaskadowe (granty z projektów UE) z opisem, dla asystenta AI
   data/meta.json                  – data aktualizacji i liczby
@@ -26,6 +27,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(KATALOG, "scripts"))
+import dokumenty_naborow  # noqa: E402 – moduł z tego samego katalogu
+
 DANE = os.path.join(KATALOG, "data")
 SZCZEGOLY = os.path.join(DANE, "szczegoly")
 
@@ -292,6 +296,7 @@ def normalizuj(szcz, status_wyszukiwarki=None):
         "tagi": tagi,
         "opis": opis,
         "warunki": tekst_z_html(szcz.get("conditions")),
+        "dokumenty": dokumenty_naborow.odnosniki(szcz.get("conditions")),
     })
     return lekki, pelny
 
@@ -334,7 +339,7 @@ def main():
         return 1
     log(f"tematy do pobrania: {len(tematy)}; inne wyniki wyszukiwarki: {len(inne)}")
 
-    lekkie, braki, nieaktualne, bledy = [], [], [], []
+    lekkie, pelne, braki, nieaktualne, bledy = [], [], [], [], []
     with ThreadPoolExecutor(max_workers=6) as pula:
         zadania = {pula.submit(pobierz_szczegoly, ident): ident for ident in tematy}
         for zadanie in as_completed(zadania):
@@ -352,6 +357,7 @@ def main():
                 nieaktualne.append(ident)
                 continue
             lekkie.append(lekki)
+            pelne.append({"id": lekki["id"], "dokumenty": pelny["dokumenty"]})
             zapisz_json(os.path.join(SZCZEGOLY, nazwa_pliku(lekki["id"])), pelny)
     lekkie.sort(key=klucz_sortowania)
     log(f"aktualne tematy: {len(lekkie)}; nieaktualne (zamknięte lub po terminie): {len(nieaktualne)}; "
@@ -394,6 +400,10 @@ def main():
     kaskadowe.sort(key=lambda k: (k["termin"], k["link"] or ""))
     zapisz_json(os.path.join(DANE, "kaskadowe.json"), kaskadowe)
     log(f"nabory kaskadowe z terminem w przyszłości: {len(kaskadowe)}")
+    try:
+        dokumenty_naborow.uzupelnij(pelne, os.path.join(DANE, "dokumenty_ue.json"), dt.date.today().isoformat(), log=log)
+    except Exception as blad:  # noqa: BLE001 – tematy są już zapisane; wyciągi z dokumentów dorobi następny przebieg
+        log(f"dokumenty naborów UE: BŁĄD {type(blad).__name__}: {blad}")
     zapisz_json(os.path.join(DANE, "meta.json"), meta)
     log("meta: " + json.dumps(meta, ensure_ascii=False))
     zapisz_dziennik()

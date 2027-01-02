@@ -20,13 +20,17 @@ import io
 import json
 import os
 import re
+import ssl
+import subprocess
 import sys
+import tempfile
 import time
 import zipfile
 from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urldefrag, urlparse
 
+import certifi
 import requests
 
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -111,6 +115,79 @@ def serwer(adres):
     return re.sub(r"^https?://([^/?#]+).*$", r"\1", adres or "").lower()
 
 
+# Serwery bez certyfikatu pośredniego. Niektóre instytucje (np. BIP Metropolii GZM, PAU) wysyłają sam certyfikat strony,
+# bez certyfikatu urzędu pośredniego, który go podpisał. Przeglądarka dociąga go sama, z adresu zapisanego w certyfikacie
+# strony; Python tego nie robi i odrzuca połączenie. Strażnik postępuje jak przeglądarka: pobiera certyfikat pośredni,
+# sprawdza, że cały łańcuch kończy się na zaufanym urzędzie z listy certifi, i dopiero wtedy ponawia zapytanie.
+# Weryfikacja strony (podpis, nazwa, ważność) jest przy tym zapytaniu pełna – niczego nie wyłączamy.
+LANCUCHY = {}                # serwer -> plik z listą certifi uzupełnioną o brakujące certyfikaty (None: nie udało się)
+MAKS_POSREDNICH = 3
+
+
+def openssl(argumenty, dane=None):
+    wynik = subprocess.run(["openssl", *argumenty], input=dane, capture_output=True, timeout=30, check=False)
+    if wynik.returncode:
+        raise ValueError("openssl: " + (wynik.stderr or wynik.stdout).decode("utf-8", "replace").strip()[:600])
+    return wynik.stdout
+
+
+def certyfikat_wystawcy(pem):
+    """Certyfikat urzędu, który podpisał certyfikat „pem” – z adresu „CA Issuers” zapisanego w tym certyfikacie."""
+    opis = openssl(["x509", "-noout", "-ext", "authorityInfoAccess"], pem).decode("utf-8", "replace")
+    adres = re.search(r"CA Issuers - URI:\s*(https?://\S+)", opis)
+    if not adres:
+        raise ValueError("certyfikat nie podaje adresu wystawcy")
+    odp = requests.get(adres.group(1), headers={"User-Agent": UA}, timeout=CZAS)
+    odp.raise_for_status()
+    rodzaj = "PEM" if odp.content.lstrip().startswith(b"-----BEGIN") else "DER"
+    return openssl(["x509", "-inform", rodzaj, "-outform", "PEM"], odp.content)
+
+
+def uzupelnij_lancuch(adres):
+    """Plik z zaufanymi certyfikatami dla serwera, który nie wysyła certyfikatu pośredniego, albo None."""
+    nazwa, _, port = serwer(adres).partition(":")
+    with tempfile.TemporaryDirectory() as tmp:
+        posrednie = os.path.join(tmp, "posrednie.pem")
+        # tu czytamy sam certyfikat serwera; treści stron tym połączeniem nie pobieramy
+        strona = ogniwo = ssl.get_server_certificate((nazwa, int(port or 443)), timeout=CZAS[0]).encode("ascii")
+        zebrane = b""
+        for _ in range(MAKS_POSREDNICH):
+            ogniwo = certyfikat_wystawcy(ogniwo)
+            zebrane += ogniwo
+            with open(posrednie, "wb") as f:
+                f.write(zebrane)
+            try:
+                openssl(["verify", "-CAfile", certifi.where(), "-untrusted", posrednie], strona)
+                break
+            except ValueError as blad:
+                if "unable to get" not in str(blad):      # np. nieważny certyfikat – tego nie obchodzimy
+                    raise
+        else:
+            raise ValueError("łańcuch nie kończy się na zaufanym urzędzie")
+    plik = os.path.join(tempfile.gettempdir(), f"radar-lancuch-{re.sub(r'[^a-z0-9.-]', '_', serwer(adres))}.pem")
+    with open(certifi.where(), "rb") as lista, open(plik, "wb") as f:
+        f.write(lista.read().rstrip() + b"\n" + zebrane)
+    return plik
+
+
+def sprobuj_uzupelnic(adres, blad):
+    """Czy po błędzie certyfikatu warto ponowić zapytanie z uzupełnionym łańcuchem (raz na serwer)."""
+    if "unable to get local issuer certificate" not in str(blad) or serwer(adres) in LANCUCHY:
+        return False
+    try:
+        LANCUCHY[serwer(adres)] = uzupelnij_lancuch(adres)
+        log(f"  {serwer(adres)}: serwer nie wysyła certyfikatu pośredniego – dołączono go i sprawdzono cały łańcuch")
+    except Exception as przyczyna:  # noqa: BLE001 – zostaje pierwotny błąd certyfikatu
+        LANCUCHY[serwer(adres)] = None
+        log(f"  {serwer(adres)}: nie udało się uzupełnić łańcucha certyfikatów: {przyczyna}")
+    return bool(LANCUCHY[serwer(adres)])
+
+
+def zapytaj(adres, **opcje):
+    return requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"}, timeout=CZAS,
+                        verify=LANCUCHY.get(serwer(adres)) or True, **opcje)
+
+
 def z_ponawianiem(adres, proby, przerwa, zapytanie):
     if serwer(adres) in NIEDOSTEPNE:
         raise BrakPolaczenia(f"serwer {serwer(adres)} nie odpowiada w tym przebiegu – strona pominięta")
@@ -120,6 +197,8 @@ def z_ponawianiem(adres, proby, przerwa, zapytanie):
             return zapytanie()
         except requests.RequestException as blad:
             ostatni = blad
+            if isinstance(blad, requests.exceptions.SSLError) and sprobuj_uzupelnic(adres, blad):
+                continue
             time.sleep(przerwa + 3 * proba)
     # Błąd certyfikatu to też ConnectionError, ale dotyczy jednej strony, a nie braku połączenia.
     if isinstance(ostatni, requests.ConnectionError) and not isinstance(ostatni, requests.exceptions.SSLError):
@@ -130,8 +209,8 @@ def z_ponawianiem(adres, proby, przerwa, zapytanie):
 
 def pobierz(adres):
     def zapytanie():
-        odp = requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"}, timeout=CZAS)
-        return odp.status_code, odp.url, odp.text if odp.ok else ""
+        odp = zapytaj(adres)
+        return odp.status_code, odp.url, dekoduj(odp.content, odp.headers.get("Content-Type", "")) if odp.ok else ""
     return z_ponawianiem(adres, 3, 2, zapytanie)
 
 
@@ -225,8 +304,7 @@ def klucz_fiszki(adres):
 def pobierz_plik(adres, limit=MAKS_DOKUMENT):
     """Zwraca (status, adres końcowy, Content-Type, bajty); większe pliki przerywa."""
     def zapytanie():
-        with requests.get(adres, headers={"User-Agent": UA, "Accept-Language": "pl,en;q=0.8"},
-                          timeout=CZAS, stream=True) as odp:
+        with zapytaj(adres, stream=True) as odp:
             dane = bytearray()
             for kawalek in odp.iter_content(65536):
                 dane += kawalek
