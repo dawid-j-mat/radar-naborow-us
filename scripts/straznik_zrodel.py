@@ -47,7 +47,9 @@ OGOLNIKI = {  # napisy linków, które nic nie mówią o treści (cel i tak traf
 }
 MAKS_LINKOW = 400
 MAKS_KOLEJKA = 300
-POMIJAJ = re.compile(r"(?i)^(mailto:|tel:|javascript:)|\.(jpg|jpeg|png|gif|svg|css|js)(\?|$)|(facebook|twitter|x|linkedin|instagram|youtube)\.com")
+MIN_LINKOW = 3          # gdy poza menu jest mniej linków, strażnik bierze całą stronę (np. BIP z listą artykułów w <header>)
+POMIJAJ = re.compile(r"(?i)^(mailto:|tel:|javascript:)|\.(jpg|jpeg|png|gif|svg|css|js)(\?|$)|(facebook|twitter|x|linkedin|instagram|youtube)\.com"
+                     r"|fias-fp\.eu/fellows/")      # sylwetki stypendystów, przy każdej wizycie inne
 LOG = []
 
 
@@ -58,14 +60,15 @@ def log(*czesci):
 
 
 class Linki(HTMLParser):
-    """Zbiera odnośniki z tekstem; pomija nawigację w <nav>, <header> i <footer>."""
+    """Zbiera odnośniki z tekstem; pomija nawigację w <nav>, <header> i <footer> (chyba że cala_strona)."""
 
-    def __init__(self, adres):
+    def __init__(self, adres, cala_strona=False):
         super().__init__(convert_charrefs=True)
         self.adres, self.linki, self.biezacy, self.pomin = adres, [], None, 0
+        self.pomijane = ("script", "style") if cala_strona else ("nav", "header", "footer", "script", "style")
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("nav", "header", "footer", "script", "style"):
+        if tag in self.pomijane:
             self.pomin += 1
         elif tag == "a" and not self.pomin:
             href = dict(attrs).get("href")
@@ -73,7 +76,7 @@ class Linki(HTMLParser):
                 self.biezacy = [href, []]
 
     def handle_endtag(self, tag):
-        if tag in ("nav", "header", "footer", "script", "style") and self.pomin:
+        if tag in self.pomijane and self.pomin:
             self.pomin -= 1
         elif tag == "a" and self.biezacy:
             href, czesci = self.biezacy
@@ -90,8 +93,8 @@ class Linki(HTMLParser):
             self.biezacy[1].append(data)
 
 
-def wyciagnij_linki(html, adres):
-    parser = Linki(adres)
+def wyciagnij_linki(html, adres, cala_strona=False):
+    parser = Linki(adres, cala_strona)
     parser.feed(html)
     widziane, wynik = set(), []
     for l in parser.linki:
@@ -240,15 +243,17 @@ def sprawdz_zrodlo(zrodlo, dzis, pobieranie=pobierz):
             poprzedni.update({"ostatni_blad": f"HTTP {status}", "sprawdzono": dzis})
             zapisz(sciezka, poprzedni)
         return []
-    linki = wyciagnij_linki(html, adres_koncowy)
+    linki, tryb = wyciagnij_linki(html, adres_koncowy), "treść"
+    if len(linki) < MIN_LINKOW:
+        linki, tryb = wyciagnij_linki(html, adres_koncowy, cala_strona=True), "cała strona"
     znane = {l["url"] for l in (poprzedni or {}).get("linki", [])} | set((poprzedni or {}).get("archiwum", []))
     # Stan wyjściowy (bez kolejki): pierwsza wizyta, zmiana adresu źródła albo zmiana reguł wyciągania linków.
     od_nowa = (poprzedni is None or poprzedni.get("adres") != zrodlo["adres"]
-               or poprzedni.get("wersja_regul") != WERSJA_REGUL)
+               or poprzedni.get("wersja_regul") != WERSJA_REGUL or poprzedni.get("tryb", "treść") != tryb)
     nowe = [] if od_nowa else [l for l in linki if l["url"] not in znane]
     archiwum = sorted((znane | {l["url"] for l in linki}))[-3000:]
     zapisz(sciezka, {"id": zrodlo["id"], "adres": zrodlo["adres"], "adres_koncowy": adres_koncowy, "status": status,
-                     "sprawdzono": dzis, "wersja_regul": WERSJA_REGUL, "linki": linki, "archiwum": archiwum})
+                     "sprawdzono": dzis, "wersja_regul": WERSJA_REGUL, "tryb": tryb, "linki": linki, "archiwum": archiwum})
     przekierowanie = f" (przekierowanie: {adres_koncowy})" if adres_koncowy.rstrip("/") != zrodlo["adres"].rstrip("/") else ""
     if poprzedni is None:
         opis = "pierwsze odwiedziny – zapisany stan wyjściowy"
@@ -588,7 +593,7 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
 
 
 def cele_fiszek(dzis, kolejka):
-    """Pozycje kolejki i wiersze krajowe do przeglądu (przewidywane albo z terminem w ciągu DNI_PRZEGLADU dni)."""
+    """Pozycje kolejki i wiersze krajowe do przeglądu (przewidywane, oczekiwane albo z terminem w ciągu DNI_PRZEGLADU dni)."""
     cele, widziane = [], set()
     for k in kolejka:
         if norm(k.get("url")).startswith("http") and norm(k["url"]) not in widziane:
@@ -601,7 +606,7 @@ def cele_fiszek(dzis, kolejka):
         with open(sciezka, encoding="utf-8-sig", newline="") as f:
             for w in csv.DictReader(f):
                 terminy = re.findall(r"\d{4}-\d{2}-\d{2}", w.get("terminy") or "")
-                if not (w.get("status") == "przewidywany" and (not terminy or max(terminy) >= dzis)
+                if not (w.get("status") in ("przewidywany", "oczekiwany") and (not terminy or max(terminy) >= dzis)
                         or any(dzis <= t <= granica for t in terminy)):
                     continue
                 if norm(w.get("link")).startswith("http") and norm(w["link"]) not in widziane:
@@ -612,14 +617,17 @@ def cele_fiszek(dzis, kolejka):
 
 
 def zaufane_adresy(katalog_fiszek, stary_spis):
-    """Poziom 0: strony instytucji (stan źródeł, rejestr, data/krajowe.csv); poziom 1: odnośniki z ich fiszek."""
+    """Poziom 0: strony instytucji (stan źródeł, rejestr, data/krajowe.csv, data/sledzone.csv) i dokumenty naborów UE
+    z Portalu F&T (data/dokumenty_ue.json); poziom 1: odnośniki z ich fiszek."""
     poziom0 = set()
     if os.path.isdir(STAN):
         for plik in os.listdir(STAN):
             stan = wczytaj(os.path.join(STAN, plik), {}) or {}
             poziom0 |= {norm(stan.get("adres")), norm(stan.get("adres_koncowy"))}
             poziom0 |= {norm(l.get("url")) for l in stan.get("linki", [])} | {norm(u) for u in stan.get("archiwum", [])}
-    for sciezka, kolumna in ((REJESTR, "adres"), (os.path.join(KATALOG, "data", "krajowe.csv"), "link")):
+    poziom0 |= {norm(u) for u in wczytaj(os.path.join(KATALOG, "data", "dokumenty_ue.json"), {}) or {}}
+    for sciezka, kolumna in ((REJESTR, "adres"), (os.path.join(KATALOG, "data", "krajowe.csv"), "link"),
+                             (os.path.join(KATALOG, "data", "sledzone.csv"), "link")):
         if os.path.exists(sciezka):
             with open(sciezka, encoding="utf-8-sig", newline="") as f:
                 poziom0 |= {norm(w.get(kolumna)) for w in csv.DictReader(f)}

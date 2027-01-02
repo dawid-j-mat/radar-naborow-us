@@ -66,6 +66,7 @@ def test_nabory_kaskadowe():
 
 
 DOKUMENT = """Table of contents 6. Eligibility ........ 14 Consortium composition ....... 15 Eligible activities ....... 15
+2. Objectives (see “Consortium composition”). The project should demonstrate the meaningful participation of persons with disabilities.
 6. Eligibility Eligible participants (eligible countries) In order to be eligible, the applicants must be legal entities. Consortium
 composition Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies
 with the following conditions: minimum 2 entities from 2 different eligible countries. Eligible activities Eligible activities are the ones set
@@ -77,9 +78,12 @@ def test_dokumenty_naborow():
     """Z dokumentu naboru UE zostają: skład konsorcjum i zasada dla kilku wniosków; każdy dokument czytamy raz."""
     dok = pn.dokumenty_naborow
     warunki = ('<p>Call document and annexes:</p><ul><li><a href="https://ec.example.eu/docs/call-fiche_cerv-2026_en.pdf?a=1&amp;b=2" '
-               'target="_blank">Call document</a></li><li><a href="https://ec.example.eu/docs/mga.pdf">CERV MGA</a></li></ul>')
+               'target="_blank">Call document</a></li><li><a href="https://ec.example.eu/docs/mga.pdf">CERV MGA</a></li>'
+               '<li><a href="https://erasmus-plus.ec.europa.eu/files/programme-guide-erasmus-27_en.pdf">Call document and Programme Guide</a></li></ul>')
     assert dok.odnosniki(warunki) == ["https://ec.example.eu/docs/call-fiche_cerv-2026_en.pdf?a=1&b=2"], dok.odnosniki(warunki)
     assert dok.odnosniki(None) == []
+    agencja = '<a href="https://cybersecurity-centre.europa.eu/document/8e1d6074-95ed-4b23-8bd3-2ca42b096411_en">Call document</a>'
+    assert dok.odnosniki(agencja) == ["https://cybersecurity-centre.europa.eu/document/download/8e1d6074-95ed-4b23-8bd3-2ca42b096411_en"]
     wyciag = dok.wyciag_warunkow(DOKUMENT)
     assert wyciag["konsorcjum"].startswith("Proposals must be submitted") and wyciag["konsorcjum"].endswith("2 different eligible countries"), wyciag
     assert wyciag["kilka_wnioskow"] == "Applicants may submit only one proposal under this call", wyciag

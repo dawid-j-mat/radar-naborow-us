@@ -37,6 +37,22 @@ def test_wyciaganie_linkow():
                       "https://instytucja.example.org/aktualnosci/wyniki",
                       "https://instytucja.example.org/ogloszenia/konkursy/opus33",   # krótka nazwa konkursu zostaje
                       "https://instytucja.example.org/aktualnosci/dzien-informacyjny"], adresy  # „Więcej” i menu – nie
+    # lista artykułów w <header>: poza menu nie ma prawie nic, więc strażnik bierze całą stronę i zapisuje to w stanie
+    bip = ('<html><body><header><h2><a href="/artykul/1/nabor">Ogłoszenie o naborze wniosków</a></h2></header><header><a href="/artykul/2/b">Zmiana regulaminu'
+           '</a></header><header><a href="/artykul/3/c">Wyniki naboru</a></header><p><a href="/teleadresowa">Książka teleadresowa</a></p></body></html>')
+    tmp, stan = tempfile.mkdtemp(), st.STAN
+    try:
+        st.STAN = tmp
+        zrodlo = {"id": "BIP", "adres": "https://bip.example.org/aktualnosci"}
+        json.dump({"adres": zrodlo["adres"], "wersja_regul": st.WERSJA_REGUL, "linki": [], "archiwum": []}, open(os.path.join(tmp, "BIP.json"), "w"))
+        assert st.sprawdz_zrodlo(zrodlo, "2027-01-02", lambda a: (200, a, bip)) == []        # zmiana sposobu czytania – bez fałszywych nowości
+        zapis = json.load(open(os.path.join(tmp, "BIP.json"), encoding="utf-8"))
+        assert zapis["tryb"] == "cała strona" and len(zapis["linki"]) == 4, zapis
+        nowy = bip.replace("<p>", '<header><a href="/artykul/4/d">Nowy nabór dla uczelni</a></header><p>')
+        assert [l["tekst"] for l in st.sprawdz_zrodlo(zrodlo, "2027-01-03", lambda a: (200, a, nowy))] == ["Nowy nabór dla uczelni"]
+    finally:
+        st.STAN = stan
+        shutil.rmtree(tmp)
 
 
 def test_przebieg():
