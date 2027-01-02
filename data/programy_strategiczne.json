@@ -24,6 +24,10 @@
    {
     "instytucja": "EIT",
     "nazwa": "."
+   },
+   {
+    "instytucja": "HORIZON",
+    "nazwa": "^ERC\\b"
    }
   ],
   "krajowe_partnerstwa": true
@@ -40,6 +44,10 @@
   {
    "data": "2026-12-28",
    "tresc": "Nabory wspólnot EIT (instytucja EIT w data/krajowe.csv) traktujemy jako strategiczne, bo spełniają kryterium wykazu: EIT jest częścią III filaru Horyzontu Europa (art. 4 rozporządzenia 2021/695)."
+  },
+  {
+   "data": "2027-01-02",
+   "tresc": "Konkursy ERC, których Portal F&T jeszcze nie pokazuje (wiersze HORIZON w data/krajowe.csv z datami z programu prac ERC), są strategiczne tak samo jak wszystkie granty ERC – to pierwszy punkt wykazu."
   }
  ]
 }

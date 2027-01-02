@@ -268,7 +268,7 @@ def sprawdz_zrodlo(zrodlo, dzis, pobieranie=pobierz):
 # ---------- fiszki: wyciągi z ogłoszeń dla asystenta AI ----------
 #
 # Fiszka to wyciąg z treści strony: początek tekstu, zdania z datami, kwotami i warunkami, to samo z dołączonego
-# PDF-u ogłoszenia lub regulaminu oraz lista odnośników. Automat pobiera tylko strony instytucji: adresy z list
+# PDF-u ogłoszenia lub regulaminu, zdania o limicie wniosków i o partnerach oraz lista odnośników. Automat pobiera tylko strony instytucji: adresy z list
 # zapisanych w data/zrodla/stan/, z zrodla/zrodla.csv i z data/krajowe.csv, a także odnośniki z fiszek tych stron
 # (jeden krok dalej). Nie jest więc pośrednikiem do dowolnych adresów – adres spoza tych list dostaje wpis z uwagą.
 
@@ -293,6 +293,11 @@ DATA = re.compile(rf"(?i)\b\d{{1,2}}[./]\d{{1,2}}[./]\d{{2,4}}\b|\b\d{{4}}-\d{{2
 KWOTA = re.compile(r"(?i)\d[\d\s.,]*\s*(?:zł|pln|eur\b|euro|€|chf|usd|nok|mln|mld|tys\.)|(?:€|eur)\s*\d")
 SLOWA = re.compile(r"(?i)termin|nab[oó]r|wnios|og[łl]osz|bud[żz]et|kwot|finansow|uprawnion|kto mo[żz]e|godz|deadline|"
                    r"eligib|applica|budget|call for|submission|stypendi|warunk|kryteri|wynagrodz|czas trwania")
+# Zdania o liczbie wniosków i o partnerach – z nich asystent wypełnia kolumny partnerzy, limit i limit_opis (krok 4 instrukcji).
+LIMIT_WNIOSKOW = re.compile(
+    r"(?i)\b(?:jed(?:en|nego|ną)|dw(?:a|óch)|trz(?:y|ech)|tylko|najwyżej|maksymalnie|maksymalną liczbę|więcej niż) (?:\w+ ){0,3}wnios\w*|limit\w* (?:\w+ ){0,3}wniosk\w*"
+    r"|\b(?:one|two|three|single|only|maximum|more than one) (?:\w+ ){0,3}(?:application|proposal)s?\b")
+PARTNERSTWO = re.compile(r"(?i)\bkonsorcj|\bpartner(?:a|em|om|ami|ów|zy|stw\w*)?\b|\bconsorti|\bpartners?\b")
 DOKUMENT = re.compile(r"(?i)\.(pdf|docx)(\?|/|$)|/download\b|attachment")
 DOKUMENT_WAZNY = re.compile(r"(?i)og[łl]osz|announcement|call[ _-]?for|regulamin|zasad|warunk|guide|kryteri|wytyczn|terms")
 DOKUMENT_ZBEDNY = re.compile(r"(?i)rodo|klauzul|privacy|cookie|dost[eę]pno|accessib|logo|polityk|wz[oó]r umowy")
@@ -300,6 +305,11 @@ DOKUMENT_ZBEDNY = re.compile(r"(?i)rodo|klauzul|privacy|cookie|dost[eę]pno|acce
 
 def norm(adres):
     return urldefrag((adres or "").strip())[0].rstrip("/")
+
+
+def bez_numeru_strony(adres):
+    """Adres listy bez numeru strony (np. ?start=230, ?page=3) – kolejne strony zaufanej listy też są zaufane."""
+    return re.sub(r"[?&](start|page|strona|p)=\d+$", "", norm(adres)).rstrip("/")
 
 
 def klucz_fiszki(adres):
@@ -497,6 +507,18 @@ def wyciag(akapity_tekstu, poczatek=POCZATEK, maks_zdan=MAKS_ZDAN):
     return tekst, wazne
 
 
+def o_udziale(akapity_tekstu):
+    """Zdania o limicie wniosków (do 6) i o partnerach (do 4) z całego przeczytanego tekstu, z długich – otoczenie trafienia."""
+    wszystkie, widziane, wynik = zdania(akapity_tekstu), set(), []
+    for wzor, ile in ((LIMIT_WNIOSKOW, 6), (PARTNERSTWO, 4)):
+        trafione = [(z, wzor.search(z)) for z in wszystkie if z not in widziane and wzor.search(z)][:ile]
+        for z, t in trafione:
+            widziane.add(z)
+            od, do = max(0, t.start() - 200), min(len(z), t.end() + 200)
+            wynik.append(z if len(z) <= 400 else ("… " if od else "") + z[od:do].strip() + (" …" if do < len(z) else ""))
+    return wynik
+
+
 def wybierz_dokumenty(linki, adres_strony=""):
     """PDF/DOCX ogłoszenia lub regulaminu: najpierw te z „ogłoszenie”/„call” w nazwie, potem „regulamin”, „zasady”.
     Gdy żaden nie pasuje, bierze pierwszy dokument z tej samej witryny – dokumentów z innych witryn (np. ogólnych
@@ -552,6 +574,10 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         trafienia = fragmenty(" ".join(akapity_tekstu), szukaj) if szukaj else []
         if szukaj:
             sekcje.extend(["", f"## Fragmenty z hasłami „{szukaj}”", ""] + ([f"- {t}" for t in trafienia] or ["(brak trafień)"]))
+
+    def dodaj_udzial(zebrane):
+        sekcje.extend(["", "## Limit wniosków i partnerzy", ""] + ([f"- {z}" for z in dict.fromkeys(zebrane)]
+                                                                   or ["(nic w przeczytanym tekście – sprawdź w regulaminie)"]))
     przekierowanie = f" (przekierowanie: {koncowy})" if norm(koncowy) != norm(cel["url"]) else ""
     if rodzaj == "html":
         if len(dane) > MAKS_HTML:
@@ -563,6 +589,7 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         if wazne:
             sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
         dodaj_fragmenty(strona["akapity"])
+        udzial = o_udziale(strona["akapity"])
         for dok in wybierz_dokumenty(strona["wszystkie_linki"], koncowy):
             sekcje += ["", f"## Dokument: {dok['tekst'] or 'bez nazwy'}", "", f"- adres: {dok['url']}"]
             try:
@@ -570,9 +597,11 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
                 pocz_dok, wazne_dok = wyciag(akapity_dok, POCZATEK // 2, MAKS_ZDAN // 2)
                 sekcje += [f"- rodzaj: {opis}", "", pocz_dok] + ([""] + [f"- {z}" for z in wazne_dok] if wazne_dok else [])
                 dodaj_fragmenty(akapity_dok)
+                udzial += o_udziale(akapity_dok)
                 info["dokumenty"] += 1
             except Exception as blad:  # noqa: BLE001 – fiszka strony zostaje i bez dokumentu
                 sekcje.append(f"- nie odczytano: {blad}")
+        dodaj_udzial(udzial)
         odnosniki, widziane = [], {norm(cel["url"]), norm(koncowy)}
         for l in strona["linki"]:
             if norm(l["url"]) not in widziane and l["tekst"]:
@@ -587,6 +616,7 @@ def zbuduj_fiszke(cel, pobieranie_pliku):
         if wazne:
             sekcje += ["", "## Dalej: zdania z datami, kwotami i warunkami", ""] + [f"- {z}" for z in wazne]
         dodaj_fragmenty(akapity_dok)
+        dodaj_udzial(o_udziale(akapity_dok))
     else:
         raise ValueError(f"nieobsługiwany rodzaj treści ({typ or 'brak typu'})")
     return "\n".join(sekcje).strip() + "\n", info
@@ -654,7 +684,7 @@ def fiszki(dzis, kolejka, pobieranie_pliku=pobierz_plik, odstep=1):
         u = norm(cel["url"])
         poprzedni = stare.get(u) or {}
         wpis = {k: v for k, v in cel.items() if v is not None}
-        poziom = 0 if u in poziom0 else 1 if u in poziom1 else None
+        poziom = 0 if u in poziom0 or bez_numeru_strony(u) in poziom0 else 1 if u in poziom1 else None
         if poziom is None:
             wpis.update({"plik": None, "sprawdzono": dzis,
                          "blad": "adres spoza stron instytucji (stan źródeł, zrodla.csv, krajowe.csv) i odnośników "

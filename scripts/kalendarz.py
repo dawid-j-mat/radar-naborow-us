@@ -10,9 +10,13 @@ Wejście:
   data/programy_strategiczne.json – wykaz programów strategicznych Uczelni (zał. nr 11 do zarządzenia nr 113
                                     Rektora UŚ z 14 lipca 2025 r.) zapisany jako reguły
   data/tytuly_pl.json – polskie tytuły tematów UE i krótkie nazwy naborów (tłumaczenie robocze, uzupełnia asystent AI)
+  data/warunki.json  – czy w tematach UE potrzebny jest partner, limity wniosków na uczelnię i na osobę
+  data/sledzone.csv  – znane programy, których szukają badacze, z informacją, co się z nimi teraz dzieje
+  zrodla/zrodla.csv  – rejestr stron instytucji; z niego powstaje lista „Kogo śledzimy”
 
 Wynik:
   data/krajowe.json                – nabory krajowe po sprawdzeniu (do dopasowań)
+  data/warunki_do_sprawdzenia.json – tematy UE, przy których trzeba ustalić wymóg partnera lub limit wniosków (dla asystenta)
   data/historia.json               – kiedy każdy nabór pojawił się na radarze (znacznik „nowość”)
   docs/nabory.json, docs/meta.json – dane dla strony z kalendarzem (z dziedzinami, słowami kluczowymi i znacznikiem
                                      „strategiczny”)
@@ -40,6 +44,7 @@ INSTYTUCJE = {
     "FNP": "Fundacja na rzecz Nauki Polskiej",
     "MNISW": "Ministerstwo Nauki i Szkolnictwa Wyższego",
     "ABM": "Agencja Badań Medycznych",
+    "HORIZON": "Horyzont Europa",
     "VISEGRAD": "Międzynarodowy Fundusz Wyszehradzki",
     "PNFN": "Polsko-Niemiecka Fundacja na rzecz Nauki",
     "COST": "COST – Europejska Współpraca w Dziedzinie Nauki i Technologii",
@@ -65,6 +70,9 @@ INSTYTUCJE = {
     "CLARIN": "CLARIN ERIC – infrastruktura językowa",
     "HFSP": "Human Frontier Science Program",
     "ESA": "Europejska Agencja Kosmiczna",
+    "EOG": "Fundusze EOG i norweskie",
+    "TEMPLETON": "Fundacja Johna Templetona",
+    "FIAS": "Francuskie Instytuty Studiów Zaawansowanych (FIAS)",
     "KASKADOWE": "Granty z projektów UE (finansowanie kaskadowe)",
     "EIT": "Europejski Instytut Innowacji i Technologii (EIT)",
 }
@@ -77,17 +85,40 @@ PROGRAMY_UE = {
 # Instytucje zagraniczne i międzynarodowe (poza programami UE z Portalu F&T) – ich nabory też są w data/krajowe.csv,
 # ale strona oznacza je jako zagraniczne.
 ZAGRANICZNE = {"VISEGRAD", "PNFN", "COST", "EMBO", "DAAD", "FULBRIGHT", "HUMBOLDT", "INTERREG", "FWPN", "THYSSEN", "HENKEL",
-               "WENNER-GREN", "CLARIN", "HFSP", "ESA"}
+               "WENNER-GREN", "CLARIN", "HFSP", "ESA", "TEMPLETON", "FIAS"}
 # Pieniądze UE rozdzielane poza Portalem F&T: akcje Erasmus+ prowadzone przez agencję narodową (FRSE), granty kaskadowe
-# z projektów i nabory EIT – strona pokazuje je wśród unijnych.
-UNIJNE = {"FRSE", "KASKADOWE", "EIT"}
-STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "ciągły"}  # ciągły: wnioski na bieżąco; w „terminy” najwyżej koniec naboru
+# z projektów i nabory EIT – strona pokazuje je wśród unijnych. HORIZON: konkursy, których portal jeszcze nie pokazuje,
+# choć program prac podaje już ich daty (np. ERC Advanced Grant); gdy temat pojawi się w portalu, wiersz z tym samym id znika.
+UNIJNE = {"FRSE", "KASKADOWE", "EIT", "HORIZON"}
+# ciągły: wnioski na bieżąco; w „terminy” najwyżej koniec naboru. oczekiwany: instytucja zapowiedziała nabór, ale bez żadnej daty.
+STATUSY = {"otwarty", "zapowiedziany", "przewidywany", "oczekiwany", "ciągły"}
 # Dziedziny (wg podziału w Polsce): H – humanistyczne i teologiczne, S – społeczne, P – ścisłe i przyrodnicze,
 # I – inżynieryjno-techniczne, M – medyczne i o zdrowiu, A – sztuki; „*” – konkurs otwarty dla wszystkich dziedzin.
 DZIEDZINY = {"H", "S", "P", "I", "M", "A"}
 # Dla kogo (filtr na stronie): D – doktoranci, M – osoby w pierwszych latach po doktoracie, B – doświadczeni badacze,
 # K – zespół w konsorcjum, U – uczelnia, wydział lub instytut jako wnioskodawca.
 DLA_KOGO = {"D", "M", "B", "K", "U"}
+# Czy potrzebny jest partner: tak – wniosek składa się z partnerem albo w konsorcjum, nie – składa jedna osoba lub instytucja,
+# mozna – partner nie jest wymagany, ale można go mieć.
+PARTNERZY = {"tak", "nie", "mozna"}
+# Limit wniosków: „uczelnia:2” – cała uczelnia może złożyć najwyżej dwa (w konsorcjach: jako koordynator); „jednostka:1” – tyle
+# może złożyć jeden wydział albo instytut; samo „uczelnia” – ograniczenie inne niż liczba wniosków (np. łączna kwota),
+# opisane w limit_opis.
+LIMIT = re.compile(r"(uczelnia|jednostka)(?::([1-9]\d?))?")
+
+
+def czytaj_limit(limit, opis):
+    """„uczelnia:2” i opis → {"dla": "uczelnia", "ile": 2, "opis": …}; pusty limit → None."""
+    if not limit:
+        if opis:
+            raise ValueError("limit_opis bez kolumny limit (wpisz np. „uczelnia:2” albo „uczelnia”)")
+        return None
+    zapis = LIMIT.fullmatch(limit.strip().lower())
+    if not zapis or not opis:
+        raise ValueError(f"limit „{limit}” – dozwolone: uczelnia:N, jednostka:N albo uczelnia, zawsze z opisem w limit_opis")
+    return {k: w for k, w in (("dla", zapis.group(1)), ("ile", int(zapis.group(2) or 0)), ("opis", opis.strip())) if w}
+
+
 START_RADARU = "2026-11-30"  # wszystko, co było na radarze w dniu startu, nie jest „nowością”
 # Filary Horyzontu Europa według opisów z Portalu F&T (programmeDivision); gdy szczegółów brak – według kodu tematu.
 FILARY_OPISY = {"Excellent Science": "I", "Global Challenges and European Industrial Competitiveness": "II",
@@ -155,9 +186,11 @@ def wczytaj_krajowe(sciezka, dzis):
                 if w["status"] not in STATUSY:
                     raise ValueError(f"status „{w['status']}” – dozwolone: {', '.join(sorted(STATUSY))}")
                 terminy = [data_iso(t) for t in w["terminy"].split("|") if t.strip()]
-                ciagly = w["status"] == "ciągły"
-                if not terminy and not ciagly:
+                ciagly, bez_daty = w["status"] == "ciągły", w["status"] == "oczekiwany"
+                if not terminy and not ciagly and not bez_daty:
                     raise ValueError("brak terminu")
+                if bez_daty and (terminy or w.get("otwarcie")):
+                    raise ValueError("status „oczekiwany” jest dla naborów bez żadnej daty – z datą wpisz „zapowiedziany” albo „przewidywany”")
                 if ciagly and len(terminy) > 1:
                     raise ValueError("nabór ciągły: w kolumnie terminy najwyżej jedna data (koniec naboru)")
                 etapy = [e.strip() for e in w.get("etapy", "").split("|")] if w.get("etapy") else []
@@ -174,6 +207,10 @@ def wczytaj_krajowe(sciezka, dzis):
                 dla_kogo = [d.strip().upper() for d in (w.get("dla_kogo") or "").split("|") if d.strip()]
                 if not set(dla_kogo) <= DLA_KOGO:
                     raise ValueError(f"dla_kogo „{w.get('dla_kogo')}” – dozwolone: D, M, B, K, U rozdzielone |")
+                partnerzy = (w.get("partnerzy") or "").lower()
+                if partnerzy and partnerzy not in PARTNERZY:
+                    raise ValueError(f"partnerzy „{w.get('partnerzy')}” – dozwolone: tak, nie, mozna")
+                limit = czytaj_limit(w.get("limit"), w.get("limit_opis"))
             except (KeyError, ValueError) as blad:
                 odrzucone.append(f"wiersz {nr}: {blad}")
                 continue
@@ -182,7 +219,7 @@ def wczytaj_krajowe(sciezka, dzis):
             if koniec and koniec < dzis:
                 po_terminie += 1
                 continue
-            status = w["status"]
+            status = "zapowiedziany" if bez_daty else w["status"]
             if ciagly:
                 status = "zapowiedziany" if otwarcie and otwarcie > dzis else "otwarty"
             if status == "zapowiedziany" and otwarcie and otwarcie <= dzis:
@@ -207,18 +244,89 @@ def wczytaj_krajowe(sciezka, dzis):
                 "flagi": [],
                 "link": w["link"],
                 "zrodlo": "krajowe",
-                "zasieg": "zagraniczny" if instytucja in ZAGRANICZNE else "unijny" if instytucja in UNIJNE else "krajowy",
+                "zasieg": zasieg_instytucji(instytucja),
                 "zrodlo_opis": w.get("zrodlo") or None,
                 "sprawdzono": sprawdzono,
                 "ogloszono": ogloszono,
                 "ciagly": ciagly,
+                "bez_daty": bez_daty,
                 "partnerstwo": (w.get("partnerstwo") or "").strip() or None,
                 "dla_kogo": dla_kogo,
+                "partnerzy": partnerzy or None,
+                "limit": limit,
+                "slowa": w.get("szukaj") or None,            # słowa do wyszukiwarki, których nie ma w nazwie i opisie
             })
     log(f"krajowe: {len(wynik)} aktualnych; po terminie: {po_terminie}; odrzucone: {len(odrzucone)}")
     for wpis in odrzucone:
         log("  odrzucony " + wpis)
     return wynik
+
+
+# ---------- kogo śledzimy: instytucje i programy, także te bez naboru ----------
+
+MIESIACE = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października",
+            "listopada", "grudnia"]
+
+
+def data_pl(iso):
+    d = dt.date.fromisoformat(iso)
+    return f"{d.day} {MIESIACE[d.month - 1]} {d.year} r."
+
+
+def wczytaj_csv(sciezka):
+    if not os.path.exists(sciezka):
+        return []
+    with open(sciezka, encoding="utf-8-sig", newline="") as f:
+        return [{k.strip(): (v or "").strip() for k, v in w.items() if k} for w in csv.DictReader(f)]
+
+
+def zasieg_instytucji(instytucja):
+    return "zagraniczny" if instytucja in ZAGRANICZNE else "unijny" if instytucja in UNIJNE else "krajowy"
+
+
+def zbierz_sledzone(krajowe, tematy_ue, dzis):
+    """Lista dla strony: gdy ktoś szuka instytucji albo programu, który teraz nie ma naboru, strona mówi, że go śledzimy
+    i co o nim wiadomo – zamiast milczeć tak samo jak przy nazwie, której radar nie zna.
+
+    Trzy rodzaje wpisów: „instytucja” (ze zrodla/zrodla.csv), „program” (z data/sledzone.csv) i „zakonczony” – nabór
+    z data/krajowe.csv, którego termin minął w ostatnim roku. Pole „teraz” to liczba trwających i zapowiedzianych naborów."""
+    wynik, widziane = [], set()
+    for z in wczytaj_csv(os.path.join(KATALOG, "zrodla", "zrodla.csv")):
+        kod = z.get("instytucja", "").upper()
+        if kod and kod not in widziane:
+            widziane.add(kod)
+            wynik.append({"rodzaj": "instytucja", "kto": INSTYTUCJE.get(kod, z["instytucja"]), "program": kod, "zasieg": zasieg_instytucji(kod),
+                          "teraz": sum(1 for r in krajowe if r["program"] == kod), "link": z["adres"]})
+    rok_temu = (dt.date.fromisoformat(dzis) - dt.timedelta(days=365)).isoformat()
+    zakonczone = []
+    for w in wczytaj_csv(os.path.join(DANE, "krajowe.csv")):
+        terminy = re.findall(r"\d{4}-\d{2}-\d{2}", w.get("terminy") or "")
+        if terminy and rok_temu <= max(terminy) < dzis and w.get("nazwa") and w.get("link", "").startswith("https://"):
+            zakonczone.append({"kod": w["instytucja"].upper(), "nazwa": w["nazwa"], "koniec": max(terminy), "link": w["link"], "szukaj": w.get("szukaj")})
+    instytucje = {w["program"]: w for w in wynik}
+    for w in wczytaj_csv(os.path.join(DANE, "sledzone.csv")):
+        if not w.get("program") and w.get("instytucja", "").upper() in instytucje:      # uwaga o całej instytucji, np. o awarii jej strony
+            instytucje[w["instytucja"].upper()].update({"stan": w.get("stan") or None, "sprawdzono": w.get("sprawdzono") or None,
+                                                        "szukaj": w.get("szukaj") or None})
+            continue
+        try:
+            kod, wzor = w["instytucja"].upper(), re.compile(w.get("wzor") or "(?i)" + re.escape(w["program"]))
+            if not w["program"] or not w["link"].startswith("https://"):
+                raise ValueError("brak nazwy programu lub adresu https")
+        except (KeyError, ValueError, re.error) as blad:
+            log(f"sledzone.csv: pominięty wiersz „{w.get('program')}”: {blad}")
+            continue
+        unijny = kod in PROGRAMY_UE
+        teraz = sum(1 for r in tematy_ue if wzor.search(r["id"])) if unijny else sum(1 for r in krajowe if r["program"] == kod and wzor.search(r["tytul"]))
+        dawne = [] if unijny else [z for z in zakonczone if z["kod"] == kod and wzor.search(z["nazwa"])]
+        zakonczone = [z for z in zakonczone if z not in dawne]
+        stan = w.get("stan") or (f"Ostatni nabór skończył się {data_pl(max(z['koniec'] for z in dawne))}" if dawne else None)
+        wynik.append({"rodzaj": "program", "kto": w["program"], "program": kod, "program_nazwa": PROGRAMY_UE.get(kod) or INSTYTUCJE.get(kod, kod),
+                      "zasieg": "unijny" if unijny else zasieg_instytucji(kod), "teraz": teraz, "szukaj": w.get("szukaj") or None,
+                      "stan": stan, "link": w["link"], "sprawdzono": data_iso(w.get("sprawdzono"))})
+    wynik += [{"rodzaj": "zakonczony", "kto": z["nazwa"], "program": z["kod"], "program_nazwa": INSTYTUCJE.get(z["kod"], z["kod"]), "teraz": 0,
+               "szukaj": z["szukaj"] or None, "stan": f"Ten nabór skończył się {data_pl(z['koniec'])}", "link": z["link"]} for z in zakonczone]
+    return [{k: v for k, v in w.items() if v is not None} for w in wynik]
 
 
 # ---------- tematy UE: dziedziny i słowa kluczowe ----------
@@ -289,6 +397,98 @@ def dla_kogo_ue(r):
     return ["K"]
 
 
+def partnerzy_ue(r):
+    """Czy w temacie UE potrzebny jest partner – według zasad ogólnych danego rodzaju działania; None: zależy od naboru.
+
+    Horyzont Europa (General Annexes, część B): projekty badawcze i wdrożeniowe oraz współfinansowane programy składa
+    konsorcjum co najmniej trzech instytucji z trzech krajów, a działania wspierające (CSA) może złożyć jedna.
+    Wyjątki zapisane w ogłoszeniach i zasady innych programów są w data/warunki.json."""
+    ident, dzialanie = (r.get("id") or "").upper(), (r.get("dzialanie") or "").upper().split(" ")[0]
+    if ident.startswith("ERC-"):
+        return "tak" if "-SYG" in ident else "nie"
+    if "MSCA" in dzialanie:                                   # staże podoktorskie i COFUND składa jedna instytucja
+        return "tak" if re.search(r"-(DN|SE)\b", dzialanie) else "nie"
+    if dzialanie.startswith(("HORIZON-", "EURATOM-")) and re.search(r"-(RIA|IA|PCP|PPI|COFUND)$", dzialanie):
+        return "tak"
+    if dzialanie.startswith("HORIZON-") and dzialanie.endswith("-CSA"):
+        return "mozna"
+    return None
+
+
+def wczytaj_warunki(sciezka):
+    """Reguły z data/warunki.json: wzór na kod tematu → partnerzy i limit na uczelnię; limity na osobę (np. NCN)."""
+    dane = wczytaj_json(sciezka, {}) or {}
+    wynik = {"ue": [], "osoba": []}
+    for rodzaj, pole in (("ue", "wzor"), ("osoba", "wzor")):
+        for regula in dane.get(rodzaj) or []:
+            try:
+                if regula.get("partnerzy") and regula["partnerzy"] not in PARTNERZY:
+                    raise ValueError(f"partnerzy „{regula['partnerzy']}”")
+                regula = dict(regula, wzor=re.compile(regula[pole]))
+                if rodzaj == "ue":
+                    regula["limit"] = czytaj_limit(regula.get("limit"), regula.get("limit_opis"))
+                wynik[rodzaj].append(regula)
+            except (KeyError, ValueError, re.error) as blad:
+                log(f"warunki.json: pominięta reguła {regula}: {blad}")
+    return wynik
+
+
+def warunki_ue(r, warunki):
+    """Partnerzy i limit wniosków tematu UE: najpierw pierwsza pasująca reguła z data/warunki.json, potem zasada ogólna."""
+    pasujace = [w for w in warunki["ue"] if w["wzor"].search(r["id"])]
+    wynik = {}
+    for pole in ("partnerzy", "limit"):
+        wartosc = next((w[pole] for w in pasujace if w.get(pole)), None)
+        if wartosc:
+            wynik[pole] = wartosc
+    if not wynik.get("partnerzy"):
+        wynik["partnerzy"] = partnerzy_ue(r)
+    return wynik
+
+
+# Zdania, którymi ogłoszenie ustala własny skład konsorcjum albo ogranicza liczbę wniosków jednej instytucji.
+_LICZBA = r"(?:one|two|three|four|five|six|seven|eight|nine|ten|\d+)"
+WLASNY_SKLAD = re.compile(rf"(?i)[^.;]*(?:(?:at least|minimum(?: of)?) {_LICZBA} (?:\w+ ){{0,3}}(?:legal entit|applicant|beneficiar|partner)"
+                          r"|consorti\w+ (?:of|composed|consisting|comprising) |mono-beneficiary|sole applicant|single (?:applicant|legal entity))[^.;]*")
+JEDEN_WNIOSEK = re.compile(r"(?i)[^.;]*(?:(?:cannot|can not|may not|must not) (?:\w+ ){0,3}submit (?:\w+ ){0,4}more than one|only one (?:\w+ ){0,3}(?:application|proposal)s? (?:per|by|from|can)"
+                           r"|(?:apply|submit) only once|in only one )[^.;]*")
+
+
+def warunki_do_sprawdzenia(tematy_ue, warunki, dokumenty):
+    """Lista dla asystenta: tematy UE dla uczelni, przy których trzeba przeczytać ogłoszenie i dopisać regułę w data/warunki.json."""
+    wynik = []
+    dokument = {ident: d for d in (dokumenty or {}).values() for ident in d.get("tematy") or []}
+    for r in tematy_ue:
+        if r.get("nie_dla_uczelni"):
+            continue
+        powody, ma_regule = [], any(w["wzor"].search(r["id"]) for w in warunki["ue"])
+        if not r.get("partnerzy"):
+            powody.append("nie wiadomo, czy potrzebny jest partner")
+        dok = dokument.get(r["id"]) or {}
+        if not r.get("limit"):
+            zdanie = JEDEN_WNIOSEK.search(" ".join(filter(None, [dok.get("kilka_wnioskow"), dok.get("konsorcjum")])))
+            if zdanie:
+                powody.append("dokument naboru ogranicza liczbę wniosków: " + zdanie.group(0).strip()[:300])
+        if (r.get("dzialanie") or "").split(" ")[0] == "HORIZON-CSA" and not ma_regule:
+            szcz = wczytaj_json(os.path.join(DANE, "szczegoly", nazwa_pliku_szczegolow(r["id"])), {}) or {}
+            tekst = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", f"{szcz.get('opis') or ''} . {szcz.get('warunki') or ''}"))
+            zdanie = WLASNY_SKLAD.search(tekst)
+            if zdanie:
+                powody.append("ogłoszenie ma własną zasadę o składzie konsorcjum: " + zdanie.group(0).strip()[:300])
+        if powody:
+            wynik.append({"id": r["id"], "tytul": r["tytul"], "dzialanie": r.get("dzialanie"), "nabor": r.get("nabor"), "powody": powody})
+    return wynik
+
+
+def limit_osoby(r, warunki):
+    """Kod reguły o limicie wniosków na jedną osobę (np. w NCN od 2027 r. jeden wniosek w roku) albo None."""
+    for regula in warunki["osoba"]:
+        if (r.get("program") == regula.get("instytucja") and regula["wzor"].search(r.get("tytul") or "")
+                and max(r.get("terminy") or [""]) >= regula.get("od_terminu", "")):
+            return regula["kod"]
+    return None
+
+
 def bez_twardych_spacji(tekst):
     """Tytuły z portalu miewają spacje niełamliwe – na telefonie rozpychałyby stronę."""
     return re.sub(r"[\s\u00a0\u2000-\u200b\u202f\u205f\u3000]+", " ", tekst or "").strip()
@@ -337,7 +537,7 @@ def zawin(linia):
     return "\r\n ".join(kawalki)
 
 
-SKROTY = {"MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta",
+SKROTY = {"HORIZON": "Horyzont Europa", "EOG": "Fundusze EOG", "TEMPLETON": "Fundacja Templetona", "MNISW": "MNiSW", "VISEGRAD": "Fundusz Wyszehradzki", "FULBRIGHT": "Fulbright", "HUMBOLDT": "Fundacja Humboldta",
           "INTERREG": "Interreg", "FRSE": "Erasmus+", "MKIDN": "MKiDN", "FESL": "FE SL", "MIEROSZEWSKI": "Centrum Mieroszewskiego", "WFOSIGW": "WFOŚiGW",
           "LOREAL": "L’Oréal-UNESCO", "THYSSEN": "Fundacja Thyssena", "HENKEL": "Fundacja Gerdy Henkel",
           "WENNER-GREN": "Fundacja Wenner-Gren", "KASKADOWE": "Grant kaskadowy"}  # zapis instytucji w tytułach wydarzeń
@@ -438,6 +638,8 @@ def wydarzenia(tematy_ue, krajowe, dzis, granica):
             if r.get("orientacyjny"):
                 dopisek += " orientacyjny" if dopisek == "termin" else " (termin orientacyjny)"
             godzina = f" Godzina: {r['godzina']}." if r.get("godzina") else ""
+            if r.get("limit"):
+                godzina += f" Limit wniosków: {r['limit']['opis']}"
             wynik.append({"klucz": f"{r['id']}|{termin}", "data": termin,
                           "tytul": f"{SKROTY.get(r['program'], r['program'])}: {r['tytul']} – {dopisek}",
                           "opis": f"{r.get('opis') or ''}{godzina}\nSzczegóły: {r['link']}",
@@ -482,11 +684,15 @@ def main(dzis=None):
         log(f"UE: pominięte tematy odwołane: {', '.join(odwolane)}")
     polskie = wczytaj_json(os.path.join(DANE, "tytuly_pl.json"), {}) or {}
     wylaczone = (wczytaj_json(os.path.join(DANE, "nie_dla_uczelni.json"), {}) or {}).get("tematy") or {}
+    warunki = wczytaj_warunki(os.path.join(DANE, "warunki.json"))
     bez_polskiego = []
     for r in tematy_ue:
         r["tytul"] = bez_twardych_spacji(r.get("tytul"))
         r["filary"] = filary_tematu(r)
         r["dla_kogo"] = dla_kogo_ue(r)
+        r.update(warunki_ue(r, warunki))
+        if r["partnerzy"] == "nie":        # wniosek składa jedna instytucja, więc nie „zespół w konsorcjum”
+            r["dla_kogo"] = [k for k in r["dla_kogo"] if k != "K"] or ["U"]
         if NIE_DLA_UCZELNI.match(r["id"]) or r["id"] in wylaczone:
             r["nie_dla_uczelni"] = True
         wpis = (polskie.get("tytuly") or {}).get(r["id"]) or {}
@@ -508,9 +714,21 @@ def main(dzis=None):
                  for r in tematy_ue if r["id"] in set(bez_polskiego)])
     if bez_polskiego:
         log(f"UE: bez polskiego tytułu: {len(bez_polskiego)} (data/tytuly_do_tlumaczenia.json)")
+    # lista dla asystenta: tematy, przy których trzeba ustalić, czy potrzebny jest partner albo czy jest limit wniosków
+    bez_warunkow = warunki_do_sprawdzenia(tematy_ue, warunki, wczytaj_json(os.path.join(DANE, "dokumenty_ue.json"), {}))
+    zapisz_json(os.path.join(DANE, "warunki_do_sprawdzenia.json"), bez_warunkow)
+    if bez_warunkow:
+        log(f"UE: partnerstwo lub limit wniosków do sprawdzenia: {len(bez_warunkow)} (data/warunki_do_sprawdzenia.json)")
+    w_portalu = {r["id"] for r in tematy_ue}
+    zastapione = [r["id"] for r in krajowe if r["id"] in w_portalu]
+    if zastapione:
+        log(f"krajowe: pominięte, bo są już w Portalu F&T: {', '.join(zastapione)}")
+        krajowe = [r for r in krajowe if r["id"] not in w_portalu]
     for r in tematy_ue + krajowe:
         if strategiczny(r, wykaz):
             r["strategiczny"] = True
+        if limit_osoby(r, warunki):
+            r["limit_osoba"] = limit_osoby(r, warunki)
 
     razem = [dict(r, zrodlo="ue", dziedziny=dziedziny_ue(r), slowa=" | ".join(filter(None, [r.pop("szukaj_pl", None), slowa_kluczowe(r["id"])])))
              for r in tematy_ue] + krajowe
@@ -553,6 +771,8 @@ def main(dzis=None):
     meta["strategiczne"] = {k: wykaz.get(k) for k in ("nazwa", "podstawa", "podstawa_krotko", "wykaz", "objasnienie", "ustalenia")}
     meta["strategiczne"].update({"ue": sum(1 for r in tematy_ue if r.get("strategiczny")),
                                  "krajowe": sum(1 for r in krajowe if r.get("strategiczny"))})
+    meta["sledzone"] = zbierz_sledzone(krajowe, tematy_ue, dzis)
+    meta["limity_osoby"] = {w["kod"]: {k: w.get(k) for k in ("skrot", "opis", "zrodlo")} for w in warunki["osoba"]}
     meta["kalendarze"] = {"kalendarz.ics": len(lista), "kalendarz-strategiczne.ics": len(strategiczne)}
     meta["strona_zlozona"] = teraz.isoformat(timespec="seconds")
     meta["start_radaru"] = START_RADARU

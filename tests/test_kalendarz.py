@@ -300,6 +300,91 @@ def test_dla_kogo_i_polskie_tytuly():
         shutil.rmtree(tmp)
 
 
+def test_partnerzy_limity_sledzone():
+    """Partnerzy i limity wniosków, nabory zapowiedziane bez daty, konkursy ERC przed publikacją w portalu i lista „Kogo śledzimy”."""
+    tmp, katalog = przygotuj(), kal.KATALOG
+    zapisz = lambda nazwa, obiekt: json.dump(obiekt, open(os.path.join(kal.DANE, nazwa), "w", encoding="utf-8"))
+    try:
+        with open(os.path.join(kal.DANE, "krajowe.csv"), "w", encoding="utf-8") as f:
+            f.write("""id,instytucja,nazwa,opis,dla_kogo,status,otwarcie,terminy,link,partnerzy,limit,limit_opis,szukaj
+NCN-OPUS,NCN,OPUS 33,x,M|B,otwarty,,2027-06-15,https://ncn.gov.pl/,nie,,,
+NCN-OPUS-32,NCN,OPUS 32,x,M|B,otwarty,,2026-12-15,https://ncn.gov.pl/,nie,,,
+NAWA-A,NAWA,Partnerstwa,x,U,otwarty,,2027-02-10,https://nawa.gov.pl/,tak,uczelnia:2,Najwyżej dwa wnioski.,sieci
+VISEGRAD-A,VISEGRAD,Visegrad Grants,x,K,otwarty,,2027-02-01,https://visegradfund.org/,tak,jednostka:1,Jeden wniosek wydziału.,
+FNP-A,FNP,PRIME,x,B,otwarty,,2027-02-04,https://fnp.org.pl/,nie,uczelnia,Łącznie trzy granty.,
+ABM-1,ABM,Badania kliniczne,x,U,oczekiwany,,,https://abm.gov.pl/,,,,
+ABM-2,ABM,Oczekiwany z datą,x,U,oczekiwany,,2027-05-01,https://abm.gov.pl/,,,,
+NCN-LIMIT,NCN,Limit bez opisu,x,U,otwarty,,2027-05-01,https://ncn.gov.pl/,,uczelnia:1,,
+NCN-LIMIT-0,NCN,Zły limit,x,U,otwarty,,2027-05-01,https://ncn.gov.pl/,,uczelnia:0,x,
+NCN-PARTNER,NCN,Zły partner,x,U,otwarty,,2027-05-01,https://ncn.gov.pl/,może,,,
+ERC-2027-COG,HORIZON,ERC Consolidator Grant,x,B,zapowiedziany,,2027-01-12,https://erc.europa.eu/,nie,,,
+ERC-2027-ADG,HORIZON,ERC Advanced Grant 2027,x,B,zapowiedziany,2027-05-27,2027-08-26,https://erc.europa.eu/,nie,,,
+NAWA-STARY,NAWA,Polskie Powroty 2026,x,U,otwarty,,2026-11-20,https://nawa.gov.pl/,nie,,,
+NAWA-DAWNY,NAWA,SPINAKER 2024,x,U,otwarty,,2024-11-20,https://nawa.gov.pl/,nie,,,
+""")
+        with open(os.path.join(kal.DANE, "nabory.json"), "w", encoding="utf-8") as f:
+            json.dump([dict(UE[0], dzialanie="HORIZON-RIA HORIZON Research"), dict(UE[1], dzialanie="HORIZON-CSA HORIZON Coordination"), UE[2],
+                       {"id": "CERV-2027-X", "tytul": "Nowy program", "program": "CERV", "dzialanie": "CERV-LS", "status": "otwarty", "terminy": ["2027-03-01"], "link": "https://ec.europa.eu/c"},
+                       {"id": "ERASMUS-JMO-COE", "tytul": "Jean Monnet", "program": "ERASMUS", "dzialanie": "ERASMUS-LS", "status": "otwarty", "terminy": ["2027-03-01"], "link": "https://ec.europa.eu/j"}], f)
+        zapisz("warunki.json", {"ue": [{"wzor": "^ERASMUS-JMO-COE$", "partnerzy": "nie", "limit": "uczelnia", "limit_opis": "Jedno centrum naraz."},
+                                       {"wzor": "^CERV-", "partnerzy": "czasem"}],     # błędna reguła nie może zatrzymać przebiegu
+                                "osoba": [{"kod": "NCN", "instytucja": "NCN", "wzor": "^OPUS", "od_terminu": "2027-01-01", "skrot": "1 wniosek w roku", "opis": "x"}]})
+        zapisz("dokumenty_ue.json", {"https://ec.europa.eu/c.pdf": {"tematy": ["CERV-2027-X"], "konsorcjum": "Proposals by a consortium.",
+                                     "kilka_wnioskow": "Applicants cannot submit more than one proposal as coordinator under this call."}})
+        os.makedirs(os.path.join(kal.DANE, "szczegoly"))
+        zapisz(os.path.join("szczegoly", "HORIZON-CL2-2027-01-DEMO-02.json"), {"warunki": "<p>Applications must include at least three independent legal entities.</p>"})
+        with open(os.path.join(kal.DANE, "sledzone.csv"), "w", encoding="utf-8") as f:
+            f.write("""instytucja,program,wzor,szukaj,stan,link,sprawdzono
+NCN,MINIATURA,,małe granty,W planie na 2027 r. nie ma tego konkursu.,https://ncn.gov.pl/m,2026-12-01
+NCN,OPUS,,,,https://ncn.gov.pl/o,2026-12-01
+NAWA,Polskie Powroty,,,,https://nawa.gov.pl/p,2026-12-01
+HORIZON,ERC Consolidator Grant,^ERC-\\d{4}-COG,,,https://erc.europa.eu/,2026-12-01
+DAAD,,,,Strona nie działa.,,2026-12-01
+NCN,Bez adresu,,,,,2026-12-01
+""")
+        os.makedirs(os.path.join(tmp, "zrodla"))
+        with open(os.path.join(tmp, "zrodla", "zrodla.csv"), "w", encoding="utf-8") as f:
+            f.write("id,instytucja,nazwa,adres\nNCN,NCN,NCN,https://ncn.gov.pl\nNCN-2,NCN,NCN – druga strona,https://ncn.gov.pl/2\nDAAD,DAAD,DAAD,https://daad.pl\n")
+        kal.KATALOG = tmp
+        kal.LOG.clear()
+        kal.main("2026-12-16")
+        dziennik = "\n".join(kal.LOG)
+        strona = {r["id"]: r for r in json.load(open(os.path.join(kal.STRONA, "nabory.json"), encoding="utf-8"))}
+        for zly in ("ABM-2", "NCN-LIMIT", "NCN-LIMIT-0", "NCN-PARTNER"):
+            assert zly not in strona, zly
+        assert "odrzucone: 4" in dziennik and "pominięta reguła" in dziennik, dziennik
+        # limity wniosków
+        assert strona["NAWA-A"]["limit"] == {"dla": "uczelnia", "ile": 2, "opis": "Najwyżej dwa wnioski."} and strona["NAWA-A"]["slowa"] == "sieci"
+        assert strona["VISEGRAD-A"]["limit"]["dla"] == "jednostka" and strona["FNP-A"]["limit"] == {"dla": "uczelnia", "opis": "Łącznie trzy granty."}
+        assert strona["NCN-OPUS"]["limit_osoba"] == "NCN" and "limit_osoba" not in strona["NAWA-A"]
+        # zapowiedziany bez daty: na liście, ale nie w kalendarzu
+        assert strona["ABM-1"]["bez_daty"] and strona["ABM-1"]["status"] == "zapowiedziany" and strona["ABM-1"]["terminy"] == []
+        ics = open(os.path.join(kal.STRONA, "kalendarz.ics"), encoding="utf-8").read().replace("\r\n ", "")
+        assert "Badania kliniczne" not in ics and "Limit wniosków: Najwyżej dwa wnioski." in ics, ics[:900]
+        # partnerzy: zasada ogólna według rodzaju działania, reguła z pliku, brak wiedzy
+        assert strona["HORIZON-CL2-2027-01-DEMO-01"]["partnerzy"] == "tak" and strona["HORIZON-CL2-2027-01-DEMO-02"]["partnerzy"] == "mozna"
+        assert strona["ERASMUS-JMO-COE"]["partnerzy"] == "nie" and strona["ERASMUS-JMO-COE"]["dla_kogo"] == ["U"]
+        assert strona["CERV-2027-X"]["partnerzy"] is None
+        do_sprawdzenia = {w["id"]: " ".join(w["powody"]) for w in json.load(open(os.path.join(kal.DANE, "warunki_do_sprawdzenia.json"), encoding="utf-8"))}
+        assert set(do_sprawdzenia) == {"CERV-2027-X", "HORIZON-CL2-2027-01-DEMO-02"}, do_sprawdzenia
+        assert "nie wiadomo" in do_sprawdzenia["CERV-2027-X"] and "cannot submit more than one" in do_sprawdzenia["CERV-2027-X"]
+        assert "at least three independent legal entities" in do_sprawdzenia["HORIZON-CL2-2027-01-DEMO-02"]
+        # konkurs ERC z pliku znika, gdy portal go opublikuje; do tego czasu jest strategiczny i unijny
+        assert strona["ERC-2027-COG"]["zrodlo"] == "ue" and "pominięte, bo są już w Portalu F&T: ERC-2027-COG" in dziennik
+        assert strona["ERC-2027-ADG"]["zasieg"] == "unijny" and strona["ERC-2027-ADG"]["strategiczny"]
+        # kogo śledzimy
+        sledzone = {w["kto"]: w for w in json.load(open(os.path.join(kal.STRONA, "meta.json"), encoding="utf-8"))["sledzone"]}
+        assert sledzone["Narodowe Centrum Nauki"]["teraz"] == 1 and sledzone["Narodowe Centrum Nauki"]["link"] == "https://ncn.gov.pl"
+        assert sledzone["DAAD – Niemiecka Centrala Wymiany Akademickiej"]["stan"] == "Strona nie działa."
+        assert sledzone["MINIATURA"]["teraz"] == 0 and sledzone["MINIATURA"]["szukaj"] == "małe granty"
+        assert sledzone["OPUS"]["teraz"] == 1 and sledzone["ERC Consolidator Grant"]["teraz"] == 1
+        assert sledzone["Polskie Powroty"]["stan"] == "Ostatni nabór skończył się 20 listopada 2026 r.", sledzone["Polskie Powroty"]
+        assert "Polskie Powroty 2026" not in sledzone and "SPINAKER 2024" not in sledzone and "Bez adresu" not in sledzone
+    finally:
+        kal.KATALOG = katalog
+        shutil.rmtree(tmp)
+
+
 if __name__ == "__main__":
     test_krajowe_z_csv()
     test_dziedziny()
@@ -310,4 +395,5 @@ if __name__ == "__main__":
     test_nabory_ciagle()
     test_nowosci_krajowe()
     test_dla_kogo_i_polskie_tytuly()
+    test_partnerzy_limity_sledzone()
     print("testy kalendarza OK")

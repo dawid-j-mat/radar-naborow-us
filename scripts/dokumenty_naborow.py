@@ -20,12 +20,13 @@ import straznik_zrodel as st
 KATALOG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WAZNE_DNI = 30
 MAKS_NA_PRZEBIEG = 60
-WERSJA_REGUL = 2             # po zmianie sposobu wyciągania dokumenty są czytane od nowa
+WERSJA_REGUL = 3             # po zmianie sposobu wyciągania dokumenty są czytane od nowa
 KONIEC_KONSORCJUM = re.compile(r"Eligible activities|Geographic location|Project budget|Duration\b|EU restrictive measures|Ethics\b|Security\b"
                                r"|Financial support to third parties|7\. Financial and operational")
 KONIEC_KILKU = re.compile(r"Resubmission|Rejection\b|Cancellation|Language\b|Transparency")
 
 
+KOD_TEMATU = re.compile(r"\b[A-Z][A-Z0-9]+-\d{4}-[A-Z0-9-]+")
 POCZATEK_ZASADY = re.compile(r"(?i)^\W*(the )?(proposals?|applications?|applicants?|only|both|single|for|consorti|topic|a consortium)\b")
 # Przewodniki programów (Erasmus+, Europejski Korpus Solidarności) i komunikaty w Dzienniku Urzędowym to nie dokumenty naboru.
 POZA_NABOREM = re.compile(r"(?i)programme-guide|corps_guide|eur-lex\.europa\.eu")
@@ -63,7 +64,10 @@ def rozdzial(tekst, naglowek, koniec, maks):
 
 def wyciag_warunkow(tekst):
     tekst = re.sub(r"\s+", " ", tekst)
-    return {"konsorcjum": rozdzial(tekst, r"Consortium composition", KONIEC_KONSORCJUM, 1800),
+    konsorcjum = rozdzial(tekst, r"Consortium composition", KONIEC_KONSORCJUM, 7000)
+    if konsorcjum and len(set(KOD_TEMATU.findall(konsorcjum))) < 3:   # przy wielu tematach każdy ma własną zasadę – wtedy zostaje całość
+        konsorcjum = konsorcjum[:1800]
+    return {"konsorcjum": konsorcjum,
             "kilka_wnioskow": rozdzial(tekst, r"Multiple proposals", KONIEC_KILKU, 900)}
 
 

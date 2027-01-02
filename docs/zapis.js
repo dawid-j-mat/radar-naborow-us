@@ -5,7 +5,7 @@
    ZapisRadaru.word(zestaw), ZapisRadaru.excel(zestaw) → Uint8Array z gotowym plikiem
    zestaw  = { tytul, podtytul, uwaga, adres, konkursy: [konkurs] }
    konkurs = { data (RRRR-MM-DD albo null), termin, dopiski: [tekst], godzina, etap, dalej: [tekst], tytul, oryginal, kod,
-               instytucja, dlaKogo, kwoty, stan, opis, link } */
+               instytucja, dlaKogo, partnerzy, limit, kwoty, stan, opis, link } */
 (function (cel) {
   "use strict";
 
@@ -122,7 +122,7 @@
       var srodek = akapit("Konkurs", odnosnik(k.link, k.tytul, '<w:color w:val="' + GRANAT + '"/>')) +
         (k.oryginal ? akapit("Drobny", bieg(k.oryginal, '<w:i/><w:iCs/><w:lang w:val="en-GB"/>')) : "") +
         (k.opis ? akapit("Opis", bieg(k.opis)) : "") +
-        akapit("Drobny", bieg(niepuste([k.instytucja, k.dlaKogo, k.kwoty, k.stan, k.kod]).join(" · "))) +
+        akapit("Drobny", bieg(niepuste([k.instytucja, k.dlaKogo, k.partnerzy, k.limit, k.kwoty, k.stan, k.kod]).join(" · "))) +
         akapit("Drobny", odnosnik(k.link, k.link));
       return "<w:tr><w:trPr><w:cantSplit/></w:trPr>" + komorka(KOLUMNY_WORD[0], lewa) + komorka(KOLUMNY_WORD[1], srodek) + komorka(KOLUMNY_WORD[2], akapit("")) + "</w:tr>";
     });
@@ -153,7 +153,7 @@
 
   // ---------- Excel ----------
   var KOLUMNY_EXCEL = [   // nagłówek, szerokość, pole
-    ["Termin", 14, "termin"], ["Godzina", 9, "godzina"], ["Konkurs", 56, "tytul"], ["Instytucja lub program", 24, "instytucja"], ["Dla kogo", 24, "dlaKogo"], ["Kwoty", 26, "kwoty"],
+    ["Termin", 14, "termin"], ["Godzina", 9, "godzina"], ["Konkurs", 56, "tytul"], ["Instytucja lub program", 24, "instytucja"], ["Dla kogo", 24, "dlaKogo"], ["Partnerzy", 18, "partnerzy"], ["Limit wniosków", 22, "limit"], ["Kwoty", 26, "kwoty"],
     ["Stan naboru", 20, "stan"], ["Kolejny etap", 22, "dalej"], ["Moje notatki", 32, null], ["Opis", 60, "opis"], ["Tytuł oryginalny", 40, "oryginal"], ["Kod tematu (UE)", 34, "kod"], ["Adres ogłoszenia", 44, "link"]];
   function litera(i) { return String.fromCharCode(65 + i); }
   function dzienExcela(iso) { var c = iso.split("-").map(Number); return Math.round((Date.UTC(c[0], c[1] - 1, c[2]) - Date.UTC(1899, 11, 30)) / 864e5); }

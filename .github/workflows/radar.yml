@@ -12,6 +12,8 @@ on:
       - "scripts/**"
       - "tests/**"
       - "data/krajowe.csv"
+      - "data/sledzone.csv"
+      - "data/warunki.json"
       - "data/zrodla/nowe.json"   # asystent dopisał stronę do kolejki – automat od razu zapisze jej fiszkę
       - "zrodla/**"
       - ".github/workflows/radar.yml"

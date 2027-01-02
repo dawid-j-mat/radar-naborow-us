@@ -100,56 +100,128 @@
  },
  {
   "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 175",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=175",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 180",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=180",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 185",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=185",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 190",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=190",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 195",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=195",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 200",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=200",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 205",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=205",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 210",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=210",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 215",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=215",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 220",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=220",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 225",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=225",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
+  "instytucja": "NAWA",
+  "tekst": "NAWA – nabory zakończone od 230",
+  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone?start=230",
+  "wykryto": "2027-01-02",
+  "szukaj": "\\d{2}\\.\\d{2}\\.20\\d{2}\\s*[-–]\\s*\\d{2}\\.\\d{2}\\.20\\d{2}",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
+ },
+ {
+  "zrodlo": "PRZEGLAD",
   "instytucja": "FRSE",
-  "tekst": "Przewodnik Erasmus+ 2027 EN – skład konsorcjum",
+  "tekst": "Przewodnik Erasmus+ 2027 EN – jeden wnioskodawca",
   "url": "https://erasmusplus.org.pl/brepo/panel_repo_files/2026/11/18/97dnac/programme-guide-erasmus-27-en.pdf",
   "wykryto": "2027-01-02",
-  "szukaj": "consortium composition|number and profile of (?:the )?participating|number of participating organi",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
+  "szukaj": "single applicants?|mono-?beneficiar|sole applicant|Call ID: ?ERASMUS-(?:JMO-2027-(?:HEI|OFET)|EDU-2027-EMJM-DESIGN)",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
  },
  {
   "zrodlo": "PRZEGLAD",
   "instytucja": "FRSE",
-  "tekst": "Przewodnik Erasmus+ 2027 PL – limity wniosków",
-  "url": "https://erasmusplus.org.pl/brepo/panel_repo_files/2026/11/18/ds63be/programme-guide-erasmus-27-pl.pdf",
+  "tekst": "IMREG 2026 – kto może złożyć wniosek",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/imreg/wp-call/2026/call-fiche_imreg-2026-infome_en.pdf",
   "wykryto": "2027-01-02",
-  "szukaj": "(?:\\bjed(?:en|nego|ną|nej|nym)|\\bdw(?:a|óch)|\\btrz(?:y|ech)|\\bdziesię\\w+|\\btylko|\\b10) (?:\\w+ ){0,3}wnios\\w+|więcej niż (?:\\w+ ){0,3}wnios|wnios\\w+ (?:\\w+ ){0,3}tylko raz|Centr\\w+ Doskonałości im|jedno Centrum Doskonałości",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
- },
- {
-  "zrodlo": "PRZEGLAD",
-  "instytucja": "NAWA",
-  "tekst": "NAWA – nabory zakończone (BIP)",
-  "url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-zakonczone",
-  "wykryto": "2027-01-02",
-  "szukaj": "Bekker|Ulam|Walczak|\\bSTER\\b|Profesur|\\bPROM\\b|Welcome|Katamaran|SPINAKER|Banach|Partnerstwa",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
- },
- {
-  "zrodlo": "PRZEGLAD",
-  "instytucja": "NAWA",
-  "tekst": "NAWA – nabory zakończone",
-  "url": "https://nawa.gov.pl/trwajace-2/programy-nawa/nabory-zakonczone",
-  "wykryto": "2027-01-02",
-  "szukaj": "Bekker|Ulam|Walczak|\\bSTER\\b|Profesur|\\bPROM\\b|Welcome|Katamaran|SPINAKER|Banach|Partnerstwa",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
- },
- {
-  "zrodlo": "PRZEGLAD",
-  "instytucja": "GZM",
-  "tekst": "GZM Wujek – ogłoszenie",
-  "url": "https://bip.metropoliagzm.pl/artykul/31846/136404/ogloszenie-o-naborze-wnioskow-w-ramach-programu-wsparcie-badan-centrum-technologii-kosmicznych-wujek",
-  "wykryto": "2027-01-02",
-  "szukaj": "(?:\\bjed\\w+|\\bdw\\w+|\\btylko|\\d+) (?:\\w+ ){0,2}wnios|dowoln\\w+ liczb|konsorcj|uczel\\w+|\\d[\\d .]* ?(?:tys|zł|mln)|termin\\w*|wyczerpan",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
- },
- {
-  "zrodlo": "PRZEGLAD",
-  "instytucja": "GZM",
-  "tekst": "GZM Wujek – aktualność",
-  "url": "https://metropoliagzm.pl/2026/12/17/podziemna-kopalnia-jako-laboratorium-przyszlosci-gzm-wspiera-badania-nad-nowymi-technologiami",
-  "wykryto": "2027-01-02",
-  "szukaj": "(?:\\bjed\\w+|\\bdw\\w+|\\btylko|\\d+) (?:\\w+ ){0,2}wnios|dowoln\\w+ liczb|konsorcj|uczel\\w+|\\d[\\d .]* ?(?:tys|zł|mln)|termin\\w*|wyczerpan",
-  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt limitu wniosków i wymogu partnerstwa – usuwa ją sesja, która ją dodała"
+  "szukaj": "single applicant|consorti|mono-?beneficiar|sole applicant",
+  "uwaga": "pozycja tymczasowa z 2.01.2027: odczyt dat i warunków – usuwa ją sesja, która ją dodała"
  }
 ]

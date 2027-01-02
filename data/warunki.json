@@ -1,0 +1,243 @@
+{
+ "opis": "Czy w konkursie UE potrzebny jest partner (tak, nie, mozna) i ile wniosków może złożyć uczelnia. Wygrywa pierwsza pasująca reguła; gdy żadna nie pasuje, scripts/kalendarz.py stosuje zasadę ogólną (np. projekt badawczy Horyzontu Europa – konsorcjum). „osoba”: limity na jednego badacza. Nabory spoza Portalu F&T mają te informacje w kolumnach partnerzy, limit i limit_opis w data/krajowe.csv.",
+ "ue": [
+  {
+   "wzor": "^CERV-2026-CITIZENS-REM-",
+   "partnerzy": "tak",
+   "limit": "uczelnia:1",
+   "limit_opis": "Jako koordynator uczelnia może złożyć tylko jeden wniosek w całym naborze, licząc wszystkie tematy. Jeśli złoży więcej, wszystkie zostaną odrzucone.",
+   "zrodlo": "dokument naboru CERV-2026-CITIZENS-REM (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CERV-2027-EQUAL-",
+   "partnerzy": "tak",
+   "limit": "uczelnia:1",
+   "limit_opis": "Jako koordynator uczelnia może złożyć tylko jeden wniosek w całym naborze, niezależnie od tematu. Jeśli złoży więcej, zostaną odrzucone.",
+   "zrodlo": "dokument naboru CERV-2027-EQUAL (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CERV-2026-CITIZENS-VALUES$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru CERV-2026-CITIZENS-VALUES (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CERV-2027-CITIZENS-TOWN-NT$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru CERV-2027-CITIZENS-TOWN-NT (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-CROSS-2027-(INNOVLAB|JOURPART-PLURALISM)$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru CREA-CROSS-2027 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-CROSS-2027-(JOURPART-COLLABORATIONS|MEDIALITERACY|MFP)$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru CREA-CROSS-2027 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-CULT-2027-EUPPA$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru CREA-CULT-2027-EUPPA (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-CULT-2027-LIT$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru CREA-CULT-2027-LIT (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-MEDIA-2027-TRAINING$",
+   "partnerzy": "mozna",
+   "limit": "uczelnia:1",
+   "limit_opis": "Jako koordynator uczelnia może złożyć tylko jeden wniosek w tym naborze.",
+   "zrodlo": "dokument naboru CREA-MEDIA-2027-TRAINING (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^CREA-MEDIA-2027-(AUDFILMEDU|INNOVBUSMOD)$",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru CREA-MEDIA-2027 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^DIGITAL-2027-BESTUSE-KIDS-11-",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru DIGITAL-2027-BESTUSE-KIDS-11 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru DIGITAL-ECCC-2027-DEPLOY-CYBER-11 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^DIGITAL-ECCC-2027-DEPLOY-CYBER-11-",
+   "partnerzy": "mozna",
+   "zrodlo": "dokument naboru DIGITAL-ECCC-2027-DEPLOY-CYBER-11 (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2026-EUED$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru ERASMUS-EDU-2026-EUED (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru ERASMUS-EDU-2026-NARIC-EHEA (Portal F&T): projekty współpracy – co najmniej dwie instytucje z dwóch krajów",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2027-EUR-UNIV$",
+   "partnerzy": "tak",
+   "limit": "uczelnia",
+   "limit_opis": "Uczelnia może być beneficjentem tylko w jednym sojuszu uniwersytetów europejskich naraz. W innych może być partnerem stowarzyszonym.",
+   "zrodlo": "dokument naboru ERASMUS-EDU-2027-EUR-UNIV (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2027-POL-EXP-",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru ERASMUS-EDU-2027-POL-EXP (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2027-PEX-TEACH-ACA$",
+   "partnerzy": "tak",
+   "limit": "uczelnia:1",
+   "limit_opis": "Jako koordynator uczelnia może złożyć tylko jeden wniosek w tym naborze.",
+   "zrodlo": "przewodnik Erasmus+ 2027, Akademie Nauczycielskie Erasmus+",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-EDU-2027-(CBHE-|CB-VET-|PCOOP-ENGO$|PEX-EMJM-MOB$|PEX-COVE-|VIRT-EXCH-)",
+   "partnerzy": "tak",
+   "zrodlo": "przewodnik Erasmus+ 2027, skład konsorcjum w opisach akcji",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-JMO-2027-HEI-TCH-RSCH-COE$",
+   "partnerzy": "nie",
+   "limit": "uczelnia",
+   "limit_opis": "W jednej uczelni może działać w tym samym czasie tylko jedno centrum doskonałości Jean Monnet.",
+   "zrodlo": "przewodnik Erasmus+ 2027, centra doskonałości Jean Monnet",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-JMO-2027-NETWORKS-",
+   "partnerzy": "tak",
+   "zrodlo": "przewodnik Erasmus+ 2027, sieci Jean Monnet",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-SPORT-2027-(CB|SCP|SSCP|SNCESE|LSSNCESE)$",
+   "partnerzy": "tak",
+   "zrodlo": "przewodnik Erasmus+ 2027, akcje w dziedzinie sportu",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-YOUTH-2027-(CB-|YOUTH-TOG$)",
+   "partnerzy": "tak",
+   "limit": "uczelnia:1",
+   "limit_opis": "Jako koordynator uczelnia może złożyć tylko jeden wniosek w tym naborze.",
+   "zrodlo": "przewodnik Erasmus+ 2027, budowanie potencjału w dziedzinie młodzieży i Razem jako Młodzi Europejczycy",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^ERASMUS-YOUTH-2027-PCOOP-ENGO$",
+   "partnerzy": "tak",
+   "zrodlo": "przewodnik Erasmus+ 2027, partnerstwa współpracy",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^EU4H-2027-SANTE-01-PJ-0[1-5]$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru EU4H-2027-SANTE-01-PJ (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^EUBA-EFSA-2027-ENREL-01$",
+   "partnerzy": "tak",
+   "zrodlo": "opis tematu w Portalu F&T",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^IMCAP-2027-INFOME$",
+   "partnerzy": "nie",
+   "zrodlo": "dokument naboru IMCAP-2027-INFOME (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^JUST-2027-(JTRA|JCOO-)",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru JUST-2027 (Portal F&T): wyjątek dotyczy tylko członków Europejskiej Sieci Sądowej",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^LIFE-2027-CET-ENERCOMFACILITY$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru LIFE-2027-CET-ENERCOMFACILITY (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^NDICI-2026-MOBAF$",
+   "partnerzy": "tak",
+   "zrodlo": "dokument naboru NDICI-2026-MOBAF (Portal F&T)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^HORIZON-EIC-2027-PATHFINDEROPEN",
+   "partnerzy": "tak",
+   "zrodlo": "program prac EIC",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^HORIZON-WIDERA-2027-02-WIDENING-01$",
+   "partnerzy": "nie",
+   "zrodlo": "opis tematu w Portalu F&T (jeden wnioskodawca)",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^HORIZON-WIDERA-2027-02-WIDENING-02$",
+   "partnerzy": "nie",
+   "limit": "uczelnia:1",
+   "limit_opis": "Uczelnia może złożyć tylko jeden wniosek.",
+   "zrodlo": "opis tematu w Portalu F&T",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "wzor": "^HORIZON-(WIDERA-2027-05-ERA-0[1-4]|WIDERA-2027-04-WIDENING-01|CL3-2027-01-SSRI-02|EIE-2027-01-CONNECT-03|CL6-2027-02-FARM2FORK-09|CL6-2027-03-GOVERNANCE-05|BRIDGING-2027-03-07)$",
+   "partnerzy": "tak",
+   "zrodlo": "opis tematu w Portalu F&T (działanie wspierające, które wymaga konsorcjum)",
+   "sprawdzono": "2027-01-02"
+  }
+ ],
+ "osoba": [
+  {
+   "kod": "NCN",
+   "instytucja": "NCN",
+   "wzor": "^(OPUS|PRELUDIUM|SONATA|SONATINA|MAESTRO)",
+   "od_terminu": "2027-01-01",
+   "skrot": "limit: 1 wniosek do NCN w roku",
+   "opis": "W jednym roku możesz złożyć w NCN jeden wniosek jako kierownik projektu. Drugi jest możliwy tylko wtedy, gdy co najmniej jeden z nich trafia do OPUS LAP albo do konkursu prowadzonego z zagranicznymi agencjami. Zasada obowiązuje od konkursów kończących się w 2027 r. i nie ogranicza liczby wniosków uczelni.",
+   "zrodlo": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala73_2026-zal1.pdf",
+   "sprawdzono": "2027-01-02"
+  }
+ ]
+}

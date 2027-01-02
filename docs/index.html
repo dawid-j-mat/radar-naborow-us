@@ -54,18 +54,23 @@
 
   /* jak korzystać */
   .o-radarze { margin: 16px 0 0; border: 1px solid var(--granat-3); padding: 4px 20px 16px; position: relative; }
-  .o-radarze .wstep p, .o-radarze .subskrypcja p { margin: 0; font-size: 15px; max-width: 70em; }
+  .o-radarze .wstep p, .o-radarze .subskrypcja p, .o-radarze .kogo p { margin: 0; font-size: 15px; max-width: 70em; }
   .o-radarze .kolumny { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 36px; }
   .o-radarze h2 { font-size: 17px; margin: 14px 0 6px; }
   .o-radarze ul { margin: 0; padding-left: 18px; font-size: 15px; }
   .o-radarze li { margin-bottom: 6px; }
   .o-radarze .kopiuj { margin: 10px 0 8px; }
-  .o-radarze .kolumny, .o-radarze .subskrypcja, .o-radarze .legenda, .o-radarze .kontakt { border-top: 1px solid var(--pole); margin-top: 12px; }
+  .o-radarze .kolumny, .o-radarze .kogo, .o-radarze .subskrypcja, .o-radarze .legenda, .o-radarze .kontakt { border-top: 1px solid var(--pole); margin-top: 12px; }
   .o-radarze .kontakt { margin-bottom: 0; padding-top: 12px; font-size: 15px; }
   .o-radarze .legenda dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; font-size: 14px; }
   .o-radarze .legenda dt { margin: 0; font-weight: 700; }
   .o-radarze .legenda dd { margin: 0; color: var(--granat-1); }
   .o-radarze .zamknij { margin-top: 14px; }
+  .o-radarze .kogo { padding-bottom: 12px; }
+  .o-radarze .kogo summary { display: inline-block; margin-top: 6px; color: var(--link); text-decoration: underline; cursor: pointer; font-size: 15px; }
+  .o-radarze .kogo dl { margin: 4px 0 0; font-size: 15px; }
+  .o-radarze .kogo dt { font-weight: 700; margin-top: 8px; }
+  .o-radarze .kogo dd { margin: 2px 0 0; }
 
   /* przyciski */
   .przycisk { display: inline-block; border: 1px solid var(--granat); background: var(--granat); color: var(--bialy);
@@ -107,7 +112,7 @@
   .wybor { display: inline-flex; gap: 7px; align-items: center; font-size: 15px; cursor: pointer; }
   .wybor input { width: 17px; height: 17px; margin: 0; accent-color: var(--granat); flex: none; }
   .wybor .ile { background: var(--zielony); padding: 0 6px; font-size: 13px; font-weight: 700; }
-  .wiecej-filtrow { display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 12px 14px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--linia); }
+  .wiecej-filtrow { display: grid; grid-template-columns: repeat(2, 1.25fr) repeat(2, 1.4fr); gap: 12px 14px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--linia); }
   .wiecej-filtrow fieldset { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; }
   .podsumowanie { display: flex; justify-content: space-between; gap: 4px 16px; flex-wrap: wrap; align-items: baseline;
                   font-size: 15px; color: var(--granat-1); margin: 12px 0 0; }
@@ -147,12 +152,12 @@
   .znacznik.orientacyjny { border-style: dashed; }
   .znacznik.pilne { background: var(--pomaranczowy); border-color: var(--pomaranczowy); font-weight: 700; }
   .znacznik.nowy { background: var(--zielony); border-color: var(--zielony); font-weight: 700; }
+  .znacznik.limit { background: var(--granat); border-color: var(--granat); color: var(--bialy); font-weight: 700; text-decoration-color: var(--granat-3); }
   .objasniany { cursor: help; text-decoration: underline dotted var(--granat-1); text-underline-offset: 3px; position: relative; display: inline-block; }
   .objasniany:hover::after, .objasniany:focus::after {
-    content: attr(data-objasnienie); position: absolute; left: -1px; top: calc(100% + 6px); z-index: 30; box-sizing: border-box;
+    content: attr(data-objasnienie); position: absolute; left: calc(var(--przesun, 0px) - 1px); top: calc(100% + 6px); z-index: 30; box-sizing: border-box;
     width: max-content; max-width: 330px; background: var(--granat); color: var(--bialy); padding: 8px 10px;
     font-size: 13px; line-height: 1.4; font-weight: 400; white-space: normal; text-decoration: none; }
-  .objasniany.w-lewo:hover::after, .objasniany.w-lewo:focus::after { left: auto; right: -1px; }
   .kal { position: relative; display: inline-block; }
   .kal summary { list-style: none; cursor: pointer; color: var(--link); text-decoration: underline; }
   .kal summary::-webkit-details-marker { display: none; }
@@ -177,6 +182,16 @@
   .pusto { padding: 28px 0 8px; }
   .pusto p { margin: 0 0 10px; }
   .pusto .brakuje { margin-top: 16px; font-size: 15px; }
+
+  /* śledzone instytucje i programy bez naboru */
+  .sledzone { margin: 24px 0 0; border-left: 5px solid var(--granat-3); padding: 2px 0 2px 14px; max-width: 52em; }
+  .sledzone h2 { font-size: 17px; margin: 0 0 6px; }
+  .sledzone ul { list-style: none; margin: 0; padding: 0; }
+  .sledzone li { margin: 0 0 9px; font-size: 15px; }
+  .sledzone li:last-child { margin-bottom: 0; }
+  .sledzone .czyj { color: var(--granat-1); }
+  .sledzone .stan-programu { display: block; }
+  .pusto .sledzone { margin: 4px 0 20px; }
 
   /* pasek wybranych */
   .pasek-wybranych { position: fixed; left: 0; right: 0; bottom: 0; background: var(--granat); color: var(--bialy); z-index: 40; }
@@ -308,6 +323,7 @@
         <h2>Jak szukać</h2>
         <ul>
           <li>Wpisz hasło po polsku lub angielsku albo wybierz dziedzinę i pozycję „Dla kogo”. Hasła szukamy też w słowach kluczowych konkursów.</li>
+          <li>Gdy hasło nic nie znajdzie, strona powie, czy śledzimy tę instytucję lub program i co o nich teraz wiadomo.</li>
           <li>Duże nabory unijne zajmują jedną pozycję – przycisk „pokaż tematy” rozwija całą listę.</li>
           <li>Tytuł prowadzi do ogłoszenia u źródła. Określenia podkreślone kropkami mają objaśnienia – najedź na nie albo ich dotknij.</li>
           <li>Zakładka „Strategiczne” pokazuje programy wpisujące się w strategię Uczelni, według zał. nr 11 do zarządzenia nr 113 Rektora UŚ z 14 lipca 2025 r.</li>
@@ -338,6 +354,14 @@
           <li id="o-aktualizacja">Ostatnia aktualizacja: –</li>
         </ul>
       </div>
+    </div>
+    <div class="kogo">
+      <h2>Kogo śledzimy</h2>
+      <p>Te instytucje sprawdzamy na bieżąco. Jeśli przy nazwie nie ma liczby, nie mają teraz naboru dla uczelni ani jej pracowników.</p>
+      <details id="kogo-sledzimy">
+        <summary>Pokaż listę</summary>
+        <dl id="lista-sledzonych"></dl>
+      </details>
     </div>
     <div class="subskrypcja">
       <h2>Kalendarz konkursów strategicznych</h2>
@@ -416,6 +440,14 @@
     </div>
     <div class="wiecej-filtrow" id="wiecej-filtrow" hidden>
       <div>
+        <label class="etykieta" for="f-partnerzy">Partnerzy</label>
+        <select id="f-partnerzy">
+          <option value="">bez znaczenia</option>
+          <option value="bez">można startować bez partnera</option>
+          <option value="tak">potrzebny partner lub konsorcjum</option>
+        </select>
+      </div>
+      <div>
         <label class="etykieta" for="f-status">Status</label>
         <select id="f-status">
           <option value="">otwarte i zapowiedziane</option>
@@ -433,6 +465,7 @@
       </div>
       <fieldset>
         <legend>Pokaż tylko konkursy:</legend>
+        <label class="wybor"><input type="checkbox" id="f-limit"> z limitem wniosków na uczelnię lub jednostkę</label>
         <label class="wybor"><input type="checkbox" id="f-ssh"> z udziałem nauk społecznych i humanistycznych (SSH)</label>
         <label class="wybor"><input type="checkbox" id="f-widening"> Widening</label>
         <label class="wybor"><input type="checkbox" id="f-kaskadowe"> z grantami kaskadowymi</label>
@@ -524,10 +557,21 @@
   };
   var SKROTY = { MNISW: "MNiSW", MKIDN: "MKiDN", FESL: "FE SL", WFOSIGW: "WFOŚiGW", FRSE: "Erasmus+", VISEGRAD: "Fundusz Wyszehradzki", FULBRIGHT: "Fulbright",
     HUMBOLDT: "Fundacja Humboldta", INTERREG: "Interreg", MIEROSZEWSKI: "Centrum Mieroszewskiego", LOREAL: "L’Oréal-UNESCO", THYSSEN: "Fundacja Thyssena",
-    HENKEL: "Fundacja Gerdy Henkel", "WENNER-GREN": "Fundacja Wenner-Gren", KASKADOWE: "Grant kaskadowy" };
+    HENKEL: "Fundacja Gerdy Henkel", "WENNER-GREN": "Fundacja Wenner-Gren", KASKADOWE: "Grant kaskadowy", EOG: "Fundusze EOG", TEMPLETON: "Fundacja Templetona", HORIZON: "Horyzont Europa" };
   function skrot(p) { return SKROTY[p] || p; }
   var KONSORCJUM = "Wniosek składa razem kilka instytucji, zwykle z różnych krajów albo z udziałem firm. Możesz być liderem konsorcjum albo jego partnerem.";
   var MLODZI = "Zwykle do ok. 7–8 lat po doktoracie. Dokładny limit podaje regulamin konkursu.";
+  var PARTNER = "Wniosek składasz wspólnie z partnerem z innej instytucji, np. zagranicznej. Kto może nim być, podaje ogłoszenie.";
+  var BEZ_PARTNERA = "Regulamin dopuszcza wniosek jednej instytucji. Partnerów można mieć, a w wielu konkursach konsorcja mają większe szanse.";
+  // Ścieżkę wyboru wniosków na UŚ ma dopiero ustalić prorektor ds. nauki – wtedy wystarczy poprawić to jedno zdanie.
+  var LIMIT = {
+    uczelnia: "Zanim zaczniesz pisać, daj znać Działowi Projektów: gdy chętnych jest więcej, Uczelnia wybiera, które wnioski złoży.",
+    jednostka: "Zanim zaczniesz pisać, sprawdź na swoim wydziale, czy nikt nie szykuje już wniosku w tej rundzie."
+  };
+  function opisLimitu(r) {   // tekst znacznika, np. „limit na uczelnię: 2 wnioski”; null, gdy limitu nie znamy
+    if (!r.limit) return null;
+    return (r.limit.dla === "jednostka" ? "limit na jednostkę" : "limit na uczelnię") + (r.limit.ile ? ": " + r.limit.ile + " " + odmiana(r.limit.ile, "wniosek", "wnioski", "wniosków") : "");
+  }
   var DLA_KOGO = { D: "doktorantów", M: "młodych badaczy", B: "doświadczonych badaczy", K: "zespołów w konsorcjum", U: "uczelni lub jej jednostek" };
   function dlaKogo(r) {   // [opis, objaśnienie]
     var k = (r.dla_kogo || []).slice(), opis = [], jest = function (x) { return k.indexOf(x) >= 0; };
@@ -654,10 +698,11 @@
   function indeksTerminu(r, dzis) { var t = r.terminy || []; for (var i = 0; i < t.length; i++) if (t[i] >= dzis) return i; return -1; }
   function najblizszy(r, dzis) { var i = indeksTerminu(r, dzis); return i >= 0 ? r.terminy[i] : null; }
   // Data, według której pozycja stoi na liście: termin; przy naborze na bieżąco bez końca – otwarcie („od”);
-  // gdy wnioski można składać w każdej chwili – brak daty („w dowolnym terminie”, na końcu listy).
+  // gdy wnioski można składać w każdej chwili – brak daty („w dowolnym terminie”, na końcu listy); tak samo, gdy daty nie ogłoszono.
   function kluczowa(r, dzis) {
     var t = najblizszy(r, dzis);
     if (t) return { data: t, rodzaj: "termin" };
+    if (r.bez_daty) return { data: null, rodzaj: "nieznany" };   // instytucja zapowiedziała nabór, ale nie podała żadnej daty
     if (r.ciagly && !(r.terminy || []).length) {
       return r.otwarcie && r.otwarcie > dzis ? { data: r.otwarcie, rodzaj: "od" } : { data: null, rodzaj: "dowolny" };
     }
@@ -684,6 +729,7 @@
   var AI = "sztuczn\\w* inteligencj|artificial intelligence|(?:^|[^a-z0-9])ai(?![a-z0-9])", SYNONIMY = { ai: AI, si: AI };
   var POMIJANE = { i: 1, w: 1, z: 1, na: 1, "do": 1, dla: 1, o: 1, the: 1, of: 1, and: 1 };
   var nazwyKonkursow = {};   // słowa pisane wersalikami w tytułach (OPUS, SONATA, MAESTRO…) – szukamy ich dokładnie
+  function zapamietajNazwy(tytul) { (tytul.match(/[A-ZĄĆĘŁŃÓŚŹŻ]{4,}/g) || []).forEach(function (s) { nazwyKonkursow[prosty(s)] = 1; }); }
   function warunki(q) {
     var wynik = [];
     q = q.replace(/["„]([^"”]+)["”]/g, function (_, f) { wynik.push(new RegExp(bezpieczny(prosty(f).trim()))); return " "; });
@@ -693,7 +739,7 @@
     slowa.forEach(function (s) {
       if (slowa.length > 1 && POMIJANE[s]) return;
       if (/[\d\-_/]/.test(s)) { wynik.push(new RegExp(bezpieczny(s))); return; }
-      var granica = "(?:^|[^a-z0-9])", koniec = "(?![a-z0-9])";
+      var granica = "(?:^|[^a-z0-9])", koniec = "(?![a-z0-9]|-up)";   // „START” to nie „start-up”
       if (s.length <= 3 || nazwyKonkursow[s]) wynik.push(new RegExp(granica + bezpieczny(s) + koniec + (SYNONIMY[s] ? "|" + SYNONIMY[s] : "")));
       else if (s.length === 4 && /[aeiuy]$/.test(s)) wynik.push(new RegExp(granica + bezpieczny(s.slice(0, 3)) + "(?:[aeiuy]|n|" + koniec + ")"));
       else {
@@ -727,7 +773,7 @@
     return {
       data: t, koniec: nastepnyDzien(t),
       tytul: "Termin: " + (zListy(r) ? skrot(r.program) + ": " : "") + tytulPL(r) + etap + (r.orientacyjny ? " (termin orientacyjny)" : ""),
-      opis: (r.opis ? r.opis + "\n" : "") + (r.godzina && !r.orientacyjny ? "Termin do godz. " + r.godzina + ".\n" : "") +
+      opis: (r.opis ? r.opis + "\n" : "") + (opisLimitu(r) ? "Uwaga – " + opisLimitu(r) + ". " + r.limit.opis + "\n" : "") + (r.godzina && !r.orientacyjny ? "Termin do godz. " + r.godzina + ".\n" : "") +
             (zListy(r) ? "" : (tytulOryginalny(r) ? r.tytul + "\n" : "") + r.id + " · " + nazwaProgramu(r) + "\n") + r.link
     };
   }
@@ -821,6 +867,7 @@
   function linkWyboru(lista) { return location.origin + location.pathname + "?wybrane=" + lista.map(function (r) { return encodeURIComponent(r.id); }).join(","); }
   function doZapisu(r) {        // jeden konkurs w postaci tekstów – dla Worda, Excela i listy do wklejenia
     var dzis = dzisISO(), k = kluczowa(r, dzis), i = indeksTerminu(r, dzis), terminy = r.terminy || [], etapy = r.etapy || [], kto = dlaKogo(r);
+    var osoba = r.limit_osoba && (meta.limity_osoby || {})[r.limit_osoba];
     var dopiski = [], kwoty = [], dalej = [], jestTermin = k.rodzaj === "termin", godzina = jestTermin && r.godzina && !r.orientacyjny ? r.godzina : null;
     if (godzina) dopiski.push("do godz. " + godzina);
     if (r.orientacyjny) dopiski.push("termin orientacyjny");
@@ -831,10 +878,12 @@
     if (r.budzet_eur) kwoty.push("budżet tematu " + kwota(r.budzet_eur));
     return {
       data: jestTermin ? k.data : null, godzina: godzina, dopiski: dopiski, etap: jestTermin ? etapy[i] : null, dalej: dalej,
-      termin: jestTermin ? dataPL(k.data) : k.rodzaj === "od" ? "od " + dataPL(k.data) : "w dowolnym terminie",
+      termin: jestTermin ? dataPL(k.data) : k.rodzaj === "od" ? "od " + dataPL(k.data) : k.rodzaj === "nieznany" ? "data jeszcze nieznana" : "w dowolnym terminie",
       tytul: tytulPL(r), oryginal: tytulOryginalny(r), kod: r.zrodlo === "ue" ? r.id : null, instytucja: nazwaProgramu(r), dlaKogo: kto ? kto[0] : null,
       kwoty: kwoty.join(", "), opis: zListy(r) ? r.opis : null, link: r.link,
-      stan: r.orientacyjny ? "termin orientacyjny" : r.status === "zapowiedziany" ? (r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany") : r.ciagly ? "wnioski na bieżąco" : "nabór trwa"
+      partnerzy: r.partnerzy === "tak" ? "potrzebny partner" : r.partnerzy === "mozna" ? "można bez partnera" : r.partnerzy === "nie" ? "bez partnera" : null,
+      limit: [opisLimitu(r), osoba ? osoba.skrot : null].filter(Boolean).join("; "),
+      stan: r.orientacyjny ? "termin orientacyjny" : r.bez_daty ? "zapowiedziany, bez daty" : r.status === "zapowiedziany" ? (r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany") : r.ciagly ? "wnioski na bieżąco" : "nabór trwa"
     };
   }
   function zestawDoZapisu() {
@@ -847,7 +896,7 @@
   function skopiujListe() {
     var ul = nowyEl("ul"), tekst = [], gotowe = "Lista jest w schowku – wklej ją" + WKLEJ + " do maila, Worda albo notatek.";
     doZapisania.map(doZapisu).forEach(function (k) {
-      var li = nowyEl("li"), a = nowyEl("a", "", k.tytul), wiersz = k.termin + (k.dopiski.length ? " (" + k.dopiski.join(", ") + ")" : "") + " · " + k.instytucja;
+      var li = nowyEl("li"), a = nowyEl("a", "", k.tytul), wiersz = k.termin + (k.dopiski.length ? " (" + k.dopiski.join(", ") + ")" : "") + " · " + k.instytucja + (k.limit ? " · " + k.limit : "");
       a.href = k.link; li.appendChild(nowyEl("strong")).appendChild(a); li.appendChild(nowyEl("br")); li.appendChild(document.createTextNode(wiersz)); ul.appendChild(li);
       tekst.push(k.tytul + "\n" + wiersz + "\n" + k.link);
     });
@@ -878,9 +927,9 @@
   }
 
   // ---------- filtry w adresie strony ----------
-  var POLA = { q: "f-tekst", dziedzina: "f-dziedzina", dlakogo: "f-dla-kogo", okres: "f-okres", status: "f-status", program: "f-program", rodzaj: "f-rodzaj" };
-  var POLA_WYBORU = { nowe: "f-nowe", ssh: "f-ssh", widening: "f-widening", kaskadowe: "f-kaskadowe", nieuczelniane: "f-nieuczelniane" };
-  var DODATKOWE = ["status", "program", "rodzaj"], DODATKOWE_WYBORU = ["ssh", "widening", "kaskadowe", "nieuczelniane"];
+  var POLA = { q: "f-tekst", dziedzina: "f-dziedzina", dlakogo: "f-dla-kogo", okres: "f-okres", partnerzy: "f-partnerzy", status: "f-status", program: "f-program", rodzaj: "f-rodzaj" };
+  var POLA_WYBORU = { nowe: "f-nowe", limit: "f-limit", ssh: "f-ssh", widening: "f-widening", kaskadowe: "f-kaskadowe", nieuczelniane: "f-nieuczelniane" };
+  var DODATKOWE = ["partnerzy", "status", "program", "rodzaj"], DODATKOWE_WYBORU = ["limit", "ssh", "widening", "kaskadowe", "nieuczelniane"];
   function ustawPole(id, wartosc) {
     var p = el(id); p.value = wartosc;
     if (p.tagName !== "SELECT" || p.selectedIndex >= 0) return;
@@ -933,7 +982,7 @@
     var okres = el("f-okres").value;
     return {
       warunki: warunki(el("f-tekst").value), dziedzina: el("f-dziedzina").value, dlaKogo: el("f-dla-kogo").value, zrodlo: zrodlo,
-      granica: okres ? dodajMiesiace(dzis, +okres) : null, status: el("f-status").value, program: el("f-program").value,
+      granica: okres ? dodajMiesiace(dzis, +okres) : null, okres: +okres || 99, partnerzy: el("f-partnerzy").value, limit: el("f-limit").checked, status: el("f-status").value, program: el("f-program").value,
       rodzaj: el("f-rodzaj").value, nowe: el("f-nowe").checked, ssh: el("f-ssh").checked,
       widening: el("f-widening").checked, kaskadowe: el("f-kaskadowe").checked, nieuczelniane: el("f-nieuczelniane").checked
     };
@@ -943,10 +992,13 @@
     if (!k) return false;
     if (widok === "strategiczne" && !strategiczny(r)) return false;
     if (bez !== "nieuczelniane" && r.nie_dla_uczelni && !f.nieuczelniane) return false;
-    if (f.granica && bez !== "okres" && k.data && k.data > f.granica) return false;
+    if (f.granica && bez !== "okres" && (k.data ? k.data > f.granica : k.rodzaj === "nieznany" && f.okres < 12)) return false;
     if (f.zrodlo && bez !== "zrodlo" && rodzajZrodla(r) !== f.zrodlo) return false;
     if (f.dziedzina && !(r.dziedziny || ["*"]).some(function (d) { return d === "*" || d === f.dziedzina; })) return false;
     if (f.dlaKogo && (r.dla_kogo || []).length && r.dla_kogo.indexOf(f.dlaKogo) < 0) return false;
+    // konkursu, przy którym tej informacji jeszcze nie ma, nie ukrywamy – mówi o tym dopisek przy konkursie
+    if (f.partnerzy === "bez" && r.partnerzy === "tak" || f.partnerzy === "tak" && (r.partnerzy === "nie" || r.partnerzy === "mozna")) return false;
+    if (f.limit && !opisLimitu(r)) return false;
     if (f.status && r.status !== f.status) return false;
     if (f.program && nazwaProgramu(r) !== f.program) return false;
     if (f.rodzaj && rodzajKod(r) !== f.rodzaj) return false;
@@ -974,14 +1026,15 @@
         grupy[g].tematy.push(r);
       } else pozycje.push({ r: r, klucz: k, sort: (zListy(r) ? "0" : "1") + r.id });
     });
+    var naKoncu = { dowolny: "9999-12-30", nieznany: "9999-12-31" };
     pozycje.sort(function (a, b) {
-      var da = a.klucz.data || "9999-12-31", db = b.klucz.data || "9999-12-31";
+      var da = a.klucz.data || naKoncu[a.klucz.rodzaj], db = b.klucz.data || naKoncu[b.klucz.rodzaj];
       return da !== db ? (da < db ? -1 : 1) : a.sort < b.sort ? -1 : 1;
     });
     pozycje.forEach(function (p) { if (p.tematy) p.tematy.sort(function (a, b) { return a.id < b.id ? -1 : 1; }); });
     var miesiace = [], ostatni = null;
     pozycje.forEach(function (p) {
-      var m = p.klucz.data ? p.klucz.data.slice(0, 7) : "dowolny";
+      var m = p.klucz.data ? p.klucz.data.slice(0, 7) : p.klucz.rodzaj;
       if (!ostatni || ostatni.id !== m) { ostatni = { id: m, pozycje: [], ile: 0 }; miesiace.push(ostatni); }
       ostatni.pozycje.push(p); ostatni.ile += p.tematy ? p.tematy.length : 1;
     });
@@ -1013,6 +1066,8 @@
       if (!otwarty) zwiniete++;
       lista.appendChild(sekcjaMiesiaca(m, otwarty, dzis));
     });
+    var trafione = bezNaboru(f, wynik.length);
+    if (trafione.length) lista.appendChild(blokSledzonych(trafione));
     var przycisk = el("rozwin-wszystko");
     przycisk.hidden = miesiace.length < 2 || (!zwiniete && !wszystkieRozwiniete);
     przycisk.textContent = wszystkieRozwiniete ? "zwiń" : "rozwiń wszystkie";
@@ -1081,6 +1136,65 @@
     baner.appendChild(b);
   }
 
+  // ---------- kogo śledzimy ----------
+  // meta.sledzone: instytucje ze zrodla/zrodla.csv, programy z data/sledzone.csv i nabory zakończone w ostatnim roku.
+  // Dzięki nim strona odróżnia „nie znamy” od „znamy, ale teraz nie ma naboru”.
+  var sledzone = [], MAKS_SLEDZONYCH = 6;
+  function przygotujSledzone() {
+    sledzone = (meta.sledzone || []).map(function (w) {
+      w.program_nazwa = w.program_nazwa || w.kto;
+      if (w.rodzaj !== "instytucja") zapamietajNazwy(w.kto);
+      w._tekst = prosty([w.kto, w.program_nazwa, nazwaProgramu(w), skrot(w.program), w.program, w.szukaj].join(" | "));
+      return w;
+    });
+  }
+  function bezNaboru(f, ile) {   // czego ktoś szuka (hasłem albo filtrem instytucji), a co śledzimy i teraz nie ma naboru
+    if (widok !== "wszystkie" || !(f.warunki.length || f.program) || (ile > 5 && !f.program)) return [];
+    return sledzone.filter(function (w) {
+      return !w.teraz && !(w.rodzaj === "zakonczony" && ile) && (!f.program || nazwaProgramu(w) === f.program) &&
+        f.warunki.every(function (x) { return x.test(w._tekst); });
+    });
+  }
+  function blokSledzonych(trafione) {
+    var s = nowyEl("section", "sledzone"), ul = nowyEl("ul");
+    s.appendChild(nowyEl("h2", "", "Śledzimy, ale teraz bez naboru"));
+    trafione.slice(0, MAKS_SLEDZONYCH).forEach(function (w) {
+      var li = nowyEl("li"), a = nowyEl("a", "", "Zobacz u źródła"), stan = nowyEl("span", "stan-programu"), instytucja = w.rodzaj === "instytucja";
+      li.appendChild(nowyEl("strong", "", w.kto));
+      if (!instytucja) li.appendChild(nowyEl("span", "czyj", " · " + nazwaProgramu(w)));
+      a.href = w.link; a.target = "_blank"; a.rel = "noopener"; a.setAttribute("aria-label", "Zobacz u źródła: " + w.kto);
+      stan.appendChild(document.createTextNode(lamanie((w.stan || "Nie ma teraz naboru dla uczelni ani jej pracowników. Gdy się pojawi, dopiszemy go do radaru.") + " ")));
+      stan.appendChild(a);
+      if (w.stan && w.sprawdzono) stan.appendChild(nowyEl("span", "czyj", " (stan\u00a0na\u00a0" + dataKrotko(w.sprawdzono).replace(/ /g, "\u00a0") + ")"));
+      li.appendChild(stan); ul.appendChild(li);
+    });
+    s.appendChild(ul);
+    if (trafione.length > MAKS_SLEDZONYCH) s.appendChild(przyciskListy("zobacz, kogo jeszcze śledzimy"));
+    return s;
+  }
+  function przyciskListy(tekst) {
+    var b = nowyEl("button", "tekstowy", tekst); b.type = "button";
+    b.addEventListener("click", function () {
+      pokazPomoc(true); el("kogo-sledzimy").open = true;
+      var naglowek = el("kogo-sledzimy").querySelector("summary"); naglowek.scrollIntoView({ block: "center" }); naglowek.focus({ preventScroll: true });
+    });
+    return b;
+  }
+  function spisSledzonych() {
+    var dl = el("lista-sledzonych"), instytucje = sledzone.filter(function (w) { return w.rodzaj === "instytucja"; });
+    [["Krajowe", "krajowy"], ["Unijne", "unijny"], ["Inne zagraniczne", "zagraniczny"]].forEach(function (g) {
+      var dd = nowyEl("dd");
+      if (g[1] === "unijny") dd.appendChild(document.createTextNode("Portal Funding & Tenders Komisji Europejskiej – wszystkie programy, m.in. Horyzont Europa (także ERC i MSCA), Erasmus+, Kreatywna Europa, CERV i EU4Health – oraz małe granty z projektów unijnych. "));
+      instytucje.filter(function (w) { return w.zasieg === g[1]; }).sort(function (a, b) { return a.kto.localeCompare(b.kto, "pl"); }).forEach(function (w, i) {
+        if (i) dd.appendChild(document.createTextNode(" · "));
+        var a = nowyEl("a", "", w.kto); a.href = w.link; a.target = "_blank"; a.rel = "noopener"; dd.appendChild(a);
+        if (w.teraz) dd.appendChild(document.createTextNode("\u00a0(" + w.teraz + ")"));
+      });
+      dl.appendChild(nowyEl("dt", "", g[0])); dl.appendChild(dd);
+    });
+    el("kogo-sledzimy").querySelector("summary").textContent = "Pokaż listę (" + instytucje.length + " " + odmiana(instytucje.length, "instytucja", "instytucje", "instytucji") + ")";
+  }
+
   function pustaLista(lista, dzis, f) {
     var d = nowyEl("div", "pusto");
     if (widok === "wybrane") {
@@ -1090,7 +1204,9 @@
       } else d.appendChild(nowyEl("p", "", "Nie masz jeszcze wybranych konkursów. Zaznacz gwiazdką te, które Cię interesują – potem zapiszesz je w Wordzie, Excelu, PDF-ie albo kalendarzu."));
       lista.appendChild(d); return;
     }
+    var trafione = bezNaboru(f, 0);
     d.appendChild(nowyEl("p", "", "Brak konkursów, które spełniają wszystkie warunki."));
+    if (trafione.length) d.appendChild(blokSledzonych(trafione));
     var bezTerminu = f.granica ? filtruj(dzis, f, "okres").length : 0;
     if (bezTerminu) {
       var b = nowyEl("button", "przycisk jasny", "Pokaż " + bezTerminu + " " + odmiana(bezTerminu, "konkurs", "konkursy", "konkursów") + " z późniejszym terminem"); b.type = "button";
@@ -1098,16 +1214,18 @@
       d.appendChild(b); d.appendChild(document.createTextNode(" "));
     }
     var c = nowyEl("button", "przycisk jasny", "Wyczyść filtry"); c.type = "button"; c.addEventListener("click", wyczyscFiltry); d.appendChild(c);
-    var brak = nowyEl("p", "brakuje", "Znasz konkurs, którego tu brakuje? Napisz: "), m = nowyEl("a", "", "radar@us.edu.pl"); m.href = "mailto:radar@us.edu.pl"; brak.appendChild(m); d.appendChild(brak);
+    var brak = nowyEl("p", "brakuje", "Znasz konkurs, którego tu brakuje? Napisz: "), m = nowyEl("a", "", "radar@us.edu.pl"); m.href = "mailto:radar@us.edu.pl"; brak.appendChild(m);
+    if (!trafione.length) { brak.appendChild(document.createTextNode(" albo ")); brak.appendChild(przyciskListy("zobacz, kogo śledzimy")); }
+    d.appendChild(brak);
     lista.appendChild(d);
   }
 
   function sekcjaMiesiaca(m, otwarty, dzis) {
     var s = nowyEl("section", "miesiac"), h = nowyEl("h2"), b = nowyEl("button"), tresc = nowyEl("div");
-    var c = m.id === "dowolny" ? null : m.id.split("-").map(Number);
+    var c = /^\d/.test(m.id) ? m.id.split("-").map(Number) : null;
     b.type = "button"; tresc.id = "miesiac-" + m.id; b.setAttribute("aria-controls", tresc.id);
     b.appendChild(nowyEl("span", "strzalka"));
-    b.appendChild(nowyEl("span", "", c ? MIES_M[c[1] - 1] + " " + c[0] : "W dowolnym terminie"));
+    b.appendChild(nowyEl("span", "", c ? MIES_M[c[1] - 1] + " " + c[0] : m.id === "nieznany" ? "Zapowiedziane, jeszcze bez dat" : "W dowolnym terminie"));
     b.appendChild(nowyEl("span", "ile", m.ile + " " + odmiana(m.ile, "konkurs", "konkursy", "konkursów")));
     var stan = nowyEl("span", "stan"); stan.setAttribute("aria-hidden", "true"); b.appendChild(stan);
     var ustaw = function (tak) {
@@ -1134,7 +1252,7 @@
       kol.appendChild(dz); kol.appendChild(mc);
       if (godzina && !orientacyjny && k.rodzaj === "termin") kol.appendChild(nowyEl("div", "mc", "do " + godzina));
     } else {
-      dz.classList.add("slowo"); dz.textContent = "bez terminu"; kol.appendChild(dz);
+      dz.classList.add("slowo"); dz.textContent = k.rodzaj === "nieznany" ? "data nieznana" : "bez terminu"; kol.appendChild(dz);
     }
     return kol;
   }
@@ -1145,7 +1263,8 @@
     return znacznik(n === 0 ? "termin dziś" : n === 1 ? "termin jutro" : "za " + n + " dni", "pilne");
   }
 
-  function pozycja(r, k, dzis, wGrupie) {
+  function znacznikLimitu(r) { return znacznik(opisLimitu(r), "limit", r.limit.opis + " " + LIMIT[r.limit.dla]); }
+  function pozycja(r, k, dzis, wGrupie, limitPrzyGrupie) {
     var art = nowyEl("article", "temat"), tresc = nowyEl("div"), termin = k.rodzaj === "termin", i = termin ? indeksTerminu(r, dzis) : -1;
     if (!wGrupie) art.appendChild(kolumnaTerminu(k, r.orientacyjny, r.godzina));
 
@@ -1154,8 +1273,10 @@
     var pilne = wGrupie ? null : znacznikPilnosci(k, dzis, r.orientacyjny);
     if (pilne) gora.appendChild(pilne);
     if (nowy(r, dzis)) gora.appendChild(znacznik("nowość", "nowy"));
+    if (opisLimitu(r) && !limitPrzyGrupie) gora.appendChild(znacznikLimitu(r));
     if (r.nie_dla_uczelni) gora.appendChild(znacznik("zwykle nie dla uczelni", null, "Wniosek składają tu zwykle inne podmioty, np. firmy, samorządy albo instytucje wskazane przez państwo. Dokładne warunki podaje ogłoszenie."));
     if (r.orientacyjny) gora.appendChild(znacznik("termin orientacyjny", "orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."));
+    else if (r.bez_daty) gora.appendChild(znacznik("zapowiedziany", "orientacyjny", "Instytucja zapowiedziała ten nabór, ale nie podała jeszcze terminu. Dopiszemy go, gdy ogłosi."));
     else if (r.status === "zapowiedziany" && k.rodzaj !== "od") gora.appendChild(znacznik(r.otwarcie && r.otwarcie > dzis ? "otwarcie " + dataPL(r.otwarcie) : "zapowiedziany"));
     if (r.ciagly) gora.appendChild(znacznik("wnioski na bieżąco", null, "Wnioski można składać przez cały okres naboru i są rozpatrywane w miarę wpływu – nie trzeba czekać do terminu. Nabór może się skończyć wcześniej, gdy wyczerpią się środki lub miejsca."));
     if (r.partnerstwo) gora.appendChild(znacznik("partnerstwo europejskie", null, "Nabór partnerstwa europejskiego " + r.partnerstwo + ", współfinansowanego z II filaru Horyzontu Europa. Polskie zespoły finansuje " + (r.program_nazwa || r.program) + " i to z tą instytucją podpisuje się umowę."));
@@ -1204,6 +1325,12 @@
     };
     var kto = dlaKogo(r);
     if (kto && !(wGrupie && r.dla_kogo.join() === "K")) dodaj(kto[0], kto[1]);
+    var wKonsorcjum = (r.dla_kogo || []).indexOf("K") >= 0;
+    if (r.partnerzy === "tak" && !wKonsorcjum) dodaj("potrzebny partner", PARTNER);
+    if (wKonsorcjum && r.partnerzy === "mozna") dodaj("można też bez partnera", BEZ_PARTNERA);
+    if (!r.partnerzy && el("f-partnerzy").value) dodaj("czy potrzebny jest partner, sprawdź w ogłoszeniu");
+    var osoba = r.limit_osoba && (meta.limity_osoby || {})[r.limit_osoba];
+    if (osoba) dodaj(osoba.skrot, osoba.opis);
     // nazwa naboru lub obszaru – chyba że powtarzałaby tytuł
     var zakresTematu = wGrupie ? r.obszar_pl : r.nabor_pl || r.obszar_pl;
     if (r.zrodlo === "ue" && zakresTematu && !r.nazwa_wlasna && tytulPL(r).indexOf(bezNawiasu(zakresTematu)) !== 0) dodaj(zakresTematu);
@@ -1234,6 +1361,10 @@
     var nowych = p.tematy.filter(function (r) { return nowy(r, dzis); }).length;
     if (nowych) gora.appendChild(znacznik(nowych + " " + odmiana(nowych, "nowy temat", "nowe tematy", "nowych tematów"), "nowy"));
     var otwarcia = p.tematy.map(function (r) { return r.status === "zapowiedziany" ? r.otwarcie || "?" : ""; });
+    // ten sam limit we wszystkich tematach stoi raz, przy nazwie naboru; inaczej – przy tematach, których dotyczy
+    var limit = opisLimitu(t0), wspolny = !!limit && p.tematy.every(function (r) { return opisLimitu(r) === limit && r.limit.opis === t0.limit.opis; });
+    if (wspolny) gora.appendChild(znacznikLimitu(t0));
+    else if (p.tematy.some(opisLimitu)) gora.appendChild(znacznik("limit wniosków w części tematów", "limit"));
     if (otwarcia.every(function (o) { return o === otwarcia[0]; }) && otwarcia[0]) gora.appendChild(znacznik(otwarcia[0] > dzis && otwarcia[0] !== "?" ? "otwarcie " + dataPL(otwarcia[0]) : "zapowiedziany"));
     tresc.appendChild(gora);
     tresc.appendChild(nowyEl("h3", "tytul", lamanie(t0.nabor_pl || t0.nabor_tytul || t0.nabor)));
@@ -1247,7 +1378,7 @@
     var ustaw = function (tak) {
       b.setAttribute("aria-expanded", String(tak)); lista.hidden = !tak;
       opis.textContent = tak ? "zwiń tematy" : "pokaż " + (n < 5 ? n + " tematy" : n + " " + odmiana(n, "temat", "tematy", "tematów"));
-      if (tak && !lista.childNodes.length) p.tematy.forEach(function (r) { lista.appendChild(pozycja(r, kluczowa(r, dzis), dzis, true)); });
+      if (tak && !lista.childNodes.length) p.tematy.forEach(function (r) { lista.appendChild(pozycja(r, kluczowa(r, dzis), dzis, true, wspolny)); });
     };
     ustaw(!!rozwinieteGrupy[p.grupa]);
     b.addEventListener("click", function () { rozwinieteGrupy[p.grupa] = lista.hidden; ustaw(lista.hidden); });
@@ -1299,7 +1430,8 @@
     [["za 12 dni", "Do końca naboru zostało najwyżej 30 dni."], ["nowość", "Konkurs pojawił się na radarze w ostatnim tygodniu."],
      ["otwarcie 12 stycznia 2027", "Nabór jest zapowiedziany i ruszy w podanym dniu. Brak tego oznaczenia znaczy, że nabór już trwa."],
      ["termin orientacyjny", "Instytucja nie ogłosiła jeszcze terminu – podajemy go według rytmu naborów z lat poprzednich."],
-     ["dla młodych badaczy", MLODZI], ["dla zespołów w konsorcjum", KONSORCJUM],
+     ["dla młodych badaczy", MLODZI], ["dla zespołów w konsorcjum", KONSORCJUM], ["potrzebny partner", PARTNER], ["można też bez partnera", BEZ_PARTNERA],
+     ["limit na uczelnię: 1 wniosek", "Cała uczelnia może złożyć najwyżej tyle wniosków. " + LIMIT.uczelnia + " Oznaczamy limity, które znaleźliśmy w ogłoszeniach – brak oznaczenia nie znaczy, że limitu nie ma."],
      ["projekt badawczy", RODZAJE.RIA[1]], ["projekt wdrożeniowy", RODZAJE.IA[1]], ["działania wspierające", RODZAJE.CSA[1]],
      ["ryczałt", FLAGI["ryczałt"][1]], ["udział SSH", FLAGI.SSH[1]], ["Widening", FLAGI.Widening[1]], ["granty kaskadowe", FLAGI.FSTP[1]]
     ].forEach(function (w) { el("legenda").appendChild(nowyEl("dt", "", w[0])); el("legenda").appendChild(nowyEl("dd", "", w[1])); });
@@ -1321,8 +1453,9 @@
   function ustawDymek(e) {
     var t = e.target.closest && e.target.closest(".objasniany");
     if (!t) return;
-    var szer = Math.min(330, window.innerWidth * 0.8), p = t.getBoundingClientRect();
-    t.classList.toggle("w-lewo", p.left + szer > document.documentElement.clientWidth - 8 && p.right > szer);
+    // dymek zaczyna się przy określeniu, a gdy nie zmieściłby się z prawej strony, przesuwa się w lewo
+    var ekran = document.documentElement.clientWidth, szer = Math.min(window.innerWidth <= 640 ? 260 : 330, ekran - 16);
+    t.style.setProperty("--przesun", Math.min(0, Math.round(ekran - 8 - szer - t.getBoundingClientRect().left)) + "px");
   }
   function zmianaFiltrow() {
     otwarteMiesiace = {}; wszystkieRozwiniete = false;
@@ -1379,9 +1512,13 @@
       fetch("meta.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).catch(function () { return null; })
     ]).then(function (w) {
       dane = w[0] || []; meta = w[1] || {};
+      przygotujSledzone(); spisSledzonych();
+      Object.keys(meta.limity_osoby || {}).forEach(function (k) {
+        el("legenda").appendChild(nowyEl("dt", "", meta.limity_osoby[k].skrot)); el("legenda").appendChild(nowyEl("dd", "", meta.limity_osoby[k].opis));
+      });
       dane.forEach(function (r) {
         poId[r.id] = r;
-        if (zListy(r)) (r.tytul.match(/[A-ZĄĆĘŁŃÓŚŹŻ]{4,}/g) || []).forEach(function (s) { nazwyKonkursow[prosty(s)] = 1; });
+        if (zListy(r)) zapamietajNazwy(r.tytul);
       });
       var dzis = dzisISO(), aktualne = dane.filter(function (r) { return aktualny(r, dzis); });
       tytulyWybranych = zPamieci(KLUCZ_TYTULOW, {});
@@ -1408,6 +1545,11 @@
         });
       };
       opcje(liczby, "f-program", function (k) { return k; });
+      var cicho = nowyEl("optgroup"); cicho.label = "Śledzimy, teraz bez naboru";
+      sledzone.filter(function (x) { return x.rodzaj === "instytucja" && !liczby[nazwaProgramu(x)]; }).map(nazwaProgramu).sort(function (a, b) { return a.localeCompare(b, "pl"); }).forEach(function (n) {
+        var o = nowyEl("option", "", n); o.value = n; cicho.appendChild(o);
+      });
+      if (cicho.childNodes.length) el("f-program").appendChild(cicho);
       opcje(rodzaje, "f-rodzaj", function (k) { return RODZAJE[k][0]; });
       wczytajAdres();
       var zegar = null;

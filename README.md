@@ -12,6 +12,7 @@ Strona: **https://dawid-j-mat.github.io/radar-naborow-us/**
 | --- | --- |
 | `.github/workflows/radar.yml` | codziennie ok. 5:17 i 16:47 (albo ręcznie: Actions → Radar naborów → Run workflow, albo po zmianie naborów krajowych) uruchamia testy i oba skrypty, a zmiany zapisuje w repozytorium; gdy Portal F&T nie odpowiada, zostają ostatnie dane UE, a przebieg kończy się błędem (i mailem od GitHuba) dopiero, gdy są starsze niż 48 godzin |
 | `scripts/pobierz_nabory.py` | pyta wyszukiwarkę portalu KE o otwarte i zapowiedziane tematy, pobiera szczegóły każdego tematu i zapisuje je w `data/` |
+| `scripts/dokumenty_naborow.py` | uruchamiany przez poprzedni skrypt: czyta dokumenty naborów UE (PDF, „Call document”) i zapisuje z nich zasady składu konsorcjum i liczby wniosków |
 | `scripts/straznik_zrodel.py` | codziennie sprawdza strony instytucji z `zrodla/zrodla.csv` i odkłada nowe ogłoszenia do sprawdzenia; serwer, z którym nie ma połączenia, pomija do następnego przebiegu |
 | `agent/INSTRUKCJA.md` | instrukcja dla asystenta AI, który dopisuje nabory krajowe i zagraniczne |
 | `scripts/kalendarz.py` | łączy tematy UE z naborami krajowymi z `data/krajowe.csv` i zapisuje stronę (`docs/nabory.json`, `docs/meta.json`) oraz kalendarze do subskrypcji (`docs/*.ics`) |
@@ -22,7 +23,7 @@ Strona: **https://dawid-j-mat.github.io/radar-naborow-us/**
 
 Instytucje krajowe nie mają wspólnego API, więc działa to w trzech krokach:
 
-1. **Strażnik źródeł** (`scripts/straznik_zrodel.py`, codziennie w automacie) odwiedza strony z `zrodla/zrodla.csv` – NCN, NCBR, NAWA, FNP, ministerstwo, Fundusz Wyszehradzki, COST, EMBO i inne – i każdy nowy link (np. ogłoszenie naboru, także pod nową nazwą programu) dopisuje do kolejki `data/zrodla/nowe.json`. Dla każdej pozycji kolejki i dla wierszy do sprawdzenia (przewidywanych albo z terminem w ciągu 30 dni) zapisuje też **fiszkę** – wyciąg z treści strony ogłoszenia: początek tekstu, zdania z datami, kwotami i warunkami, to samo z dołączonego PDF-u ogłoszenia lub regulaminu oraz listę odnośników (`data/zrodla/fiszki/`, spis w `spis.json`). Pobiera tylko strony instytucji – adresy z list źródeł, z `data/krajowe.csv` i odnośniki z fiszek tych stron – a fiszki przejrzanych pozycji sam usuwa.
+1. **Strażnik źródeł** (`scripts/straznik_zrodel.py`, codziennie w automacie) odwiedza strony z `zrodla/zrodla.csv` – NCN, NCBR, NAWA, FNP, ministerstwo, Fundusz Wyszehradzki, COST, EMBO i inne – i każdy nowy link (np. ogłoszenie naboru, także pod nową nazwą programu) dopisuje do kolejki `data/zrodla/nowe.json`. Dla każdej pozycji kolejki i dla wierszy do sprawdzenia (przewidywanych albo z terminem w ciągu 30 dni) zapisuje też **fiszkę** – wyciąg z treści strony ogłoszenia: początek tekstu, zdania z datami, kwotami i warunkami, to samo z dołączonego PDF-u ogłoszenia lub regulaminu, zdania o limicie wniosków i o partnerach oraz listę odnośników (`data/zrodla/fiszki/`, spis w `spis.json`). Pobiera tylko strony instytucji – adresy z list źródeł, z `data/krajowe.csv` i odnośniki z fiszek tych stron – a fiszki przejrzanych pozycji sam usuwa.
 2. **Asystent AI** (zadanie zaplanowane w Claude, dwa razy w tygodniu, według `agent/INSTRUKCJA.md`) przegląda kolejkę, czyta ogłoszenia z fiszek, dopisuje lub poprawia nabory w `data/krajowe.csv` i weryfikuje terminy orientacyjne. Dzięki fiszkom nie musi sam otwierać stron, których nie ma jeszcze w wyszukiwarce – w przebiegu bez nadzoru wymagałoby to zgody, której nikt nie udzieli.
 3. **Automat** składa z tego kalendarz. Błędny wiersz pomija, a powód zapisuje w dzienniku `data/ostatnie_uruchomienie.txt`.
 
@@ -31,11 +32,11 @@ Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na Gi
 | Kolumna | Co wpisać |
 | --- | --- |
 | `id` | stały, unikalny kod, np. `NCN-SONATA-22` |
-| `instytucja` | skrót, np. `NCN`, `NAWA`, `FRSE`, `THYSSEN` – pełne nazwy są w `scripts/kalendarz.py` (`INSTYTUCJE`); tam też zapisano, które instytucje strona pokazuje jako zagraniczne, a które jako unijne (`FRSE`, `EIT`, `KASKADOWE`) |
+| `instytucja` | skrót, np. `NCN`, `NAWA`, `FRSE`, `THYSSEN` – pełne nazwy są w `scripts/kalendarz.py` (`INSTYTUCJE`); tam też zapisano, które instytucje strona pokazuje jako zagraniczne, a które jako unijne (`FRSE`, `EIT`, `KASKADOWE`, `HORIZON`) |
 | `nazwa`, `opis` | nazwa naboru i jedno–dwa zdania: dla kogo i na co |
 | `dziedziny` | `*` (konkurs dla wszystkich dziedzin) albo kody rozdzielone `\|`: `H` humanistyczne i teologiczne, `S` społeczne, `P` ścisłe i przyrodnicze, `I` inżynieryjno-techniczne, `M` medyczne i o zdrowiu, `A` sztuki |
 | `dla_kogo` | kto może złożyć wniosek albo być kierownikiem, kody rozdzielone `\|`: `D` doktoranci, `M` młodzi badacze (limit lat po doktoracie), `B` doświadczeni badacze, `K` zespół w konsorcjum, `U` uczelnia, wydział lub instytut |
-| `status` | `otwarty`, `zapowiedziany`, `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat) albo `ciągły` (wnioski na bieżąco; w `terminy` koniec naboru lub rundy, a gdy go nie ma – samo `otwarcie`; bez obu dat tylko nabory „w dowolnym terminie”) |
+| `status` | `otwarty`, `zapowiedziany`, `przewidywany` (termin orientacyjny, np. na podstawie rytmu z poprzednich lat), `oczekiwany` (instytucja zapowiedziała nabór, ale bez żadnej daty – `otwarcie` i `terminy` puste) albo `ciągły` (wnioski na bieżąco; w `terminy` koniec naboru lub rundy, a gdy go nie ma – samo `otwarcie`; bez obu dat tylko nabory „w dowolnym terminie”) |
 | `otwarcie` | data otwarcia naboru, `RRRR-MM-DD` (może być pusta) |
 | `terminy` | data lub kilka dat rozdzielonych `\|`, np. `2027-01-11\|2027-06-16` |
 | `etapy` | opcjonalnie nazwy etapów w tej samej kolejności co terminy, np. `wniosek wstępny\|wniosek pełny` |
@@ -44,6 +45,9 @@ Plik `data/krajowe.csv` można też poprawić ręcznie – w przeglądarce na Gi
 | `zrodlo`, `sprawdzono` | skąd pochodzi informacja i kiedy ją sprawdzono |
 | `ogloszono` | data opublikowania ogłoszenia (opcjonalnie) – dzięki niej nabór dopisany później nie udaje „nowości” |
 | `partnerstwo` | nazwa partnerstwa europejskiego Horyzontu Europa, które prowadzi nabór (np. ERA4Health, THCS); puste dla pozostałych – takie nabory są strategiczne (ustalenie z 17.12.2026) |
+| `partnerzy` | czy potrzebny jest partner: `tak`, `nie` albo `mozna` (nie jest wymagany, ale można go mieć); puste, gdy warunków jeszcze nie ogłoszono |
+| `limit`, `limit_opis` | ile wniosków może złożyć cała uczelnia (`uczelnia:2`) albo jeden wydział lub instytut (`jednostka:1`); samo `uczelnia` – ograniczenie inne niż liczba wniosków; opis to jedno lub dwa zdania z zasadą z regulaminu |
+| `szukaj` | słowa do wyszukiwarki, których nie ma w nazwie ani opisie, np. `EEA Norway Grants` |
 
 Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia się na otwarty w dniu otwarcia.
 
@@ -51,6 +55,10 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 
 - **Dziedziny.** Tematy UE dostają dziedziny z reguł (program, klaster, oznaczenie SSH – `dziedziny_ue` w `scripts/kalendarz.py`); konkursy otwarte dla wszystkich (ERC, MSCA, NCN) pokazują się przy każdej dziedzinie. Przypisanie jest orientacyjne.
 - **Dla kogo.** Nabory z `data/krajowe.csv` mają kolumnę `dla_kogo`, a tematy UE dostają ją z reguł według rodzaju działania (`dla_kogo_ue`).
+- **Partnerzy.** Filtr „Partnerzy” korzysta z kolumny `partnerzy`, a w tematach UE z zasad ogólnych danego rodzaju działania (`partnerzy_ue`) i z reguł w `data/warunki.json`. Konkursu, o którym tego jeszcze nie wiadomo, filtr nie ukrywa.
+- **Limity wniosków.** Granatowe oznaczenie „limit na uczelnię” albo „limit na jednostkę” pochodzi z kolumn `limit` i `limit_opis`, a w tematach UE z `data/warunki.json`. Zdanie o tym, komu dać znać na UŚ, jest w jednym miejscu: `LIMIT` w `docs/index.html` (do doprecyzowania po ustaleniu ścieżki z prorektor ds. nauki). Limit na jednego badacza (NCN od 2027 r.) jest w części `osoba` pliku `data/warunki.json`.
+- **Kogo śledzimy.** Gdy ktoś szuka instytucji albo programu bez naboru, strona mówi, że go śledzimy i co o nim wiadomo. Lista powstaje z `zrodla/zrodla.csv`, `data/sledzone.csv` i naborów z `data/krajowe.csv`, które skończyły się w ostatnim roku.
+- **Konkursy ERC przed publikacją w portalu.** Daty z programu prac ERC są w `data/krajowe.csv` z instytucją `HORIZON` i kodem takim jak w portalu; gdy portal opublikuje konkurs, wiersz jest pomijany.
 - **Polskie tytuły.** Tematy UE mają na stronie polski tytuł (tłumaczenie robocze) i pod nim oryginalny. Nazwy własne programów i konkursów, np. ERC Consolidator Grant, zostają po angielsku z krótkim wyjaśnieniem w nawiasie (`"nazwa": true`), a pole `szukaj` zawiera polskie słowa, po których też mają się znaleźć. Źródłem jest `data/tytuly_pl.json`; gdy Komisja zmieni tytuł, strona pokaże oryginał, a temat trafi do `data/tytuly_do_tlumaczenia.json`.
 - **Duże nabory.** Co najmniej 4 tematy jednego naboru UE z tym samym terminem strona zwija w jedną pozycję z polską nazwą naboru; przy wyszukiwaniu hasłem pokazuje tematy osobno.
 - **Pominięte.** Tematy odwołane nie trafiają na stronę. Konkursy, w których uczelnia zwykle nie może być wnioskodawcą (np. dla firm, producentów filmów, państw – `NIE_DLA_UCZELNI` w `scripts/kalendarz.py`, a pojedyncze tematy z powodem w `data/nie_dla_uczelni.json`), są domyślnie ukryte; pokazuje je opcja w „Więcej filtrów”. Naborów, w których wniosek składa tylko partner zagraniczny, radar nie obejmuje.
@@ -71,6 +79,9 @@ Nabory po terminie znikają z kalendarza same. Status `zapowiedziany` zmienia si
 | `data/kaskadowe.json`, `data/zrodla/kaskadowe_przejrzane.json` | trwające nabory kaskadowe (małe granty z projektów UE i EIT) i decyzje, które z nich trafiły na radar |
 | `data/tytuly_pl.json`, `data/tytuly_do_tlumaczenia.json` | polskie tytuły tematów UE, nazwy naborów i obszarów oraz lista tematów, którym brakuje tłumaczenia |
 | `data/nie_dla_uczelni.json` | tematy UE, w których uczelnia nie może złożyć wniosku, z powodem – strona je ukrywa |
+| `data/warunki.json`, `data/warunki_do_sprawdzenia.json` | reguły dla tematów UE (czy potrzebny jest partner, ile wniosków może złożyć uczelnia), limity na jednego badacza i lista tematów do rozstrzygnięcia |
+| `data/dokumenty_ue.json` | wyciągi z dokumentów naborów UE: skład konsorcjum i zasada składania kilku wniosków (tworzone automatycznie) |
+| `data/sledzone.csv` | programy, których szukają badacze, z informacją, co się z nimi teraz dzieje (lista „Kogo śledzimy”) |
 | `data/inne.json` | pozostałe wyniki wyszukiwarki |
 | `data/meta.json` | data aktualizacji i liczby tematów UE |
 | `data/ostatnie_uruchomienie.txt` | dziennik ostatniego uruchomienia |
@@ -103,7 +114,7 @@ Do tego czasu strona prosi wyszukiwarki, żeby jej nie pokazywały (`noindex` w 
 ## Uruchomienie lokalne
 
 ```
-python3 -m venv .venv && .venv/bin/pip install requests
+python3 -m venv .venv && .venv/bin/pip install requests pypdf
 .venv/bin/python tests/test_pobierz_nabory.py && .venv/bin/python tests/test_kalendarz.py && .venv/bin/python tests/test_straznik.py
 .venv/bin/python tests/test_zapis.py      # zapis wybranych do Worda i Excela (potrzebuje programu node)
 .venv/bin/python scripts/pobierz_nabory.py && .venv/bin/python scripts/kalendarz.py

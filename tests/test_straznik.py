@@ -382,6 +382,27 @@ def test_niepelny_lancuch_certyfikatow():
         shutil.rmtree(katalog)
 
 
+def test_kolejne_strony_listy():
+    """Dalsze strony zaufanej listy (np. zakończone nabory w BIP) też wolno pobrać, a inne parametry adresu – nie."""
+    lista = "https://nawa.gov.pl/bip/nabory-zakonczone"
+    assert st.bez_numeru_strony(lista + "?start=230") == lista and st.bez_numeru_strony(lista + "/?page=2#gora") == lista
+    for inny in (lista + "?start=x", lista + "?plik=3", lista + "?start=5&adres=https://obcy.pl"):
+        assert st.bez_numeru_strony(inny) != lista, inny
+
+
+def test_limit_i_partnerzy():
+    """Zdania o limicie wniosków i o partnerach trafiają do fiszki, nawet gdy stoją daleko w tekście."""
+    dlugi = "Wstęp bez znaczenia, " * 30 + "a Wnioskodawca może złożyć maksymalnie jeden wniosek w naborze, " + "zakończenie, " * 30
+    zdania = st.o_udziale(["Nabór trwa do 8 lutego.", "Każdy wnioskodawca może złożyć maksymalnie 1 wniosek o dofinansowanie.", dlugi,
+                           "Partner zagraniczny nie jest wymagany.", "Applicants cannot submit more than one proposal as coordinator.",
+                           "Proposals must be submitted by a consortium of at least 2 applicants.", "Budżet: 2 mln EUR."])
+    assert len(zdania) == 5 and "Nabór trwa do 8 lutego." not in zdania and "Budżet: 2 mln EUR." not in zdania, zdania
+    assert any(z.startswith("…") and "jeden wniosek" in z and len(z) < 500 for z in zdania), zdania
+    strona = ("https://x.pl/n", b"<html><title>N</title><body><main><p>" + "Nabór dla uczelni. ".encode() * 200 + "</p><p>Uczelnia może złożyć dwa wnioski.</p></main></body></html>".encode())
+    tresc, _ = st.zbuduj_fiszke({"url": strona[0]}, lambda adres, limit: (200, adres, "text/html; charset=utf-8", strona[1]))
+    assert "## Limit wniosków i partnerzy" in tresc and "- Uczelnia może złożyć dwa wnioski." in tresc, tresc[-400:]
+
+
 if __name__ == "__main__":
     test_wyciaganie_linkow()
     test_przebieg()
@@ -390,4 +411,6 @@ if __name__ == "__main__":
     test_niedostepny_serwer()
     test_fiszka_do_ponowienia()
     test_niepelny_lancuch_certyfikatow()
+    test_kolejne_strony_listy()
+    test_limit_i_partnerzy()
     print("testy strażnika OK")
