@@ -5,13 +5,64 @@
  "status": 200,
  "sprawdzono": "2027-01-02",
  "wersja_regul": 2,
+ "tryb": "cała strona",
  "linki": [
+  {
+   "tekst": "Foundation",
+   "url": "https://fwpn.org.pl/en/foundation/about-us"
+  },
+  {
+   "tekst": "Statute",
+   "url": "https://fwpn.org.pl/en/foundation/statute"
+  },
+  {
+   "tekst": "Logo",
+   "url": "https://fwpn.org.pl/en/foundation/logo"
+  },
+  {
+   "tekst": "What we support?",
+   "url": "https://fwpn.org.pl/en/grants/what-we-support"
+  },
+  {
+   "tekst": "How to obtain a grant?",
+   "url": "https://fwpn.org.pl/en/grants/how-to-obtain-a-grant"
+  },
+  {
+   "tekst": "Grant rules and deadlines",
+   "url": "https://fwpn.org.pl/en/grants/rules-and-deadlines"
+  },
+  {
+   "tekst": "Scholarships and competitions",
+   "url": "https://fwpn.org.pl/en/grants/scholarships-and-competitions"
+  },
+  {
+   "tekst": "Our Programmes",
+   "url": "https://fwpn.org.pl/en/our-programmes"
+  },
+  {
+   "tekst": "News",
+   "url": "https://fwpn.org.pl/en/news"
+  },
+  {
+   "tekst": "Zielna Centre",
+   "url": "https://www.centrumzielna.pl/en"
+  },
   {
    "tekst": "FWPN project support principles",
    "url": "https://fwpn.org.pl/wp-content/uploads/2026/03/zasady-wspierania-fwpn.pdf"
   }
  ],
  "archiwum": [
-  "https://fwpn.org.pl/wp-content/uploads/2026/03/zasady-wspierania-fwpn.pdf"
+  "https://fwpn.org.pl/en/foundation/about-us",
+  "https://fwpn.org.pl/en/foundation/logo",
+  "https://fwpn.org.pl/en/foundation/statute",
+  "https://fwpn.org.pl/en/grants/how-to-obtain-a-grant",
+  "https://fwpn.org.pl/en/grants/rules-and-deadlines",
+  "https://fwpn.org.pl/en/grants/scholarships-and-competitions",
+  "https://fwpn.org.pl/en/grants/what-we-support",
+  "https://fwpn.org.pl/en/news",
+  "https://fwpn.org.pl/en/our-programmes",
+  "https://fwpn.org.pl/wp-content/uploads/2026/03/zasady-wspierania-fwpn.pdf",
+  "https://www.centrumzielna.pl/en"
  ]
 }

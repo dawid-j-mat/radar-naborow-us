@@ -1,7 +1,7 @@
-# UW-NAUKA-SPRAWDZA-II
+# Nauka Sprawdza – mikrogranty na projekty o dezinformacji naukowej (II edycja)
 
 - adres: https://naukasprawdza.uw.edu.pl/ii-edycja-konkursu-grantowego-nauka-sprawdza-na-projekty-dotyczace-dezinformacji-naukowej/
-- dla: pozycja kolejki ze źródła PRZEGLAD (UW)
+- dla: wiersz UW-NAUKA-SPRAWDZA-II w data/krajowe.csv (UW)
 - treść pobrana: 2027-01-02 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: II edycja konkursu grantowego „Nauka Sprawdza” na projekty dotyczące dezinformacji naukowej - naukasprawdza.uw.edu.pl
@@ -17,10 +17,6 @@ Do jego realizacji CWID UW poszukuje badaczy, którzy podejmą się analizy narr
 ## Dalej: zdania z datami, kwotami i warunkami
 
 - Nabór rozpoczął się 9 grudnia 2026 r. i potrwa do 10 stycznia 2027 r. Komisja konkursowa ogłosi wyniki do 28 stycznia 2027 r., a laureaci będą mieli czas na złożenie finalnej wersji raportu do 5 maja 2027 r.
-
-## Fragmenty z hasłami „(?:\bjed\w+|\bdw\w+|\btrz\w+|\bpięci\w*|\btylko|\d+) (?:\w+ ){0,2}wnios|limit\w* (?:\w+ ){0,3}wnios|liczb\w+ (?:\w+ ){0,3}wnios|więcej niż (?:\w+ ){0,3}wnios|konsorcj|partnerstw|(?:z|bez|wraz z) partner|\b(?:one|two|three|single|only) (?:\w+ ){0,2}(?:application|proposal)s?\b|(?:number|limit) of (?:\w+ ){0,2}(?:applications|proposals)|more than (?:one|two|\d+) (?:application|proposal)|per (?:institution|organi[sz]ation|applicant|university|entity)\b|consorti|partner organi”
-
-(brak trafień)
 
 ## Dokument: tutaj
 
@@ -54,19 +50,15 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 - W przypadku stwierdzenia braków formalnych Zgłoszenia, polegających w szczególności na niedołączeniu wy maganych załączników, niezłożeniu wymaganych oświadczeń lub podaniu niekompletnych danych Wnioskodawcy, Organizator może wezwać Wnioskodawcę do ich jednorazowego uzupełnienia w terminie 3 dni roboczych od dnia wysłania wezwania.
 - Ocena formalna obejmuje sprawdzenie, czy Zgłoszenie zostało złożone w terminie, na właściwym formularzu, przez uprawnionego Wnioskodawcę oraz czy zawiera wymagane załączniki i oświadczenia.
 
-## Fragmenty z hasłami „(?:\bjed\w+|\bdw\w+|\btrz\w+|\bpięci\w*|\btylko|\d+) (?:\w+ ){0,2}wnios|limit\w* (?:\w+ ){0,3}wnios|liczb\w+ (?:\w+ ){0,3}wnios|więcej niż (?:\w+ ){0,3}wnios|konsorcj|partnerstw|(?:z|bez|wraz z) partner|\b(?:one|two|three|single|only) (?:\w+ ){0,2}(?:application|proposal)s?\b|(?:number|limit) of (?:\w+ ){0,2}(?:applications|proposals)|more than (?:one|two|\d+) (?:application|proposal)|per (?:institution|organi[sz]ation|applicant|university|entity)\b|consorti|partner organi”
-
-(brak trafień)
-
 ## Odnośniki na stronie
 
 - tutaj – https://naukasprawdza.uw.edu.pl/wp-content/uploads/2026/12/Regulamin-GRANTY-Nauka-Sprawdza-II-edycja.pdf
 - https://forms.gle/5pgVvyYRzj3Z8Yum8 – https://forms.gle/5pgVvyYRzj3Z8Yum8
-- „To wulkany są przyczyną zmiany klimatu – emitują znacznie więcej dwutlenku węgla niż ludzie” – sprawdzamy – https://naukasprawdza.uw.edu.pl/to-wulkany-sa-przyczyna-zmiany-klimatu-emituja-znacznie-wiecej-dwutlenku-wegla-niz-ludzie-sprawdzamy/
-- Niepożądane odczyny poszczepienne. Skąd się biorą? – https://naukasprawdza.uw.edu.pl/niepozadane-odczyny-poszczepienne-skad-sie-biora/
-- Skąd wiemy, że Wielka Lechia nie istniała? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-wielka-lechia-nie-istniala/
-- Skąd wiemy, że dinozaury nie żyły w czasach ludzi? – https://naukasprawdza.uw.edu.pl/skad-wiemy-ze-dinozaury-nie-zyly-w-czasach-ludzi/
-- Czy turbiny wiatrowe szkodzą zdrowiu? Sprawdzamy – https://naukasprawdza.uw.edu.pl/czy-turbiny-wiatrowe-szkodza-zdrowiu-sprawdzamy/
+- Biały wywiad przeciwko dezinformacji – https://naukasprawdza.uw.edu.pl/bialy-wywiad-przeciwko-dezinformacji/
+- Ogłaszamy laureatów konkursu grantowego „Nauka Sprawdza” – https://naukasprawdza.uw.edu.pl/oglaszamy-laureatow-konkursu-grantowego-nauka-sprawdza/
+- W jaki sposób dieta wpływa na nasze zdrowie psychiczne? Sprawdzamy, co mówi nauka – https://naukasprawdza.uw.edu.pl/w-jaki-sposob-dieta-wplywa-na-nasze-zdrowie-psychiczne-sprawdzamy-co-mowi-nauka/
+- „Odrobaczanie” organizmu – czy naprawdę działa? – https://naukasprawdza.uw.edu.pl/odrobaczanie-organizmu-czy-naprawde-dziala/
+- „Nauka Sprawdza” w Krajowej Izbie Fizjoterapeutów – https://naukasprawdza.uw.edu.pl/fizjoterapia-i-osteopatia-nauka-sprawdza-w-krajowej-izbie-fizjoterapii/
 - dezinformacja – https://naukasprawdza.uw.edu.pl/tag/dezinformacja/
 - fake news – https://naukasprawdza.uw.edu.pl/tag/fake-news/
 - grant – https://naukasprawdza.uw.edu.pl/tag/grant/
@@ -76,5 +68,4 @@ Konkurs jest realizowany w ramach projektu „Nauka Sprawdza”, finansowanego z
 - Stosowanie paracetamolu przez kobiety w ciąży. Sprawdzamy, czy jest bezpieczne – https://naukasprawdza.uw.edu.pl/stosowanie-paracetamolu-przez-kobiety-w-ciazy-sprawdzamy-czy-jest-bezpieczne/
 - Biopsja przyśpiesza rozwój nowotworu? Weryfikujemy – https://naukasprawdza.uw.edu.pl/biopsja-przyspiesza-rozwoj-nowotworu-weryfikujemy/
 - Aktualności – https://naukasprawdza.uw.edu.pl/category/aktualnosci/
-- „Odrobaczanie” organizmu – czy naprawdę działa? – https://naukasprawdza.uw.edu.pl/odrobaczanie-organizmu-czy-naprawde-dziala/
 - Czy mięso to rzeczywiście superfood? Weryfikujemy – https://naukasprawdza.uw.edu.pl/czy-mieso-to-rzeczywiscie-superfood-weryfikujemy/

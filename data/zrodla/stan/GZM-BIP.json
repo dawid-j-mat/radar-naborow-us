@@ -5,13 +5,184 @@
  "status": 200,
  "sprawdzono": "2027-01-02",
  "wersja_regul": 2,
+ "tryb": "cała strona",
  "linki": [
+  {
+   "tekst": "Deklaracja dostępności",
+   "url": "https://bip.metropoliagzm.pl/deklaracja-dostepnosci"
+  },
+  {
+   "tekst": "Dla słabowidzących",
+   "url": "https://bip.metropoliagzm.pl/view/contrast"
+  },
+  {
+   "tekst": "Wersja tekstowa",
+   "url": "https://bip.metropoliagzm.pl/view/text"
+  },
+  {
+   "tekst": "Mapa serwisu",
+   "url": "https://bip.metropoliagzm.pl/sitemap"
+  },
+  {
+   "tekst": "Instrukcja obsługi",
+   "url": "https://bip.metropoliagzm.pl/contents/content/17/10"
+  },
+  {
+   "tekst": "Biuletyn Informacji Publicznej Urząd Metropolitalny Górnośląsko-Zagłębiowskiej Metropolii",
+   "url": "https://bip.metropoliagzm.pl"
+  },
+  {
+   "tekst": "Zgromadzenie GZM",
+   "url": "http://bip.metropoliagzm.pl/artykuly/34523/przewodniczacy-zgromadzenia"
+  },
+  {
+   "tekst": "Zarząd GZM",
+   "url": "http://bip.metropoliagzm.pl/artykuly/33/sklad-zarzadu"
+  },
+  {
+   "tekst": "Urząd Metropolitalny GZM",
+   "url": "https://bip.metropoliagzm.pl/artykuly/2/urzad-metropolitalny-gzm"
+  },
+  {
+   "tekst": "Gminy Członkowskie GZM",
+   "url": "https://bip.metropoliagzm.pl/artykuly/5/gminy-czlonkowskie-gzm"
+  },
+  {
+   "tekst": "Akty prawne",
+   "url": "https://bip.metropoliagzm.pl/artykuly/32115/akty-prawne"
+  },
   {
    "tekst": "Książka teleadresowa",
    "url": "https://bip.metropoliagzm.pl/artykuly/34632/ksiazka-teleadresowa"
+  },
+  {
+   "tekst": "OGŁOSZENIE O NABORZE WNIOSKÓW W RAMACH PROGRAMU WSPARCIE BADAŃ – CENTRUM TECHNOLOGII KOSMICZNYCH „WUJEK”",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136404/ogloszenie-o-naborze-wnioskow-w-ramach-programu-wsparcie-badan-centrum-technologii-kosmicznych-wujek"
+  },
+  {
+   "tekst": "Czasowe zawieszenie naboru wniosków o przyznanie dotacji na realizację projektów w obszarze 1 w ramach Programu „Metropolitalny Fundusz Wspierania Nauki”",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136402/czasowe-zawieszenie-naboru-wnioskow-o-przyznanie-dotacji-na-realizacje-projektow-w-obszarze-1-w-ramach-programu-metropolitalny-fundusz-wspierania-nauki"
+  },
+  {
+   "tekst": "Ogłoszenie w sprawie oczekiwania na dalsze petycje.",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136373/ogloszenie-w-sprawie-oczekiwania-na-dalsze-petycje"
+  },
+  {
+   "tekst": "Informacja dotycząca naboru w ramach Metropolitalnego Funduszu Wspierania Nauki",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136297/informacja-dotyczaca-naboru-w-ramach-metropolitalnego-funduszu-wspierania-nauki"
+  },
+  {
+   "tekst": "Ogłoszenie dot. zakończenia naboru przedsiębiorców zainteresowanych udziałem w targach Smart City Expo World Congress 2026",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136265/ogloszenie-dot-zakonczenia-naboru-przedsiebiorcow-zainteresowanych-udzialem-w-targach-smart-city-expo-world-congress-2026"
+  },
+  {
+   "tekst": "Ogłoszenie dot. Programu „Metropolitalny Fundusz Wspierania Nauki”",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136227/ogloszenie-dot-programu-metropolitalny-fundusz-wspierania-nauki"
+  },
+  {
+   "tekst": "Ogłoszenie o naborze",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/136186/ogloszenie-o-naborze"
+  },
+  {
+   "tekst": "Informacja dotycząca naboru w ramach Metropolitalnego Funduszu Wspierania Nauki",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/135824/informacja-dotyczaca-naboru-w-ramach-metropolitalnego-funduszu-wspierania-nauki"
+  },
+  {
+   "tekst": "Informacja dotycząca naborów w ramach Metropolitalnego Funduszu Wspierania Nauki",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/135240/informacja-dotyczaca-naborow-w-ramach-metropolitalnego-funduszu-wspierania-nauki"
+  },
+  {
+   "tekst": "Nowy regulamin konkursu na najlepsze prace: licencjackie, inżynierskie, magisterskie poświęcone tematyce Metropolitalnej",
+   "url": "https://bip.metropoliagzm.pl/artykul/31846/134775/nowy-regulamin-konkursu-na-najlepsze-prace-licencjackie-inzynierskie-magisterskie-poswiecone-tematyce-metropolitalnej"
+  },
+  {
+   "tekst": "Pokaż 5 elementów na stronie",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/1/5/aktualnosci"
+  },
+  {
+   "tekst": "Pokaż 15 elementów na stronie",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/1/15/aktualnosci"
+  },
+  {
+   "tekst": "Pokaż 20 elementów na stronie",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/1/20/aktualnosci"
+  },
+  {
+   "tekst": "Pokaż 25 elementów na stronie",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/1/25/aktualnosci"
+  },
+  {
+   "tekst": "Strona 2",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/2/10/aktualnosci"
+  },
+  {
+   "tekst": "Strona 3",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/3/10/aktualnosci"
+  },
+  {
+   "tekst": "Strona 5",
+   "url": "https://bip.metropoliagzm.pl/artykuly/31846/5/10/aktualnosci"
+  },
+  {
+   "tekst": "Zespół redakcyjny BIP",
+   "url": "https://bip.metropoliagzm.pl/contents/content/18/12"
+  },
+  {
+   "tekst": "Słownik skrótów",
+   "url": "https://bip.metropoliagzm.pl/contents/content/16/9"
+  },
+  {
+   "tekst": "Ponowne wykorzystywanie",
+   "url": "https://bip.metropoliagzm.pl/contents/content/7/1"
+  },
+  {
+   "tekst": "Udostępnianie informacji publicznej",
+   "url": "https://bip.metropoliagzm.pl/contents/content/7/2"
+  },
+  {
+   "tekst": "Statystyki oglądalności BIP",
+   "url": "https://bip.metropoliagzm.pl/statystyki"
+  },
+  {
+   "tekst": "Ostatnio opublikowane",
+   "url": "https://bip.metropoliagzm.pl/ostatnio-opublikowane/10"
   }
  ],
  "archiwum": [
-  "https://bip.metropoliagzm.pl/artykuly/34632/ksiazka-teleadresowa"
+  "http://bip.metropoliagzm.pl/artykuly/33/sklad-zarzadu",
+  "http://bip.metropoliagzm.pl/artykuly/34523/przewodniczacy-zgromadzenia",
+  "https://bip.metropoliagzm.pl",
+  "https://bip.metropoliagzm.pl/artykul/31846/134775/nowy-regulamin-konkursu-na-najlepsze-prace-licencjackie-inzynierskie-magisterskie-poswiecone-tematyce-metropolitalnej",
+  "https://bip.metropoliagzm.pl/artykul/31846/135240/informacja-dotyczaca-naborow-w-ramach-metropolitalnego-funduszu-wspierania-nauki",
+  "https://bip.metropoliagzm.pl/artykul/31846/135824/informacja-dotyczaca-naboru-w-ramach-metropolitalnego-funduszu-wspierania-nauki",
+  "https://bip.metropoliagzm.pl/artykul/31846/136186/ogloszenie-o-naborze",
+  "https://bip.metropoliagzm.pl/artykul/31846/136227/ogloszenie-dot-programu-metropolitalny-fundusz-wspierania-nauki",
+  "https://bip.metropoliagzm.pl/artykul/31846/136265/ogloszenie-dot-zakonczenia-naboru-przedsiebiorcow-zainteresowanych-udzialem-w-targach-smart-city-expo-world-congress-2026",
+  "https://bip.metropoliagzm.pl/artykul/31846/136297/informacja-dotyczaca-naboru-w-ramach-metropolitalnego-funduszu-wspierania-nauki",
+  "https://bip.metropoliagzm.pl/artykul/31846/136373/ogloszenie-w-sprawie-oczekiwania-na-dalsze-petycje",
+  "https://bip.metropoliagzm.pl/artykul/31846/136402/czasowe-zawieszenie-naboru-wnioskow-o-przyznanie-dotacji-na-realizacje-projektow-w-obszarze-1-w-ramach-programu-metropolitalny-fundusz-wspierania-nauki",
+  "https://bip.metropoliagzm.pl/artykul/31846/136404/ogloszenie-o-naborze-wnioskow-w-ramach-programu-wsparcie-badan-centrum-technologii-kosmicznych-wujek",
+  "https://bip.metropoliagzm.pl/artykuly/2/urzad-metropolitalny-gzm",
+  "https://bip.metropoliagzm.pl/artykuly/31846/1/15/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/1/20/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/1/25/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/1/5/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/2/10/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/3/10/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/31846/5/10/aktualnosci",
+  "https://bip.metropoliagzm.pl/artykuly/32115/akty-prawne",
+  "https://bip.metropoliagzm.pl/artykuly/34632/ksiazka-teleadresowa",
+  "https://bip.metropoliagzm.pl/artykuly/5/gminy-czlonkowskie-gzm",
+  "https://bip.metropoliagzm.pl/contents/content/16/9",
+  "https://bip.metropoliagzm.pl/contents/content/17/10",
+  "https://bip.metropoliagzm.pl/contents/content/18/12",
+  "https://bip.metropoliagzm.pl/contents/content/7/1",
+  "https://bip.metropoliagzm.pl/contents/content/7/2",
+  "https://bip.metropoliagzm.pl/deklaracja-dostepnosci",
+  "https://bip.metropoliagzm.pl/ostatnio-opublikowane/10",
+  "https://bip.metropoliagzm.pl/sitemap",
+  "https://bip.metropoliagzm.pl/statystyki",
+  "https://bip.metropoliagzm.pl/view/contrast",
+  "https://bip.metropoliagzm.pl/view/text"
  ]
 }

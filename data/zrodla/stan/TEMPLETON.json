@@ -5,18 +5,209 @@
  "status": 200,
  "sprawdzono": "2027-01-02",
  "wersja_regul": 2,
+ "tryb": "cała strona",
  "linki": [
+  {
+   "tekst": "Templeton Prize",
+   "url": "http://www.templetonprize.org"
+  },
+  {
+   "tekst": "Login",
+   "url": "https://portal.templeton.org"
+  },
+  {
+   "tekst": "About",
+   "url": "https://www.templeton.org/about"
+  },
+  {
+   "tekst": "About",
+   "url": "https://www.templeton.org/about/sir-john-templeton"
+  },
+  {
+   "tekst": "Our Mission",
+   "url": "https://www.templeton.org/about/vision-mission-impact"
+  },
+  {
+   "tekst": "Our Team",
+   "url": "https://www.templeton.org/about/our-team"
+  },
+  {
+   "tekst": "Templeton Prize",
+   "url": "https://www.templetonprize.org"
+  },
+  {
+   "tekst": "Careers",
+   "url": "https://www.templeton.org/about/careers"
+  },
+  {
+   "tekst": "Our Work",
+   "url": "https://www.templeton.org/funding-areas"
+  },
+  {
+   "tekst": "Character Virtue Development",
+   "url": "https://www.templeton.org/funding-areas/character-virtue-development"
+  },
+  {
+   "tekst": "Individual Freedom & Free Markets",
+   "url": "https://www.templeton.org/funding-areas/individual-freedom-free-markets"
+  },
+  {
+   "tekst": "Life Sciences",
+   "url": "https://www.templeton.org/funding-areas/life-sciences"
+  },
+  {
+   "tekst": "Mathematical & Physical Sciences",
+   "url": "https://www.templeton.org/funding-areas/mathematical-physical-sciences"
+  },
+  {
+   "tekst": "Public Engagement",
+   "url": "https://www.templeton.org/funding-areas/public-engagement"
+  },
+  {
+   "tekst": "Religion, Science, and Society",
+   "url": "https://www.templeton.org/funding-areas/religion-science-and-society"
+  },
+  {
+   "tekst": "Templeton Futures",
+   "url": "https://www.templeton.org/futures"
+  },
+  {
+   "tekst": "Future of Intelligence",
+   "url": "https://www.templeton.org/futures/intelligence"
+  },
+  {
+   "tekst": "Our Grants",
+   "url": "https://www.templeton.org/grants"
+  },
+  {
+   "tekst": "Our Grants",
+   "url": "https://www.templeton.org/grants/apply-for-grant"
+  },
+  {
+   "tekst": "Grant FAQ",
+   "url": "https://www.templeton.org/grants/grant-faq"
+  },
+  {
+   "tekst": "Grant Database",
+   "url": "https://www.templeton.org/grants/grant-database"
+  },
+  {
+   "tekst": "Templeton Ideas",
+   "url": "https://www.templeton.org/news"
+  },
+  {
+   "tekst": "Templeton Press",
+   "url": "https://templetonpress.org"
+  },
+  {
+   "tekst": "Humble Approach Initiative",
+   "url": "https://localhost:3000/humble-approach-initiative"
+  },
   {
    "tekst": "Funding Competitions",
    "url": "https://www.templeton.org/internal-funding-competitions"
   },
   {
-   "tekst": "Cookie policy",
+   "tekst": "Terms of Service",
+   "url": "https://www.templeton.org/terms-of-use"
+  },
+  {
+   "tekst": "Privacy Policy.",
    "url": "https://www.templeton.org/privacy-policy"
+  },
+  {
+   "tekst": "Media Kit",
+   "url": "https://www.templeton.org/news/media-kit"
+  },
+  {
+   "tekst": "Nonprofit Web Design",
+   "url": "https://push10.com"
+  },
+  {
+   "tekst": "Sir John",
+   "url": "https://www.templeton.org/about/sir-john"
+  },
+  {
+   "tekst": "Our Board",
+   "url": "https://www.templeton.org/?page_id=564"
+  },
+  {
+   "tekst": "Science & The Big Questions",
+   "url": "https://www.templeton.org/?page_id=775"
+  },
+  {
+   "tekst": "Exceptional Cognitive Talent & Genius",
+   "url": "https://www.templeton.org/?page_id=987"
+  },
+  {
+   "tekst": "Genetics",
+   "url": "https://www.templeton.org/?page_id=976"
+  },
+  {
+   "tekst": "Voluntary Family Planning",
+   "url": "https://www.templeton.org/funding-areas/voluntary-family-planning"
+  },
+  {
+   "tekst": "Featured Grants",
+   "url": "https://www.templeton.org/featured-grants"
+  },
+  {
+   "tekst": "Discoveries",
+   "url": "https://www.templeton.org/?page_id=16"
+  },
+  {
+   "tekst": "Partners",
+   "url": "https://www.templeton.org/?page_id=18"
+  },
+  {
+   "tekst": "Affiliated Programs",
+   "url": "https://www.templeton.org/affiliated-programs"
+  },
+  {
+   "tekst": "Humble Approach Initiative",
+   "url": "https://www.templeton.org/humble-approach-initiative"
   }
  ],
  "archiwum": [
+  "http://www.templetonprize.org",
+  "https://localhost:3000/humble-approach-initiative",
+  "https://portal.templeton.org",
+  "https://push10.com",
+  "https://templetonpress.org",
+  "https://www.templeton.org/?page_id=16",
+  "https://www.templeton.org/?page_id=18",
+  "https://www.templeton.org/?page_id=564",
+  "https://www.templeton.org/?page_id=775",
+  "https://www.templeton.org/?page_id=976",
+  "https://www.templeton.org/?page_id=987",
+  "https://www.templeton.org/about",
+  "https://www.templeton.org/about/careers",
+  "https://www.templeton.org/about/our-team",
+  "https://www.templeton.org/about/sir-john",
+  "https://www.templeton.org/about/sir-john-templeton",
+  "https://www.templeton.org/about/vision-mission-impact",
+  "https://www.templeton.org/affiliated-programs",
+  "https://www.templeton.org/featured-grants",
+  "https://www.templeton.org/funding-areas",
+  "https://www.templeton.org/funding-areas/character-virtue-development",
+  "https://www.templeton.org/funding-areas/individual-freedom-free-markets",
+  "https://www.templeton.org/funding-areas/life-sciences",
+  "https://www.templeton.org/funding-areas/mathematical-physical-sciences",
+  "https://www.templeton.org/funding-areas/public-engagement",
+  "https://www.templeton.org/funding-areas/religion-science-and-society",
+  "https://www.templeton.org/funding-areas/voluntary-family-planning",
+  "https://www.templeton.org/futures",
+  "https://www.templeton.org/futures/intelligence",
+  "https://www.templeton.org/grants",
+  "https://www.templeton.org/grants/apply-for-grant",
+  "https://www.templeton.org/grants/grant-database",
+  "https://www.templeton.org/grants/grant-faq",
+  "https://www.templeton.org/humble-approach-initiative",
   "https://www.templeton.org/internal-funding-competitions",
-  "https://www.templeton.org/privacy-policy"
+  "https://www.templeton.org/news",
+  "https://www.templeton.org/news/media-kit",
+  "https://www.templeton.org/privacy-policy",
+  "https://www.templeton.org/terms-of-use",
+  "https://www.templetonprize.org"
  ]
 }

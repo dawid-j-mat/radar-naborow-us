@@ -1,7 +1,7 @@
-# PAU-LANCKORONSCY-2028
+# Stypendia Fundacji Lanckorońskich na 2028 rok – badania w Rzymie, Londynie i Wiedniu
 
 - adres: https://pau.krakow.pl/index.php/pl/dzialalnosc/stypendia-fundacji-lanckoronskich
-- dla: pozycja kolejki ze źródła PRZEGLAD (PAU)
+- dla: wiersz PAU-LANCKORONSCY-2028 w data/krajowe.csv (PAU)
 - treść pobrana: 2027-01-02 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: Polska Akademia Umiejętności - Stypendia Fundacji Lanckorońskich
@@ -18,10 +18,6 @@ Stypendia przyznane na rok 2027
 Stypendyści otrzymają wszystkie informacje związane z wyjazdem na stypendia na rok 2027 do połowy lipca 2026.
 Stypendia Fundacji Lanckorońskich przyznane do Rzymu na rok 2027
 1. Dr hab. Karol Kłodziński
-
-## Fragmenty z hasłami „(?:\bjed\w+|\bdw\w+|\btrz\w+|\bpięci\w*|\btylko|\d+) (?:\w+ ){0,2}wnios|limit\w* (?:\w+ ){0,3}wnios|liczb\w+ (?:\w+ ){0,3}wnios|więcej niż (?:\w+ ){0,3}wnios|konsorcj|partnerstw|(?:z|bez|wraz z) partner|\b(?:one|two|three|single|only) (?:\w+ ){0,2}(?:application|proposal)s?\b|(?:number|limit) of (?:\w+ ){0,2}(?:applications|proposals)|more than (?:one|two|\d+) (?:application|proposal)|per (?:institution|organi[sz]ation|applicant|university|entity)\b|consorti|partner organi”
-
-(brak trafień)
 
 ## Dokument: STYPENDIA FUNDACJI LANCKOROŃSKICH i STYPENDIA FUNDACJI Z BRZEZIA LANCKOROŃSKICH [ plik .pdf ]
 
@@ -57,10 +53,6 @@ Dr Jan German 3.
 Dr hab.
 Artur Koterski 4.
 Dr Aleksandra Pawlikowska-Gwiazda 5.
-
-## Fragmenty z hasłami „(?:\bjed\w+|\bdw\w+|\btrz\w+|\bpięci\w*|\btylko|\d+) (?:\w+ ){0,2}wnios|limit\w* (?:\w+ ){0,3}wnios|liczb\w+ (?:\w+ ){0,3}wnios|więcej niż (?:\w+ ){0,3}wnios|konsorcj|partnerstw|(?:z|bez|wraz z) partner|\b(?:one|two|three|single|only) (?:\w+ ){0,2}(?:application|proposal)s?\b|(?:number|limit) of (?:\w+ ){0,2}(?:applications|proposals)|more than (?:one|two|\d+) (?:application|proposal)|per (?:institution|organi[sz]ation|applicant|university|entity)\b|consorti|partner organi”
-
-(brak trafień)
 
 ## Odnośniki na stronie
 

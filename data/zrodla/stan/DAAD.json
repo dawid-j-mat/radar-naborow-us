@@ -5,6 +5,7 @@
  "status": 200,
  "sprawdzono": "2027-01-02",
  "wersja_regul": 2,
+ "tryb": "treść",
  "linki": [
   {
    "tekst": "Opfer eines Cyberangriffs",
@@ -71,6 +72,5 @@
   "https://www.daad.pl/pl/university-ad/pforzheim-hs-mba-261120",
   "https://www.daad.pl/pl/university-ad/stuttgart-u-technologies-260915",
   "https://www.presseportal.de/pm/59097/6414769"
- ],
- "ostatni_blad": "HTTP 403"
+ ]
 }
