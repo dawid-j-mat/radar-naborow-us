@@ -4,7 +4,7 @@
   "konsorcjum": "Consortium composition requirements vary by topic and are set out below. Unless otherwise specified, there is no minimum consortium composition requirement. Although proposals may be submitted by a single applicant where permitted, applicants are encourage d to form consortia where appropriate, as collaboration between complementary entities can strengthen the implementation and expected impact of the action. DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-EULEG: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC: N/A DIGITAL-ECCC-2027-DEPLOY-CYBER-11-REGCABH – Regional Cable Hubs : a minimum of 2 independent applicants (beneficiaries; not affiliated entities) form 2 different eligible countries. The consortium must include competent public authorities from at least two Member States concerned by the relevant sea basin, such as ministries, agencies or other public entities responsible for cable security, maritime security, resilience or the protection of critical infrastructure. Proposals may include the expansion of existing Regional Cable Hubs projects funded under previous calls of this topic to additional Member States",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
    "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-COORDPREP",
@@ -20,7 +20,7 @@
   "konsorcjum": "For the topic DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NCH — National Cyber Hubs : only entities designated at Member State level as National Cyber Hubs are allowed to apply for funding and the project should be mono-beneficiary. For the topic DIGITAL-ECCC-2027-DEPLOY-CYBER-12- CBCH — Cross-Border Cyber Hubs: consortia shall be composed by beneficiaries from at least 3 eligible countries in case of new cross -border Cyber Hubs. In case of enlargement of an ongoing cross - border grant, the new consortium should be composed by the coordinator of the ongoing grant plus the new entities that want to join the hosting consortium of the cross-border Cyber Hub",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
    "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH"
@@ -31,7 +31,7 @@
   "konsorcjum": "Proposals must b e submitted by a consortium of at least 2 applicants (lead applicant (\"Coordinator\") and at least one co -applicant, not being affiliated entity or associated partner). Other conditions applying to all priorities/topics: The lead applicant (i.e. “Coordinato r”) cannot submit more than one application under this call for proposals, across all priorities/topics . In case of multiple proposals submitted by the same lead applicant, all those proposals will be rejected and will not be evaluated further",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal as coordinator under this call. Multiple proposals will be rejected. •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CERV-2026-CITIZENS-REM-GENCRIME-1",
    "CERV-2026-CITIZENS-REM-GENCRIME-2",
@@ -45,7 +45,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 1 applicant (beneficiaries; not affiliated entities)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CERV-2026-CITIZENS-VALUES"
   ]
@@ -55,17 +55,17 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least four applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − The application must involve at least four applicants (not being affiliated entity or associated partner) from at least four different eligible countries of which at least two are EU Member States. Applicants that are non -profit organisations representing municipalities will be required to clearly explain in the proposal the role and involvement of municipalities in the project thus proving their participation and commitment",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CERV-2027-CITIZENS-TOWN-NT"
   ]
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf": {
   "stron": 38,
-  "konsorcjum": "For all call priorities , proposals must be submitted by a consortium which complies with the following conditions: − The consortium must include at least two applicants (beneficiaries, not affiliated entities), namely one coordinator and at least one partner. Priority 2 is an exception : under this priority, the consortium must include four applicants. − The consortium coordinator and partners may be based either in the same eligible country (national project) or in different eligible countries (transnational project). Priority 5 is an exception: the consortium must cover at least three Member States. − An organisation, as identified by its PIC number, can apply only once as coordinator under the call, regardless of the topic chosen. N.B.: Affiliated entities and associated partners do not count towards the minimum eligibility requirements for consortium composition. Consequently, consortia composed of a coordinator and either (i) one or more affiliated entities or (ii) one or more associated partners are not eligible. Applicants are therefore advised to complete part A of the application form with particular care and to ensure that at least one additional partner is included in the consortium. Additional specific criteria related to the individual call priorities: To be eligible under priority 1 (discrimination and racism): a) Coordinators must be non-profit making. b) Organisations which are profit-oriented must apply as partners in partnership with public entities or private non-profit organisations. To be eligible under priority 2 (diversity management): a) Coordinators can be profit making or non-profit making. b) Organisations which are profit-oriented must apply as partners in partnership with public entities or private non-profit organisations. To be eligible",
+  "konsorcjum": "For all call priorities , proposals must be submitted by a consortium which complies with the following conditions: − The consortium must include at least two applicants (beneficiaries, not affiliated entities), namely one coordinator and at least one partner. Priority 2 is an exception : under this priority, the consortium must include four applicants. − The consortium coordinator and partners may be based either in the same eligible country (national project) or in different eligible countries (transnational project). Priority 5 is an exception: the consortium must cover at least three Member States. − An organisation, as identified by its PIC number, can apply only once as coordinator under the call, regardless of the topic chosen. N.B.: Affiliated entities and associated partners do not count towards the minimum eligibility requirements for consortium composition. Consequently, consortia composed of a coordinator and either (i) one or more affiliated entities or (ii) one or more associated partners are not eligible. Applicants are therefore advised to complete part A of the application form with particular care and to ensure that at least one additional partner is included in the consortium. Additional specific criteria related to the individual call priorities: To be eligible under priority 1 (discrimination and racism): a) Coordinators must be non-profit making. b) Organisations which are profit-oriented must apply as partners in partnership with public entities or private non-profit organisations. To be eligible under priority 2 (diversity management): a) Coordinators can be profit making or non-profit making. b) Organisations which are profit-oriented must apply as partners in partnership with public entities or private non-profit organisations. To be eligible u",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal as coordinator under this call. Multiple proposals will be rejected. •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CERV-2027-EQUAL-DISA",
    "CERV-2027-EQUAL-DIVERSITYMGT",
@@ -79,7 +79,7 @@
   "konsorcjum": "Applications by si ngle applicants are allowed (single beneficiaries), as well as proposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CROSS-2027-INNOVLAB"
   ]
@@ -89,7 +89,7 @@
   "konsorcjum": "For Topic 1 “NEWS – Journalism Partnerships - Collaborations”: Proposals must be submitted by a consortium of at least three applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − minimum three independent entities from three different eligible countries. Consortia may include non-profit, public and private media outlets (incl. written/online press, radio/podcasts, TV, etc.) as well as other organisations focusing on news media (incl. media associations, NGOs, journalistic funds and training organisations f ocusing on media professionals, etc.). For Topic 2 “NEWS – Journalism Partnerships - Pluralism”: Proposals must be submitted either by a single applicant or by a consortium of at least two applicants (beneficiaries; not affiliated entities), from eligible countries. The action is open to organisations which are active in the news media sector (incl. media associations, NGOs, non -profit organisations, civil society organisations, public authorities, international organisations, universities, research centres, journalistic funds and training organisations focusing on media professionals, profitmaking entities, foundations, etc)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CROSS-2027-JOURPART-COLLABORATIONS",
    "CREA-CROSS-2027-JOURPART-PLURALISM"
@@ -100,7 +100,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − minimum 3 independent entities from 3 different eligible countries 9 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 10 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 11 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: CREA-CROSS-2027-MEDIALITERACY — NEWS – Media Literacy EU Grants : Call document (CREA) : V1.0 – 20.10.2026 12 − consortia may include profit and/or non-profit organisations, whether private or public, such as media literacy organisations, public authorities (national, regional, local), universities and educational institutions, media organisations, information integ rity organisations, research and technology institutions, technology providers, etc",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CROSS-2027-MEDIALITERACY"
   ]
@@ -110,7 +110,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − minimum two independent entities from two different eligible countries. Proposals may be submitted by any of the following applicants or combinations of non- profit organisation (private or public), international organisations, universities, educational institutions, and research centres",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CROSS-2027-MFP"
   ]
@@ -120,7 +120,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies with the following conditions: - minimum two independent entities from two different eligible countries",
   "kilka_wnioskow": null,
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CULT-2027-EUPPA"
   ]
@@ -130,7 +130,7 @@
   "konsorcjum": "Both, proposals submitted by single applicants and proposals submitted by a consortium, are allowed. A consortium must be composed of at least 2 applicants (beneficiaries; not affiliated entities)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-CULT-2027-LIT"
   ]
@@ -140,7 +140,7 @@
   "konsorcjum": "Applications by single applicants (single beneficiaries) as well as p roposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities) are allowed",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-AUDFILMEDU"
   ]
@@ -150,17 +150,17 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-CINNET"
   ]
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-media-2027-codev_en.pdf": {
   "stron": 27,
-  "konsorcjum": "Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − an eligible coordinator and at least one eligible partner (i.e. not an affiliated entity of the coordinator), established in at least two different European countries participating in the MEDIA Strand − the coordinator and the partner(s) must have signed a co-development agreement that needs to be submitted with the application. Supported projects can also have associated partners from countries not participating in the M EDIA Strand, though these cannot be beneficiaries. To foster wider international cooperation and market access, these partners can come from non - European countries: a case in point is Korea pursuant to the audiovisual entitlement appended to the Protocol o n Cultural Cooperation between the EU and Korea. Costs incurred by the associated partners, if any, should not be included in the detailed budget table. 10 i.e. the Creative Europe MEDIA Database. The Electronic Submission System contains a link to the Creative Europe MEDIA Database where applicants must create a dossier containing information on both the previous work(s) and the work(s) submitted for funding. 11 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 12 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: CREA-MEDIA-2027-CODEV — European co-development EU Grants: Call document (CREA): V1.0 – 30.09.2026 13 Both the coordinator and the partner(s) (and their affiliated enti",
+  "konsorcjum": "Proposals must be submitted by a consortium of at least two applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − an eligible coordinator and at least one eligible partner (i.e. not an affiliated entity of the coordinator), established in at least two different European countries participating in the MEDIA Strand − the coordinator and the partner(s) must have signed a co-development agreement that needs to be submitted with the application. Supported projects can also have associated partners from countries not participating in the M EDIA Strand, though these cannot be beneficiaries. To foster wider international cooperation and market access, these partners can come from non - European countries: a case in point is Korea pursuant to the audiovisual entitlement appended to the Protocol o n Cultural Cooperation between the EU and Korea. Costs incurred by the associated partners, if any, should not be included in the detailed budget table. 10 i.e. the Creative Europe MEDIA Database. The Electronic Submission System contains a link to the Creative Europe MEDIA Database where applicants must create a dossier containing information on both the previous work(s) and the work(s) submitted for funding. 11 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 12 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: CREA-MEDIA-2027-CODEV — European co-development EU Grants: Call document (CREA): V1.0 – 30.09.2026 13 Both the coordinator and the partner(s) (and their affiliated entit",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this Call as coordinator. However, they can in addition be a partner in other European co-development applications. Creative Europe MEDIA publishes annual calls for European co -development, European slate development, European mini -slate development and Video gam es and immersive content development. Applicants are allowed to make only one application as coordinator for either European co -development (CREA-MEDIA-2027- CODEV), European slate development (CREA -MEDIA-2027-DEVSLATE), European mini-slate development (CRE A-MEDIA-2027-DEVMINISLATE) or Video games and immersive content development (CREA -MEDIA-2027-DEVVGIM). However, applicants can – in addition to being a coordinator in an application for either of these four calls – also be a partner in other European co -development or Video games and immersive content development",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-CODEV"
   ]
@@ -170,7 +170,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries; affiliated entities are allowed, if needed)",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this Call. Applicants that have received a grant for the previous year’s call for either European slate development (CREA -MEDIA-2026-DEVSLATE) or European mini -slate development (CREA -MEDIA-2026-DEVMINISLATE) cannot submit any proposal for this call. Creative Europe MEDIA publishes annual calls for European co -development, European slate dev elopment, European mini -slate development and Video games and immersive content development. Applicants are allowed to make only one application as coordinator for either European co -development (CREA-MEDIA-2027- CODEV), European slate development (CREA -MEDIA-2027-DEVSLATE), European mini-slate development (CREA -MEDIA-2027-DEVMINISLATE) or Video games and immersive content development (CREA -MEDIA-2027-DEVVGIM). However, applicants can – in addition to being a coordinator in an applicat",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-DEVMINISLATE"
   ]
@@ -180,7 +180,7 @@
   "konsorcjum": "Applications by single applicants are allowed (single beneficiaries; affiliated entities are allowed, if needed ), as well as proposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities)",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this Call as coordinator. However, they can in addition be a partner in other Video games and immersive content applications. Creative Europe MEDIA publishes annual calls for European co -development, European slate development, European mini -slate development and Video games and immersive content development. Applicants are allowed to make only one application as coordinator for either European co -development (CREA-MEDIA-2027- CODEV), European slate development (CREA -MEDIA-2027-DEVSLATE), European mini-slate development ( CREA-MEDIA-2027-DEVMINISLATE) or Video games and immersive content development (CREA -MEDIA-2027-DEVVGIM). However, applicants can – in addition to being a coordinator in an application for either of these four calls – also be a partner in other European co -development or Video games and immersive content dev",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-DEVVGIM"
   ]
@@ -190,7 +190,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-FEST"
   ]
@@ -200,7 +200,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries affiliated entities and other participants are allowed, if needed)",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this call. Multiple proposals will be rejected. •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-FILMDIST"
   ]
@@ -210,7 +210,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries ; affiliated entities and other participants are allowed, if needed)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-FILMOVE"
   ]
@@ -220,7 +220,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries; affiliated entities and other participants are allowed, if needed). 6 See Article 200(2)(c) EU Financial Regulation 2024/2509. 7 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 8 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 9 Regulation (EU, Euratom) 2020/2092 of the European Parliame nt and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: CREA-MEDIA-2027-FILMSALES — European Film Sales EU Grants: Call document (CREA): V1.0 – 30.09.2026 11",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this call. Multiple proposals will be rejected. •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-FILMSALES"
   ]
@@ -230,7 +230,7 @@
   "konsorcjum": "Applications by single applicants are allowed (single beneficiaries) as well as proposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call ( and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-INNOVBUSMOD"
   ]
@@ -240,7 +240,7 @@
   "konsorcjum": "Applications by single applicants are allowed (single beneficiaries; affiliated entities and other participants are allowed, if needed ), as well as proposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities). Applicants may not submit more than one proposal as coordinator",
   "kilka_wnioskow": "Applicants cannot submit more than one proposal under this call as coordinator. •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-TRAINING"
   ]
@@ -250,7 +250,7 @@
   "konsorcjum": "Applications by si ngle applicants are allowed (single beneficiaries; affiliated entities are allowed, if needed ), as well as proposals submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities). Supported projects can also have associated p artners from countries not participating in the MEDIA Strand, though these cannot be beneficiaries. These partners can come from non -European countries to foster wider international cooperation and market access: a case in point is Korea pursuant to the audiovisual entitlement appended to the Protocol on Cultural Cooperation between the EU and Korea. Costs incurred by associated partners, if any, cannot be covered by the EU grant",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "CREA-MEDIA-2027-TVONLINE-1",
    "CREA-MEDIA-2027-TVONLINE-2",
@@ -262,7 +262,7 @@
   "konsorcjum": "Proposals must be submitted by: − a consortium of minimum 4 independent applicants (beneficiaries; not affiliated entities) from 4 different eligible countries",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "DIGITAL-2027-BESTUSE-KIDS-11-AGE-VERIFICATION"
   ]
@@ -272,37 +272,37 @@
   "konsorcjum": null,
   "kilka_wnioskow": null,
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ED-2026-CZECHIA-FPA"
   ]
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/edf/wp-call/2026/call-fiche_edf-edip-p-2026-2027-fnlc-sa_en.pdf": {
   "stron": 28,
-  "konsorcjum": "Only single applications by a SEAP are allowed. The SEAP must have at least 3 members from EU Member States, EDIP associated countries or Ukraine, of which at least 2 must be EU Member States. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. 8 See Article 200(2)(c) EU Financial Regulation 2024/2509. 9 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 10 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 11 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2026-2028-FNLC-SA-SEAP – Continuous call for proposals for supporting actions under the Programme - Support to the functioning of Structures for European Armament Programme EU Grants: Call document (EDIP/USI): V1.0 – 13.10.2026 11 Eligible actions and activities are the ones set out in section 2 above. The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in A rticle 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in compliance with international humanitarian law − projects related to cluster munitions or anti-personnel mines − projects (or parts thereof), that are",
+  "konsorcjum": "Only single applications by a SEAP are allowed. The SEAP must have at least 3 members from EU Member States, EDIP associated countries or Ukraine, of which at least 2 must be EU Member States. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. 8 See Article 200(2)(c) EU Financial Regulation 2024/2509. 9 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 10 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 11 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2026-2028-FNLC-SA-SEAP – Continuous call for proposals for supporting actions under the Programme - Support to the functioning of Structures for European Armament Programme EU Grants: Call document (EDIP/USI): V1.0 – 13.10.2026 11 Eligible actions and activities are the ones set out in section 2 above. The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in A rticle 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in compliance with international humanitarian law − projects related to cluster munitions or anti-personnel mines − projects (or parts thereof), that are a",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EDF-EDIP-P-2026-2027-FNLC-SA-SEAP"
   ]
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/edf/wp-call/2026/call-fiche_edf-edip-p-2026-fnlc-csa_en.pdf": {
   "stron": 32,
-  "konsorcjum": "Single applicants may apply only if they are a SEAP SEAPs that apply as single applicant must be composed of at least 4 EU Member States or EDIP associated countries which already participated in the proposal submitted to the call for expression of interests. Consortia must be composed of at least 4 EU Member States or EDIP associated countries which already participated in the proposal submitted to the call for expression of interests (only beneficiaries count; not affiliated entities). Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − design authority requirement (see section 2) The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in Article 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in 9 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 10 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2026-FNLC-CSA — C oordination and support actions for poten",
+  "konsorcjum": "Single applicants may apply only if they are a SEAP SEAPs that apply as single applicant must be composed of at least 4 EU Member States or EDIP associated countries which already participated in the proposal submitted to the call for expression of interests. Consortia must be composed of at least 4 EU Member States or EDIP associated countries which already participated in the proposal submitted to the call for expression of interests (only beneficiaries count; not affiliated entities). Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − design authority requirement (see section 2) The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in Article 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in 9 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 10 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2026-FNLC-CSA — C oordination and support actions for potent",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EDF-EDIP-P-2026-FNLC-CSA-PREP"
   ]
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/edf/wp-call/2027/call-fiche_edf-edip-p-2027-fnlc-cpa_en.pdf": {
   "stron": 43,
-  "konsorcjum": "Single applicants may apply only if they are a SEAP. Consortia must be composed of at least 3 contracting authorities from 3 different EU Member States or EDIP associated countries , of which at least 2 must be contracting authorities from 2 EU Member States (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. 22 See Article 200(2)(c) EU Financial Regulation 2024/2509. 23 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 24 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 25 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2027-FNLC-CPA — 2nd call for proposals for common procurement actions under the Programme EU Grants: Call document (EDIP/USI): V1.0 – 20.05.2026 20 Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − component origin requirements (if applicable; see section 2) − design authority requirement (see section 2) − for actions involving common procurements: − a procurement agent must be appointed to act on behalf the EU Member States and EDIP associated countries carrying out the common procurement (see s",
+  "konsorcjum": "Single applicants may apply only if they are a SEAP. Consortia must be composed of at least 3 contracting authorities from 3 different EU Member States or EDIP associated countries , of which at least 2 must be contracting authorities from 2 EU Member States (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. 22 See Article 200(2)(c) EU Financial Regulation 2024/2509. 23 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 24 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 25 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2027-FNLC-CPA — 2nd call for proposals for common procurement actions under the Programme EU Grants: Call document (EDIP/USI): V1.0 – 20.05.2026 20 Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − component origin requirements (if applicable; see section 2) − design authority requirement (see section 2) − for actions involving common procurements: − a procurement agent must be appointed to act on behalf the EU Member States and EDIP associated countries carrying out the common procurement (see se",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EDF-EDIP-P-2027-FNLC-CPA-AMDS",
    "EDF-EDIP-P-2027-FNLC-CPA-C5ISRS",
@@ -311,10 +311,10 @@
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/edf/wp-call/2027/call-fiche_edf-edip-p-2027-ls-ira_en.pdf": {
   "stron": 41,
-  "konsorcjum": "Single applicants or consortia may apply. Consortia must not exceed 15 legal entities. SEAPs may participate alone or as part of a consortium. Proposals that include activities within the meaning of Article 12(1)(d) of the EDIP Regulation and where no SEAP participates must be submitted by consortia that are composed of at least 3 independent entities from 2 different EU Member States (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − component origin requirements (if applicable; see section 2) − design authority requirement (see section 2) The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in Article 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in compliance with international humanitarian law 18 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2027-LS-IRA — 2 nd call for proposals for in",
+  "konsorcjum": "Single applicants or consortia may apply. Consortia must not exceed 15 legal entities. SEAPs may participate alone or as part of a consortium. Proposals that include activities within the meaning of Article 12(1)(d) of the EDIP Regulation and where no SEAP participates must be submitted by consortia that are composed of at least 3 independent entities from 2 different EU Member States (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that EDIP actions and activities are subject to the following additional eligibility criteria: − component origin requirements (if applicable; see section 2) − design authority requirement (see section 2) The following actions and activities are not considered as eligible for funding under this call: − projects that do not implement the objectives set out in Article 4 of the EDIP Regulation − projects that concern defence products which are prohibited by applicable international law − projects that concern lethal autonomous weapons that operate outside a responsible chain of human command and control or that cannot be used in compliance with international humanitarian law 18 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-P-2027-LS-IRA — 2 nd call for proposals for ind",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EDF-EDIP-P-2027-LS-IRA-KEC",
    "EDF-EDIP-P-2027-LS-IRA-PE"
@@ -322,10 +322,10 @@
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/edf/wp-call/2027/call-fiche_edf-edip-usi-2027-ls-ira_en.pdf": {
   "stron": 36,
-  "konsorcjum": "Single applicants or consortia may apply. If a single applicant, it must be a legal entity established and having its executive management structure in Ukraine. Consortia must have at least one legal entity which is established and has its executive management structures in Ukraine. Consortia must not exceed 15 legal entities. SEAPs may participate alone or as part of a consortium. Proposals that include activities within the meaning of Article 12(1)(d) of the EDIP Regulation and where no SEAP participates must be submitted by consortia that are composed of at least 3 independent entities from 2 different EU Member States or Ukraine (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. 15 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 16 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 17 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-USI-2027-LS-IRA — 1st call for proposals for industrial reinforcement actions under the Ukraine Support Instrument EU Grants: Call document (EDIP/USI): V1.1 – 03.11.2026 16 Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that USI actions and activities are subject to the foll",
+  "konsorcjum": "Single applicants or consortia may apply. If a single applicant, it must be a legal entity established and having its executive management structure in Ukraine. Consortia must have at least one legal entity which is established and has its executive management structures in Ukraine. Consortia must not exceed 15 legal entities. SEAPs may participate alone or as part of a consortium. Proposals that include activities within the meaning of Article 12(1)(d) of the EDIP Regulation and where no SEAP participates must be submitted by consortia that are composed of at least 3 independent entities from 2 different EU Member States or Ukraine (only beneficiaries count; not affiliated entities). Please read the eligible participants section above for the eligibility conditions that apply to applicants. 15 For the definitions, see Articles 190(2) and 200(2)(c) EU Financial Regulation 2024/2509. 16 Please note that the EU Official Journal contains the official list and, in case of conflict, its content prevails over that of the EU Sanctions Map. 17 Regulation (EU, Euratom) 2020/2092 of the European Parliament and of the Council of 16 December 2020 on a general regime of conditionality for the protection of the Union budget (OJ L 325, 20.12.2022, p. 94). Call: EDF-EDIP-USI-2027-LS-IRA — 1st call for proposals for industrial reinforcement actions under the Ukraine Support Instrument EU Grants: Call document (EDIP/USI): V1.1 – 03.11.2026 16 Eligible actions and activities Applications will only be considered eligible if their content corresponds wholly (or at least in part) to the topic description for which it is submitted. Eligible actions and activities are the ones set out in section 2 above. Moreover please take into account that USI actions and activities are subject to the follo",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EDF-EDIP-USI-2027-LS-IRA-CUXS"
   ]
@@ -335,7 +335,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − minimum 2 independent entities from 2 different EU Member States. The coordinator must be established in an EU Member State",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EMFAF-2027-PIA-SCIENTIFICADVICEFISHERIES"
   ]
@@ -345,7 +345,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 2 applicants (beneficiaries; not affiliated entities) , from 2 different eligible countries (see also above, ‘Eligible participants (eligible countries).;",
   "kilka_wnioskow": null,
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ERASMUS-EDU-2026-EUED"
   ]
@@ -355,7 +355,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium which complies with the following conditions: National Academic Recognition Information Centres (NARIC) − Type 1 (transnational cooperation projects): minimum three NARIC centres − Type 2 (joint ENIC -NARIC annual meetings): one NARIC centre each for the organisation of the ENIC -NARIC Annual Meeting in 2028 and 2029, as decided by the ENIC Bureau and the NARIC Advisory Board (EB/NAB) − Type 3 (technical support team): minimum two NARIC centres European Higher Education Area (EHEA) − Type 1 (transnational cooperation projects): minimum two eligible entities from two eligible countries − Type 2 (technical and administrative support): one eligible entity as accepted by the appropriate BFUG meeting and approved by the Ministerial conference − Type 3 (organisation of Ministerial conference and Global Policy Forum): one or more eligible entities from one or more eligible countries",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA",
    "ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC"
@@ -366,7 +366,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries and not affiliated entities), which complies with the following conditions: - Minimum 3 eligible higher education institutions from 3 different eligible countries. Any eligible institution, and any entity affiliated to it, can apply under this call and participate as beneficiary in only one European Universities alliance at the same time. They may apply in other applications and may participate in other alliances only as associated partners",
   "kilka_wnioskow": "If there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ERASMUS-EDU-2027-EUR-UNIV"
   ]
@@ -376,7 +376,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 6 applicants (beneficiaries; not affiliated entities), which complies with the following conditions: • from at least 3 different countries, which may include EU Member States and/or third countries associated to the Programme . At least 2 of these countries must be EU Member States. • Project consortia must include as partners (either full or associated) three public authorities in education from three different participating countries. Organisations from third countries not associated to the Programme can be involved as associated partners (not as beneficiaries and affiliated entities). Organisations from Belarus and Russia are not eligible to participate as associated partners. Affiliated entities and associated partners do not count towards the minimum eligibility criteria for the consortium composition and cannot be coordinator",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ERASMUS-EDU-2027-POL-EXP-CB"
   ]
@@ -386,7 +386,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 5 (five) applicants (beneficiaries; not affiliated entities) which complies with the following conditions: from minimum 3 different EU Member States or third countries associated to the Programme, where at least 2 countries must be EU Member States. Organisations from third countries not associated to the Programme can be involved as associated partners (not as beneficiaries and affiliated entities). Organisations from Belarus and Russia are not eligible to participate in any capacity. Affiliated entities and associated partners do not count towards the minimum eligibility criteria for the consortium composition and cannot be coordinator",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdra w the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "ERASMUS-EDU-2027-POL-EXP-T01-EDTECH",
    "ERASMUS-EDU-2027-POL-EXP-T02-AI"
@@ -394,10 +394,10 @@
  },
  "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/eu4h/wp-call/2027/call-fiche_eu4h-2027-sante-01-pj_en.pdf": {
   "stron": 76,
-  "konsorcjum": "Topic Consortium composition requirements EU4H-2027-SANTE-01-PJ-01 — Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-02 — Call for proposals to address the broader impacts of social media on health and well-being, focusing on the mental health of children and young people (DG SANTE) - DP-g-26-10 Proposals must be submitted by a consortium of at least 5 applicants (beneficiaries; not affiliated entities) from 5 different eligible countries. EU4H-2027-SANTE-01-PJ-03 — Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13 Proposals must be submitted by a consortium of at least 10 applicants (beneficiaries; not affiliated entities) from 10 different eligible countries. EU4H-2027-SANTE-01-PJ-04 — Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14 Proposals must be submitted by a consortium of at least 20 applicants (beneficiaries; not affiliated entities) from 15 different eligible countries. EU4H-2027-SANTE-01-PJ-05 — Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15 Proposals must be submitted by a consortium of at least 10 applicants (beneficiaries; not affiliated entities) fro",
+  "konsorcjum": "Topic Consortium composition requirements EU4H-2027-SANTE-01-PJ-01 — Call for proposals to support action for addressing health inequalities in people with intellectual and developmental disabilities across the EU, focusing on cardiovascular health (DG SANTE) - DP-g-26-09 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-02 — Call for proposals to address the broader impacts of social media on health and well-being, focusing on the mental health of children and young people (DG SANTE) - DP-g-26-10 Proposals must be submitted by a consortium of at least 5 applicants (beneficiaries; not affiliated entities) from 5 different eligible countries. EU4H-2027-SANTE-01-PJ-03 — Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13 Proposals must be submitted by a consortium of at least 10 applicants (beneficiaries; not affiliated entities) from 10 different eligible countries. EU4H-2027-SANTE-01-PJ-04 — Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14 Proposals must be submitted by a consortium of at least 20 applicants (beneficiaries; not affiliated entities) from 15 different eligible countries. EU4H-2027-SANTE-01-PJ-05 — Call for proposals to support an EU flagship programme on cardiovascular diseases: a multidisciplinary and patient-centred approach to prevention, early detection, treatment and care (DG SANTE) - CR/CV&NCD-g-26-15 Proposals must be submitted by a consortium of at least 10 applicants (beneficiaries; not affiliated entities) from 10 different eligible countries. EU4H-2027-SANTE-01-PJ-06 — Call for proposals to facilitate the use of emerging AI tools in primary care and the required health workforce skills (DG SANTE) - HS-g-26-16 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-07 — Call for proposals for European Health Data Space Readiness Package for secondary use of health data (DG SANTE) - DI-g-26- 23 Proposals must be submitted by a consortium of at least 10 applicants (beneficiaries; not affiliated entities) from 8 different eligible countries. EU4H-2027-SANTE-01-PJ-08 — Call for proposals for Artificial Intelligence for smart European Health Data Space compliance support (DG SANTE) - DI-g-26-24 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-09 — Call for proposals for advancing Artificial Intelligence in healthcare through local performance assessment (DG SANTE) - DI-g-26- 25 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-10 — Call for proposals for designing the ecosystem for multimodal Artificial Intelligence driven prevention and early detection of neurodegenerative diseases (DG SANTE) - DI-g-26-26 Proposals must be submitted by a consortium of at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. EU4H-2027-SANTE-01-PJ-11 — Call for proposals to contribute to the organisation of conferences (DG SANTE) - OA-g-26-27 Proposals may be submitted either by a single applicant or by a consortium (no minimum requirement). Call: EU4H-2027-SANTE-01-PJ — EU4H SANTE Open Calls WP2026 first wave 50",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EU4H-2027-SANTE-01-PJ-01",
    "EU4H-2027-SANTE-01-PJ-02",
@@ -417,7 +417,7 @@
   "konsorcjum": "Only applications by single applicants are allowed (single beneficiaries)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "EU4H-2027-SANTE-OG"
   ]
@@ -427,7 +427,7 @@
   "konsorcjum": "Only applications by single applicant are allowed ( mono-contractor/single beneficiaries; affiliated entities and associated partners are allowed, if needed)",
   "kilka_wnioskow": "A pplicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "IMCAP-2027-INFOME"
   ]
@@ -437,7 +437,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded a funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw one of them (or it will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "IMREG-2026-INFOME"
   ]
@@ -447,7 +447,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "INNOVFUND-2026-AUC-H2-RFNBO-GENERAL",
    "INNOVFUND-2026-AUC-H2-RFNBOLOWCARB-GENERAL"
@@ -458,7 +458,7 @@
   "konsorcjum": "The entity that operates the equipment, produces, and delivers the industrial heat must be part of the consortium",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "INNOVFUND-2026-AUC-HEAT-HIGHTEMP",
    "INNOVFUND-2026-AUC-HEAT-LOWTEMP",
@@ -470,7 +470,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). −",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "INNOVFUND-2026-MAR"
   ]
@@ -480,7 +480,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). −",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "INNOVFUND-2026-NZT-CTM-CRM",
    "INNOVFUND-2026-NZT-GENERAL-LSP",
@@ -493,7 +493,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). −",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "INNOVFUND-2026-SME"
   ]
@@ -503,7 +503,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "JTM-2026-PSLF-FRAMEWORK-LOANS",
    "JTM-2026-PSLF-STANDALONE-PROJECTS"
@@ -514,7 +514,7 @@
   "konsorcjum": "For priorities 1 and 2, proposals must be submitted by a consortium complying with the following conditions: - The applications must involve minimum 2 entities (beneficiaries, not affiliated entities, i.e. one coordinator and at least one partner ) from 2 different eligible countries. - The consortium must include at least one public body, p rivate non -profit organisation, or international organisation as beneficiary (not as affiliated entity). For priority 3, proposals by single applicants are also allowed. Note: Consortia that consist of a coordinator and (i) one or more affiliated entitie s, and/or (ii) one or more associated partners are ineligible. Please be careful when filling part A of the application form and make sure you add a partner to your consortium",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded a funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw one of them (or it will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "JUST-2027-JCOO-CIVIL-EJN",
    "JUST-2027-JCOO-CRIMINAL"
@@ -525,7 +525,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium complying with the following conditions: 1. The applications must involve minimum two entities (beneficiaries, not affiliated entities, i.e. one coordinator and at least one partner ) from different eligible countries. 2. The consortium must include at least one public body, private non -profit organisation, or international organisation as beneficiary or affiliated entity. Note: Consortia that consist of a coordinator and (i) one or more affiliated entities, and/or (ii) one or more associated partners are ineligible. Please be careful when filling part A of the application form and make sure you add a partner to your consortium",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded a funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw one of them (or it will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "JUST-2027-JTRA"
   ]
@@ -535,7 +535,7 @@
   "konsorcjum": "For topic LIFE-2027-CET-ENERCOMFACILITY: proposals must be submitted by at least 3 applicants (beneficiaries; not affiliated entities) from 3 different eligible countries. The coordinator must be established in an eligible country (see above)",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are sev eral proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "LIFE-2027-CET-ENERCOMFACILITY"
   ]
@@ -545,7 +545,7 @@
   "konsorcjum": "Applications by single applicants and by a consortium are allowed. The Coordinator must be an organisation active in the field of sport",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "PPPA-SPORT-2026-EMERGENCY-YOUTH"
   ]
@@ -555,7 +555,7 @@
   "konsorcjum": "Proposals must be submitted by a consortium of at least 5 and maximum 7 applicants (beneficiaries; not affiliated entities), which complies with the following conditions: − Minimum 4 and maximum 6 HEIs from the eligible countries in the following Sub-Saharan African regions: East and Central Africa, Southern Africa and Indian Ocean, Western Africa − One HEI from one of the EU Member States (EU technical partner) − Maximum 2 HEIs from the same eligible country in Sub-Saharan Africa. − Minimum three (3) different eligible countries in Sub-Saharan Africa representing at least two (2) of the three (3) eligible regions, i.e. East and Central Africa; Southern Africa and Indian Ocean; Western Africa. The applicant acting as coordinator must be a Higher Ed ucation Institution established in Sub-Saharan Africa. Other entities which participate in the consortium as associated partners (see section 13) must be established in Africa (including Algeria, Egypt, Libya, Morocco, Tunisia from North Africa). It is expected that associated partners contribute to the transfer of knowledge, dissemination of results and assist in the promotion, implementation, evaluation, and sustainability of the project . Types of associated partners which could be particularly relevant for the objectives and activities of this programme are other HEIs (e.g. those from North Africa), university associations, international organisations, research centres and notably centre s of excellence , chambers of industry and commerce, enterprises, local, regional or national public entities, Ministries of Higher education, etc. Associated partners do not count for the consortium composition",
   "kilka_wnioskow": "Applicants may submit more than one proposal for different projects under the same call (and be awarded a funding for them). Organisations may participate in several proposals. BUT: if there are several proposals for very similar projects, only one application will be accepted and evaluated; the applicants will be asked to withdraw the others (or they will be rejected). •",
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "NDICI-2026-MOBAF"
   ]
@@ -565,7 +565,7 @@
   "konsorcjum": null,
   "kilka_wnioskow": null,
   "sprawdzono": "2027-01-02",
-  "wersja": 2,
+  "wersja": 3,
   "tematy": [
    "HUMA-2028-2034-PARTNERSHIP-CERT"
   ]

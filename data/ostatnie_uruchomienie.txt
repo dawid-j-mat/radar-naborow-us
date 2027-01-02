@@ -1,15 +1,16 @@
-start: 2027-01-02T12:21:31+00:00
+start: 2027-01-02T12:44:13+00:00
 wyszukiwarka: totalResults = 1254
 wyszukiwarka: klucze metadanych pierwszego wyniku: DATASOURCE, REFERENCE, actions, allowPartnerSearch, budgetOverview, callIdentifier, callTitle, callccm2Id, ccm2Id, cenTagsA, crossCuttingPriorities, deadlineDate, deadlineModel, descriptionByte, destination, destinationDescription, destinationDetails, destinationGroup, esDA_FirstIngestDate, esDA_IngestDate, esDA_QueueDate, esST_FileName, esST_URL, esST_checksum, es_Combine, es_ContentType, es_SortDate, focusArea, frameworkProgramme, identifier, keywords, language, latestInfos, links, programmeDivision, programmePeriod, sepTemplate, sortStatus, specificObjective, startDate, status, supportInfo, tags, title, topicConditions, type, typeOfMGAs, typesOfAction, url
 tematy do pobrania: 1064; inne wyniki wyszukiwarki: 189
 aktualne tematy: 474; nieaktualne (zamknięte lub po terminie): 589; bez szczegółów: 1 ['HORIZON-CL4-2024-HUMAN-01-34']; błędy: 0
 nabory kaskadowe z terminem w przyszłości: 59
 dokumenty naborów UE: 53; pobrano teraz: 53; błędy: 0
-meta: {"aktualizacja": "2027-01-02T12:22:19+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 474, "wg_statusu": {"otwarty": 247, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "ESC2027": 3, "JUST2027": 3, "EUBA": 2, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 189, "nieaktualne": 589, "bledy": 0, "czas_s": 47.7}
-krajowe: 96 aktualnych; po terminie: 10; odrzucone: 0
+meta: {"aktualizacja": "2027-01-02T12:45:04+00:00", "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)", "liczba_tematow": 474, "wg_statusu": {"otwarty": 247, "zapowiedziany": 227}, "wg_programu": {"HORIZON": 324, "ERASMUS2027": 55, "CREA2027": 21, "EU4H": 12, "CERV": 12, "INNOVFUND": 11, "DIGITAL": 10, "EDF": 8, "ESC2027": 3, "JUST2027": 3, "EUBA": 2, "EURATOM2027": 2, "JTM": 2, "UCPM2027": 1, "ED": 1, "PPPA2027": 1, "IMREG": 1, "IMCAP2027": 1, "NDICI": 1, "EMFAF": 1, "LIFE2027": 1, "HUMA2034": 1}, "z_flaga_ssh": 24, "inne_wyniki": 189, "nieaktualne": 589, "bledy": 0, "czas_s": 50.8}
+krajowe: 116 aktualnych; po terminie: 10; odrzucone: 0
 UE: 474 tematów z automatu
 UE: pominięte tematy odwołane: HORIZON-EIE-2027-01-CONNECT-01-CANCELLED, HORIZON-NEB-2027-01-REGEN-03-CANCELLED
-kalendarz: 568 pozycji na stronie; wydarzenia: 316 (strategiczne: 96); konkursy strategiczne: UE 293, krajowe 13
+UE: partnerstwo lub limit wniosków do sprawdzenia: 12 (data/warunki_do_sprawdzenia.json)
+kalendarz: 588 pozycji na stronie; wydarzenia: 330 (strategiczne: 99); konkursy strategiczne: UE 293, krajowe 16
 strażnik: 49 źródeł
   NCN: HTTP 200, linków 22; nowych linków: 0
   NCN-WIELOSTRONNE: HTTP 200, linków 25; nowych linków: 0
@@ -35,7 +36,7 @@ strażnik: 49 źródeł
   COST: HTTP 200, linków 18; nowych linków: 0
   EMBO: HTTP 200, linków 71; nowych linków: 0
   FULBRIGHT: HTTP 200, linków 51; nowych linków: 0
-  DAAD: HTTP 200, linków 7; nowych linków: 0 (przekierowanie: https://www.daad-interim.de/de/)
+  DAAD: BŁĄD BrakPolaczenia: brak połączenia z serwerem www.daad.pl: ConnectTimeout
   HUMBOLDT: HTTP 200, linków 5; nowych linków: 0
   INTERREG-CZPL: HTTP 200, linków 18; nowych linków: 0
   INTERREG-CE: HTTP 200, linków 15; nowych linków: 0
@@ -55,16 +56,15 @@ strażnik: 49 źródeł
   WENNER-GREN: HTTP 200, linków 8; nowych linków: 0
   ESA-OSIP: HTTP 200, linków 96; nowych linków: 0 (przekierowanie: https://www.esa.int/articles/the-open-space-innovation-platform-osip)
   HENKEL: HTTP 200, linków 14; nowych linków: 0
-  FWPN-ZASADY: HTTP 200, linków 11; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
+  FWPN-ZASADY: HTTP 200, linków 11; nowych linków: 0
   EOG: HTTP 200, linków 15; nowych linków: 0
   bip.metropoliagzm.pl: serwer nie wysyła certyfikatu pośredniego – dołączono go i sprawdzono cały łańcuch
-  GZM-BIP: HTTP 200, linków 35; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy
-  TEMPLETON: HTTP 200, linków 40; nowy adres lub nowe reguły – zapisany nowy stan wyjściowy (przekierowanie: https://www.templeton.org/grants/grant-calendar)
+  GZM-BIP: HTTP 200, linków 35; nowych linków: 0
+  TEMPLETON: HTTP 200, linków 40; nowych linków: 0 (przekierowanie: https://www.templeton.org/grants/grant-calendar)
   FIAS: HTTP 200, linków 4; nowych linków: 0 (przekierowanie: https://fias-fp.eu)
-strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 19)
-strażnik: brak połączenia, ponowi następny przebieg: www.gov.pl
-  pau.krakow.pl: serwer nie wysyła certyfikatu pośredniego – dołączono go i sprawdzono cały łańcuch
-fiszki: 60 adresów; pobrano teraz: 40; błędy: 12; spoza źródeł: 0
+strażnik: nowe pozycje w kolejce do sprawdzenia: 0 (razem w kolejce: 27)
+strażnik: brak połączenia, ponowi następny przebieg: www.daad.pl, www.gov.pl
+fiszki: 77 adresów; pobrano teraz: 23; błędy: 12; spoza źródeł: 0
   fiszka https://www.gov.pl/web/ncbr/konkurs-sgs-2027: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/ncbr/konkurs-valorise: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta
   fiszka https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa: BrakPolaczenia: serwer www.gov.pl nie odpowiada w tym przebiegu – strona pominięta

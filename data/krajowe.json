@@ -28,10 +28,15 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-11-30"
  },
  {
@@ -72,10 +77,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "Resilient Cultural Heritage",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
@@ -115,10 +124,14 @@
   "sprawdzono": "2026-12-01",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "One Health AMR",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-18"
  },
@@ -151,10 +164,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-11-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein GRIEG",
   "pierwsze": "2026-11-17"
  },
  {
@@ -186,11 +203,16 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-11-30"
  },
  {
@@ -222,10 +244,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-11-30"
  },
  {
@@ -257,11 +284,16 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-11-30"
  },
  {
@@ -293,10 +325,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-11-30"
  },
  {
@@ -329,10 +366,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -364,11 +405,15 @@
   "sprawdzono": "2026-12-01",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-05"
  },
  {
@@ -397,14 +442,22 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona programu (harmonogram rund); aktualność z 22.12.2026 (nabór od 1.01.2027, wnioski do 1.02.2027, 12:00)",
-  "sprawdzono": "2026-12-24",
+  "sprawdzono": "2027-01-02",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": {
+   "dla": "jednostka",
+   "ile": 1,
+   "opis": "Na jeden termin ta sama jednostka (np. wydział, instytut albo katedra) może złożyć tylko jeden wniosek. Wydział i jego instytut nie mogą startować równolegle – liczy się wniosek złożony jako pierwszy. Jednostka, która realizuje już grant z tego programu, musi poczekać na jego zakończenie."
+  },
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -423,7 +476,7 @@
   "etapy": [],
   "godzina": "15:00",
   "budzet_tekst": "20 mln zł",
-  "opis": "Projekty podmiotów systemu szkolnictwa wyższego i nauki (np. uczelni) z 1–4 zagranicznymi partnerami strategicznymi – uczelniami lub jednostkami naukowymi: wymiany, szkoły letnie i zimowe, szkolenia, konferencje, wspólne badania i sieci. Od 700 tys. do 2,2 mln zł na 12–24 mies.; najwyżej dwa wnioski od jednego wnioskodawcy.",
+  "opis": "Projekty podmiotów systemu szkolnictwa wyższego i nauki (np. uczelni) z 1–4 zagranicznymi partnerami strategicznymi – uczelniami lub jednostkami naukowymi: wymiany, szkoły letnie i zimowe, szkolenia, konferencje, wspólne badania i sieci. Od 700 tys. do 2,2 mln zł na 12–24 mies.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -433,14 +486,22 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "NAWA: ogłoszenie nr 33/2026 z 18.11.2026, aktualność z 18.11.2026 i aktualność z 30.12.2026 (webinarium 14.01.2027; nabór do 11.02.2027, godz. 15:00)",
-  "sprawdzono": "2026-12-31",
+  "sprawdzono": "2027-01-02",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": {
+   "dla": "uczelnia",
+   "ile": 2,
+   "opis": "Jedna uczelnia może złożyć najwyżej dwa wnioski. Jeśli złoży więcej, NAWA oceni dwa ostatnie."
+  },
+  "slowa": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -474,10 +535,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-10-30",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-10-30"
  },
  {
@@ -515,10 +580,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "ERA4Health",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-17"
  },
@@ -556,10 +625,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-16",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "THCS",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-16"
  },
@@ -579,7 +652,7 @@
   "etapy": [],
   "godzina": "14:00",
   "budzet_tekst": null,
-  "opis": "Do dwóch lat stażu podoktorskiego w naukach o życiu z obowiązkową zmianą kraju (nie do kraju, w którym uzyskano doktorat; doktorat najwyżej 2 lata przed złożeniem wniosku); obejmuje wynagrodzenie lub stypendium, dodatek na przeprowadzkę i wsparcie dla rodziców. Wnioski przyjmowane przez cały rok – złożone do 22 stycznia 2027 r. trafiają do oceny wiosennej, kolejny termin to drugi piątek lipca.",
+  "opis": "Do dwóch lat stażu podoktorskiego w naukach o życiu z obowiązkową zmianą kraju (nie do kraju, w którym uzyskano doktorat; doktorat najwyżej 2 lata przed złożeniem wniosku); obejmuje wynagrodzenie lub stypendium, dodatek na przeprowadzkę i wsparcie dla rodziców. W jednej turze laboratorium goszczące może poprzeć tylko jednego kandydata. Wnioski przyjmowane przez cały rok – złożone do 22 stycznia 2027 r. trafiają do oceny wiosennej, kolejny termin to drugi piątek lipca.",
   "orientacyjny": false,
   "dziedziny": [
    "P",
@@ -590,13 +663,17 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "EMBO: strona Postdoctoral Fellowships i wytyczne z grudnia 2026 r. (terminy oceny: czwarty piątek stycznia, 14:00 CET, i drugi piątek lipca – w 2027 r. 22 stycznia)",
-  "sprawdzono": "2026-12-31",
+  "sprawdzono": "2027-01-02",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -629,11 +706,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -663,11 +744,15 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -699,11 +784,15 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -735,10 +824,14 @@
   "sprawdzono": "2026-12-03",
   "ogloszono": "2024-02-21",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2024-02-21"
  },
  {
@@ -770,10 +863,14 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": "2025-01-07",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2025-01-07"
  },
  {
@@ -804,12 +901,16 @@
   "sprawdzono": "2026-12-02",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -842,10 +943,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-30",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-30"
  },
  {
@@ -879,10 +984,14 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-11-05",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-05"
  },
  {
@@ -914,11 +1023,15 @@
   "sprawdzono": "2026-12-07",
   "ogloszono": "2026-12-01",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "B",
    "U"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-01"
  },
  {
@@ -950,12 +1063,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-02",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-02"
  },
  {
@@ -991,10 +1108,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-10-27",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "ERA4Health",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-10-27"
  },
@@ -1029,10 +1150,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-10"
  },
  {
@@ -1065,10 +1190,14 @@
   "sprawdzono": "2026-12-10",
   "ogloszono": "2026-10-05",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-10-05"
  },
  {
@@ -1100,10 +1229,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-10-06",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-10-06"
  },
  {
@@ -1132,15 +1265,22 @@
   "zrodlo": "krajowe",
   "zasieg": "krajowy",
   "zrodlo_opis": "FNP: strona projektu PRIME (nabór 1/2026: 4.01–4.02.2027, do 16:00 czasu polskiego); serwis MFiPR funduszeunijne.gov.pl: ogłoszenie naboru 2.6 PRIME 1/2026 z 1.12.2026",
-  "sprawdzono": "2026-12-14",
+  "sprawdzono": "2027-01-02",
   "ogloszono": "2026-12-01",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B",
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": {
+   "dla": "uczelnia",
+   "opis": "We wszystkich naborach projektu PRIME jedna uczelnia może dostać łącznie najwyżej 942 060 zł, czyli trzy granty w pełnej wysokości."
+  },
+  "slowa": null,
   "pierwsze": "2026-12-01"
  },
  {
@@ -1172,10 +1312,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-11",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Top 200 Weigl przyjazd zatrudnienie naukowca z zagranicy",
   "pierwsze": "2026-12-11"
  },
  {
@@ -1208,12 +1352,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-09",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-09"
  },
  {
@@ -1246,10 +1394,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-14",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-14"
  },
  {
@@ -1282,10 +1434,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-14",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-14"
  },
  {
@@ -1318,10 +1474,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-28",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-28"
  },
  {
@@ -1359,10 +1519,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-03",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "FutureFoodS",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-03"
  },
@@ -1400,10 +1564,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-04",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "EP PerMed",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-04"
  },
@@ -1441,10 +1609,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-01",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "ERDERA",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-12-01"
  },
@@ -1483,10 +1655,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-07",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "EP BrainHealth",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
@@ -1525,10 +1701,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2026-12-07",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": "EP BrainHealth",
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-12-07"
  },
@@ -1561,11 +1741,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-10-01",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "B",
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-10-01"
  },
  {
@@ -1597,11 +1781,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -1633,10 +1821,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2025-05-28",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2025-05-28"
  },
  {
@@ -1666,10 +1858,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2024-11-04",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2024-11-04"
  },
  {
@@ -1699,10 +1895,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2019-07-15",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2019-07-15"
  },
  {
@@ -1732,10 +1932,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2021-07-02",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2021-07-02"
  },
  {
@@ -1765,10 +1969,14 @@
   "sprawdzono": "2026-12-17",
   "ogloszono": "2021-12-01",
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2021-12-01"
  },
  {
@@ -1800,11 +2008,16 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-12-17"
  },
  {
@@ -1836,10 +2049,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-12-17"
  },
  {
@@ -1871,10 +2089,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
+  "limit_osoba": "NCN",
   "pierwsze": "2026-12-17"
  },
  {
@@ -1907,10 +2130,14 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -1947,10 +2174,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -1987,11 +2218,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-15"
  },
  {
@@ -2024,11 +2259,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2061,11 +2300,15 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2097,10 +2340,14 @@
   "sprawdzono": "2026-12-21",
   "ogloszono": "2026-12-09",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-09"
  },
  {
@@ -2137,11 +2384,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2160,7 +2411,7 @@
   "etapy": [],
   "godzina": "12:00",
   "budzet_tekst": null,
-  "opis": "Projekty z partnerami z Bałkanów Zachodnich lub krajów Partnerstwa Wschodniego (np. Ukrainy, Mołdawii, Gruzji): organizacje z co najmniej trzech krajów V4 i jednego z tych regionów, a z partnerem z Ukrainy – z dwóch krajów V4. Wnioskodawcą może być m.in. uczelnia (najwyżej jeden wniosek w rundzie); siedem obszarów, m.in. badania i innowacje, edukacja, kultura, środowisko. Do 18 mies., do 100% kosztów, w tym 15% kosztów pośrednich (średni budżet do 30 tys. EUR). Kolejne rundy: do 1 czerwca i 1 października.",
+  "opis": "Projekty z partnerami z Bałkanów Zachodnich lub krajów Partnerstwa Wschodniego (np. Ukrainy, Mołdawii, Gruzji): organizacje z co najmniej trzech krajów V4 i jednego z tych regionów, a z partnerem z Ukrainy – z dwóch krajów V4. Wnioskodawcą może być m.in. uczelnia; siedem obszarów, m.in. badania i innowacje, edukacja, kultura, środowisko. Do 18 mies., do 100% kosztów, w tym 15% kosztów pośrednich (średni budżet do 30 tys. EUR). Kolejne rundy: do 1 czerwca i 1 października.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -2170,14 +2421,22 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona Visegrad+ Grants (nabór 1.01–1.02.2027, 12:00), wytyczne Grant Guidelines (wnioskodawcy) i FAQ (czas CET, średni budżet); aktualność z 22.12.2026 (pierwszy nabór 2027 r. do 1.02.2027, 12:00)",
-  "sprawdzono": "2026-12-24",
+  "sprawdzono": "2027-01-02",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": {
+   "dla": "jednostka",
+   "ile": 1,
+   "opis": "Na jeden termin ta sama jednostka (np. wydział, instytut albo katedra) może złożyć tylko jeden wniosek. Wydział i jego instytut nie mogą startować równolegle – liczy się wniosek złożony jako pierwszy. Jednostka, która realizuje już grant z tego programu, musi poczekać na jego zakończenie."
+  },
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2196,7 +2455,7 @@
   "etapy": [],
   "godzina": "12:00",
   "budzet_tekst": null,
-  "opis": "Duże projekty na 12–36 miesięcy, które odpowiadają na jeden z rocznych priorytetów strategicznych Grupy Wyszehradzkiej, ogłaszanych przez kraj prezydencji (do czerwca 2027 r. – Słowacja); potrzebne są organizacje ze wszystkich czterech krajów V4. Wnioskodawcą może być m.in. uczelnia lub instytut badawczy (najwyżej jeden wniosek w rundzie); do 100% kosztów, w tym 15% kosztów pośrednich.",
+  "opis": "Duże projekty na 12–36 miesięcy, które odpowiadają na jeden z rocznych priorytetów strategicznych Grupy Wyszehradzkiej, ogłaszanych przez kraj prezydencji (do czerwca 2027 r. – Słowacja); potrzebne są organizacje ze wszystkich czterech krajów V4. Wnioskodawcą może być m.in. uczelnia lub instytut badawczy; do 100% kosztów, w tym 15% kosztów pośrednich.",
   "orientacyjny": false,
   "dziedziny": [
    "*"
@@ -2206,14 +2465,22 @@
   "zrodlo": "krajowe",
   "zasieg": "zagraniczny",
   "zrodlo_opis": "Międzynarodowy Fundusz Wyszehradzki: strona Strategic Grants (nabór 1.01–1.02.2027, 12:00) i wytyczne Grant Guidelines (wnioskodawcy); aktualność z 22.12.2026 (pierwszy nabór 2027 r. do 1.02.2027, 12:00)",
-  "sprawdzono": "2026-12-24",
+  "sprawdzono": "2027-01-02",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": {
+   "dla": "jednostka",
+   "ile": 1,
+   "opis": "Na jeden termin ta sama jednostka (np. wydział, instytut albo katedra) może złożyć tylko jeden wniosek. Wydział i jego instytut nie mogą startować równolegle – liczy się wniosek złożony jako pierwszy. Jednostka, która realizuje już grant z tego programu, musi poczekać na jego zakończenie."
+  },
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2246,11 +2513,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2282,12 +2553,16 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-12-21",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-21"
  },
  {
@@ -2319,11 +2594,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -2355,10 +2634,18 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "mozna",
+  "limit": {
+   "dla": "uczelnia",
+   "ile": 1,
+   "opis": "W jednym naborze uczelnia może złożyć tylko jeden wniosek – sama albo jako koordynator konsorcjum."
+  },
+  "slowa": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -2391,12 +2678,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B",
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2431,11 +2722,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2470,11 +2765,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2506,11 +2805,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2540,11 +2843,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2577,11 +2884,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2615,11 +2926,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2651,11 +2966,15 @@
   "sprawdzono": "2026-12-24",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2686,12 +3005,16 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2722,11 +3045,15 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2757,12 +3084,16 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": null,
   "ciagly": true,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2795,10 +3126,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2832,10 +3167,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2869,10 +3208,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-22"
  },
  {
@@ -2906,10 +3249,14 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -2941,10 +3288,14 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -2977,10 +3328,14 @@
   "sprawdzono": "2026-12-22",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -3013,10 +3368,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-17"
  },
  {
@@ -3050,11 +3409,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-10-20",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-10-20"
  },
@@ -3088,10 +3451,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-24",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-11-24"
  },
@@ -3129,10 +3496,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-09-22",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "strategiczny": true,
   "pierwsze": "2026-09-22"
  },
@@ -3167,11 +3538,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-17",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "K",
    "U"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-17"
  },
  {
@@ -3204,12 +3579,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-03",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-03"
  },
  {
@@ -3242,12 +3621,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-10-29",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-10-29"
  },
  {
@@ -3280,12 +3663,16 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-23",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "D",
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-23"
  },
  {
@@ -3318,11 +3705,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-09",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-09"
  },
  {
@@ -3355,11 +3746,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-11-18",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "B",
    "U"
   ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-11-18"
  },
  {
@@ -3392,10 +3787,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-15",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-15"
  },
  {
@@ -3427,10 +3826,14 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": "2026-12-14",
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "U"
   ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-14"
  },
  {
@@ -3462,11 +3865,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-24"
  },
  {
@@ -3498,11 +3905,15 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-24"
  },
  {
@@ -3534,11 +3945,827 @@
   "sprawdzono": "2026-12-31",
   "ogloszono": null,
   "ciagly": false,
+  "bez_daty": false,
   "partnerstwo": null,
   "dla_kogo": [
    "M",
    "B"
   ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": null,
   "pierwsze": "2026-12-24"
+ },
+ {
+  "id": "GZM-WUJEK-2026",
+  "tytul": "Wsparcie Badań – Centrum Technologii Kosmicznych „Wujek”",
+  "nabor": null,
+  "program": "GZM",
+  "program_nazwa": "Górnośląsko-Zagłębiowska Metropolia",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-12-17",
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "400 tys. zł",
+  "opis": "Dotacje na badania, testy i prace demonstracyjne w Kopalni Doświadczalnej „Barbara” w Mikołowie albo w innej kopalni na terenie Metropolii: technologie kosmiczne i podwójnego zastosowania, systemy autonomiczne, łączność i energetyka, tereny pogórnicze, monitoring środowiska, bezpieczeństwo. Wniosek składa uczelnia lub konsorcjum uczelni, na dowolną liczbę projektów. Metropolia pokrywa do 90% kosztów; projekt trzeba zrealizować w 2027 r., a nabór trwa do wyczerpania środków.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://bip.metropoliagzm.pl/artykul/31846/136404/ogloszenie-o-naborze-wnioskow-w-ramach-programu-wsparcie-badan-centrum-technologii-kosmicznych-wujek",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "BIP GZM: ogłoszenie i regulamin z 17.12.2026",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-17",
+  "ciagly": true,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": "GZM Metropolia kopalnia Barbara GIG kosmos drony",
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "EOG-SPRAWIEDLIWOSC-KAMPANIE-2026",
+  "tytul": "Kampanie i działania edukacyjne o niezależnym sądownictwie (program Sprawiedliwość)",
+  "nabor": null,
+  "program": "EOG",
+  "program_nazwa": "Fundusze EOG i norweskie",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "otwarty",
+  "otwarcie": "2026-11-06",
+  "terminy": [
+   "2027-02-08"
+  ],
+  "etapy": [],
+  "godzina": "23:59",
+  "budzet_tekst": "2 mln EUR",
+  "opis": "Kampanie społeczne i działania edukacyjne o roli niezależnego sądownictwa – dla ogółu, studentów i służb publicznych. Mogą startować m.in. uczelnie i instytuty naukowe; oceniane jest co najmniej trzyletnie doświadczenie w takich działaniach. Od 50 do 400 tys. EUR na projekt, do 100% kosztów.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "S",
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://eeagrants.org/pl/poland/programmes/justice/calls/public-awareness-and-educational-campaigns-educational-activities",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Ministerstwo Sprawiedliwości: ogłoszenie naboru 5 (eeagrants.org)",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-11-06",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "partnerzy": "mozna",
+  "limit": {
+   "dla": "uczelnia",
+   "ile": 1,
+   "opis": "Każdy wnioskodawca może złożyć jeden wniosek. Jeśli złoży więcej, rozpatrzony będzie pierwszy. Partnerem w innych projektach można być równolegle."
+  },
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein praworządność prawo sądy",
+  "pierwsze": "2026-11-06"
+ },
+ {
+  "id": "EOG-BIOROZNORODNOSC-2027",
+  "tytul": "Ochrona bioróżnorodności i ekosystemów (program Zielona Transformacja)",
+  "nabor": null,
+  "program": "EOG",
+  "program_nazwa": "Fundusze EOG i norweskie",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-18",
+  "terminy": [
+   "2027-04-19"
+  ],
+  "etapy": [],
+  "godzina": "23:59",
+  "budzet_tekst": "10 mln EUR",
+  "opis": "Ochrona zagrożonych gatunków i siedlisk, odtwarzanie ekosystemów (np. torfowisk, lasów, łąk), walka z gatunkami inwazyjnymi, korytarze ekologiczne – z obowiązkową częścią edukacyjną. Wśród wnioskodawców są uczelnie i instytucje badawcze; można mieć partnera, np. z Norwegii lub Islandii. Od 300 tys. do 1,5 mln EUR na projekt trwający 12–41 mies., do 85% kosztów. Wniosek składa się w systemie NFOŚiGW.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/biodiversity-and-ecosystems-conservation",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Ministerstwo Klimatu i Środowiska: ogłoszenie naboru 7 (eeagrants.org)",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-16",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein przyroda środowisko NFOŚiGW",
+  "pierwsze": "2026-12-16"
+ },
+ {
+  "id": "EOG-CYRKULARNE-BUDOWNICTWO-2027",
+  "tytul": "Gospodarka o obiegu zamkniętym w budownictwie (program Zielona Transformacja)",
+  "nabor": null,
+  "program": "EOG",
+  "program_nazwa": "Fundusze EOG i norweskie",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-01-18",
+  "terminy": [
+   "2027-04-19"
+  ],
+  "etapy": [],
+  "godzina": "23:59",
+  "budzet_tekst": "2 mln EUR",
+  "opis": "Pilotażowy nabór na projekty, które rozwijają ponowne wykorzystanie materiałów budowlanych: badania i testy nowych metod i narzędzi, szkolenia, budowanie wiedzy. Mogą startować m.in. uczelnie i instytuty badawcze. Od 200 do 500 tys. EUR na projekt, do 85% kosztów. Wniosek składa się w systemie NFOŚiGW.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/circular-economy-construction-sector",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "Ministerstwo Klimatu i Środowiska: ogłoszenie naboru 9 (eeagrants.org)",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-16",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "partnerzy": "mozna",
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein cyrkularna recykling NFOŚiGW",
+  "pierwsze": "2026-12-16"
+ },
+ {
+  "id": "NCBR-EEA-SGS-2027",
+  "tytul": "EEA SGS 2027 – granty dla badaczek na wczesnym etapie kariery",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "15 mln EUR",
+  "opis": "Projekty młodych badaczek (młody naukowiec w rozumieniu ustawy) z nauk inżynieryjnych i technicznych, z Funduszy EOG i norweskich: 200–400 tys. EUR na 24 miesiące. Wniosek składa polska organizacja badawcza, np. uczelnia, a temat musi dotyczyć zielonej transformacji, demokracji i praworządności albo włączenia społecznego. NCBR planuje nabór na I kwartał 2027 r., bez podania dat.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/konkurs-sgs-2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: strona konkursu EEA SGS 2027",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-07-03",
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M"
+  ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein kobiety naukowczynie Women in Technology Small Grant Scheme",
+  "pierwsze": "2026-07-03"
+ },
+ {
+  "id": "NCBR-EEA-VALORISE-2027",
+  "tytul": "EEA ValoRISE – upowszechnianie i praktyczne wykorzystanie wyników badań",
+  "nabor": null,
+  "program": "NCBR",
+  "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": "3,1 mln EUR",
+  "opis": "Międzynarodowe sieci współpracy menedżerów badań i biur wsparcia badań, wymiana wiedzy i przenoszenie wyników do praktyki, z Funduszy EOG i norweskich: do 100 tys. EUR na maks. 24 miesiące. Dla badaczy, administracji badań i centrów transferu technologii; wniosek składa polska organizacja badawcza. NCBR planuje nabór na 2027 r., bez podania dat.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/ncbr/konkurs-valorise",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NCBR: strona konkursu EEA ValoRISE",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-07-03",
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "U"
+  ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein waloryzacja transfer technologii",
+  "pierwsze": "2026-07-03"
+ },
+ {
+  "id": "ABM-2027-1",
+  "tytul": "Niekomercyjne badania kliniczne (ABM/2027/1)",
+  "nabor": null,
+  "program": "ABM",
+  "program_nazwa": "Agencja Badań Medycznych",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Agencja zapowiedziała ten konkurs na swojej stronie, ale nie podała jeszcze dat ani warunków. Jej plan na 2027 r. przewiduje cztery konkursy za 840 mln zł: niekomercyjne badania kliniczne, badania międzynarodowe, eksperymenty badawcze i leki krytyczne.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "M"
+  ],
+  "flagi": [],
+  "link": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1/2027",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "ABM: aktualne nabory 2027 i plan z 27.11.2026",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "U"
+  ],
+  "partnerzy": null,
+  "limit": null,
+  "slowa": "Agencja Badań Medycznych medycyna",
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "NAWA-STRATEGICZNA-CZWORKA",
+  "tytul": "Strategiczna Czwórka NAWA – współpraca z Koreą, Turcją, Uzbekistanem i Wietnamem",
+  "nabor": null,
+  "program": "NAWA",
+  "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Długofalowe partnerstwa polskich uczelni z uczelniami z Republiki Korei, Turcji, Uzbekistanu i Wietnamu, m.in. wymiana studentów, doktorantów i kadry oraz wspólne kierunki studiów. NAWA zapowiadała ogłoszenie na grudzień 2026 r., ale jeszcze go nie opublikowała; portal ministerstwa podaje koniec naboru 8 marca 2027 r.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://nawa.gov.pl/nawa/aktualnosci/program-strategiczna-czworka-nawa",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "NAWA: aktualność z 30.09.2026; portal MNiSW Fundusze",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-09-30",
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "K",
+   "U"
+  ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": "Korea Turcja Uzbekistan Wietnam",
+  "pierwsze": "2026-09-30"
+ },
+ {
+  "id": "MNISW-NAUKA-DLA-ROZWOJU-SPOLECZENSTWA",
+  "tytul": "Nauka dla Rozwoju Społeczeństwa",
+  "nabor": null,
+  "program": "MNISW",
+  "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Projekty uczelni i instytutów do 2 mln zł. Nabór ciągły jest wstrzymany od 1 stycznia 2026 r. z powodu zmian w formularzu; o jego wznowieniu ministerstwo poinformuje osobnym komunikatem.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.gov.pl/web/nauka/nauka-dla-rozwoju-spoleczenstwa",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "MNiSW: strona programu",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-12-17",
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B",
+   "U"
+  ],
+  "partnerzy": null,
+  "limit": {
+   "dla": "uczelnia",
+   "ile": 3,
+   "opis": "W jednym roku kalendarzowym uczelnia może złożyć najwyżej trzy wnioski."
+  },
+  "slowa": "Nauka dla Społeczeństwa",
+  "pierwsze": "2026-12-17"
+ },
+ {
+  "id": "COST-OC-2027",
+  "tytul": "COST – nabór na nowe sieci współpracy (Open Call 2027)",
+  "nabor": null,
+  "program": "COST",
+  "program_nazwa": "COST – Europejska Współpraca w Dziedzinie Nauki i Technologii",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Sieci badaczy z wielu krajów, także interdyscyplinarne: COST finansuje spotkania, szkolenia, wizyty i konferencje, a nie same badania. Nabór 2026 jest zamknięty, a informację o kolejnym COST ma dopiero opublikować. Do działających już akcji też można dołączyć.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "COST: strona Open Call",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": true,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B",
+   "K"
+  ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": "akcja COST Action",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FULBRIGHT-POLISH-SCHOLAR-2028-29",
+  "tytul": "Fulbright Polish Scholar Award 2028-29 (dawniej Senior Award)",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-09",
+  "terminy": [
+   "2027-05-18"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Stypendium na 3–10 miesięcy w USA dla osób z doktoratem i polskim obywatelstwem, zatrudnionych w polskich uczelniach i instytutach: własny projekt badawczy lub badawczo-dydaktyczny z dowolnej dziedziny, bez kontaktu z pacjentem. Komisja planuje uruchomić nabór w lutym 2027 r.; dni są orientacyjne, według 2026 r. (9 lutego – 18 maja).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/polish-scholar",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona programu",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Fulbright Senior Award stypendium USA",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FULBRIGHT-JUNIOR-RESEARCH-2028-29",
+  "tytul": "Fulbright Junior Research Award 2028-29",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-05-12",
+  "terminy": [
+   "2027-10-13"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Stypendium na 4–10 miesięcy w USA dla doktorantów polskich instytucji (obywatelstwo polskie) na badania do rozprawy, z dowolnej dziedziny, bez kontaktu z pacjentem; także w laboratorium na Stanford University School of Medicine. Nabór ruszy w maju 2027 r.; dni są orientacyjne, według 2026 r. (12 maja – 13 października).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/junior-research/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona programu",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Fulbright Junior Award stypendium USA Stanford",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FULBRIGHT-STEM-IMPACT-2028-29",
+  "tytul": "Fulbright STEM Impact Award 2028-29",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-05-12",
+  "terminy": [
+   "2027-10-30"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Wyjazd na 2–6 tygodni do USA dla osób, które kierują projektami badawczymi w naukach ścisłych, przyrodniczych lub inżynieryjno-technicznych: badania, wykłady i poznawanie amerykańskiego modelu komercjalizacji nauki. Komisja planuje otworzyć nabór w maju 2027 r.; dni są orientacyjne, według 2026 r. (12 maja – 30 października).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "P",
+   "I"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/stem-impact/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona programu",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Fulbright stypendium USA",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FULBRIGHT-SCHUMAN-2028-29",
+  "tytul": "Fulbright Schuman Award 2028-29",
+  "nabor": null,
+  "program": "FULBRIGHT",
+  "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-09-15",
+  "terminy": [
+   "2027-12-01"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Stypendia w USA na badania lub wykłady o polityce i sprawach Unii Europejskiej albo o relacjach UE–USA; projekt musi dotyczyć co najmniej dwóch państw Unii. Dla doktorantów (4–9 miesięcy) i osób z doktoratem. Program prowadzi Belgijska Komisja Fulbrighta, a nabór rusza co roku we wrześniu i trwa do 1 grudnia.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "S",
+   "H"
+  ],
+  "flagi": [],
+  "link": "https://fulbright.edu.pl/schuman-award/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "Komisja Fulbrighta: strona programu",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Fulbright stypendium USA integracja europejska",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FNP-START-2028",
+  "tytul": "START 2028 – stypendia dla wybitnych młodych uczonych",
+  "nabor": null,
+  "program": "FNP",
+  "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-09-10",
+  "terminy": [
+   "2027-10-19"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Roczne stypendium (w edycji 2026 – 30 tys. zł) za dorobek i najważniejsze osiągnięcie badawcze, w każdej dziedzinie. Dla doktorantów i osób prowadzących badania w polskich instytucjach, które w roku składania wniosku mają nie więcej niż 30 lat (z wyjątkami opisanymi w zasadach). Wniosek podpisuje rektor lub prorektor. Terminy są orientacyjne, według edycji 2027 (10 września – 19 października 2026 r.).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://www.fnp.org.pl/component/fnp_programs/program/start",
+  "zrodlo": "krajowe",
+  "zasieg": "krajowy",
+  "zrodlo_opis": "FNP: strona programu START",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "D",
+   "M"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Fundacja na rzecz Nauki Polskiej stypendium młodzi naukowcy",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "TEMPLETON-OFI-2027",
+  "tytul": "Granty badawcze Fundacji Johna Templetona 2027",
+  "nabor": null,
+  "program": "TEMPLETON",
+  "program_nazwa": "Fundacja Johna Templetona",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": null,
+  "terminy": [
+   "2027-07-15",
+   "2027-12-04"
+  ],
+  "etapy": [
+   "zapytanie (OFI)",
+   "pełny wniosek na zaproszenie"
+  ],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Projekty do 3 lat, m.in. z filozofii i teologii, nauk matematycznych, fizycznych i nauk o życiu, badań nad człowiekiem i charakterem oraz popularyzacji nauki; wnioskuje instytucja z dowolnego kraju, np. uczelnia. Najpierw krótkie zapytanie (Online Funding Inquiry), a pełny wniosek tylko na zaproszenie. Daty na 2027 r. fundacja poda w nowym roku – terminy są orientacyjne, według 2026 r.",
+  "orientacyjny": true,
+  "dziedziny": [
+   "H",
+   "S",
+   "P"
+  ],
+  "flagi": [],
+  "link": "https://www.templeton.org/grants/grant-calendar",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "John Templeton Foundation: kalendarz naborów",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "Templeton nauka i religia duchowość",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "FIAS-2028-2029",
+  "tytul": "FIAS – pobyty badawcze we francuskich instytutach studiów zaawansowanych 2028/2029",
+  "nabor": null,
+  "program": "FIAS",
+  "program_nazwa": "Francuskie Instytuty Studiów Zaawansowanych (FIAS)",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-04-23",
+  "terminy": [
+   "2027-06-25"
+  ],
+  "etapy": [],
+  "godzina": null,
+  "budzet_tekst": null,
+  "opis": "Dziesięć miesięcy (wrzesień–czerwiec) w jednym z siedmiu instytutów, m.in. w Paryżu, Lyonie i Nantes, dla badaczy z doktoratem i co najmniej dwoma latami doświadczenia – przede wszystkim z nauk humanistycznych i społecznych. 2200 EUR miesięcznie, mieszkanie, ubezpieczenie i środki na badania; w ostatnich trzech latach najwyżej 12 miesięcy pobytu we Francji. Terminy są orientacyjne, według 2026 r. (23 kwietnia – 25 czerwca).",
+  "orientacyjny": true,
+  "dziedziny": [
+   "H",
+   "S"
+  ],
+  "flagi": [],
+  "link": "https://www.fias-fp.eu/",
+  "zrodlo": "krajowe",
+  "zasieg": "zagraniczny",
+  "zrodlo_opis": "FIAS: strona programu i ogłoszenia naboru 2027/2028",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": null,
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "M",
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "French Institutes for Advanced Study Francja stypendium instytut studiów zaawansowanych",
+  "pierwsze": "2027-01-02"
+ },
+ {
+  "id": "ERC-2027-SYG",
+  "tytul": "ERC Synergy Grant 2027 (dla zespołów 2–4 badaczy)",
+  "nabor": null,
+  "program": "HORIZON",
+  "program_nazwa": "Horyzont Europa",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-02-17",
+  "terminy": [
+   "2027-05-11"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": null,
+  "opis": "Wspólny, ambitny projekt dwóch do czterech badaczy, których wiedza się uzupełnia. Nie mogą startować m.in. kandydaci do ERC Advanced Grant i ERC Plus z 2026 r. oraz osoby z oceną C (a w części przypadków B) w niedawnych konkursach – zasady opisuje program prac ERC. W portalu Komisji konkursu jeszcze nie ma.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "ERC Work Programme 2027",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-07-22",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B"
+  ],
+  "partnerzy": "tak",
+  "limit": null,
+  "slowa": "ERC SyG synergia Europejska Rada ds. Badań Naukowych",
+  "strategiczny": true,
+  "pierwsze": "2026-07-22"
+ },
+ {
+  "id": "ERC-2027-ADG",
+  "tytul": "ERC Advanced Grant 2027 (dla uznanych, samodzielnych badaczy)",
+  "nabor": null,
+  "program": "HORIZON",
+  "program_nazwa": "Horyzont Europa",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-05-27",
+  "terminy": [
+   "2027-08-26"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": null,
+  "opis": "Przełomowe badania prowadzone przez badaczy z wybitnym dorobkiem z ostatnich dziesięciu lat, w każdej dziedzinie. W portalu Komisji konkursu jeszcze nie ma; zasady opisuje program prac ERC.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "ERC Work Programme 2027",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-07-22",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "ERC AdG Europejska Rada ds. Badań Naukowych",
+  "strategiczny": true,
+  "pierwsze": "2026-07-22"
+ },
+ {
+  "id": "ERC-2027-PLUS",
+  "tytul": "ERC Plus Grant 2027 (największe, pionierskie projekty)",
+  "nabor": null,
+  "program": "HORIZON",
+  "program_nazwa": "Horyzont Europa",
+  "obszar": null,
+  "dzialanie": null,
+  "status": "zapowiedziany",
+  "otwarcie": "2027-06-01",
+  "terminy": [
+   "2027-09-01"
+  ],
+  "etapy": [],
+  "godzina": "17:00",
+  "budzet_tekst": null,
+  "opis": "Wyjątkowo ambitne projekty wybitnych badaczy, w każdej dziedzinie. Nie mogą startować kierownicy trwających grantów ERC. W portalu Komisji konkursu jeszcze nie ma; zasady opisuje program prac ERC.",
+  "orientacyjny": false,
+  "dziedziny": [
+   "*"
+  ],
+  "flagi": [],
+  "link": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+  "zrodlo": "krajowe",
+  "zasieg": "unijny",
+  "zrodlo_opis": "ERC Work Programme 2027",
+  "sprawdzono": "2027-01-02",
+  "ogloszono": "2026-07-22",
+  "ciagly": false,
+  "bez_daty": false,
+  "partnerstwo": null,
+  "dla_kogo": [
+   "B"
+  ],
+  "partnerzy": "nie",
+  "limit": null,
+  "slowa": "ERC Europejska Rada ds. Badań Naukowych",
+  "strategiczny": true,
+  "pierwsze": "2026-07-22"
  }
 ]

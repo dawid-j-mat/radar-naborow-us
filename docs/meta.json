@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2027-01-02T12:22:19+00:00",
+ "aktualizacja": "2027-01-02T12:45:04+00:00",
  "zrodlo": "Portal Funding & Tenders Komisji Europejskiej (dane publiczne)",
  "liczba_tematow": 474,
  "wg_statusu": {
@@ -34,21 +34,21 @@
  "inne_wyniki": 189,
  "nieaktualne": 589,
  "bledy": 0,
- "czas_s": 47.7,
+ "czas_s": 50.8,
  "krajowe": {
-  "liczba": 96,
-  "zagraniczne": 24,
+  "liczba": 116,
+  "zagraniczne": 31,
   "wg_instytucji": {
    "NCN": 15,
-   "NCBR": 15,
-   "FNP": 3,
+   "NCBR": 17,
+   "FNP": 4,
    "VISEGRAD": 5,
-   "NAWA": 9,
+   "NAWA": 10,
    "EMBO": 4,
    "HUMBOLDT": 1,
-   "FULBRIGHT": 3,
+   "FULBRIGHT": 7,
    "UW": 1,
-   "MNISW": 6,
+   "MNISW": 7,
    "INTERREG": 1,
    "PNFN": 2,
    "FRSE": 2,
@@ -65,10 +65,17 @@
    "FESL": 4,
    "EIT": 3,
    "KASKADOWE": 7,
-   "MKIDN": 1
+   "MKIDN": 1,
+   "GZM": 1,
+   "EOG": 3,
+   "ABM": 1,
+   "COST": 1,
+   "TEMPLETON": 1,
+   "FIAS": 1,
+   "HORIZON": 3
   },
-  "orientacyjne": 14,
-  "sprawdzono": "2026-12-31"
+  "orientacyjne": 21,
+  "sprawdzono": "2027-01-02"
  },
  "przeglad": {
   "data": "2026-12-31",
@@ -98,15 +105,514 @@
    {
     "data": "2026-12-28",
     "tresc": "Nabory wspólnot EIT (instytucja EIT w data/krajowe.csv) traktujemy jako strategiczne, bo spełniają kryterium wykazu: EIT jest częścią III filaru Horyzontu Europa (art. 4 rozporządzenia 2021/695)."
+   },
+   {
+    "data": "2027-01-02",
+    "tresc": "Konkursy ERC, których Portal F&T jeszcze nie pokazuje (wiersze HORIZON w data/krajowe.csv z datami z programu prac ERC), są strategiczne tak samo jak wszystkie granty ERC – to pierwszy punkt wykazu."
    }
   ],
   "ue": 293,
-  "krajowe": 13
+  "krajowe": 16
+ },
+ "sledzone": [
+  {
+   "rodzaj": "instytucja",
+   "kto": "Narodowe Centrum Nauki",
+   "program": "NCN",
+   "zasieg": "krajowy",
+   "teraz": 15,
+   "link": "https://www.ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Narodowe Centrum Badań i Rozwoju",
+   "program": "NCBR",
+   "zasieg": "krajowy",
+   "teraz": 17,
+   "link": "https://www.gov.pl/web/ncbr"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Narodowa Agencja Wymiany Akademickiej",
+   "program": "NAWA",
+   "zasieg": "krajowy",
+   "teraz": 10,
+   "link": "https://nawa.gov.pl/nawa/aktualnosci"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja na rzecz Nauki Polskiej",
+   "program": "FNP",
+   "zasieg": "krajowy",
+   "teraz": 4,
+   "link": "https://www.fnp.org.pl/aktualnosci/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "program": "MNISW",
+   "zasieg": "krajowy",
+   "teraz": 7,
+   "link": "https://www.gov.pl/web/nauka/wiadomosci"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Agencja Badań Medycznych",
+   "program": "ABM",
+   "zasieg": "krajowy",
+   "teraz": 1,
+   "link": "https://abm.gov.pl/pl/konkursy/aktualne-nabory-1"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Polsko-Niemiecka Fundacja na rzecz Nauki",
+   "program": "PNFN",
+   "zasieg": "zagraniczny",
+   "teraz": 2,
+   "link": "https://www.pnfn.pl/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Międzynarodowy Fundusz Wyszehradzki",
+   "program": "VISEGRAD",
+   "zasieg": "zagraniczny",
+   "teraz": 5,
+   "link": "https://www.visegradfund.org/news/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "COST – Europejska Współpraca w Dziedzinie Nauki i Technologii",
+   "program": "COST",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "EMBO – Europejska Organizacja Biologii Molekularnej",
+   "program": "EMBO",
+   "zasieg": "zagraniczny",
+   "teraz": 4,
+   "link": "https://www.embo.org/funding/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Polsko-Amerykańska Komisja Fulbrighta",
+   "program": "FULBRIGHT",
+   "zasieg": "zagraniczny",
+   "teraz": 7,
+   "link": "https://fulbright.edu.pl/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "DAAD – Niemiecka Centrala Wymiany Akademickiej",
+   "program": "DAAD",
+   "zasieg": "zagraniczny",
+   "teraz": 0,
+   "link": "https://www.daad.pl/pl/",
+   "stan": "Po cyberataku z grudnia 2026 r. portal DAAD nie działa co najmniej do 4 stycznia 2027 r. DAAD zapowiada, że przedłuży terminy wniosków o stypendia.",
+   "sprawdzono": "2027-01-02",
+   "szukaj": "stypendium Niemcy"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Alexandra von Humboldta",
+   "program": "HUMBOLDT",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Interreg – europejska współpraca terytorialna",
+   "program": "INTERREG",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.cz-pl.eu/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Ministerstwo Kultury i Dziedzictwa Narodowego",
+   "program": "MKIDN",
+   "zasieg": "krajowy",
+   "teraz": 1,
+   "link": "https://www.gov.pl/web/kultura/programy-mkidn"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Narodowe Centrum Kultury",
+   "program": "NCK",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "link": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Rozwoju Systemu Edukacji (Erasmus+ w Polsce)",
+   "program": "FRSE",
+   "zasieg": "unijny",
+   "teraz": 2,
+   "link": "https://www.frse.org.pl/aktualnosci"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Górnośląsko-Zagłębiowska Metropolia",
+   "program": "GZM",
+   "zasieg": "krajowy",
+   "teraz": 1,
+   "link": "https://metropoliagzm.pl/metropolia-nauki/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Centrum Dialogu im. Juliusza Mieroszewskiego",
+   "program": "MIEROSZEWSKI",
+   "zasieg": "krajowy",
+   "teraz": 1,
+   "link": "https://mieroszewski.pl/en/open-competition"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundusze Europejskie dla Śląskiego 2021–2027",
+   "program": "FESL",
+   "zasieg": "krajowy",
+   "teraz": 4,
+   "link": "https://funduszeue.slaskie.pl/web/guest/w/harmonogram-naborow-v18"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Fritza Thyssena",
+   "program": "THYSSEN",
+   "zasieg": "zagraniczny",
+   "teraz": 2,
+   "link": "https://www.fritz-thyssen-stiftung.de/en/funding/types-of-support/support-of-projects/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Katowicach",
+   "program": "WFOSIGW",
+   "zasieg": "krajowy",
+   "teraz": 3,
+   "link": "https://wfosigw.katowice.pl/harmonogram-naborow-2027"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "L’Oréal-UNESCO Dla Kobiet i Nauki",
+   "program": "LOREAL",
+   "zasieg": "krajowy",
+   "teraz": 1,
+   "link": "https://www.lorealdlakobietinauki.pl/dla-kandydatek"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "CLARIN ERIC – infrastruktura językowa",
+   "program": "CLARIN",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.clarin.eu/news/clarin-mobility-grants"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Wenner-Gren",
+   "program": "WENNER-GREN",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://wennergren.org/program/post-phd-research-grant/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Europejska Agencja Kosmiczna",
+   "program": "ESA",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.esa.int/Enabling_Support/Preparing_for_the_Future/Discovery_and_Preparation/The_Open_Space_Innovation_Platform_OSIP"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Gerdy Henkel",
+   "program": "HENKEL",
+   "zasieg": "zagraniczny",
+   "teraz": 2,
+   "link": "https://www.gerda-henkel-stiftung.de/en/grants_projects"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Współpracy Polsko-Niemieckiej",
+   "program": "FWPN",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://fwpn.org.pl/en/grants/general-information/"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundusze EOG i norweskie",
+   "program": "EOG",
+   "zasieg": "krajowy",
+   "teraz": 3,
+   "link": "https://eeagrants.org/pl/poland/calls"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Fundacja Johna Templetona",
+   "program": "TEMPLETON",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://templeton.org/grants/grant-calendar"
+  },
+  {
+   "rodzaj": "instytucja",
+   "kto": "Francuskie Instytuty Studiów Zaawansowanych (FIAS)",
+   "program": "FIAS",
+   "zasieg": "zagraniczny",
+   "teraz": 1,
+   "link": "https://www.fias-fp.eu/"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "MINIATURA",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "małe granty działanie naukowe",
+   "stan": "Ostatni nabór to MINIATURA 10 z 2026 r.; w planie konkursów NCN na 2027 r. tego konkursu nie ma.",
+   "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/miniatura10",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "PRELUDIUM BIS",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "doktoranci szkoła doktorska",
+   "stan": "W planie konkursów NCN na 2027 r. tego konkursu nie ma.",
+   "link": "https://www.ncn.gov.pl/sites/default/files/pliki/plany_sprawozdania/2027_plan_dzialalnosci_ncn.pdf",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "TANGO",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "wdrożenie wyników badań podstawowych",
+   "stan": "W planie konkursów NCN na 2027 r. tego konkursu nie ma.",
+   "link": "https://www.ncn.gov.pl/sites/default/files/pliki/plany_sprawozdania/2027_plan_dzialalnosci_ncn.pdf",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "LIDER UP (dawniej LIDER)",
+   "program": "NCBR",
+   "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "LIDER",
+   "stan": "Pierwszy konkurs trwał od 17 lutego do 17 marca 2026 r.; kolejnego NCBR jeszcze nie ogłosiło.",
+   "link": "https://www.gov.pl/web/ncbr/lider-up---i-konkurs",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "FIRST TEAM FENG",
+   "program": "FNP",
+   "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "pierwszy zespół badawczy",
+   "stan": "Ostatni nabór (2/2026, technologie podwójnego zastosowania) trwał od 1 października do 20 listopada 2026 r.; kolejnego FNP jeszcze nie ogłosiła.",
+   "link": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=6",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "TEAM-NET FENG",
+   "program": "FNP",
+   "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "TEAM NET sieci zespołów",
+   "stan": "Nabór 1/2025 rozstrzygnięto w lutym 2026 r.; kolejnego FNP jeszcze nie ogłosiła.",
+   "link": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=8",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Międzynarodowe Agendy Badawcze (MAB FENG)",
+   "program": "FNP",
+   "program_nazwa": "Fundacja na rzecz Nauki Polskiej",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "MAB",
+   "stan": "Nabór 4/2025 rozstrzygnięto w styczniu 2026 r.; kolejnego FNP jeszcze nie ogłosiła.",
+   "link": "https://www.fnp.org.pl/aktualnosci?filter_tag[0]=4",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Perły nauki",
+   "program": "MNISW",
+   "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "Diamentowy Grant studenci",
+   "stan": "Ostatni nabór (Perły nauki III) trwał od 12 października do 30 listopada 2026 r.; kolejnego ministerstwo jeszcze nie ogłosiło.",
+   "link": "https://www.gov.pl/web/nauka/perly-nauki-iii",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Społeczna odpowiedzialność nauki",
+   "program": "MNISW",
+   "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "SON popularyzacja monografie konferencje doskonała nauka",
+   "stan": "Ostatni nabór (edycja III) trwał od 8 października do 7 listopada 2025 r.; kolejnego ministerstwo jeszcze nie ogłosiło.",
+   "link": "https://www.gov.pl/web/nauka/spoleczna-odpowiedzialnosc-nauki-iii",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Metropolitalny Fundusz Wspierania Nauki",
+   "program": "GZM",
+   "program_nazwa": "Górnośląsko-Zagłębiowska Metropolia",
+   "zasieg": "krajowy",
+   "teraz": 0,
+   "szukaj": "GZM Metropolia",
+   "stan": "Nabór na 2027 r. skończył się 30 listopada 2026 r., a nabór w obszarze 1 wstrzymano z braku środków. Kolejny rusza zwykle jesienią.",
+   "link": "https://metropoliagzm.pl/metropolia-nauki/",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "Fulbright Polish Studies (Slavic) Award",
+   "program": "FULBRIGHT",
+   "program_nazwa": "Polsko-Amerykańska Komisja Fulbrighta",
+   "zasieg": "zagraniczny",
+   "teraz": 0,
+   "szukaj": "Fulbright wykładowca język polski USA",
+   "stan": "Ostatni nabór trwał od 12 maja do 19 października 2026 r.; kolejnego Komisja jeszcze nie ogłosiła.",
+   "link": "https://fulbright.edu.pl/polish-studies",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "program",
+   "kto": "ERC Starting Grant",
+   "program": "HORIZON",
+   "program_nazwa": "Horyzont Europa",
+   "zasieg": "unijny",
+   "teraz": 0,
+   "szukaj": "ERC StG Europejska Rada ds. Badań Naukowych",
+   "stan": "Nabór 2027 skończył się 14 października 2026 r.; dat kolejnego ERC jeszcze nie podała.",
+   "link": "https://erc.europa.eu/apply-grant/starting-grant",
+   "sprawdzono": "2027-01-02"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "OPUS 32 (także OPUS LAP/Weave)",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 15 grudnia 2026 r.",
+   "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/opus32"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "SONATA 22",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 15 grudnia 2026 r.",
+   "link": "https://www.ncn.gov.pl/ogloszenia/konkursy/sonata22"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "POLNORIS – projekty B+R z partnerem z Norwegii, Islandii lub Liechtensteinu",
+   "program": "NCBR",
+   "program_nazwa": "Narodowe Centrum Badań i Rozwoju",
+   "teraz": 0,
+   "szukaj": "EOG EEA fundusze norweskie Norway Grants EEA Grants Norwegia Islandia Liechtenstein",
+   "stan": "Ten nabór skończył się 17 grudnia 2026 r.",
+   "link": "https://www.gov.pl/web/ncbr/konkurs-polnoris"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "Polskie Powroty NAWA 2026",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 22 grudnia 2026 r.",
+   "link": "https://nawa.gov.pl/naukowcy/polskie-powroty/ogloszenie"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "Narodowy Program Rozwoju Humanistyki 2026",
+   "program": "MNISW",
+   "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 31 grudnia 2026 r.",
+   "link": "https://www.gov.pl/web/nauka/narodowy-program-rozwoju-humanistyki-2026"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "Weave-UNISONO – wspólne projekty z zespołami zagranicznymi (wnioski z 2026 r.)",
+   "program": "NCN",
+   "program_nazwa": "Narodowe Centrum Nauki",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 31 grudnia 2026 r.",
+   "link": "https://ncn.gov.pl/ogloszenia/konkursy/weave-unisono"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "SPINAKER 2026 – intensywne międzynarodowe programy kształcenia",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 3 grudnia 2026 r.",
+   "link": "https://nawa.gov.pl/nawa/aktualnosci/rusza-nabor-do-programu-spinaker-2026"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "PRELUDIUM BIS 3 NAWA – zagraniczne staże doktorantów",
+   "program": "NAWA",
+   "program_nazwa": "Narodowa Agencja Wymiany Akademickiej",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 10 grudnia 2026 r.",
+   "link": "https://nawa.gov.pl/naukowcy/nawa-preludium-bis/nawa-preludium-bis-3/ogloszenie"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "NAVOICA – kursy MOOC dla dorosłych przygotowane przez uczelnie (nabór II)",
+   "program": "MNISW",
+   "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 22 grudnia 2026 r.",
+   "link": "https://www.gov.pl/web/nauka/zaproszenie-ministra-nauki-i-szkolnictwa-wyzszego-do-skladania-ofert-w-projekcie-wsparcie-oferty-uczelni-w-zakresie-rozwoju-kompetencji-osob-doroslych-za-posrednictwem-platformy-navoica-nabor-ii"
+  },
+  {
+   "rodzaj": "zakonczony",
+   "kto": "Stypendia ministra dla wybitnych młodych naukowców 2026 (SMN22)",
+   "program": "MNISW",
+   "program_nazwa": "Ministerstwo Nauki i Szkolnictwa Wyższego",
+   "teraz": 0,
+   "stan": "Ten nabór skończył się 31 grudnia 2026 r.",
+   "link": "https://www.gov.pl/web/nauka/informacja-na-temat-skladania-wnioskow-o-stypendia-ministra-nauki-i-szkolnictwa-wyzszego-dla-wybitnych-mlodych-naukowcow-w-2026-r-konkurs-smn22"
+  }
+ ],
+ "limity_osoby": {
+  "NCN": {
+   "skrot": "limit: 1 wniosek do NCN w roku",
+   "opis": "W jednym roku możesz złożyć w NCN jeden wniosek jako kierownik projektu. Drugi jest możliwy tylko wtedy, gdy co najmniej jeden z nich trafia do OPUS LAP albo do konkursu prowadzonego z zagranicznymi agencjami. Zasada obowiązuje od konkursów kończących się w 2027 r. i nie ogranicza liczby wniosków uczelni.",
+   "zrodlo": "https://ncn.gov.pl/sites/default/files/pliki/uchwaly-rady/2026/uchwala73_2026-zal1.pdf"
+  }
  },
  "kalendarze": {
-  "kalendarz.ics": 316,
-  "kalendarz-strategiczne.ics": 96
+  "kalendarz.ics": 330,
+  "kalendarz-strategiczne.ics": 99
  },
- "strona_zlozona": "2027-01-02T12:25:03+00:00",
+ "strona_zlozona": "2027-01-02T12:47:32+00:00",
  "start_radaru": "2026-11-30"
 }
