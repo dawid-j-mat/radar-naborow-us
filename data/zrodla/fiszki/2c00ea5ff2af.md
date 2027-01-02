@@ -1,8 +1,8 @@
-# Konkurs otwarty Centrum Mieroszewskiego – dialog z narodami Europy Wschodniej (V edycja)
+# MIEROSZEWSKI-KONKURS-2027
 
 - adres: https://mieroszewski.pl/en/open-competition
-- dla: wiersz MIEROSZEWSKI-KONKURS-2027 w data/krajowe.csv (MIEROSZEWSKI)
-- treść pobrana: 2026-12-30 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
+- dla: pozycja kolejki ze źródła PRZEGLAD (MIEROSZEWSKI)
+- treść pobrana: 2027-01-02 przez automat na GitHubie; ostatnie sprawdzenie – pole „sprawdzono” w spis.json
 - to wyciąg, nie pełny tekst: przed dopisaniem naboru sprawdź, czy są w nim daty, godzina, wnioskodawcy i kwoty
 - tytuł strony: Open Competition – Grants for Dialogue Projects | Mieroszewski Centre
 
@@ -39,6 +39,10 @@ Funding can cover up to 80% of the project costs. There is no minimum or maximum
 - 4. Submission of the application
 - If the granted amount is lower than requested, the applicant will be asked to adjust the budget accordingly before signing the agreement, unless they decide to withdraw from the awarded funding.
 - The project should be implemented in accordance with the approved schedule and budget. Funds may be used solely for eligible costs, as defined in the competition regulations.
+
+## Fragmenty z hasłami „(?:\bjed\w+|\bdw\w+|\btrz\w+|\bpięci\w*|\btylko|\d+) (?:\w+ ){0,2}wnios|limit\w* (?:\w+ ){0,3}wnios|liczb\w+ (?:\w+ ){0,3}wnios|więcej niż (?:\w+ ){0,3}wnios|konsorcj|partnerstw|(?:z|bez|wraz z) partner|\b(?:one|two|three|single|only) (?:\w+ ){0,2}(?:application|proposal)s?\b|(?:number|limit) of (?:\w+ ){0,2}(?:applications|proposals)|more than (?:one|two|\d+) (?:application|proposal)|per (?:institution|organi[sz]ation|applicant|university|entity)\b|consorti|partner organi”
+
+(brak trafień)
 
 ## Odnośniki na stronie
 

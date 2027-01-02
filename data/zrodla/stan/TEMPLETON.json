@@ -1,0 +1,22 @@
+{
+ "id": "TEMPLETON",
+ "adres": "https://templeton.org/grants/grant-calendar",
+ "adres_koncowy": "https://www.templeton.org/grants/grant-calendar",
+ "status": 200,
+ "sprawdzono": "2027-01-02",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Funding Competitions",
+   "url": "https://www.templeton.org/internal-funding-competitions"
+  },
+  {
+   "tekst": "Cookie policy",
+   "url": "https://www.templeton.org/privacy-policy"
+  }
+ ],
+ "archiwum": [
+  "https://www.templeton.org/internal-funding-competitions",
+  "https://www.templeton.org/privacy-policy"
+ ]
+}

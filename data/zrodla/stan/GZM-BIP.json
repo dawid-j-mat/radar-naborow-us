@@ -1,0 +1,17 @@
+{
+ "id": "GZM-BIP",
+ "adres": "https://bip.metropoliagzm.pl/artykuly/31846/1/10/aktualnosci",
+ "adres_koncowy": "https://bip.metropoliagzm.pl/artykuly/31846/1/10/aktualnosci",
+ "status": 200,
+ "sprawdzono": "2027-01-02",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Książka teleadresowa",
+   "url": "https://bip.metropoliagzm.pl/artykuly/34632/ksiazka-teleadresowa"
+  }
+ ],
+ "archiwum": [
+  "https://bip.metropoliagzm.pl/artykuly/34632/ksiazka-teleadresowa"
+ ]
+}

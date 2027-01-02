@@ -1,0 +1,32 @@
+{
+ "id": "FIAS",
+ "adres": "https://www.fias-fp.eu/",
+ "adres_koncowy": "https://fias-fp.eu",
+ "status": 200,
+ "sprawdzono": "2027-01-02",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Jan Yasin Sunca Université libre de Bruxelles More Info +",
+   "url": "https://fias-fp.eu/fellows/jan-yasin-sunca"
+  },
+  {
+   "tekst": "Seyed Abazar SHOBAIRI National Hellenic Research Foundation More Info +",
+   "url": "https://fias-fp.eu/fellows/seyed-abazar-shobairi"
+  },
+  {
+   "tekst": "Guillaume Sauvé Université du Québec à Montréal More Info +",
+   "url": "https://fias-fp.eu/fellows/guillaume-sauve"
+  },
+  {
+   "tekst": "privacy policy",
+   "url": "https://fias-fp.eu/privacy"
+  }
+ ],
+ "archiwum": [
+  "https://fias-fp.eu/fellows/guillaume-sauve",
+  "https://fias-fp.eu/fellows/jan-yasin-sunca",
+  "https://fias-fp.eu/fellows/seyed-abazar-shobairi",
+  "https://fias-fp.eu/privacy"
+ ]
+}

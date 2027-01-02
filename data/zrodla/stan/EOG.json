@@ -1,0 +1,87 @@
+{
+ "id": "EOG",
+ "adres": "https://eeagrants.org/pl/poland/calls",
+ "adres_koncowy": "https://eeagrants.org/pl/poland/calls",
+ "status": 200,
+ "sprawdzono": "2027-01-02",
+ "wersja_regul": 2,
+ "linki": [
+  {
+   "tekst": "Subscribe to call announcements",
+   "url": "https://eeagrants.org/en/fmo/funding/calls-subscription"
+  },
+  {
+   "tekst": "Finansowanie rozwoju projektów CCUS w Polsce",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/funding-ccus-projects-development-poland"
+  },
+  {
+   "tekst": "Energia geotermalna",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/geothermal-energy"
+  },
+  {
+   "tekst": "Gospodarka o obiegu zamkniętym w sektorze budownictwa",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/circular-economy-construction-sector"
+  },
+  {
+   "tekst": "Ochrona bioróżnorodności i ekosystemów",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/biodiversity-and-ecosystems-conservation"
+  },
+  {
+   "tekst": "Magazynowanie energii dla rozwoju OZE",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-transition/calls/energy-storage-renewable-energy-development"
+  },
+  {
+   "tekst": "Wzrost konkurencyjności przedsiębiorstw poprzez zielone innowacje – wzmocnienie rozwoju przedsiębiorstw prowadzonych przez kobiety",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses"
+  },
+  {
+   "tekst": "Wzrost konkurencyjności przedsiębiorstw poprzez zielone innowacje – w kierunku gospodarki cyrkularnej",
+   "url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-towards-circular-economy"
+  },
+  {
+   "tekst": "LANGSPIL",
+   "url": "https://eeagrants.org/pl/poland/programmes/basic-research/calls/langspil"
+  },
+  {
+   "tekst": "Kampanie informacyjne i edukacyjne, działania edukacyjne",
+   "url": "https://eeagrants.org/pl/poland/programmes/justice/calls/public-awareness-and-educational-campaigns-educational-activities"
+  },
+  {
+   "tekst": "Nabór Zrównoważone Miasto",
+   "url": "https://eeagrants.org/pl/poland/programmes/local-development/calls/sustainable-city-call"
+  },
+  {
+   "tekst": "Nabór Inteligentne miasto",
+   "url": "https://eeagrants.org/pl/poland/programmes/local-development/calls/smart-city-call"
+  },
+  {
+   "tekst": "Nabór Odporne miasto",
+   "url": "https://eeagrants.org/pl/poland/programmes/local-development/calls/resilient-city-call"
+  },
+  {
+   "tekst": "Polityka prywatności",
+   "url": "https://eeagrants.org/pl/poland/o-funduszach-norweskich-i-eog/polityka-prywatnosci"
+  },
+  {
+   "tekst": "Deklaracja dostępności",
+   "url": "https://eeagrants.org/pl/poland/o-funduszach-norweskich-i-eog/deklaracja-dostepnosci"
+  }
+ ],
+ "archiwum": [
+  "https://eeagrants.org/en/fmo/funding/calls-subscription",
+  "https://eeagrants.org/pl/poland/o-funduszach-norweskich-i-eog/deklaracja-dostepnosci",
+  "https://eeagrants.org/pl/poland/o-funduszach-norweskich-i-eog/polityka-prywatnosci",
+  "https://eeagrants.org/pl/poland/programmes/basic-research/calls/langspil",
+  "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses",
+  "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-towards-circular-economy",
+  "https://eeagrants.org/pl/poland/programmes/green-transition/calls/biodiversity-and-ecosystems-conservation",
+  "https://eeagrants.org/pl/poland/programmes/green-transition/calls/circular-economy-construction-sector",
+  "https://eeagrants.org/pl/poland/programmes/green-transition/calls/energy-storage-renewable-energy-development",
+  "https://eeagrants.org/pl/poland/programmes/green-transition/calls/funding-ccus-projects-development-poland",
+  "https://eeagrants.org/pl/poland/programmes/green-transition/calls/geothermal-energy",
+  "https://eeagrants.org/pl/poland/programmes/justice/calls/public-awareness-and-educational-campaigns-educational-activities",
+  "https://eeagrants.org/pl/poland/programmes/local-development/calls/resilient-city-call",
+  "https://eeagrants.org/pl/poland/programmes/local-development/calls/smart-city-call",
+  "https://eeagrants.org/pl/poland/programmes/local-development/calls/sustainable-city-call"
+ ]
+}
